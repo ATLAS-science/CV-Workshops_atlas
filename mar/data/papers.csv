@@ -1,18 +1,83 @@
 edition,year,kind,title,people,session,track,programme
-1,2024,paper,Using Language-Aligned Gesture Embeddings for Understanding Gestures Accompanying Math Terms,Tristan Maidment; Purav J. Patel; Erin Walker; Adriana Kovashka,,,mar2024.txt
-1,2024,paper,What does CLIP know about peeling a banana?,Claudia Cuttano; Gabriele Rosi; Gabriele Trivigno; Giuseppe Averta,,,mar2024.txt
-1,2024,paper,Task Navigator: Decomposing Complex Tasks for Multimodal Large Language Models,Feipeng Ma; Yizhou Zhou; Yueyi Zhang; Siying Wu; Zheyu Zhang; Zilong He; Fengyun Rao; Xiaoyan Sun,,,mar2024.txt
-1,2024,paper,Multi-Explainable TemporalNet: An Interpretable Multimodal Approach using Temporal Convolutional Network for User-level Depression Detection,Anas Zafar; Danyal Aftab; Rizwan Qureshi; Yaofeng Wang; Hong Yan,,,mar2024.txt
-1,2024,paper,ViTA: An Efficient Video-to-Text Algorithm using VLM for RAG-based Video Analysis System,Md Adnan Arefeen; Biplob Debnath; Md. Yusuf Sarwar Uddin; Srimat Chakradhar,,,mar2024.txt
-1,2024,paper,Spatial Representations in Multimodal AI Systems,Scott O. Murray; Bridget Leonard,,,mar2024.txt
-2,2025,paper,Exemplar Masking for Multimodal Incremental Learning,Yi-Lun Lee; Chen-Yu Lee; Wei-Chen Chiu; Yi-Hsuan Tsai,,,mar2025.txt
-2,2025,paper,Human vs. Machine Minds: Ego-Centric Action Recognition Compared,Sadegh Rahmani-Boldaji; Filip Rybansky; Quoc C. Vuong; Frank Guerin; Andrew Gilbert,,,mar2025.txt
-2,2025,paper,Autonomous Multimodal Reasoning via Implicit Chain-of-Vision,Yiqiao Huang; Qi He; Zhaorun Chen; Haopeng Zhang; Hanchao Yu; Zhuokai Zhao,,,mar2025.txt
-2,2025,paper,Comparison Visual Instruction Tuning,Wei Lin; Muhammad Jehanzeb Mirza; Sivan Doveh; Rogério Feris; Raja Giryes; Sepp Hochreiter; Leonid Karlinsky,,,mar2025.txt
-2,2025,paper,SilVar-Med: A Speech-Driven Visual Language Model for Explainable Abnormality Detection in Medical Imaging,Tan-Hanh Pham; Trong-Duong Bui; Quang Minh Luu; Tan-Huong Pham; Chris Ngo; Truong-Son Hy,,,mar2025.txt
-2,2025,paper,Illusory VQA: Benchmarking and Enhancing Multimodal Models on Visual Illusions,Mohammadmostafa Rostamkhani; Baktash Ansari; Hoorieh Sabzevari; Farzan Rahmani; Sauleh Eetemadi,,,mar2025.txt
-3,2026,paper,"Focus Ambiguity in Visual Questions: A Disambiguation Problem, Not Instance Segmentation",Yu-Yun Tseng; Danna Gurari,,,mar2026.txt
-3,2026,paper,HoliGround: Holistic Assessment for Grounded Chain-of-Thought,Tom Hodemon; Mohamed Chaouch; Aboubacar Tuo; Angelique Loesch,,,mar2026.txt
-3,2026,paper,On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs,Rosie Zhao; Anshul Shah; Xiaoyu Zhu; Xinke Deng; Zhongyu Jiang; Yang Yang; Joerg Liebelt; Arnab Mondal,,,mar2026.txt
-3,2026,paper,POVQA: Preference-Optimized Video Question Answering with Rationales for Data Efficiency,Ashim Dahal; Ankit Ghimire; Saydul Akbar Murad; Nick Rahimi,,,mar2026.txt
-3,2026,paper,When Negation Is a Geometry Problem in Vision Language Models,Fawaz Sammani; Tzoulio Chamiti; Paul Gavrikov; Nikos Deligiannis,,,mar2026.txt
+1,2024,paper,Using Language-Aligned Gesture Embeddings for Understanding Gestures Accompanying Math Terms,Tristan Maidment; Purav J. Patel; Erin Walker; Adriana Kovashka,,,mar2024cvpr.txt
+1,2024,paper,What does CLIP know about peeling a banana?,Claudia Cuttano; Gabriele Rosi; Gabriele Trivigno; Giuseppe Averta,,,mar2024cvpr.txt
+1,2024,paper,Task Navigator: Decomposing Complex Tasks for Multimodal Large Language Models,Feipeng Ma; Yizhou Zhou; Yueyi Zhang; Siying Wu; Zheyu Zhang; Zilong He; Fengyun Rao; Xiaoyan Sun,,,mar2024cvpr.txt
+1,2024,paper,Multi-Explainable TemporalNet: An Interpretable Multimodal Approach using Temporal Convolutional Network for User-level Depression Detection,Anas Zafar; Danyal Aftab; Rizwan Qureshi; Yaofeng Wang; Hong Yan,,,mar2024cvpr.txt
+1,2024,paper,ViTA: An Efficient Video-to-Text Algorithm using VLM for RAG-based Video Analysis System,Md Adnan Arefeen; Biplob Debnath; Md. Yusuf Sarwar Uddin; Srimat Chakradhar,,,mar2024cvpr.txt
+1,2024,paper,Spatial Representations in Multimodal AI Systems,Scott O. Murray; Bridget Leonard,,,mar2024cvpr.txt
+2,2024,paper,KiVA: Kid-inspired Visual Analogies for Testing Large Multimodal Models,Eunice Yiu; Maan Qraitem; Charlie CJ Wong; Anisa N Majhi; Yutong Bai; Shiry Ginosar; Alison Gopnik; Kate Saenko,,,mar2024neurips.txt
+2,2024,paper,AVUA: Adaptive Video Understanding Agent Enhancing efficiency with dynamic frame sampling and feedback-driven reasoning,Sullam Jeoung; Goeric Huybrechts; Bhavana Ganesh; Aram Galstyan; Sravan Babu Bodapati,,,mar2024neurips.txt
+2,2024,paper,Neural Networks for Abstraction & Reasoning,Mikel Bober-Irizar; Soumya Banerjee,,,mar2024neurips.txt
+2,2024,paper,CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs,Zirui Wang; Mengzhou Xia; Luxi He; Howard Chen; Yitao Liu; Richard Zhu; Kaiqu Liang; Xindi Wu; Haotian Liu; Sadhika Malladi; Alexis Chevalier; Sanjeev Arora; Danqi Chen,,,mar2024neurips.txt
+2,2024,paper,Illusory VQA: Benchmarking and Enhancing Multimodal Models on Visual Illusions,Mohammadmostafa Rostamkhani; Baktash Ansariogholbake; Hoorieh Sabzevari; Farzan Rahmani; Sauleh Eetemadi,,,mar2024neurips.txt
+2,2024,paper,HAMMR : HierArchical MultiModal React agents for generic VQA,Lluis Castrejon; Thomas Mensink; Howard Zhou; Vittorio Ferrari; Andre Araujo; Jasper Uijlings,,,mar2024neurips.txt
+2,2024,paper,Are Large-Language Models Graph Algorithmic Reasoners?,Alexander Taylor; Anthony Cuturrufo; Vishal Yathish; Mingyu Derek Ma; Wei Wang,,,mar2024neurips.txt
+2,2024,paper,TurtleBench: A Visual Programming Benchmark in Turtle Geometry,Sina Rismanchian; Yasaman Razeghi; Sameer Singh; Shayan Doroudi,,,mar2024neurips.txt
+2,2024,paper,ENTER: Event Based Interpretable Reasoning for VideoQA,Hammad Ayyubi; Junzhang Liu; Zhecan Wang; Hani Alomari; Chia-Wei Tang; Ali Asgarov; Md. Atabuzzaman; Najibul Haque Sarker; Zaber Hakim; Shih-Fu Chang; Chris Thomas,,,mar2024neurips.txt
+2,2024,paper,Contrasting with Symile: Simple Model-Agnostic Representation Learning for Unlimited Modalities,Adriel Saporta; Aahlad Manas Puli; Mark Goldstein; Rajesh Ranganath,,,mar2024neurips.txt
+2,2024,paper,Smart Vision-Language Reasoners,Denisa Olteanu Roberts; Lucas R Roberts,,,mar2024neurips.txt
+2,2024,paper,Dr-LLaVA: Visual Instruction Tuning with Symbolic Clinical Grounding,Shenghuan Sun; Alexander Schubert; Greg Goldgof; Zhiqing Sun; Tom Hartvigsen; Atul Butte; Ahmed Alaa,,,mar2024neurips.txt
+2,2024,paper,Investigating Prompting Techniques for Zero- and Few-Shot Visual Question Answering,Rabiul Awal; LE ZHANG; Aishwarya Agrawal,,,mar2024neurips.txt
+2,2024,paper,ViLAaD: Enhancing ``Attracting and Dispersing'' Source-Free Domain Adaptation with Vision and Language Model,Shuhei Tarashima; XINQI SHU; Norio Tagawa,,,mar2024neurips.txt
+2,2024,paper,Chitrarth: Bridging Vision and Language for a Billion People,Shaharukh Khan; Ayush Tarun; Abhinav Ravi; Ali Faraz; Praveen Kumar Pokala; Anagha Bhangare; Raja Kolla; Chandra Khatri; Shubham Agarwal,,,mar2024neurips.txt
+2,2024,paper,LVM-Net: Efficient Long-Form Video Reasoning,Saket Gurukar; Asim Kadav,,,mar2024neurips.txt
+2,2024,paper,Vision-LLMs Can Fool Themselves with Self-Generated Text,Maan Qraitem; Nazia Tasnim; Piotr Teterwak; Kate Saenko; Bryan Plummer,,,mar2024neurips.txt
+2,2024,paper,LLAVIDAL: Benchmarking Large LAnguage VIsion Models for Daily Activities of Living,Rajatsubhra Chakraborty; Arkaprava Sinha; Dominick Reilly; Manish Kumar Govind; Pu Wang; francois bremond; Srijan Das,,,mar2024neurips.txt
+2,2024,session,Talks and panels,,,,mar2024neurips.txt
+2,2024,invited,Prof. Joshua B. Tenenbaum,Josh Tenenbaum,Talks and panels,,mar2024neurips.txt
+2,2024,invited,Learning Algorithms with GNNs and Transformers,Stefanie Jegelka,Talks and panels,,mar2024neurips.txt
+2,2024,invited,Prioritizing Perception in Multimodal Language Models,Ranjay Krishna,Talks and panels,,mar2024neurips.txt
+2,2024,invited,Training Robots to Think Harder,Sergey Levine,Talks and panels,,mar2024neurips.txt
+2,2024,invited,LLM Posteriors over Functions as a New Output Modality,David Duvenaud,Talks and panels,,mar2024neurips.txt
+2,2024,session,Organizers,,,,mar2024neurips.txt
+2,2024,talk,Organizing committee,Anoop Cherian (organizer); Kuan-Chuan Peng (organizer); Suhas Lohit (organizer); Honglu Zhou (organizer); Kevin Smith (organizer); Tim Marks (organizer); Juan Carlos Niebles (organizer); Petar Veličković (organizer),Organizers,,mar2024neurips.txt
+3,2025,paper,Exemplar Masking for Multimodal Incremental Learning,Yi-Lun Lee; Chen-Yu Lee; Wei-Chen Chiu; Yi-Hsuan Tsai,,,mar2025cvpr.txt
+3,2025,paper,Human vs. Machine Minds: Ego-Centric Action Recognition Compared,Sadegh Rahmani-Boldaji; Filip Rybansky; Quoc C. Vuong; Frank Guerin; Andrew Gilbert,,,mar2025cvpr.txt
+3,2025,paper,Autonomous Multimodal Reasoning via Implicit Chain-of-Vision,Yiqiao Huang; Qi He; Zhaorun Chen; Haopeng Zhang; Hanchao Yu; Zhuokai Zhao,,,mar2025cvpr.txt
+3,2025,paper,Comparison Visual Instruction Tuning,Wei Lin; Muhammad Jehanzeb Mirza; Sivan Doveh; Rogério Feris; Raja Giryes; Sepp Hochreiter; Leonid Karlinsky,,,mar2025cvpr.txt
+3,2025,paper,SilVar-Med: A Speech-Driven Visual Language Model for Explainable Abnormality Detection in Medical Imaging,Tan-Hanh Pham; Trong-Duong Bui; Quang Minh Luu; Tan-Huong Pham; Chris Ngo; Truong-Son Hy,,,mar2025cvpr.txt
+3,2025,paper,Illusory VQA: Benchmarking and Enhancing Multimodal Models on Visual Illusions,Mohammadmostafa Rostamkhani; Baktash Ansari; Hoorieh Sabzevari; Farzan Rahmani; Sauleh Eetemadi,,,mar2025cvpr.txt
+4,2025,paper,HoT: Highlighted Chain of Thought for Referencing Sup- porting Facts from Inputs,Tin Nguyen; Trung Bui; Anh Nguyen,,,mar2025neurips.txt
+4,2025,paper,ChartAgent: A Multimodal Agent for Complex Visual Question Answering in Charts,Rachneet Kaur; Nishan Srishankar; Zhen Zeng; Sumitra Ganesh; Manuela Veloso,,,mar2025neurips.txt
+4,2025,paper,Online Reinforcement Learning for Autoformalization,Simon Sorg; Wenda Li; Soumya Banerjee,,,mar2025neurips.txt
+4,2025,paper,DEPART: Hierarchical Multi-Agent System for Multi-Turn Interaction,Hao-Lun Hsu; Jing Xu; Nikhil Vichare; Francesco Carbone; Miroslav Pajic; Giuseppe Carenini,,,mar2025neurips.txt
+4,2025,paper,Watch Wider and Think Deeper: Collaborative Cross-modal Chain-of-Thought for Complex Visual Reasoning,Wenting Lu; Didi Zhu; Tao Shen; Donglin Zhu; Ayong Ye; Chao Wu,,,mar2025neurips.txt
+4,2025,paper,Exploring Ego-Exo View-Invariant Temporal Understanding in Video LLMs,Minjoon Jung; Junbin Xiao; Junghyun Kim; Il-Jae Kwon; Byoung-Tak Zhang; Angela Yao,,,mar2025neurips.txt
+4,2025,paper,Audio Flamingo Sound-CoT: Improving Chain-of-Thought Reasoning in Sound Understanding,Zhifeng Kong; Arushi Goel; Joao Felipe Santos; Sreyan Ghosh; Rafael Valle; Wei Ping; Bryan Catanzaro,,,mar2025neurips.txt
+4,2025,paper,Mitigating Hallucination in Multimodal LLMs with Layer Contrastive Decoding,Bingkui Tong; Jiaer Xia; Kaiyang Zhou,,,mar2025neurips.txt
+4,2025,paper,Aha Moment Revisited: Are Vision Language Models Truly Capable of Self-verification in Inference Scaling?,Mingyuan Wu; Meitang Li; Jingcheng Yang; Jize Jiang; Kaizhuo Yan; Zhaoheng Li; Hanchao Yu; Minjia Zhang; Klara Nahrstedt,,,mar2025neurips.txt
+4,2025,paper,Improvisational Reasoning with Vision-Language Models for Grounded Procedural Planning,Masudur Rahman; Yupeng Zhuo; Juan Wachs,,,mar2025neurips.txt
+4,2025,paper,DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning,Qi Cao; Ruiyi Wang; Ruiyi Zhang; Pengtao Xie,,,mar2025neurips.txt
+4,2025,paper,Do LLMs Benefit from User and Item Embeddings in Recommendation Tasks?,Mir Rayat Imtiaz Hossain; Leo Feng; Leonid Sigal,,,mar2025neurips.txt
+4,2025,paper,MET-Bench: Multimodal Entity Tracking for Evaluating the Limitations of Vision-Language and Reasoning Models,Vanya Cohen; Raymond Mooney,,,mar2025neurips.txt
+4,2025,paper,PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits,Longkang Li; Wong Kang; Minghao Fu; Guangyi Chen; Zhenhao Chen; Gongxu Luo; Yuewen Sun; Salman Khan; Peter Spirtes; Kun Zhang,,,mar2025neurips.txt
+4,2025,paper,Symbolic Graphics Programming with Large Language Models,Yamei Chen; Haoquan Zhang; Yangyi Huang; Zeju Qiu; Kaipeng Zhang; Yandong Wen; Weiyang Liu,,,mar2025neurips.txt
+4,2025,paper,Visual Abstract Thinking Empowers Multimodal Reasoning,Dairu Liu; Ziyue Wang; Minyuan Ruan; Fuwen Luo; Chi Chen; Peng Li; Yang Liu,,,mar2025neurips.txt
+4,2025,paper,Investigating Abstraction Capabilities of the o3 Model Using Textual and Visual Modalities,Claas Beger; Shuhao Fu; Ryan Yi; Arseny Moskvichev; Melanie Mitchell,,,mar2025neurips.txt
+4,2025,paper,SlideAgent: Hierarchical Agentic Framework for Multi-Page Slide Deck Understanding,Yiqiao Jin; Rachneet Kaur; Zhen Zeng; Sumitra Ganesh; Srijan Kumar,,,mar2025neurips.txt
+4,2025,paper,MUSEG: Reinforcing Video Temporal Understanding via Timestamp-Aware Multi-Segment Grounding,Fuwen Luo; Shengfeng Lou; Chi Chen; Ziyue Wang; Chenliang Li; Weizhou Shen; Jiyue Guo; Peng Li; Ming Yan; Fei Huang; Yang Liu,,,mar2025neurips.txt
+4,2025,paper,DA-CoTD: Efficient Chain-of-Thought Reasoning with Difficulty-Aware CoT-Distillation,ABDUL WAHEED; Chancharik Mitra; Zihao Wang,,,mar2025neurips.txt
+4,2025,paper,What Makes a Good Generated Image? Studying Human & LLM Image Preference Alignment,Rishab Parthasarathy; Jasmine Collins; Cory Stephenson,,,mar2025neurips.txt
+4,2025,paper,Data Scaling Isn't Enough: Towards Improving Compositional Reasoning in Video-Language Models,Kibum Kim; Kyle Min; Chanyoung Park,,,mar2025neurips.txt
+4,2025,paper,MLPEdit-Bench: Benchmarking Reasoning-Based Layer-wise Poster Editing,Zihao Lin; Wanrong Zhu; Jiuxiang Gu; Jihyung Kil; Chris Tensmeyer; Ruiyi Zhang; Lifu Huang; Vlad I. Morariu; Tong Sun,,,mar2025neurips.txt
+4,2025,paper,An Evaluation of Interleaved Instruction Tuning on Semantic Reasoning Performance in an Audio MLLM,JIAWEI LIU; Enis Çoban; Zarina Schevchenko; Hao Tang; Zhigang Zhu; Michael Mandel; Johanna Devaney,,,mar2025neurips.txt
+4,2025,paper,When One Modality Sabotages the Others: A Diagnostic Lens on Multimodal Reasoning,Chenyu Zhang; Minsol (Michelle) Kim; Shohreh Ghorbani; Jingyao Wu; Rosalind Picard; Patricia Maes; Paul Liang,,,mar2025neurips.txt
+4,2025,paper,Text-to-Scene with Large Reasoning Models,Frédéric Berdoz; Luca Lanzendörfer; Nick Tuniga; Roger Wattenhofer,,,mar2025neurips.txt
+4,2025,paper,Learning Visual Concepts via Vision Language Programs,Antonia Wüst; Hikaru Shindo; Wolfgang Stammer; Devendra Singh Dhami; Kristian Kersting,,,mar2025neurips.txt
+4,2025,paper,Sphinx: Visual Perception and Reasoning Gym,Md Tanvirul Alam; Justin Chae; Nidhi Rastogi,,,mar2025neurips.txt
+4,2025,paper,ASCII-Bench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text,Kerry Luo; Joshua Peguero; Michael Fu; Husnain Malik; Anvay Patil; Joyce Lin; Megan Van Overborg; Ryan Sarmiento; Kevin Zhu,,,mar2025neurips.txt
+4,2025,session,Talks and panels,,,,mar2025neurips.txt
+4,2025,invited,Talk,Noah Goodman,Talks and panels,,mar2025neurips.txt
+4,2025,invited,Lindsey Li (Microsoft),Linjie Li,Talks and panels,,mar2025neurips.txt
+4,2025,invited,Talk,Max Tegmark,Talks and panels,,mar2025neurips.txt
+4,2025,invited,Talk,Subbarao Kambhampati,Talks and panels,,mar2025neurips.txt
+4,2025,invited,"University of Texas, Austin",Zihui (Sherry) Xue,Talks and panels,,mar2025neurips.txt
+4,2025,invited,Talk,Yu Cheng,Talks and panels,,mar2025neurips.txt
+4,2025,invited,Talk,Alexander Toshev,Talks and panels,,mar2025neurips.txt
+4,2025,session,Organizers,,,,mar2025neurips.txt
+4,2025,talk,Organizing committee,Anoop Cherian (organizer); Kuan-Chuan Peng (organizer); Suhas Lohit (organizer); Honglu Zhou (organizer); Kevin Smith (organizer); Josh Tenenbaum (organizer),Organizers,,mar2025neurips.txt
+5,2026,paper,"Focus Ambiguity in Visual Questions: A Disambiguation Problem, Not Instance Segmentation",Yu-Yun Tseng; Danna Gurari,,,mar2026.txt
+5,2026,paper,HoliGround: Holistic Assessment for Grounded Chain-of-Thought,Tom Hodemon; Mohamed Chaouch; Aboubacar Tuo; Angelique Loesch,,,mar2026.txt
+5,2026,paper,On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs,Rosie Zhao; Anshul Shah; Xiaoyu Zhu; Xinke Deng; Zhongyu Jiang; Yang Yang; Joerg Liebelt; Arnab Mondal,,,mar2026.txt
+5,2026,paper,POVQA: Preference-Optimized Video Question Answering with Rationales for Data Efficiency,Ashim Dahal; Ankit Ghimire; Saydul Akbar Murad; Nick Rahimi,,,mar2026.txt
+5,2026,paper,When Negation Is a Geometry Problem in Vision Language Models,Fawaz Sammani; Tzoulio Chamiti; Paul Gavrikov; Nikos Deligiannis,,,mar2026.txt
