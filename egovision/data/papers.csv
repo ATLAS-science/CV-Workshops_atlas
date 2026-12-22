@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Egocentric recognition of handled objects: Benchmark and analysis,Xiaofeng Ren; Matthai Philipose,,,egovision2009.txt
+1,2009,paper,EYEWATCHME - 3D Hand and object tracking for inside out activity analysis,Li Sun; Ulrich Klank; Michael Beetz,,,egovision2009.txt
+1,2009,paper,Temporal segmentation and activity classification from first-person sensing,Ekaterina H. Spriggs; Fernando De la Torre; Martial Hebert,,,egovision2009.txt
+1,2009,paper,High level activity recognition using low resolution wearable vision,Sudeep Sundaram; Walterio W. Mayol-Cuevas,,,egovision2009.txt
+1,2009,paper,Image matching in large scale indoor environment,Hongwen Kang; Alexei A. Efros; Martial Hebert; Takeo Kanade,,,egovision2009.txt
+1,2009,paper,Learning texton models for real-time scene context,Alex Flint; Ian D. Reid; David William Murray,,,egovision2009.txt
+1,2009,paper,AWEAR 2.0 system: Omni-directional audio-visual data acquisition and processing,Michal Havlena; Andreas Ess; Wim Moreau; Akihiko Torii; Michal Jancosek; Tomás Pajdla; Luc Van Gool,,,egovision2009.txt
+1,2009,paper,Self lane assignment using egocentric smart mobile camera for intelligent GPS navigation,Tianshi Gao; Hamid K. Aghajan,,,egovision2009.txt
+2,2012,paper,Coupling eye-motion and ego-motion features for first-person activity recognition,Keisuke Ogaki; Kris Makoto Kitani; Yusuke Sugano; Yoichi Sato,,,egovision2012.txt
+2,2012,paper,Wearable omnidirectional vision system for personal localization and guidance,Ana Cristina Murillo; Daniel Gutiérrez-Gómez; Alejandro Rituerto; Luis Puig; Josechu J. Guerrero,,,egovision2012.txt
+2,2012,paper,Consistency analysis and improvement for single-camera localization,Joel A. Hesch; Stergios I. Roumeliotis,,,egovision2012.txt
+2,2012,paper,Adaptive object tracking by learning background context,Ali Borji; Simone Frintrop; Dicky N. Sihite; Laurent Itti,,,egovision2012.txt
+3,2014,paper,Action and Interaction Recognition in First-Person Videos,Sanath Narayan; Mohan S. Kankanhalli; Kalpathi Ramakrishnan,,,egovision2014.txt
+3,2014,paper,Video-Based Object Recognition Using Novel Set-of-Sets Representations,Yang Liu; Youngkyoon Jang; Woontack Woo; Tae-Kyun Kim,,,egovision2014.txt
+3,2014,paper,Efficient Retrieval from Large-Scale Egocentric Visual Data Using a Sparse Graph Representation,Wu Min; Xiao Li; Cheston Tan; Bappaditya Mandal; Liyuan Li; Joo-Hwee Lim,,,egovision2014.txt
+3,2014,paper,Understanding the Nature of First-Person Videos: Characterization and Classification Using Low-Level Features,Cheston Tan; Hanlin Goh; Vijay Chandrasekhar; Liyuan Li; Joo-Hwee Lim,,,egovision2014.txt
+3,2014,paper,This Hand Is My Hand: A Probabilistic Approach to Hand Disambiguation in Egocentric Video,Stefan Lee; Sven Bambach; David J. Crandall; John M. Franchak; Chen Yu,,,egovision2014.txt
+3,2014,paper,An Attention-Based Activity Recognition for Egocentric Video,Kenji Matsuo; Kentaro Yamada; Satoshi Ueno; Sei Naito,,,egovision2014.txt
+3,2014,paper,Temporally-Dependent Dirichlet Process Mixtures for Egocentric Video Segmentation,Joseph W. Barker; James W. Davis,,,egovision2014.txt
+3,2014,paper,Visual Navigation Aid for the Blind in Dynamic Environments,Tung-Sing Leung; Gérard G. Medioni,,,egovision2014.txt
+3,2014,paper,Wisdom of the Crowd in Egocentric Video Curation,Yedid Hoshen; Gil Ben-Artzi; Shmuel Peleg,,,egovision2014.txt
+3,2014,paper,From Ego to Nos-Vision: Detecting Social Relationships in First-Person Views,Stefano Alletto; Giuseppe Serra; Simone Calderara; Francesco Solera; Rita Cucchiara,,,egovision2014.txt
+3,2014,paper,A Sequential Classifier for Hand Detection in the Framework of Egocentric Vision,Alejandro Betancourt,,,egovision2014.txt
+3,2014,paper,Eye-Model-Based Gaze Estimation by RGB-D Camera,Jianfeng Li; Shigang Li,,,egovision2014.txt
+3,2014,paper,Experiments on an RGB-D Wearable Vision System for Egocentric Activity Recognition,Mohammad Moghimi; Pablo Azagra; Luis Montesano; Ana Cristina Murillo; Serge J. Belongie,,,egovision2014.txt
+4,2016,paper,Body Part Based Re-Identification from an Egocentric Perspective,Federica Fergnani; Stefano Alletto; Giuseppe Serra; Joaquim De Mira; Rita Cucchiara,,,egovision2016.txt
+4,2016,paper,Discovering Objects of Joint Attention via First-Person Sensing,Hiroshi Kera; Ryo Yonetani; Keita Higuchi; Yoichi Sato,,,egovision2016.txt
+4,2016,paper,"A Pointing Gesture Based Egocentric Interaction System: Dataset, Approach and Application",Yichao Huang; Xiaorui Liu; Xin Zhang; Lianwen Jin,,,egovision2016.txt
+4,2016,paper,Multimodal Multi-Stream Deep Learning for Egocentric Activity Recognition,Sibo Song; Vijay Chandrasekhar; Bappaditya Mandal; Liyuan Li; Joo-Hwee Lim; Giduthuri Sateesh Babu; Phyo Phyo San; Ngai-Man Cheung,,,egovision2016.txt
+5,2022,paper,Weakly-Supervised Action Detection Guided by Audio Narration,Keren Ye; Adriana Kovashka,,,egovision2022.txt
+5,2022,paper,Self Supervised Scanpath Prediction Framework for Painting Images,Marouane Tliba; Mohamed Amine Kerkouri; Aladine Chetouani; Alessandro Bruno,,,egovision2022.txt
+5,2022,paper,Egocentric Indoor Localization from Coplanar Two-Line Room Layouts,Xiaowei Chen; Guoliang Fan,,,egovision2022.txt
+5,2022,paper,Where did I leave my keys? - Episodic-Memory-Based Question Answering on Egocentric Videos,Leonard Bärmann; Alex Waibel,,,egovision2022.txt
+6,2026,paper,Action100M: A Large-scale Video Action Dataset,Delong Chen; Tejaswi Kasarla; Yejin Bang; Mustafa Shukor; Willy Chung; Jade Yu; Allen Bolourchi; Theo Moutakanni; Pascale Fung,,,egovision2026.txt
+6,2026,paper,How to Correctly Make Mistakes: A Framework for Constructing and Benchmarking Mistake Aware Egocentric Procedural Videos,Olga Loginova; Frank Keller,,,egovision2026.txt

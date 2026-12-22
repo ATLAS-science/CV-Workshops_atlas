@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andreas-backhaus-dblpjfxcajj, dblp: "95/2099"}
+  - {id: name:antonio-torralba-dblptxantoniobtorralba, dblp: "t/AntonioBTorralba"}
+  - {id: name:aude-oliva-dblpjjxffdi, dblp: "99/5538"}
+  - {id: name:barbara-hidalgo-sotelo-dblpbhcxhibd, dblp: "172/7813"}
+  - {id: name:bruce-a-draper-dblphixfehi, dblp: "78/5478"}
+  - {id: name:christian-siagian-dblpdfxehec, dblp: "35/4742"}
+  - {id: name:christin-seifert-dblpehxfaei, dblp: "47/5048"}
+  - {id: name:dashan-gao-dblpdhxcdcgyb, dblp: "37/2326-1"}
+  - {id: name:dietmar-heinke-dblpjfxcecj, dblp: "95/2429"}
+  - {id: name:erdan-gu-dblpahxfijg, dblp: "07/5896"}
+  - {id: name:francesco-orabona-dblpiaxdhja, dblp: "80/3790"}
+  - {id: name:gerald-fritz-dblpibxgbbi, dblp: "81/6118"}
+  - {id: name:giorgio-metta-dblpddxfdec, dblp: "33/5342"}
+  - {id: name:giulio-sandini-dblpfexghc, dblp: "54/672"}
+  - {id: name:glyn-w-humphreys-dblpfdxebd, dblp: "53/413"}
+  - {id: name:james-bonaiuto-dblpabxjfi, dblp: "01/958"}
+  - {id: name:james-j-clark-dblpgaxeecf, dblp: "60/4425"}
+  - {id: name:jingbin-wang-dblpjaxcab, dblp: "90/201"}
+  - {id: name:laurent-itti-dblpdbxdcfg, dblp: "31/3256"}
+  - {id: name:lucas-paletta-dblpfhxdhbi, dblp: "57/3718"}
+  - {id: name:muhua-li-dblpahxeeah, dblp: "07/4407"}
+  - {id: name:norman-i-badler-dblpbxnibadler, dblp: "b/NIBadler"}
+  - {id: name:nuno-vasconcelos-dblphixeiag, dblp: "78/4806"}
+  - {id: name:swarup-medasani-dblpicxfdia, dblp: "82/5380"}
+  - {id: name:trent-j-williams-dblpbhcxhicg, dblp: "172/7826"}
+  - {id: name:yuri-owechko-dblpgdxchjc, dblp: "63/2792"}

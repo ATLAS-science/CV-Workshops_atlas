@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:albert-gordo-dblpidxhaej, dblp: "83/7049"}
+  - {id: name:andre-fu-dblpcjaxhjjf, dblp: "290/7995"}
+  - {id: name:attila-szabo-dblpchxheea, dblp: "27/7440"}
+  - {id: name:bowen-wang-dblpgexehdcyc, dblp: "64/4732-2"}
+  - {id: name:brian-dolhansky-dblpbdexgdcd, dblp: "134/6323"}
+  - {id: name:caner-hazirbas-dblpbgbxhijb, dblp: "161/7891"}
+  - {id: name:cristian-canton-ferrer-dblpedxjfa, dblp: "43/950"}
+  - {id: name:ezgi-korkmaz-dblpdaaxhida, dblp: "300/7830"}
+  - {id: name:hadi-jamali-rad-dblpgdxicjh, dblp: "63/8297"}
+  - {id: name:hajime-nagahara-dblphixfied, dblp: "78/5843"}
+  - {id: name:jacqueline-pan-dblpcijxhfeb, dblp: "289/7541"}
+  - {id: name:joanna-bitton-dblpcghxfhac, dblp: "267/5702"}
+  - {id: name:konstantinos-n-plataniotis-dblppxkonstantinosnplataniotis, dblp: "p/KonstantinosNPlataniotis"}
+  - {id: name:liangzhi-li-dblpbgjxebcd, dblp: "169/4123"}
+  - {id: name:lorenzo-baraldi-dblpbfixfhhf, dblp: "158/5775"}
+  - {id: name:mahdi-s-hosseini-dblpbbixiiii, dblp: "118/8888"}
+  - {id: name:manisha-verma-dblpgdxjjch, dblp: "63/9927"}
+  - {id: name:marcella-cornia-dblpbigxibjg, dblp: "186/8196"}
+  - {id: name:mete-ozay-dblpcgxffbf, dblp: "26/5515"}
+  - {id: name:rita-cucchiara-dblpcxritacucchiara, dblp: "c/RitaCucchiara"}
+  - {id: name:ryo-kawasaki-dblpeaxieeg, dblp: "40/8446"}
+  - {id: name:samuele-poppi-dblpcjaxhbic, dblp: "290/7182"}
+  - {id: name:siva-datta-mannava-dblpcijxcacg, dblp: "289/2026"}
+  - {id: name:umberto-michieli-dblpcbhxbgbb, dblp: "217/1611"}
+  - {id: name:yuta-nakashima-dblpadxcdcdyb, dblp: "03/2323-1"}

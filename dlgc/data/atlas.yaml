@@ -1,0 +1,24 @@
+# Settings of the DLGC atlas. It has no repository of its own: it lives in
+# the folder dlgc/ of the atlas of computer vision workshops, and its page is docs/dlgc/
+# (build: ATLAS_SUB=dlgc). Made by tools/import_workshops.py.
+id: dlgc
+short: "DLGC (SkelNetOn)"
+name: "Workshop on Deep Learning for Geometric Computing (Deep Learning for Geometric Shape Understanding, SkelNetOn, 2019)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/dlgc/
+intro: >-
+  Every circle is a person who gave a paper at DLGC, the Workshop on Deep Learning for Geometric Computing.
+  It is about geometry and shapes with neural networks.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2019-2020, 2022-2024), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops, and the workshops held with other conferences than CVPR.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

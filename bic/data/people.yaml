@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhishek-kolagunda-dblpbdfxfahd, dblp: "135/5073"}
+  - {id: name:alex-nedo-dblpcdexbhbf, dblp: "234/1715"}
+  - {id: name:alexandre-de-brebisson-dblpbfjxbjjj, dblp: "159/1999"}
+  - {id: name:ali-s-hamad-dblpchhxgbec, dblp: "277/6142"}
+  - {id: name:chandra-kambhamettu-dblpehxehhd, dblp: "47/4773"}
+  - {id: name:eric-biot-dblpigxehj, dblp: "86/479"}
+  - {id: name:faical-selka-dblpbdexjhcj, dblp: "134/9729"}
+  - {id: name:filiz-bunyak-dblpagxdbhc, dblp: "06/3172"}
+  - {id: name:gabriela-oana-cula-dblpaexfiaj, dblp: "04/5809"}
+  - {id: name:giovanni-montana-dblpijxeej, dblp: "89/449"}
+  - {id: name:jan-kybic-dblpejxeafa, dblp: "49/4050"}
+  - {id: name:jasmine-burguet-dblpjexcihe, dblp: "94/2874"}
+  - {id: name:jeffrey-caplan-dblpbjdxiafc, dblp: "193/8052"}
+  - {id: name:jiri-borovec-dblpbebxijaj, dblp: "141/8909"}
+  - {id: name:kristin-j-dana-dblpdgxegdg, dblp: "36/4636"}
+  - {id: name:martin-dolejsi-dblpafxddij, dblp: "05/3389"}
+  - {id: name:megan-haney-dblpbfhxhdgd, dblp: "157/7363"}
+  - {id: name:parneet-kaur-dblpbgjxjbaf, dblp: "169/9105"}
+  - {id: name:patrick-laufs-dblpcbdxebgi, dblp: "213/4168"}
+  - {id: name:philippe-andrey-dblpjexehia, dblp: "94/4780"}
+  - {id: name:sepehr-jalali-dblpdaxihcj, dblp: "30/8729"}
+  - {id: name:teresa-e-lever-dblpbhbxibae, dblp: "171/8104"}
+  - {id: name:thomas-blein-dblpbcixhiia, dblp: "128/7880"}
+  - {id: name:tillman-weyde-dblpcfxggae, dblp: "25/6604"}
+  - {id: name:tim-laibacher-dblpcdaxeddf, dblp: "230/4335"}
+  - {id: name:wayne-treible-dblpbjdxejji, dblp: "193/4998"}
+  - {id: name:yi-liu-dblpjhxegcg, dblp: "97/4626"}

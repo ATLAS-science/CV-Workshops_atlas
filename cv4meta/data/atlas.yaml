@@ -1,0 +1,24 @@
+# Settings of the CV4Metaverse atlas. It has no repository of its own: it lives in
+# the folder cv4meta/ of the atlas of computer vision workshops, and its page is docs/cv4meta/
+# (build: ATLAS_SUB=cv4meta). Made by tools/import_workshops.py.
+id: cv4meta
+short: "CV4Metaverse"
+name: "Workshop on Computer Vision for Metaverse"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/cv4meta/
+intro: >-
+  Every circle is a person who gave a paper at CV4Metaverse, the Workshop on Computer Vision for Metaverse.
+  It is about virtual worlds.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops, and the workshops held with other conferences than CVPR.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

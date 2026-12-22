@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,What Makes a Good Data Augmentation for Few-Shot Unsupervised Image Anomaly Detection?,Lingrui Zhang; Shuheng Zhang; Guoyang Xie; Jiaqi Liu; Hua Yan; Jinbao Wang; Feng Zheng; Yaochu Jin,,,visionind2023.txt
+1,2023,paper,Towards Automated Polyp Segmentation Using Weakly- and Semi-Supervised Learning and Deformable Transformers,Guangyu Ren; Michalis Lazarou; Jing Yuan; Tania Stathaki,,,visionind2023.txt
+1,2023,paper,N-pad : Neighboring Pixel-based Industrial Anomaly Detection,JunKyu Jang; Eugene Hwang; Sung-Hyuk Park,,,visionind2023.txt
+1,2023,paper,XDNet: A Few-Shot Meta-Learning Approach for Cross-Domain Visual Inspection,Xian Yeow Lee; Lasitha Vidyaratne; Mahbubul Alam; Ahmed K. Farahat; Dipanjan Ghosh; Maria Teresa Gonzalez Diaz; Chetan Gupta,,,visionind2023.txt
+1,2023,paper,Glass Wool Defect Detection Using an Improved YOLOv5,Yizhou Jin; Yu Lu; Gang Zhou; Qingjie Liu; Yunhong Wang,,,visionind2023.txt
+1,2023,paper,Assigned MURA Defect Generation Based on Diffusion Model,Weizhi Liu; Chang Liu; Qiang Liu; Dahai Yu,,,visionind2023.txt
+1,2023,paper,Parcel3D: Shape Reconstruction from Single RGB Images for Applications in Transportation Logistics,Alexander Naumann; Felix Hertlein; Laura Dörr; Kai Furmans,,,visionind2023.txt
+1,2023,paper,How Do Label Errors Affect Thin Crack Detection by DNNs,Liang Xu; Han Zou; Takayuki Okatani,,,visionind2023.txt
+1,2023,paper,Synthetic Data for Defect Segmentation on Complex Metal Surfaces,Juraj Fulir; Lovro Bosnar; Hans Hagen; Petra Gospodnetic,,,visionind2023.txt
+1,2023,paper,Unsupervised Automatic Defect Inspection based on Image Matching and Local One-class Classification,Chengkan Lv; Zhengtao Zhang; Fei Shen; Feng Zhang,,,visionind2023.txt
+1,2023,paper,Diversified and Multi-Class Controllable Industrial Defect Synthesis for Data Augmentation and Transfer,Jing Wei; Fei Shen; Chengkan Lv; Zhengtao Zhang; Feng Zhang; Huabin Yang,,,visionind2023.txt
+1,2023,paper,Towards Sim-to-Real Industrial Parts Classification with Synthetic Dataset,Xiaomeng Zhu; Talha Bilal; Pär Mårtensson; Lars Hanson; Mårten Björkman; Atsuto Maki,,,visionind2023.txt
+1,2023,paper,Leveraging Multi-view Data for Improved Detection Performance: An Industrial Use Case,Faranak Shamsafar; Sunil Prasad Jaiswal; Benjamin Kelkel; Kireeti Bodduna; Klaus Illgner-Fehns,,,visionind2023.txt
+2,2026,paper,FryNet: Dual-Stream Adversarial Fusion for Non-Destructive Frying Oil Oxidation Assessment,Khaled R Ahmed; Toqi Tahamid Sarker; Taminul Islam; Tamany M Alanezi; Amer AbuGhazaleh,,,visionind2026.txt
+2,2026,paper,FALCON : Fine-grained Alignment for Counting Objects in Industry,Suhye Cho; Younghun Byeon; Sang Jun Park; Jun-Seok Yun; Ye jin Kim; Hong-In Won; Min Su Kim; Jong Pil Yun,,,visionind2026.txt
+2,2026,paper,Anomaly-to-Normal Translation: A Training Paradigm for Feature-Based 3D Point Cloud Anomaly Detection,Lars Fichtel; Dominik Seub; Radu Timofte,,,visionind2026.txt
+2,2026,paper,Physics-Conditioned Video Diffusion for Nuclear Fusion Capsule Polishing Process Synthesis,Shashank Galla; Abhishek Hanchate; Sean Hayes; Monika Biener; Suhas Bhandarkar; Satish Bukkapatnam,,,visionind2026.txt
+2,2026,paper,Rethinking Transfer Learning for Industrial Inspection: DINOv3 vs. ImageNet Pretraining Across RGB and X-ray Tasks,Mehdi Gharbage; Céline Teulière; Pierre Bouges; Thierry Chateau,,,visionind2026.txt
+2,2026,paper,RAGT-Net: Robust Adversarial Geometric Tension for Box-Supervised Industrial Defect Segmentation,Zhiqian He; Yajun Chen; Erhu Zhang; Zequan Huang; Zhujun Zhang; Yunjing Liu,,,visionind2026.txt
+2,2026,paper,EviInspect: Evidence-Grounded Annotation and Evaluation for Safety-Critical Industrial Inspection,Nikolaos Marios Militsis; Achilleas Toumpas; Ilias Koulalis; Konstantinos Ioannidis; Stefanos Vrochidis,,,visionind2026.txt
+2,2026,paper,RadioCore: Few-Shot Industrial Anomaly Segmentation with Multi-Scale Radio ViT Features,Mohammed Ahmed Mohammed Eltoum Mohammed Ali; Ehtesham Iqbal; Samee Ullah Khan; Yusra Abdulrahman,,,visionind2026.txt
+2,2026,paper,"Dataset and Baseline Method for Long-range X-ray Image Enhancement, 3D Reconstruction, and Object Recognition",Riley C W O'Neill; Eric Smith; Stephen J Coleman; Dzenan Zukic; Scott McCloskey,,,visionind2026.txt
+2,2026,paper,GuidedFlow: An Attention-Guided Framework for Anomaly Detection in Additive Manufacturing,Sosmita Paul; Krishna Roy,,,visionind2026.txt
+2,2026,paper,EG-DINO: Guiding Foundation Models with Structural Priors for Domain-Incremental Crack Segmentation,Bilal Rahou; Kevin Helvig; Pauline Trouvé-Peloux; Ludovic Gaverina; Thierry Sentenac,,,visionind2026.txt
+2,2026,paper,CT-DegradBench: A Physics-Informed Benchmark for CT Degradation Detection and Severity Estimation,Yousra Nabila Taifour; Marouane Tliba; Zuheng Ming; Marie Luong; Nour Aburaed; Aladine Chetouani; Gorkem Durak; Alessandro Bruno; Faouzi Alaya Cheikh; Habib Zaidi; Ulas Bagci; Azeddine Beghdadi,,,visionind2026.txt
+2,2026,paper,CryoGEN-II: Cryogenic Electron Tomography Reconstruction via Generative Network,Yunfei Teng; Xinyu Chen; He Zhang; Zhichao Chen; Yulei Hung; Sha Hu; Qiwei Ye; Zhouchen Lin,,,visionind2026.txt
+2,2026,paper,Image Segmentation and Physics-Guided Regression for Assessing Laser Surface Structuring,Vadim Tynchenko; Andrei Gantimurov; Vladimir Nelyub; Aleksei Borodulin; Vladimir Bukhtoiarov; Dmitry Martysyuk; Ivan Malashin,,,visionind2026.txt
+2,2026,paper,Fractional-Gradient Sparsity with Autoencoding Sequential Deep Image Prior for 3D CT Reconstruction,Haijie Yuan; Chaoyan Huang; Srijita Bandopadhyay; Liyue Shen; Saiprasad Ravishankar,,,visionind2026.txt

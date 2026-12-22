@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:bencie-woll-dblpajxbdhc, dblp: "09/1372"}
+  - {id: name:edward-fish-dblpciaxcjha, dblp: "280/2970"}
+  - {id: name:hacer-yalim-keles-dblpbfxeec, dblp: "15/442"}
+  - {id: name:hamzah-luqman-dblpbecxdjid, dblp: "142/3983"}
+  - {id: name:haodong-wang-dblpfgxjg, dblp: "56/96"}
+  - {id: name:harry-walsh-dblpddbxcfae, dblp: "331/2504"}
+  - {id: name:hezhen-hu-dblpchdxdgga, dblp: "273/3660"}
+  - {id: name:houqiang-li-dblpfjxhabh, dblp: "59/7017"}
+  - {id: name:jiayi-he-dblpcfexcjgj, dblp: "254/2969"}
+  - {id: name:kepeng-wu-dblpdghxchji, dblp: "367/2798"}
+  - {id: name:kourosh-kiani-dblpbccxcbej, dblp: "122/2149"}
+  - {id: name:lechao-cheng-dblpbgfxjhib, dblp: "165/9781"}
+  - {id: name:mohamed-ilyes-lakhal-dblpcbgxieib, dblp: "216/8481"}
+  - {id: name:neil-fox-dblpbhgxdebe, dblp: "176/3414"}
+  - {id: name:ozge-mercanoglu-sincan-dblpbfcxjbha, dblp: "152/9170"}
+  - {id: name:razieh-rastgoo-dblpbhhxfige, dblp: "177/5864"}
+  - {id: name:richard-bowden-dblpbxrichardbowden, dblp: "b/RichardBowden"}
+  - {id: name:ruobei-zhang-dblpeacxbiej, dblp: "402/1849"}
+  - {id: name:sarah-n-alyami-dblpcigxdief, dblp: "286/3845"}
+  - {id: name:sergio-escalera-dblphhxffch, dblp: "77/5527"}
+  - {id: name:shengeng-tang-dblpcegxdaia, dblp: "246/3080"}
+  - {id: name:sumeyye-meryem-tasyurek-dblpdibxiedc, dblp: "381/8432"}
+  - {id: name:tugce-kiziltepe-dblpdibxidgc, dblp: "381/8362"}
+  - {id: name:weichao-zhao-dblpbhbxjihc, dblp: "171/9872"}
+  - {id: name:wengang-zhou-dblpccxefeeyb, dblp: "22/4544-1"}
+  - {id: name:xu-wang-dblpbibxcibf, dblp: "181/2815"}
+  - {id: name:yaxiong-wang-dblpcacxdcfb, dblp: "202/3251"}
+  - {id: name:zecheng-li-dblpbjjxgeajyc, dblp: "199/6409-2"}

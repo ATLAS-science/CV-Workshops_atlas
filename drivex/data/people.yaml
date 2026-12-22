@@ -1,0 +1,71 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alois-c-knoll-dblpkxaloisknoll, dblp: "k/AloisKnoll"}
+  - {id: name:andreas-mogelmose-dblpbccxdead, dblp: "122/3403"}
+  - {id: name:bin-ran-dblpadxjgaf, dblp: "03/9605"}
+  - {id: name:bo-shang-dblpccbxbjga, dblp: "221/1960"}
+  - {id: name:chenxi-liu-dblpbegxiaai, dblp: "146/8008"}
+  - {id: name:christof-leitgeb-dblpedaxjaih, dblp: "430/9087"}
+  - {id: name:daniel-cremers-dblpcxdanielcremers, dblp: "c/DanielCremers"}
+  - {id: name:daniel-watzenig-dblpcfxgacf, dblp: "25/6025"}
+  - {id: name:devika-gumaste-dblpeajxcjhj, dblp: "409/2979"}
+  - {id: name:esteban-rivera-dblpcghxgabd, dblp: "267/6013"}
+  - {id: name:fengze-yang-dblpdjhxcfag, dblp: "397/2506"}
+  - {id: name:horst-possegger-dblpbdfxejbh, dblp: "135/4917"}
+  - {id: name:huilin-yin-dblpicxhhdc, dblp: "82/7732"}
+  - {id: name:iramm-hamdard-dblpdhhxjdee, dblp: "377/9344"}
+  - {id: name:j-marius-zollner-dblpjhxdefc, dblp: "97/3452"}
+  - {id: name:jannik-lubberstedt-dblpdebxebfb, dblp: "341/4151"}
+  - {id: name:jiaming-zhang-dblpibxbaabayb, dblp: "81/10010-1"}
+  - {id: name:johannes-spocklberger-dblpcchxabei, dblp: "227/0148"}
+  - {id: name:junwei-zheng-dblpcjgxgdec, dblp: "296/6342"}
+  - {id: name:junyi-ma-dblpbgdxcdja, dblp: "163/2390"}
+  - {id: name:kailun-yang-dblpbjaxjfcg, dblp: "190/9526"}
+  - {id: name:kedi-ying-dblpeadxabjf, dblp: "403/0195"}
+  - {id: name:kurt-keutzer-dblpkxkurtkeutzer, dblp: "k/KurtKeutzer"}
+  - {id: name:linchuan-zhang-dblpgdxbaaic, dblp: "63/10082"}
+  - {id: name:m-saquib-sarfraz-dblpbcxbfgb, dblp: "12/1561"}
+  - {id: name:malaz-tamim-dblpecjxhcaj, dblp: "429/7209"}
+  - {id: name:markus-lienkamp-dblpbcbxebhb, dblp: "121/4171"}
+  - {id: name:max-peter-ronecker-dblpdecxjebi, dblp: "342/9418"}
+  - {id: name:mehmet-kerem-turkcan-dblpcehxigga, dblp: "247/8660"}
+  - {id: name:melih-yazgan-dblpdhgxbaea, dblp: "376/1040"}
+  - {id: name:mingyu-liu-dblphixeaf, dblp: "78/405"}
+  - {id: name:mingzhe-tao-dblpcjhxajhi, dblp: "297/0978"}
+  - {id: name:muhammad-jehanzeb-mirza-dblpcjfxjade, dblp: "295/9034"}
+  - {id: name:nico-uhlemann-dblpdfexheff, dblp: "354/7455"}
+  - {id: name:pedro-hermosilla-dblpbhaxhagf, dblp: "170/7065"}
+  - {id: name:pei-li-dblpihxdfff, dblp: "87/3555"}
+  - {id: name:pengju-zhen-dblpdhfxhdag, dblp: "375/7306"}
+  - {id: name:qiyuan-wu-dblpchjxjaag, dblp: "279/9006"}
+  - {id: name:rainer-stiefelhagen-dblpdbxegjj, dblp: "31/4699"}
+  - {id: name:ross-greer-dblpchixifjh, dblp: "278/8597"}
+  - {id: name:rui-gan-dblpecxceib, dblp: "42/2481"}
+  - {id: name:ruiping-liu-dblpcfcxdcfdyb, dblp: "252/3253-1"}
+  - {id: name:sikai-chen-dblpcaexafji, dblp: "204/0598"}
+  - {id: name:sivan-doveh-dblpcdjxfiag, dblp: "239/5806"}
+  - {id: name:svetlana-pavlitska-dblpcfdxgbjb, dblp: "253/6191"}
+  - {id: name:thomas-puchleitner-dblpbcixaaah, dblp: "128/0007"}
+  - {id: name:tonko-e-w-bossen-dblpeafxegfg, dblp: "405/4656"}
+  - {id: name:wei-lin-dblpjjxcgejybj, dblp: "99/2649-19"}
+  - {id: name:wenzhao-zheng-dblpcdaxbchh, dblp: "230/1277"}
+  - {id: name:xiangbo-gao-dblpdcgxccba, dblp: "326/2210"}
+  - {id: name:xingyou-yang-dblpedfxbbca, dblp: "435/1120"}
+  - {id: name:xuewen-luo-dblpcejxibhc, dblp: "249/8172"}
+  - {id: name:yang-zhou-dblpahxefiaybj, dblp: "07/4580-19"}
+  - {id: name:yiming-kan-dblpdgfxbgch, dblp: "365/1627"}
+  - {id: name:yiqiao-li-dblpcdbxfidf, dblp: "231/5835"}
+  - {id: name:yufan-chen-dblpjexicdbyb, dblp: "94/8231-1"}
+  - {id: name:zhaolin-yang-dblpbfhxbgce, dblp: "157/1624"}
+  - {id: name:zhengzhong-tu-dblpcbixbehd, dblp: "218/1473"}
+  - {id: name:zoran-kostic-dblpebxbafhg, dblp: "41/10576"}

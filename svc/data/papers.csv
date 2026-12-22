@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,TDAF-Net: A Temporal Difference Alignment Fusion Network for Multimodal Deception Detection,Boyang Chen; Cheng Zou; Lihuang Fang; Hao Tan; Kebing Jin; Shengkun Liu; Jinghui Qin,,,svc2026.txt
+1,2026,paper,Frequency-Aware Feature Adaptation for Cross-Domain Multimodal Deception Detection,Shuoqiu Duan; Zhenyu Song; Haoyu Jiang; Tianrui Xiong; Shuai Yue,,,svc2026.txt
+1,2026,paper,Adapting Foundation Models for Annotation-Efficient Adnexal Mass Segmentation in Cine Images,Francesca Fati; Alberto Rota; Adriana V. Gregory; Anna Catozzo; Maria C. Giuliano; Mrinal Dhar; Luigi De Vitis; Annie T. Packard; Francesco Multinu; Elena De Momi; Carrie L. Langstraat; Timothy L. Kline,,,svc2026.txt
+1,2026,paper,Text-guided Fine-Grained Video Anomaly Understanding,Jihao Gu; Kun Li; He Wang; Kaan Akşit,,,svc2026.txt
+1,2026,paper,"Hard to See, Hard to Label: Generative and Symbolic Acquisition for Subtle Visual Phenomena",Renjith Prasad Kaippilly Mana; Rishabh Sharma; Andrew E Shao; Annmary Justine Koomthanam; Shreyas Kulkarni; Suparna Bhattacharya; Martin Foltin; Amit Sheth; David Orozco; Matthew Quinn; Brian Sammuli,,,svc2026.txt
+1,2026,paper,Bridging Semantic and Structural Manifolds: Zero-Shot Single-Temporal Anomaly Detection in Remote Sensing,Shih Chih Lin; Jia-Xian Jian; YunTung Chu; Wei-Chieh Sun; Fang-Yi Lin,,,svc2026.txt
+1,2026,paper,Non-Contact Sleep Apnea Detection via Subtle Motion Analysis of UWB Radar,Xin Liu; Xinyu Li; Yutong Guo; Shi Fang; Xinke Wang; Wei Qian; Fusang Zhang; Jinyang Huang,,,svc2026.txt
+1,2026,paper,UFMADS: A Unified Framework for Prompt-Guided Medical Anomaly Detection and Segmentation,Shih Chih Lin; Jenq-Neng Hwang; Shang-Hong Lai,,,svc2026.txt
+1,2026,paper,Sage Deer: A Super-Aligned Driving Generalist Is Your Copilot,Hao Lu; Jiaqi Tang; Yuting Zhang; Jiyao Wang; Yunfan Lu; Xu Cao; Qingyong Hu; Yin Wang; Tianxin Xie; Yunpeng Zhang; Yong Chen; Jiayu Gao; Bin Huang; Dengbo He; Shuiguang Deng; Hao Chen; Yingcong Chen,,,svc2026.txt
+1,2026,paper,DiffME: A Diffusion-based Unified Framework with Soft Pseudo-Labeling for Micro-Expression Spotting and Recognition,Pham Ngoc Thach Ha; Luu Tu Nguyen; Thanh-Ha Le; Thi Duyen Ngo,,,svc2026.txt
+1,2026,paper,HOT: Harmonic-Constrained Optimal Transport for Remote Photoplethysmography Domain Adaptation,Ba-Thinh Nguyen; Thi-Duyen Ngo; Thanh-Trung Huynh; Thanh-Ha Le; Huy-Hieu Pham,,,svc2026.txt
+1,2026,paper,BTS-rPPG: Orthogonal Butterfly Temporal Shifting for Remote Photoplethysmography,Ba-Thinh Nguyen; Thi-Duyen Ngo; Thanh-Trung Huynh; Thanh-Ha Le; Huy-Hieu Pham,,,svc2026.txt
+1,2026,paper,Rethinking rPPG Supervision: Distribution and Temporal Relation Alignment for Domain Generalization,Wei Qian; Zhipeng Li; Yuchen Ding; Xiangyuan Jia; Gaoji Su; Fei Wang; Kun Li; Meng Wang,,,svc2026.txt
+1,2026,paper,A Parameter-efficient Convolutional Approach for Camouflaged Weed Detection in Multispectral Aerial Imagery,Leo Thomas Ramos; Angel D. Sappa,,,svc2026.txt
+1,2026,paper,An Iterative Framework for Controlled Attribute Transformation using Multimodal Models,Shahnewaz Karim Sakib; Shibbir Ahmed; Anindya Bijoy Das,,,svc2026.txt
+1,2026,paper,Subtle-Aware Mixed-Precision Quantization for Efficient Change Detection,Tushar Shinde,,,svc2026.txt
+1,2026,paper,SubtleDC: Drift-Guided Coreset Selection for Robust Few-Shot Industrial Anomaly Detection under Fixed Post-Training Quantization,Tushar Shinde,,,svc2026.txt
+1,2026,paper,Jamais Vu: Benchmarking MLLMs on Subtle Physical Changes in Real-World Domestic Scenes,Mayank Singal,,,svc2026.txt
+1,2026,paper,BlendME: A VR Blendshape Microexpression Dataset with Retrospective Self-Annotation,Swethasree Sribabu; Vishnu Raj; Gouthaman KV; Manivannan Muniyandi,,,svc2026.txt
+1,2026,paper,Bi-CamoDiffusion: A Boundary-informed Diffusion Approach for Camouflaged Object Detection,Patricia L. Suárez; Leo Thomas Ramos; Angel D. Sappa,,,svc2026.txt
+1,2026,paper,Understanding Identity Continuity in Thermal Video through Scene-Level Consistency,Wei-Chieh Sun; Gyungmin Ko; HeeJae Kwon; Hsiang-Wei Huang; Jenq-Neng Hwang,,,svc2026.txt
+1,2026,paper,Diversity Matters: Dataset Diversification and Dual-Branch Network for Generalized AI-Generated Image Detection,Nusrat Tasnim; Kutub Uddin; Khalid Malik,,,svc2026.txt
+1,2026,paper,Camo-M3FD: A New Benchmark Dataset for Cross-Spectral Camouflaged Pedestrian Detection,Henry O. Velesaca; Andrea Mero; Guillermo A. Castillo; Angel D. Sappa,,,svc2026.txt
+1,2026,paper,SWNet: A Cross-Spectral Network for Camouflaged Weed Detection,Henry O. Velesaca; Luigi Miranda; Angel D. Sappa,,,svc2026.txt
+1,2026,paper,Decision-Only Adversarial Editing with Diffusion Models,Yaowen Wang; Daniel Cullina,,,svc2026.txt
+1,2026,paper,Anomalies Prefer Curves: A Training-Free Hyperbolic Geometric Prior for Few-Shot Visual Anomaly Detection,He-Yang Xu; Xiu-Shen Wei,,,svc2026.txt
+1,2026,paper,GLT-Net: A Dual-Branch Collaborative Global-Local Temporal Modeling Network for rPPG Estimation,Yicheng Yan; Yuhang Li; Suyan Zhang; Xin Dong,,,svc2026.txt
+1,2026,paper,PRISM: Prior-Informed Semantic Multimodal Fusion for Audio-Visual Deception Detection,Jiaquan Yu; Yetao Fan; Yuanfang Shi; Rongtian Wang; Hui Zheng; Shuping He; Jiawei Liu; Zheng-Jun Zha,,,svc2026.txt
+1,2026,paper,Editing Physiological Signals in Videos Using Latent Representations,Tianwen Zhou; Akshay Paruchuri; Josef Spjut; Kaan Akşit,,,svc2026.txt
+1,2026,paper,SVC 2026: the Second Multimodal Deception Detection Challenge and the First Domain Generalized Remote Physiological Measurement Challenge,Dongliang Zhu; Zhiyi Niu; Bo Zhao; Jiajian Huang; Shuo Ye; Xun Lin; Hui Ma; Taorui Wang; Jiayu Zhang; Chunmei Zhu; Junzhe Cao; Yingjie Ma; Rencheng Song; Albert Clapés; Sergio Escalera; Dan Guo; Zitong Yu,,,svc2026.txt

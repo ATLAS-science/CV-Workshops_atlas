@@ -1,0 +1,200 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,The 2018 NVIDIA AI City Challenge,Milind Naphade; Ming-Ching Chang; Anuj Sharma; David C. Anastasiu; Vamsi Jagarlamudi; Pranamesh Chakraborty; Tingting Huang; Shuo Wang; Ming-Yu Liu; Rama Chellappa; Jenq-Neng Hwang; Siwei Lyu,,,aicity2018.txt
+1,2018,paper,Video Analytics in Smart Transportation for the AIC'18 Challenge,Ming-Ching Chang; Yi Wei; Nenghui Song; Siwei Lyu,,,aicity2018.txt
+1,2018,paper,Challenges on Large Scale Surveillance Video Analysis,Weitao Feng; Deyi Ji; Yiru Wang; Shuorong Chang; Hansheng Ren; Weihao Gan,,,aicity2018.txt
+1,2018,paper,Graph@FIT Submission to the NVIDIA AI City Challenge 2018,Jakub Sochor; Jakub Spanhel; Roman Juránek; Petr Dobes; Adam Herout,,,aicity2018.txt
+1,2018,paper,AIC2018 Report: Traffic Surveillance Research,Tingyu Mao; Wei Zhang; Haoyu He; Yanjun Lin; Vinay Kale; Alexander Stein; Zoran Kostic,,,aicity2018.txt
+1,2018,paper,Speed Estimation and Abnormality Detection From Surveillance Cameras,Panagiotis Giannakeris; Vagia Kaltsa; Konstantinos Avgerinakis; Alexia Briassouli; Stefanos Vrochidis; Ioannis Kompatsiaris,,,aicity2018.txt
+1,2018,paper,Traffic Flow Analysis With Multiple Adaptive Vehicle Detectors and Velocity Estimation With Landmark-Based Scanlines,Minh-Triet Tran; Duy-Tung Dinh; Thanh-Dat Truong; Vinh Ton-That; Thanh-Nhon Do; Quoc-An Luong; Thanh-An Nguyen; Vinh-Tiep Nguyen; Minh N. Do,,,aicity2018.txt
+1,2018,paper,Single-Camera and Inter-Camera Vehicle Tracking and 3D Speed Estimation Based on Fusion of Visual and Semantic Features,Zheng Tang; Gaoang Wang; Hao Xiao; Aotian Zheng; Jenq-Neng Hwang,,,aicity2018.txt
+1,2018,paper,Geometry-Aware Traffic Flow Analysis by Detection and Tracking,Honghui Shi; Zhonghao Wang; Yang Zhang; Xinchao Wang; Thomas S. Huang,,,aicity2018.txt
+1,2018,paper,Vehicle Re-Identification With the Space-Time Prior,Chih-Wei Wu; Chih-Ting Liu; Cheng-En Chiang; Wei-Chih Tu; Shao-Yi Chien,,,aicity2018.txt
+1,2018,paper,Unsupervised Anomaly Detection for Traffic Surveillance Based on Background Modeling,Jiayi Wei; Jianfei Zhao; Yanyun Zhao; Zhicheng Zhao,,,aicity2018.txt
+1,2018,paper,A Semi-Automatic 2D Solution for Vehicle Speed Estimation From Monocular Videos,Amit Kumar; Pirazh Khorramshahi; Wei-An Lin; Prithviraj Dhar; Jun-Cheng Chen; Rama Chellappa,,,aicity2018.txt
+1,2018,paper,Dual-Mode Vehicle Motion Pattern Learning for High Performance Road Traffic Anomaly Detection,Yan Xu; Xi Ouyang; Yu Cheng; Shining Yu; Lin Xiong; Choon-Ching Ng; Sugiri Pranata; Shengmei Shen; Junliang Xing,,,aicity2018.txt
+1,2018,paper,Vehicle Tracking and Speed Estimation From Traffic Videos,Shuai Hua; Manika Kapoor; David C. Anastasiu,,,aicity2018.txt
+1,2018,paper,Traffic Speed Estimation From Surveillance Video Data,Tingting Huang,,,aicity2018.txt
+1,2018,paper,Unsupervised Vehicle Re-Identification Using Triplet Networks,Pedro A. Marín-Reyes; Andrea Palazzi; Luca Bergamini; Simone Calderara; Javier Lorenzo-Navarro; Rita Cucchiara,,,aicity2018.txt
+2,2019,paper,VehicleNet: Learning Robust Feature Representation for Vehicle Re-identification,Zhedong Zheng; Tao Ruan; Yunchao Wei; Yi Yang,,,aicity2019.txt
+2,2019,paper,Challenges in Time-Stamp Aware Anomaly Detection in Traffic Videos,Kuldeep Marotirao Biradar; Ayushi Gupta; Murari Mandal; Santosh Kumar Vipparthi,,,aicity2019.txt
+2,2019,paper,Multiview Vehicle Tracking by Graph Matching Model,Minye Wu; Guli Zhang; Ning Bi; Ling Xie; Yuanquan Hu; Zhiru Shi,,,aicity2019.txt
+2,2019,paper,Supervised Joint Domain Learning for Vehicle Re-Identification,Chih-Ting Liu; Man-Yu Lee; Chih-Wei Wu; Bo-Ying Chen; Tsai-Shien Chen; Yao-Ting Hsu; Shao-Yi Chien,,,aicity2019.txt
+2,2019,paper,Multi-Task Mutual Learning for Vehicle Re-Identification,Aytaç Kanaci; Minxian Li; Shaogang Gong; Georgia Rajamanoharan,,,aicity2019.txt
+2,2019,paper,Deep Feature Fusion with Multiple Granularity for Vehicle Re-identification,Peixiang Huang; Runhui Huang; Jianjie Huang; Rushi Yangchen; Zongyao He; Xiying Li; Junzhou Chen,,,aicity2019.txt
+2,2019,paper,AI City Challenge 2019 - City-Scale Video Analytics for Smart Transportation,Ming-Ching Chang; Jiayi Wei; Zheng-An Zhu; Yan-Ming Chen; Chan-Shuo Hu; Ming-Xiu Jiang; Chen-Kuo Chiang,,,aicity2019.txt
+2,2019,paper,Traffic Anomaly Detection via Perspective Map based on Spatial-temporal Information Matrix,Shuai Bai; Zhiqun He; Yu Lei; Wei Wu; Chengkai Zhu; Ming Sun; Junjie Yan,,,aicity2019.txt
+2,2019,paper,Unsupervised Traffic Anomaly Detection Using Trajectories,Jianfei Zhao; Zitong Yi; Siyang Pan; Yanyun Zhao; Zhicheng Zhao; Fei Su; Bojin Zhuang,,,aicity2019.txt
+2,2019,paper,Vehicle Re-Identifiation and Multi-Camera Tracking in Challenging City-Scale Environment,Jakub Spanhel; Vojtech Bartl; Roman Juránek; Adam Herout,,,aicity2019.txt
+2,2019,paper,A Locality Aware City-Scale Multi-Camera Vehicle Tracking System,Yunzhong Hou; Heming Du; Liang Zheng,,,aicity2019.txt
+2,2019,paper,Partition and Reunion: A Two-Branch Neural Network for Vehicle Re-identification,Hao Chen; Benoit Lagadec; François Brémond,,,aicity2019.txt
+2,2019,paper,Multi-Camera Vehicle Tracking with Powerful Visual Features and Spatial-Temporal Cue,Zhiqun He; Yu Lei; Shuai Bai; Wei Wu,,,aicity2019.txt
+2,2019,paper,Spatio-temporal Consistency and Hierarchical Matching for Multi-Target Multi-Camera Vehicle Tracking,Peilun Li; Guozhen Li; Zhangxi Yan; Youzeng Li; Meiqi Lu; Pengfei Xu; Yang Gu; Bing Bai; Yifei Zhang,,,aicity2019.txt
+2,2019,paper,Attention Driven Vehicle Re-identification and Unsupervised Anomaly Detection for Traffic Understanding,Pirazh Khorramshahi; Neehar Peri; Amit Kumar; Anshul Shah; Rama Chellappa,,,aicity2019.txt
+2,2019,paper,Comparative Study on various Losses for Vehicle Re-identification,Adithya Shankar; Akhil Poojary; Varghese Kollerathu; Chandan Yeshwanth; Sheetal Reddy; Vinay Sudhakaran,,,aicity2019.txt
+2,2019,paper,Multi-camera vehicle tracking and re-identification based on visual and spatial-temporal features,Xiao Tan; Zhigang Wang; Minyue Jiang; Xipeng Yang; Jian Wang; Yuan Gao; Xiangbo Su; Xiaoqing Ye; Yuchen Yuan; Dongliang He; Shilei Wen; Errui Ding,,,aicity2019.txt
+2,2019,paper,Vehicle Re-Identification: Pushing the limits of re-identification,Abner Ayala-Acevedo; Akash Devgun; Sadri Zahir; Sid Askary,,,aicity2019.txt
+2,2019,paper,A Comparative Study of Faster R-CNN Models for Anomaly Detection in 2019 AI City Challenge,Linu Shine; Anitha Edison; C. V. Jiji,,,aicity2019.txt
+2,2019,paper,Multi-camera Vehicle Tracking and Re-identification on AI City Challenge 2019,Yucheng Chen; Longlong Jing; Elahe Vahdani; Ling Zhang; Mingyi He; Yingli Tian,,,aicity2019.txt
+2,2019,paper,VPULab participation at AI City Challenge 2019,Elena Luna; Paula Moral; Juan C. SanMiguel; Álvaro García-Martín; José M. Martínez,,,aicity2019.txt
+2,2019,paper,Vehicle Re-identification with Learned Representation and Spatial Verification and Abnormality Detection with Multi-Adaptive Vehicle Detectors for Traffic Video Analysis,Khac-Tuan Nguyen; Trung-Hieu Hoang; Minh-Triet Tran; Trung-Nghia Le; Ngoc-Minh Bui; Trong-Le Do; Viet-Khoa Vo-Ho; Quoc-An Luong; Mai-Khiem Tran; Thanh-An Nguyen; Thanh-Dat Truong; Vinh-Tiep Nguyen; Minh N. Do,,,aicity2019.txt
+2,2019,paper,Anomaly Candidate Identification and Starting Time Estimation of Vehicles from Traffic Videos,Gaoang Wang; Xinyu Yuan; Aotian Zheng; Hung-Min Hsu; Jenq-Neng Hwang,,,aicity2019.txt
+2,2019,paper,Vehicle Re-Identification with Location and Time Stamps,Kai Lv; Heming Du; Yunzhong Hou; Weijian Deng; Hao Sheng; Jianbin Jiao; Liang Zheng,,,aicity2019.txt
+2,2019,paper,Multi-Camera Tracking of Vehicles based on Deep Features Re-ID and Trajectory-Based Camera Link Models,Hung-Min Hsu; Tsung-Wei Huang; Gaoang Wang; Jiarui Cai; Zhichao Lei; Jenq-Neng Hwang,,,aicity2019.txt
+2,2019,paper,Multi-View Vehicle Re-Identification using Temporal Attention Model and Metadata Re-ranking,Tsung-Wei Huang; Jiarui Cai; Hao Yang; Hung-Min Hsu; Jenq-Neng Hwang,,,aicity2019.txt
+2,2019,paper,The 2019 AI City Challenge,Milind Naphade; Zheng Tang; Ming-Ching Chang; David C. Anastasiu; Anuj Sharma; Rama Chellappa; Shuo Wang; Pranamesh Chakraborty; Tingting Huang; Jenq-Neng Hwang; Siwei Lyu,,,aicity2019.txt
+3,2020,paper,Viewpoint-aware Channel-wise Attentive Network for Vehicle Re-identification,Tsai-Shien Chen; Man-Yu Lee; Chih-Ting Liu; Shao-Yi Chien,,,aicity2020.txt
+3,2020,paper,City-Scale Multi-Camera Vehicle Tracking by Semantic Attribute Parsing and Cross-Camera Tracklet Matching,Yuhang He; Jie Han; Wentao Yu; Xiaopeng Hong; Xing Wei; Yihong Gong,,,aicity2020.txt
+3,2020,paper,A Vehicle Counts by Class Framework using Distinguished Regions Tracking at Multiple Intersections,Khac-Hoai Nam Bui; Hongsuk Yi; Jiho Cho,,,aicity2020.txt
+3,2020,paper,Dual Embedding Expansion for Vehicle Re-identification,Clint Sebastian; Raffaele Imbriaco; Egor Bondarev; Peter H. N. de With,,,aicity2020.txt
+3,2020,paper,Multi-Domain Learning and Identity Mining for Vehicle Re-Identification,Shuting He; Hao Luo; Weihua Chen; Miao Zhang; Yuqi Zhang; Fan Wang; Hao Li; Wei Jiang,,,aicity2020.txt
+3,2020,paper,Further Non-local and Channel Attention Networks for Vehicle Re-identification,Kai Liu; Zheng Xu; Zhaohui Hou; Zhicheng Zhao; Fei Su,,,aicity2020.txt
+3,2020,paper,Multi-Granularity Tracking with Modularlized Components for Unsupervised Vehicles Anomaly Detection,Yingying Li; Jie Wu; Xue Bai; Xipeng Yang; Xiao Tan; Guanbin Li; Shilei Wen; Hongwu Zhang; Errui Ding,,,aicity2020.txt
+3,2020,paper,ELECTRICITY: An Efficient Multi-camera Vehicle Tracking System for Intelligent City,Yijun Qian; Lijun Yu; Wenhe Liu; Alexander G. Hauptmann,,,aicity2020.txt
+3,2020,paper,Vehicle Re-Identification Based on Complementary Features,Cunyuan Gao; Yi Hu; Yi Zhang; Rui Yao; Yong Zhou; Jiaqi Zhao,,,aicity2020.txt
+3,2020,paper,Towards Real-time Traffic Movement Count and Trajectory Reconstruction Using Virtual Traffic Lanes,Awad Abdelhalim; Montasir Abbas,,,aicity2020.txt
+3,2020,paper,Zero-VIRUS*: Zero-shot Vehicle Route Understanding System for Intelligent Transportation,Lijun Yu; Qianyu Feng; Yijun Qian; Wenhe Liu; Alexander G. Hauptmann,,,aicity2020.txt
+3,2020,paper,Determining Vehicle Turn Counts at Multiple Intersections by Separated Vehicle Classes Using CNNs,Ján Folenta; Jakub Spanhel; Vojtech Bartl; Adam Herout,,,aicity2020.txt
+3,2020,paper,Going Beyond Real Data: A Robust Visual Representation for Vehicle Re-identification,Zhedong Zheng; Minyue Jiang; Zhigang Wang; Jian Wang; Zechen Bai; Xuanmeng Zhang; Xin Yu; Xiao Tan; Yi Yang; Shilei Wen; Errui Ding,,,aicity2020.txt
+3,2020,paper,Countor: count without bells and whistles,Andres Ospina; Felipe Torres,,,aicity2020.txt
+3,2020,paper,VOC-RelD: Vehicle Re-identification based on Vehicle-Orientation-Camera,Xiangyu Zhu; Zhenbo Luo; Pei Fu; Xiang Ji,,,aicity2020.txt
+3,2020,paper,Vehicle Re-Identification in Multi-Camera scenarios based on Ensembling Deep Learning Features,Paula Moral; Álvaro García-Martín; José M. Martínez,,,aicity2020.txt
+3,2020,paper,Fractional Data Distillation Model for Anomaly Detection in Traffic Videos,Linu Shine; Vaishnav M. A; C. V. Jiji,,,aicity2020.txt
+3,2020,paper,StRDAN: Synthetic-to-Real Domain Adaptation Network for Vehicle Re-Identification,Sangrok Lee; Eunsoo Park; Hongsuk Yi; Sang Hun Lee,,,aicity2020.txt
+3,2020,paper,"Robust and Fast Vehicle Turn-counts at Intersections via an Integrated Solution from Detection, Tracking and Trajectory Modeling",Zhihui Wang; Bing Bai; Yujun Xie; Tengfei Xing; Bineng Zhong; Qinqin Zhou; Yiping Meng; Bin Xu; Zhichao Song; Pengfei Xu; Runbo Hu; Hua Chai,,,aicity2020.txt
+3,2020,paper,iTASK - Intelligent Traffic Analysis Software Kit,Minh-Triet Tran; Tam V. Nguyen; Trung-Hieu Hoang; Trung-Nghia Le; Khac-Tuan Nguyen; Dat-Thanh Dinh; Thanh-An Nguyen; Hai-Dang Nguyen; Xuan-Nhat Hoang; Trong-Tung Nguyen; Viet-Khoa Vo-Ho; Trong-Le Do; Lam Nguyen; Minh-Quan Le; Hoang-Phuc Nguyen-Dinh; Trong-Thang Pham; Xuan-Vy Nguyen; E-Ro Nguyen; Quoc-Cuong Tran; Hung Tran; Hieu Dao; Mai-Khiem Tran; Quang-Thuc Nguyen; Tien-Phat Nguyen; The-Anh Vu-Le; Gia-Han Diep; Minh N. Do,,,aicity2020.txt
+3,2020,paper,Robust Movement-Specific Vehicle Counting at Crowded Intersections,Zhongji Liu; Wei Zhang; Xu Gao; Hao Meng; Xiao Tan; Xiaoxing Zhu; Zhan Xue; Xiaoqing Ye; Hongwu Zhang; Shilei Wen; Errui Ding,,,aicity2020.txt
+3,2020,paper,Large Scale Vehicle Re-Identification by Knowledge Transfer from Simulated Data and Temporal Attention,Viktor Eckstein; Arne Schumann; Andreas Specker,,,aicity2020.txt
+3,2020,paper,Attribute-guided Feature Extraction and Augmentation Robust Learning for Vehicle Re-identification,Chaoran Zhuge; Yujie Peng; Yadong Li; Jiangbo Ai; Junru Chen,,,aicity2020.txt
+3,2020,paper,AI City Challenge 2020 - Computer Vision for Smart Transportation Applications,Ming-Ching Chang; Chen-Kuo Chiang; Chun-Ming Tsai; Yun-Kai Chang; Hsuan-Lun Chiang; Yu-An Wang; Shih-Ya Chang; Yun-Lun Li; Ming-Shuin Tsai; Hung-Yu Tseng,,,aicity2020.txt
+3,2020,paper,"Towards Real-Time Systems for Vehicle Re-Identification, Multi-Camera Tracking, and Anomaly Detection",Neehar Peri; Pirazh Khorramshahi; Sai Saketh Rambhatla; Vineet R. Shenoy; Saumya Rawat; Jun-Cheng Chen; Rama Chellappa,,,aicity2020.txt
+3,2020,paper,Fast Unsupervised Anomaly Detection in Traffic Videos,Keval Doshi; Yasin Yilmaz,,,aicity2020.txt
+3,2020,paper,The 4th AI City Challenge,Milind Naphade; Shuo Wang; David C. Anastasiu; Zheng Tang; Ming-Ching Chang; Xiaodong Yang; Liang Zheng; Anuj Sharma; Rama Chellappa; Pranamesh Chakraborty,,,aicity2020.txt
+4,2021,paper,Tracklet-Refined Multi-Camera Tracking Based on Balanced Cross-Domain Re-Identification for Vehicles,Kai-Siang Yang; Yu-Kai Chen; Tsai-Shien Chen; Chih-Ting Liu; Shao-Yi Chien,,,aicity2021.txt
+4,2021,paper,Good Practices and a Strong Baseline for Traffic Anomaly Detection,Yuxiang Zhao; Wenhao Wu; Yue He; Yingying Li; Xiao Tan; Shifeng Chen,,,aicity2021.txt
+4,2021,paper,Robust and Online Vehicle Counting at Crowded Intersections,Jincheng Lu; Meng Xia; Xu Gao; Xipeng Yang; Tianran Tao; Hao Meng; Wei Zhang; Xiao Tan; Yifeng Shi; Guanbin Li; Errui Ding,,,aicity2021.txt
+4,2021,paper,Multi-Class Multi-Movement Vehicle Counting Based on CenterTrack,Viktor Kocur; Milan Ftácnik,,,aicity2021.txt
+4,2021,paper,Dual-Modality Vehicle Anomaly Detection via Bilateral Trajectory Tracing,Jingyuan Chen; Guanchen Ding; Yuchen Yang; Wenwei Han; Kangmin Xu; Tianyi Gao; Zhe Zhang; Wanping Ouyang; Hao Cai; Zhenzhong Chen,,,aicity2021.txt
+4,2021,paper,Robust Vehicle Re-Identification via Rigid Structure Prior,Minyue Jiang; Xuanmeng Zhang; Yue Yu; Zechen Bai; Zhedong Zheng; Zhigang Wang; Jian Wang; Xiao Tan; Hao Sun; Errui Ding; Yi Yang,,,aicity2021.txt
+4,2021,paper,Connecting Language and Vision for Natural Language-Based Vehicle Retrieval,Shuai Bai; Zhedong Zheng; Xiaohan Wang; Junyang Lin; Zhu Zhang; Chang Zhou; Hongxia Yang; Yi Yang,,,aicity2021.txt
+4,2021,paper,A Robust MTMC Tracking System for AI-City Challenge 2021,Jin Ye; Xipeng Yang; Shuai Kang; Yue He; Weiming Zhang; Leping Huang; Minyue Jiang; Wei Zhang; Yifeng Shi; Meng Xia; Xiao Tan,,,aicity2021.txt
+4,2021,paper,SBNet: Segmentation-Based Network for Natural Language-Based Vehicle Search,Sangrok Lee; Taekang Woo; Sang Hun Lee,,,aicity2021.txt
+4,2021,paper,DUN: Dual-Path Temporal Matching Network for Natural Language-Based Vehicle Retrieval,Ziruo Sun; Xinfang Liu; Xiaopeng Bi; Xiushan Nie; Yilong Yin,,,aicity2021.txt
+4,2021,paper,"Vehicle Re-Identification Based on Ensembling Deep Learning Features Including a Synthetic Training Dataset, Orientation and Background Features, and Camera Verification",Marta Fernandez; Paula Moral; Álvaro García-Martín; José M. Martínez,,,aicity2021.txt
+4,2021,paper,A Multi-Camera Vehicle Tracking System Based on City-Scale Vehicle Re-ID and Spatial-Temporal Information,Minghu Wu; Yeqiang Qian; Chunxiang Wang; Ming Yang,,,aicity2021.txt
+4,2021,paper,A Region-and-Trajectory Movement Matching for Multiple Turn-Counts at Road Intersection on Edge Device,Duong Nguyen-Ngoc Tran; Long Hoang Pham; Huy-Hung Nguyen; Tai Huu-Phuong Tran; Hyung-Joon Jeon; Jae Wook Jeon,,,aicity2021.txt
+4,2021,paper,An Empirical Study of Vehicle Re-Identification on the AI City Challenge,Hao Luo; Weihua Chen; Xianzhe Xu; Jianyang Gu; Yuqi Zhang; Chong Liu; Yiqi Jiang; Shuting He; Fan Wang; Hao Li,,,aicity2021.txt
+4,2021,paper,Multi-Camera Tracking by Candidate Intersection Ratio Tracklet Matching,Yun-Lun Li; Zhi-Yi Chin; Ming-Ching Chang; Chen-Kuo Chiang,,,aicity2021.txt
+4,2021,paper,Box-Level Tube Tracking and Refinement for Vehicles Anomaly Detection,Jie Wu; Xionghui Wang; Xuefeng Xiao; Yitong Wang,,,aicity2021.txt
+4,2021,paper,Tiny-PIRATE: A Tiny Model With Parallelized Intelligence for Real-Time Analysis as a Traffic countEr,Synh Viet-Uyen Ha; Nhat Minh Chung; Cuong Tien Nguyen; Hung Ngoc Phan,,,aicity2021.txt
+4,2021,paper,City-Scale Multi-Camera Vehicle Tracking Guided by Crossroad Zones,Chong Liu; Yuqi Zhang; Hao Luo; Jiasheng Tang; Weihua Chen; Xianzhe Xu; Fan Wang; Hao Li; Yi-Dong Shen,,,aicity2021.txt
+4,2021,paper,TIED: A Cycle Consistent Encoder-Decoder Model for Text-to-Image Retrieval,Clint Sebastian; Raffaele Imbriaco; Panagiotis Meletis; Gijs Dubbelman; Egor Bondarev; Peter H. N. de With,,,aicity2021.txt
+4,2021,paper,A Strong Baseline for Vehicle Re-Identification,Su V. Huynh,,,aicity2021.txt
+4,2021,paper,Fast Vehicle Turning-Movement Counting Using Localization-Based Tracking,Derek Gloudemans; Daniel B. Work,,,aicity2021.txt
+4,2021,paper,Traffic Video Event Retrieval via Text Query Using Vehicle Appearance and Motion Attributes,Tien-Phat Nguyen; Ba-Thinh Tran-Le; Xuan-Dang Thai; Tam V. Nguyen; Minh N. Do; Minh-Triet Tran,,,aicity2021.txt
+4,2021,paper,An Occlusion-Aware Multi-Target Multi-Camera Tracking System,Andreas Specker; Daniel Stadler; Lucas Florin; Jürgen Beyerer,,,aicity2021.txt
+4,2021,paper,Towards Accurate Visual and Natural Language-Based Vehicle Retrieval Systems,Pirazh Khorramshahi; Sai Saketh Rambhatla; Rama Chellappa,,,aicity2021.txt
+4,2021,paper,Multi-Target Multi-Camera Vehicle Tracking for City-Scale Traffic Management,Kyujin Shim; Sungjoon Yoon; Kangwook Ko; Changick Kim,,,aicity2021.txt
+4,2021,paper,Progressive Data Mining and Adaptive Weighted Multi-Model Ensemble for Vehicle Re-Identification,Yongli Sun; Wenpeng Li; Hua Wei; Longtao Zhang; Jiahao Tian; Guangze Sun; Gang Wang; Junliang Cao; Zhifeng Zhao; Junfeng Ding,,,aicity2021.txt
+4,2021,paper,A Vision-Based System for Traffic Anomaly Detection Using Deep Learning and Decision Trees,Armstrong Aboah,,,aicity2021.txt
+4,2021,paper,Multi-Camera Vehicle Tracking System Based on Spatial-Temporal Filtering,Pengfei Ren; Kang Lu; Yu Yang; Yun Yang; Guangze Sun; Wei Wang; Gang Wang; Junliang Cao; Zhifeng Zhao; Wei Liu,,,aicity2021.txt
+4,2021,paper,Keyword-Based Vehicle Retrieval,Eun-Ju Park; Hoyoung Kim; Seonghwan Jeong; Byungkon Kang; YoungMin Kwon,,,aicity2021.txt
+4,2021,paper,Real-Time and Robust System for Counting Movement-Specific Vehicle at Crowded Intersections,Vu-Hoang Tran; Le-Hoai-Hieu Dang; Chinh-Nghiep Nguyen; Ngoc-Hoang-Lam Le; Khanh-Phong Bui; Lam-Truong Dam; Quang-Thang Le; Dinh-Hiep Huynh,,,aicity2021.txt
+4,2021,paper,An Efficient Approach for Anomaly Detection in Traffic Videos,Keval Doshi; Yasin Yilmaz,,,aicity2021.txt
+4,2021,paper,Contrastive Learning for Natural Language-Based Vehicle Retrieval,Tam Minh Nguyen; Quang Pham Huu; Linh Doan Bao; Hoang Viet Trinh; Viet Anh Nguyen; Viet-Hoang Phan,,,aicity2021.txt
+4,2021,paper,All You Can Embed: Natural Language Based Vehicle Retrieval With Spatio-Temporal Transformers,Carmelo Scribano; Davide Sapienza; Giorgia Franchini; Micaela Verucchi; Marko Bertogna,,,aicity2021.txt
+4,2021,paper,The 5th AI City Challenge,Milind Naphade; Shuo Wang; David C. Anastasiu; Zheng Tang; Ming-Ching Chang; Xiaodong Yang; Yue Yao; Liang Zheng; Pranamesh Chakraborty; Christian E. López; Anuj Sharma; Qi Feng; Vitaly Ablavsky; Stan Sclaroff,,,aicity2021.txt
+5,2022,paper,Box-Grained Reranking Matching for Multi-Camera Multi-Target Tracking,Xipeng Yang; Jin Ye; Jincheng Lu; Chenting Gong; Minyue Jiang; Xiangru Lin; Wei Zhang; Xiao Tan; Yingying Li; Xiaoqing Ye; Errui Ding,,,aicity2022.txt
+5,2022,paper,DeepACO: A Robust Deep Learning-based Automatic Checkout System,Long Hoang Pham; Duong Nguyen-Ngoc Tran; Huy-Hung Nguyen; Tai Huu-Phuong Tran; Hyung-Joon Jeon; Hyung-Min Jeon; Jae Wook Jeon,,,aicity2022.txt
+5,2022,paper,PersonGONE: Image Inpainting for Automated Checkout Solution,Vojtech Bartl; Jakub Spanhel; Adam Herout,,,aicity2022.txt
+5,2022,paper,OMG: Observe Multiple Granularities for Natural Language-Based Vehicle Retrieval,Yunhao Du; Binyu Zhang; Xiangning Ruan; Fei Su; Zhicheng Zhao; Hong Chen,,,aicity2022.txt
+5,2022,paper,Text Query based Traffic Video Event Retrieval with Global-Local Fusion Embedding,Thang-Long Nguyen-Ho; Minh-Khoi Pham; Tien-Phat Nguyen; Hai-Dang Nguyen; Minh N. Do; Tam V. Nguyen; Minh-Triet Tran,,,aicity2022.txt
+5,2022,paper,Natural Language-Based Vehicle Retrieval with Explicit Cross-Modal Representation Learning,Bocheng Xu; Yihua Xiong; Rui Zhang; Yanyi Feng; Haifeng Wu,,,aicity2022.txt
+5,2022,paper,A Robust Traffic-Aware City-Scale Multi-Camera Vehicle Tracking Of Vehicles,Duong Nguyen-Ngoc Tran; Long Hoang Pham; Hyung-Joon Jeon; Huy-Hung Nguyen; Hyung-Min Jeon; Tai Huu-Phuong Tran; Jae Wook Jeon,,,aicity2022.txt
+5,2022,paper,Stargazer: A Transformer-based Driver Action Detection System for Intelligent Transportation,Junwei Liang; He Zhu; Enwei Zhang; Jun Zhang,,,aicity2022.txt
+5,2022,paper,An Effective Temporal Localization Method with Multi-View 3D Action Recognition for Untrimmed Naturalistic Driving Videos,Manh Tung Tran; Minh Quan Vu; Ngoc Duong Hoang; Khac-Hoai Nam Bui,,,aicity2022.txt
+5,2022,paper,Density-Guided Label Smoothing for Temporal Localization of Driving Actions,Tunç Alkanat; Erkut Akdag; Egor Bondarev; Peter H. N. de With,,,aicity2022.txt
+5,2022,paper,VISTA: Vision Transformer enhanced by U-Net and Image Colorfulness Frame Filtration for Automatic Retail Checkout,Md. Istiak Hossain Shihab; Nazia Tasnim; Hasib Zunair; Labiba Kanij Rupty; Nabeel Mohammed,,,aicity2022.txt
+5,2022,paper,Detecting Vehicles on the Edge: Knowledge Distillation to Improve Performance in Heterogeneous Road Traffic,Manoj Bharadhwaj; Gitakrishnan Ramadurai; Balaraman Ravindran,,,aicity2022.txt
+5,2022,paper,Improving Multi-Target Multi-Camera Tracking by Track Refinement and Completion,Andreas Specker; Lucas Florin; Mickael Cormier; Jürgen Beyerer,,,aicity2022.txt
+5,2022,paper,A Region-Based Deep Learning Approach to Automated Retail Checkout,Maged Shoman; Armstrong Aboah; Alex Morehead; Ye Duan; Abdulateef Daud; Yaw Adu-Gyamfi,,,aicity2022.txt
+5,2022,paper,A Multi-granularity Retrieval System for Natural Language-based Vehicle Retrieval,Jiacheng Zhang; Xiangru Lin; Minyue Jiang; Yue Yu; Chenting Gong; Wei Zhang; Xiao Tan; Yingying Li; Errui Ding; Guanbin Li,,,aicity2022.txt
+5,2022,paper,Symmetric Network with Spatial Relationship Modeling for Natural Language-based Vehicle Retrieval,Chuyang Zhao; Haobo Chen; Wenyuan Zhang; Junru Chen; Sipeng Zhang; Yadong Li; Boxun Li,,,aicity2022.txt
+5,2022,paper,A Coarse-to-Fine Boundary Localization method for Naturalistic Driving Action Recognition,Guanchen Ding; Wenwei Han; Chenglong Wang; Mingpeng Cui; Lin Zhou; Dianbo Pan; Jiayi Wang; Junxi Zhang; Zhenzhong Chen,,,aicity2022.txt
+5,2022,paper,MV-TAL: Mulit-view Temporal Action Localization in Naturalistic Driving,Wei Li; Shimin Chen; Jianyang Gu; Ning Wang; Chen Chen; Yandong Guo,,,aicity2022.txt
+5,2022,paper,Learning Generalized Feature for Temporal Action Detection: Application for Natural Driving Action Recognition Challenge,Chuong Nguyen; Ngoc Nguyen; Su Huynh; Vinh Nguyen; Son Nguyen,,,aicity2022.txt
+5,2022,paper,Multi-Camera Vehicle Tracking Based on Occlusion-aware and Inter-vehicle Information,Yuming Liu; Xiaochun Zhang; Bingzhen Zhang; Xiaoyong Zhang; Sen Wang; Jianrong Xu,,,aicity2022.txt
+5,2022,paper,Multi-Camera Vehicle Tracking System for AI City Challenge 2022,Fei Li; Zhen Wang; Ding Nie; Shiyi Zhang; Xingqun Jiang; Xingxing Zhao; Peng Hu,,,aicity2022.txt
+5,2022,paper,Key Point-Based Driver Activity Recognition,Arpita Vats; David C. Anastasiu,,,aicity2022.txt
+5,2022,paper,An Effective Framework of Multi-Class Product Counting and Recognition for Automated Retail Checkout,Junfeng Wan; Shuhao Qian; Zihan Tian; Yanyun Zhao,,,aicity2022.txt
+5,2022,paper,PAND: Precise Action Recognition on Naturalistic Driving,Hangyue Zhao; Yuchao Xiao; Yanyun Zhao,,,aicity2022.txt
+5,2022,paper,Tracked-Vehicle Retrieval by Natural Language Descriptions With Domain Adaptive Knowledge,Huy Dinh-Anh Le; Quang Qui-Vinh Nguyen; Vuong Ai Nguyen; Thong Duy-Minh Nguyen; Nhat Minh Chung; Tin Trung Thai; Synh Viet-Uyen Ha,,,aicity2022.txt
+5,2022,paper,City-Scale Multi-Camera Vehicle Tracking based on Space-Time-Appearance Features,Hui Yao; Zhizhao Duan; Zhen Xie; Jingbo Chen; Xi Wu; Duo Xu; YuTao Gao,,,aicity2022.txt
+5,2022,paper,Temporal Driver Action Localization using Action Classification Methods,Munirah Alyahya; Shahad Alghannam; Taghreed Alhussan,,,aicity2022.txt
+5,2022,paper,Multi-Camera Multi-Vehicle Tracking with Domain Generalization and Contextual Constraints,Nhat Minh Chung; Huy Dinh-Anh Le; Vuong Ai Nguyen; Quang Qui-Vinh Nguyen; Thong Duy-Minh Nguyen; Tin Trung Thai; Synh Viet-Uyen Ha,,,aicity2022.txt
+5,2022,paper,Federated Learning-based Driver Activity Recognition for Edge Devices,Keval Doshi; Yasin Yilmaz,,,aicity2022.txt
+5,2022,paper,The 6th AI City Challenge,Milind Naphade; Shuo Wang; David C. Anastasiu; Zheng Tang; Ming-Ching Chang; Yue Yao; Liang Zheng; Mohammed Shaiqur Rahman; Archana Venkatachalapathy; Anuj Sharma; Qi Feng; Vitaly Ablavsky; Stan Sclaroff; Pranamesh Chakraborty; Alice Li; Shangru Li; Rama Chellappa,,,aicity2022.txt
+6,2023,paper,Enhancing Multi-Camera People Tracking with Anchor-Guided Clustering and Spatio-Temporal Consistency ID Re-Assignment,Hsiang-Wei Huang; Cheng-Yen Yang; Zhongyu Jiang; Pyong-Kun Kim; Kyoungoh Lee; Kwangju Kim; Samartha Ramkumar; Chaitanya Mullapudi; In-Su Jang; Chung-I Huang; Jenq-Neng Hwang,,,aicity2023.txt
+6,2023,paper,Peer-to-Peer Federated Continual Learning for Naturalistic Driving Action Recognition,Liangqi Yuan; Yunsheng Ma; Lu Su; Ziran Wang,,,aicity2023.txt
+6,2023,paper,Integrating Appearance and Spatial-Temporal Information for Multi-Camera People Tracking,Wenjie Yang; Zhenyu Xie; Yaoming Wang; Yang Zhang; Xiao Ma; Bing Hao,,,aicity2023.txt
+6,2023,paper,Action Probability Calibration for Efficient Naturalistic Driving Action Localization,Rongchang Li; Cong Wu; Linze Li; Zhongwei Shen; Tianyang Xu; Xiaojun Wu; Xi Li; Jiwen Lu; Josef Kittler,,,aicity2023.txt
+6,2023,paper,DACNet: A Deep Automated Checkout Network with Selective Deblurring,Yichen Cai; Aoran Jiao,,,aicity2023.txt
+6,2023,paper,M2DAR: Multi-View Multi-Scale Driver Action Recognition with Vision Transformer,Yunsheng Ma; Liangqi Yuan; Amr Abdelraouf; Kyungtae Han; Rohit Gupta; Zihao Li; Ziran Wang,,,aicity2023.txt
+6,2023,paper,Robust and Scalable Vehicle Re-Identification via Self-Supervision,Pirazh Khorramshahi; Vineet R. Shenoy; Rama Chellappa,,,aicity2023.txt
+6,2023,paper,FishEye8K: A Benchmark and Dataset for Fisheye Camera Object Detection,Munkhjargal Gochoo; Munkh-Erdene Otgonbold; Erkhembayar Ganbold; Jun-Wei Hsieh; Ming-Ching Chang; Ping-Yang Chen; Byambaa Dorj; Hamad Al Jassmi; Ganzorig Batnasan; Fady Alnajjar; Mohammed Abduljabbar; Fang-Pang Lin,,,aicity2023.txt
+6,2023,paper,Nordic Vehicle Dataset (NVD): Performance of vehicle detectors using newly captured NVD from UAV in different snowy weather conditions,Hamam Mokayed; Amirhossein Nayebiastaneh; Kanjar De; Stergios Sozos; Olle Hagner; Björn Backe,,,aicity2023.txt
+6,2023,paper,Improving Multi-Agent Motion Prediction with Heuristic Goals and Motion Refinement,Carlos Gómez Huélamo; Marcos V. Conde; Rafael Barea; Luis Miguel Bergasa,,,aicity2023.txt
+6,2023,paper,Improving Deep Learning-based Automatic Checkout System Using Image Enhancement Techniques,Long Hoang Pham; Duong Nguyen-Ngoc Tran; Huy-Hung Nguyen; Hyung-Joon Jeon; Tai Huu-Phuong Tran; Hyung-Min Jeon; Jae Wook Jeon,,,aicity2023.txt
+6,2023,paper,Robust Automatic Motorcycle Helmet Violation Detection for an Intelligent Transportation System,Duong Nguyen-Ngoc Tran; Long Hoang Pham; Hyung-Joon Jeon; Huy-Hung Nguyen; Hyung-Min Jeon; Tai Huu-Phuong Tran; Jae Wook Jeon,,,aicity2023.txt
+6,2023,paper,Real-time Multi-Class Helmet Violation Detection Using Few-Shot Data Sampling Technique and YOLOv8,Armstrong Aboah; Bin Wang; Ulas Bagci; Yaw Adu-Gyamfi,,,aicity2023.txt
+6,2023,paper,DeepSegmenter: Temporal Action Localization for Detecting Anomalies in Untrimmed Naturalistic Driving Videos,Armstrong Aboah; Ulas Bagci; Abdul Rashid Mussah; Neema Jakisa Owor; Yaw Adu-Gyamfi,,,aicity2023.txt
+6,2023,paper,Video Analytics for Detecting Motorcyclist Helmet Rule Violations,Chun-Ming Tsai; Jun-Wei Hsieh; Ming-Ching Chang; Guan-Lin He; Ping-Yang Chen; Wei-Tsung Chang; Yi-Kuan Hsieh,,,aicity2023.txt
+6,2023,paper,Multi View Action Recognition for Distracted Driver Behavior Localization,Wei Zhou; Yinlong Qian; Zequn Jie; Lin Ma,,,aicity2023.txt
+6,2023,paper,Helmet Rule Violation Detection for Motorcyclists using a Custom Tracking Framework and Advanced Object Detection Techniques,Viet Hung Duong; Quang Huy Tran; Huu Si Phuc Nguyen; Duc Quyen Nguyen; Tien Cuong Nguyen,,,aicity2023.txt
+6,2023,paper,CheckSORT: Refined Synthetic Data Combination and Optimized SORT for Automatic Retail Checkout,Ziqiang Shi; Zhongling Liu; Liu Liu; Rujie Liu; Takuma Yamamoto; Xiaoyu Mi; Daisuke Uchida,,,aicity2023.txt
+6,2023,paper,Leveraging Future Trajectory Prediction for Multi-Camera People Tracking,Yuntae Jeon; Dai Quoc Tran; Minsoo Park; Seunghee Park,,,aicity2023.txt
+6,2023,paper,Comprehensive Visual Features and Pseudo Labeling for Robust Natural Language-based Vehicle Retrieval,Bach Hoang Ngo; Dat Thanh Nguyen; Nhat-Tuong Do-Tran; Phuc Pham Huy Thien; Minh-Hung An; Tuan-Ngoc Nguyen; Loi Nguyen Hoang; Vinh Dinh Nguyen; Quang-Vinh Dinh,,,aicity2023.txt
+6,2023,paper,A Unified Multi-modal Structure for Retrieving Tracked Vehicles through Natural Language Descriptions,Dong Xie; Linhu Liu; Shengjun Zhang; Jiang Tian,,,aicity2023.txt
+6,2023,paper,Triplet Temporal-based Video Recognition with Multiview for Temporal Action Localization,Huy Duong Le; Minh Quan Vu; Manh Tung Tran; Nguyen Van Phuc,,,aicity2023.txt
+6,2023,paper,Multi-Attention Transformer for Naturalistic Driving Action Recognition,Xiaodong Dong; Ruijie Zhao; Hao Sun; Dong Wu; Jin Wang; Xuyang Zhou; Jiang Liu; Shun Cui; Zhongjiang He,,,aicity2023.txt
+6,2023,paper,ReidTrack: Reid-only Multi-target Multi-camera Tracking,Andreas Specker; Jürgen Beyerer,,,aicity2023.txt
+6,2023,paper,Transformer-based Fusion of 2D-pose and Spatio-temporal Embeddings for Distracted Driver Action Recognition,Erkut Akdag; Zeqi Zhu; Egor Bondarev; Peter H. N. de With,,,aicity2023.txt
+6,2023,paper,Addressing the Occlusion Problem in Multi-Camera People Tracking with Human Pose Estimation,Jeongho Kim; Wooksu Shin; Hancheol Park; Jong-Won Baek,,,aicity2023.txt
+6,2023,paper,An Effective Motorcycle Helmet Object Detection Framework for Intelligent Traffic Safety,Shun Cui; Tiantian Zhang; Hao Sun; Xuyang Zhou; Wenqing Yu; Aigong Zhen; Qihang Wu; Zhongjiang He,,,aicity2023.txt
+6,2023,paper,PRB-FPN+: Video Analytics for Enforcing Motorcycle Helmet Laws,Bor-Shiun Wang; Ping-Yang Chen; Yi-Kuan Hsieh; Jun-Wei Hsieh; Ming-Ching Chang; JiaXin He; Shin-You Teng; HaoYuan Yue; Yu-Chee Tseng,,,aicity2023.txt
+6,2023,paper,AdaptCD: An Adaptive Target Region-based Commodity Detection System,Zeliang Ma; Delong Liu; Zhe Cui; Yanyun Zhao,,,aicity2023.txt
+6,2023,paper,Multi-camera People Tracking With Mixture of Realistic and Synthetic Knowledge,Quang Qui-Vinh Nguyen; Huy Dinh-Anh Le; Truc Thi-Thanh Chau; Duc-Tuan Luu; Nhat Minh Chung; Synh Viet-Uyen Ha,,,aicity2023.txt
+6,2023,paper,Adaptive RoI with pretrained models for Automated Retail Checkout,Anudeep Dhonde; Prabhudev Guntur; Vinitha Palani,,,aicity2023.txt
+6,2023,paper,Tracked-Vehicle Retrieval by Natural Language Descriptions with Multi-Contextual Adaptive Knowledge,Huy Dinh-Anh Le; Quang Qui-Vinh Nguyen; Duc Trung Luu; Truc Thi-Thanh Chau; Nhat Minh Chung; Synh Viet-Uyen Ha,,,aicity2023.txt
+6,2023,paper,Hierarchical Clustering and Refinement for Generalized Multi-Camera Person Tracking,Zongyi Li; Runsheng Wang; He Li; Bohao Wei; Yuxuan Shi; Hefei Ling; Jiazhong Chen; Boyuan Liu; Zhongyang Li; Hanqing Zheng,,,aicity2023.txt
+6,2023,paper,"Enhancing Retail Checkout through Video Inpainting, YOLOv8 Detection, and DeepSort Tracking",Arpita Vats; David C. Anastasiu,,,aicity2023.txt
+6,2023,paper,The 7th AI City Challenge,Milind Naphade; Shuo Wang; David C. Anastasiu; Zheng Tang; Ming-Ching Chang; Yue Yao; Liang Zheng; Mohammed Shaiqur Rahman; Meenakshi S. Arya; Anuj Sharma; Qi Feng; Vitaly Ablavsky; Stan Sclaroff; Pranamesh Chakraborty; Sanjita Prajapati; Alice Li; Shangru Li; Krishna Kunadharaju; Shenxin Jiang; Rama Chellappa,,,aicity2023.txt
+7,2024,paper,A Robust Online Multi-Camera People Tracking System With Geometric Consistency and State-aware Re-ID Correction,Zhenyu Xie; Zelin Ni; Wenjie Yang; Yuang Zhang; Yihang Chen; Yang Zhang; Xiao Ma,,,aicity2024.txt
+7,2024,paper,Robust Data Augmentation and Ensemble Method for Object Detection in Fisheye Camera Images,Viet Hung Duong; Duc Quyen Nguyen; Thien Van Luong; Huan Vu; Tien Cuong Nguyen,,,aicity2024.txt
+7,2024,paper,Motorcyclist Helmet Violation Detection Framework by Leveraging Robust Ensemble and Augmentation Methods,Thien Van Luong; Huu Si Phuc Nguyen; Duy Khanh Dinh; Viet Hung Duong; Duy Hong Sam Vo; Huan Vu; Minh Tuan Hoang; Tien Cuong Nguyen,,,aicity2024.txt
+7,2024,paper,An Online Approach and Evaluation Method for Tracking People Across Cameras in Extremely Long Video Sequence,Cheng-Yen Yang; Hsiang-Wei Huang; Pyong-Kun Kim; Zhongyu Jiang; Kwang-Ju Kim; Chung-I Huang; Haiqing Du; Jenq-Neng Hwang,,,aicity2024.txt
+7,2024,paper,Divide and Conquer Boosting for Enhanced Traffic Safety Description and Analysis with Large Vision Language Model,Khai Trinh Xuan; Khoi Nguyen Nguyen; Bach Hoang Ngo; Vu Dinh Xuan; Minh-Hung An; Quang-Vinh Dinh,,,aicity2024.txt
+7,2024,paper,Low-Light Image Enhancement Framework for Improved Object Detection in Fisheye Lens Datasets,Dai Quoc Tran; Armstrong Aboah; Yuntae Jeon; Maged Shoman; Minsoo Park; Seunghee Park,,,aicity2024.txt
+7,2024,paper,A Coarse-to-fine Two-stage Helmet Detection Method for Motorcyclists,Hongpu Zhang; Zhe Cui; Fei Su,,,aicity2024.txt
+7,2024,paper,Multi-perspective Traffic Video Description Model with Fine-grained Refinement Approach,Tuan-An To; Minh-Nam Tran; Trong-Bao Ho; Thien-Loc Ha; Quang-Tan Nguyen; Hoang-Chau Luong; Thanh-Duy Cao; Minh-Triet Tran,,,aicity2024.txt
+7,2024,paper,An Effective Method for Detecting Violation of Helmet Rule for Motorcyclists,Yunliang Chen; Wei Zhou; Zicen Zhou; Bing Ma; Chen Wang; Yingda Shang; An Guo; Tianshu Chu,,,aicity2024.txt
+7,2024,paper,FE-Det: An Effective Traffic Object Detection Framework for Fish-Eye Cameras,Xingshuang Luo; Zhe Cui; Fei Su,,,aicity2024.txt
+7,2024,paper,Improving Object Detection to Fisheye Cameras with Open-Vocabulary Pseudo-Label Approach,Long Hoang Pham; Quoc Pham-Nam Ho; Duong Nguyen-Ngoc Tran; Tai Huu-Phuong Tran; Huy-Hung Nguyen; Duong Khac Vu; Chi Dai Tran; Ngoc Doan-Minh Huynh; Hyung-Min Jeon; Hyung-Joon Jeon; Jae Wook Jeon,,,aicity2024.txt
+7,2024,paper,Augmented Self-Mask Attention Transformer for Naturalistic Driving Action Recognition,Tiantian Zhang; Qingtian Wang; Xiaodong Dong; Wenqing Yu; Hao Sun; Xuyang Zhou; Aigong Zhen; Shun Cui; Dong Wu; Zhongjiang He,,,aicity2024.txt
+7,2024,paper,KI-GAN: Knowledge-Informed Generative Adversarial Networks for Enhanced Multi-Vehicle Trajectory Forecasting at Signalized Intersections,Chuheng Wei; Guoyuan Wu; Matthew J. Barth; Amr Abdelraouf; Rohit Gupta; Kyungtae Han,,,aicity2024.txt
+7,2024,paper,Enhancing Traffic Safety with Parallel Dense Video Captioning for End-to-End Event Analysis,Maged Shoman; Dongdong Wang; Armstrong Aboah; Mohamed A. Abdel-Aty,,,aicity2024.txt
+7,2024,paper,TrafficVLM: A Controllable Visual Language Model for Traffic Video Captioning,Quang Minh Dinh; Minh Khoi Ho; Anh Quan Dang; Hung Phong Tran,,,aicity2024.txt
+7,2024,paper,Multi-View Spatial-Temporal Learning for Understanding Unusual Behaviors in Untrimmed Naturalistic Driving Videos,Huy-Hung Nguyen; Chi Dai Tran; Long Hoang Pham; Duong Nguyen-Ngoc Tran; Tai Huu-Phuong Tran; Duong Khac Vu; Quoc Pham-Nam Ho; Ngoc Doan-Minh Huynh; Hyung-Min Jeon; Hyung-Joon Jeon; Jae Wook Jeon,,,aicity2024.txt
+7,2024,paper,Overlap Suppression Clustering for Offline Multi-Camera People Tracking,Ryuto Yoshida; Junichi Okubo; Junichiro Fujii; Masazumi Amakata; Takayoshi Yamashita,,,aicity2024.txt
+7,2024,paper,Robust Motorcycle Helmet Detection in Real-World Scenarios: Using Co-DETR and Minority Class Enhancement,Hao Vo; Sieu Tran; Duc Minh Nguyen; Thua Nguyen; Tien Do; Duy-Dinh Le; Thanh Duc Ngo,,,aicity2024.txt
+7,2024,paper,Multi-View Action Recognition for Distracted Driver Behavior Localization,Yuehuan Xu; Shuai Jiang; Zhe Cui; Fei Su,,,aicity2024.txt
+7,2024,paper,CityLLaVA: Efficient Fine-Tuning for VLMs in City Scenario,Zhizhao Duan; Hao Cheng; Duo Xu; Xi Wu; Xiangxie Zhang; Xi Ye; Zhen Xie,,,aicity2024.txt
+7,2024,paper,Cluster Self-Refinement for Enhanced Online Multi-Camera People Tracking,Jeongho Kim; Wooksu Shin; Hancheol Park; Donghyuk Choi,,,aicity2024.txt
+7,2024,paper,Online Multi-camera People Tracking with Spatial-temporal Mechanism and Anchor-feature Hierarchical Clustering,Riu Cherdchusakulchai; Sasin Phimsiri; Visarut Trairattanapa; Suchat Tungjitnob; Wasu Kudisthalert; Pornprom Kiawjak; Ek Thamwiwatthana; Phawat Borisuitsawat; Teepakorn Tosawadi; Pakcheera Choppradit; Kasisdis Mahakijdechachai; Supawit Vatathanavaro; Worawit Saetan; Vasin Suttichaya,,,aicity2024.txt
+7,2024,paper,Simple In-place Data Augmentation for Surveillance Object Detection,Munkh-Erdene Otgonbold; Ganzorig Batnasan; Munkhjargal Gochoo,,,aicity2024.txt
+7,2024,paper,Efficient Online Multi-Camera Tracking with Memory-Efficient Accumulated Appearance Features and Trajectory Validation,Lap Quoc Tran; Huan Duc Vi,,,aicity2024.txt
+7,2024,paper,Enhancing Road Object Detection in Fisheye Cameras: An Effective Framework Integrating SAHI and Hybrid Inference,Bao Tran Gia; Tuong Bui Cong Khanh; Hien Ho Trong; Thuyen Tran Doan; Tien Do; Duy-Dinh Le; Thanh Duc Ngo,,,aicity2024.txt
+7,2024,paper,OCMCTrack: Online Multi-Target Multi-Camera Tracking with Corrective Matching Cascade,Andreas Specker,,,aicity2024.txt
+7,2024,paper,Road Object Detection Robust to Distorted Objects at the Edge Regions of Images,Wooksu Shin; Donghyuk Choi; Hancheol Park; Jeongho Kim,,,aicity2024.txt
+7,2024,paper,DeepLocalization: Using change point detection for Temporal Action Localization,Mohammed Shaiqur Rahman; Ibne Farabi Shihab; Lynna Chu; Anuj Sharma,,,aicity2024.txt
+7,2024,paper,The 8th AI City Challenge,Shuo Wang; David C. Anastasiu; Zheng Tang; Ming-Ching Chang; Yue Yao; Liang Zheng; Mohammed Shaiqur Rahman; Meenakshi S. Arya; Anuj Sharma; Pranamesh Chakraborty; Sanjita Prajapati; Quan Kong; Norimasa Kobori; Munkhjargal Gochoo; Munkh-Erdene Otgonbold; Fady Alnajjar; Ganzorig Batnasan; Ping-Yang Chen; Jun-Wei Hsieh; Xunlei Wu; Sameer Satish Pusegaonkar; Yizhou Wang; Sujit Biswas; Rama Chellappa,,,aicity2024.txt
+7,2024,paper,PV-Cap: 3D Dynamic Scene Understanding Through Open Physics-based Vocabulary,Hidetomo Sakaino; Thao Nguyen Phuong; Vinh Nguyen Duy,,,aicity2024.txt

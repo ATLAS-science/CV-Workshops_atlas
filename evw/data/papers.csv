@@ -1,0 +1,209 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,A Computer Vision System on a Chip: a case study from the automotive domain,Gideon P. Stein; Elchanan Rushinek; Gaby Hayun; Amnon Shashua,,,evw2005.txt
+1,2005,paper,An Evaluation of the Suitability of FPGAs for Embedded Vision Systems,W. James MacLean,,,evw2005.txt
+1,2005,paper,Expanding Disparity Range in an FPGA Stereo System While Keeping Resource Utilization Low,Divyang K. Masrani; W. James MacLean,,,evw2005.txt
+1,2005,paper,Computer Vision on FPGAs: Design Methodology and its Application to Gesture Recognition,Mainak Sen; Ivan Corretjer; Fiorella Haim; Sankalita Saha; Shuvra S. Bhattacharyya; Jason Schlessman; Wayne H. Wolf,,,evw2005.txt
+1,2005,paper,Adaptive Probabilistic Tracking Embedded in a Smart Camera,Sven Fleck; Wolfgang Straßer,,,evw2005.txt
+1,2005,paper,Examples of Low-Level Computer Vision on Media Processors,Branislav Kisacanin,,,evw2005.txt
+1,2005,paper,A Second Generation Low Cost Embedded Color Vision System,Anthony Rowe; Charles R. Rosenberg; Illah R. Nourbakhsh,,,evw2005.txt
+2,2006,paper,3D Surveillance A Distributed Network of Smart Cameras for Real-Time Tracking and its Visualization in 3D,Sven Fleck; Florian Busch; Peter Biber; Wolfgang Straßer,,,evw2006.txt
+2,2006,paper,Reading LCD/LED Displays with a Camera Cell Phone,Huiying Shen; James M. Coughlan,,,evw2006.txt
+2,2006,paper,Fast Image Motion Computation on an Embedded Computer,Xiaoye Lu; Roberto Manduchi,,,evw2006.txt
+2,2006,paper,A Proposed Pipelined-Architecture for FPGA-Based Affine-Invariant Feature Detectors,Cristina Cabani; W. James MacLean,,,evw2006.txt
+2,2006,paper,Reconfigurable Streaming Architectures for Embedded Smart Cameras,Sek M. Chai; Nikolaos Bellas; Greg Kujawa; Tom Ziomek; Linda Dawson; Tony Scaminaci; Malcolm Dwyer; Dan Linzmeier,,,evw2006.txt
+2,2006,paper,Hardware/Software Co-Design of an FPGA-based Embedded Tracking System,Jason Schlessman; Cheng-Yao Chen; Wayne H. Wolf; I. Burak Özer; Kenji Fujino; Kazurou Itoh,,,evw2006.txt
+2,2006,paper,An FPGA-Based Verification Framework for Real-Time Vision Systems,Gooitzen S. van der Wal; Frederic Brehm; Michael R. Piacentino; James Marakowitz; Eduardo Gudis; Azhar A. Sufi; James Montante,,,evw2006.txt
+2,2006,paper,TRICam - An Embedded Platform for Remote Traffic Surveillance,Clemens Arth; Horst Bischof; Christian Leistner,,,evw2006.txt
+2,2006,paper,"The Tyzx DeepSea G2 Vision System, ATaskable, Embedded Stereo Camera",John Iselin Woodfill; Gaile Gordon; Dave Jurasek; Terrance Brown; Ron Buck,,,evw2006.txt
+3,2007,paper,Real-Time License Plate Recognition on an Embedded DSP-Platform,Clemens Arth; Florian Limberger; Horst Bischof,,,evw2007.txt
+3,2007,paper,PrivacyCam: a Privacy Preserving Camera Using uCLinux on the Blackfin DSP,Ankur Chattopadhyay; Terrance E. Boult,,,evw2007.txt
+3,2007,paper,Real-time Planar Surface Segmentation in Disparity Space,Ninad Thakoor; Sungyong Jung; Jean Gao,,,evw2007.txt
+3,2007,paper,A Specialized Processor Suitable for AdaBoost-Based Detection with Haar-like Features,Masayuki Hiromoto; Kentaro Nakahara; Hiroki Sugano; Yukihiro Nakamura; Ryusuke Miyamoto,,,evw2007.txt
+3,2007,paper,OpenVL: Towards A Novel Software Architecture for Computer Vision,Changsong Shen; Sidney S. Fels; James J. Little,,,evw2007.txt
+3,2007,paper,Hardware implementation of an SAD based stereo vision algorithm,Kristian Ambrosch; Wilfried Kubinger; Martin Humenberger; Andreas Steininger,,,evw2007.txt
+3,2007,paper,Multimodal Mean Adaptive Backgrounding for Embedded Real-Time Video Surveillance,Senyo Apewokin; Brian Valentine; Linda M. Wills; D. Scott Wills; Antonio Gentile,,,evw2007.txt
+3,2007,paper,Robust Local Features and their Application in Self-Calibration and Object Recognition on Embedded Systems,Clemens Arth; Christian Leistner; Horst Bischof,,,evw2007.txt
+3,2007,paper,A Human Action Recognition System for Embedded Computer Vision Application,Hongying Meng; Nick E. Pears; Chris Bailey,,,evw2007.txt
+3,2007,paper,Performance Benchmark of DSP and FPGA Implementations of Low-Level Vision Algorithms,Daniel Baumgartner; Peter Rössler; Wilfried Kubinger,,,evw2007.txt
+4,2008,paper,An improved real-time miniaturized embedded stereo vision system (MESVS-II),Bahador Khaleghi; Siddhant Ahuja; Q. M. Jonathan Wu,,,evw2008.txt
+4,2008,paper,Implementation of auto-rectification and depth estimation of stereo video in a real-time smart camera system,Xinting Gao; Richard P. Kleihorst; Ben Schueler,,,evw2008.txt
+4,2008,paper,Extending two non-parametric transforms for FPGA based stereo matching using bayer filtered cameras,Kristian Ambrosch; Martin Humenberger; Wilfried Kubinger; Andreas Steininger,,,evw2008.txt
+4,2008,paper,A moving object detection algorithm for smart cameras,Yongseok Yoo; Tae-Suh Park,,,evw2008.txt
+4,2008,paper,A parallel color-based particle filter for object tracking,Henry Medeiros; Johnny Park; Avinash C. Kak,,,evw2008.txt
+4,2008,paper,Tracking multiple pedestrians in real-time using kinematics,Senyo Apewokin; Brian Valentine; Michael Ryan Bales; Linda M. Wills; D. Scott Wills,,,evw2008.txt
+4,2008,paper,Toward low latency gesture control using smart camera network,Zoran Zivkovic; Vitaly Kliger; Richard P. Kleihorst; Alexander Danilin; Ben Schueler; Giuseppe Arturi; Chung-Ching Chang; Hamid K. Aghajan,,,evw2008.txt
+4,2008,paper,Model-based mapping of a nonrigid image registration algorithm to heterogeneous architectures,Yashwanth Hemaraj; Mainak Sen; William Plishker; Raj Shekhar; Shuvra S. Bhattacharyya,,,evw2008.txt
+4,2008,paper,Interleaved pixel lookup for embedded computer vision,Kota Yamaguchi; Yoshihiro Watanabe; Takashi Komuro; Masatoshi Ishikawa,,,evw2008.txt
+4,2008,paper,Embedded contours extraction for high-speed scene dynamics based on a neuromorphic temporal contrast vision sensor,Ahmed Nabil Belbachir; Michael Hofstätter; Nenad Milosevic; Peter Schön,,,evw2008.txt
+5,2010,paper,GPU computing with orientation maps for extracting local invariant features,Naoyuki Ichimura,,,evw2010.txt
+5,2010,paper,Comparison of FPGA and GPU implementations of real-time stereo vision,Ratheesh Kalarot; John Morris,,,evw2010.txt
+5,2010,paper,Efficient planar features matching for robot localization using GPU,Baptiste Charmette; Eric Royer; Frédéric Chausse,,,evw2010.txt
+5,2010,paper,Mobile photo collage,Man Hee Lee; Nitin Singhal; Sungdae Cho; In Kyu Park,,,evw2010.txt
+5,2010,paper,Indoor-outdoor detector for mobile phone cameras using gentle boosting,Uri Lipowezky; Ilya Vol,,,evw2010.txt
+5,2010,paper,Dynamically reconfigurable architecture for real time adaptation of H264/AVC-SVC video streams,Michael Guarisco; Hassan Rabah; Abbes Amira,,,evw2010.txt
+5,2010,paper,Binary histogram based split/merge object detection using FPGAs,Kofi Appiah; Hongying Meng; Andrew Hunter; Patrick Dickinson,,,evw2010.txt
+5,2010,paper,FPGA-based robust ellipse estimation for circular road sign detection,Samuele Martelli; Roberto Marzotto; Andrea Colombari; Vittorio Murino,,,evw2010.txt
+5,2010,paper,FPGA-GPU architecture for kernel SVM pedestrian detection,Sebastian Bauer; Sebastian Köhler; Konrad Doll; Ulrich Brunsmann,,,evw2010.txt
+5,2010,paper,Fast locally consistent dense stereo on multicore,Stefano Mattoccia,,,evw2010.txt
+5,2010,paper,A census-based stereo vision algorithm using modified Semi-Global Matching and plane fitting to improve matching quality,Martin Humenberger; T. Engelke; Wilfried Kubinger,,,evw2010.txt
+5,2010,paper,Real-time Semi-Global Matching on the CPU,Stefan K. Gehrig; Clemens Rabe,,,evw2010.txt
+5,2010,paper,A real-time pedestrian classification method for event-based dynamic stereo vision,Stephan Schraml; Ahmed Nabil Belbachir; Norbert Brändle,,,evw2010.txt
+5,2010,paper,High-speed vision systems and projectors for real-time perception of the world,Shingo Kagami,,,evw2010.txt
+5,2010,paper,Mobile panoramic imaging system,Kari Pulli; Marius Tico; Yingen Xiong,,,evw2010.txt
+6,2011,paper,An optimized Silicon Retina stereo matching algorithm using time-space correlation,Christoph Sulzbachner; C. Zinner; Jürgen Kogler,,,evw2011.txt
+6,2011,paper,An optimized vision library approach for embedded systems,Goksel Dedeoglu; Branislav Kisacanin; D. Moore; V. Sharma; A. Miller,,,evw2011.txt
+6,2011,paper,Real-time license plate localisation on FPGA,Xiaojun Zhai; Faycal Bensaali; Soodamani Ramalingam,,,evw2011.txt
+6,2011,paper,Rapid reconstruction of small objects on mobile phones,Andreas Hartl; Lukas Gruber; Clemens Arth; Stefan Hauswiesner; Dieter Schmalstieg,,,evw2011.txt
+6,2011,paper,A motion based real-time foveation control loop for rapid and relevant 3D laser scanning,Gøril M. Breivik; Jens T. Thielemann; Asbjørn Berge; Øystein Skotheim; Trine Kirkhus,,,evw2011.txt
+6,2011,paper,"Fast boosting trees for classification, pose detection, and boundary detection on a GPU",Neil Birkbeck; Michal Sofka; Shaohua Kevin Zhou,,,evw2011.txt
+6,2011,paper,A real-time embedded solution for skew correction in banknote analysis,A. Rashid; Andrea Prati; Rita Cucchiara,,,evw2011.txt
+6,2011,paper,Fast block based local motion estimation for video stabilization,Giovanni Puglisi; Sebastiano Battiato,,,evw2011.txt
+6,2011,paper,Pedestrian detection using GPU-accelerated multiple cue computation,Csaba Beleznai; David Schreiber; Michael Rauter,,,evw2011.txt
+6,2011,paper,Ego-motion compensated face detection on a mobile device,Björn Scheuermann; Arne Ehlers; H. Riazy; Florian Baumann; Bodo Rosenhahn,,,evw2011.txt
+6,2011,paper,Acceleration of an improved Retinex algorithm,Yuan-Kai Wang; Wen-Bin Huang,,,evw2011.txt
+6,2011,paper,Event-driven stereo vision for fall detection,Ahmed Nabil Belbachir; Stephan Schraml; Aneta Nowakowska,,,evw2011.txt
+6,2011,paper,Energy-optimized mapping of application to smartphone platform - A case study of mobile face recognition,Yi-Chu Wang; Kwang-Ting Cheng,,,evw2011.txt
+6,2011,paper,Robust airlight estimation for haze removal from a single image,Matteo Pedone; Janne Heikkilä,,,evw2011.txt
+6,2011,paper,Low-power and efficient ambient assistive care system for elders,Kofi Appiah; Andrew Hunter; Christopher Waltham,,,evw2011.txt
+6,2011,paper,Invited paper: Accelerating neuromorphic vision on FPGAs,Sungho Park; Srinidhi Kestur; Kevin M. Irick; Vijaykrishnan Narayanan,,,evw2011.txt
+6,2011,paper,NeuFlow: A runtime reconfigurable dataflow processor for vision,Clément Farabet; Berin Martini; B. Corda; Polina Akselrod; Eugenio Culurciello; Yann LeCun,,,evw2011.txt
+6,2011,paper,Invited paper: Embedded face and biometric technologies for national and border security,Brian C. Lovell; Abbas Bigdeli; Sandra Mau,,,evw2011.txt
+6,2011,paper,FPGA implementation of Naive Bayes classifier for visual object recognition,Hongying Meng; Kofi Appiah; Andrew Hunter; Patrick Dickinson,,,evw2011.txt
+6,2011,paper,Embedded neuromorphic vision for humanoid robots,Chiara Bartolozzi; Francesco Rea; Charles Clercq; Michael Hofstätter; Daniel Bernhard Fasnacht; Giacomo Indiveri; Giorgio Metta,,,evw2011.txt
+6,2011,paper,Near real-time Fast Bilateral Stereo on the GPU,Stefano Mattoccia; Marco Viti; Florian Ries,,,evw2011.txt
+6,2011,paper,Efficient reconfigurable entropy coder for embedded multi-standards video adaptation,Nicolas Marques; Hassan Rabah; Eric Dabellani; Serge Weber,,,evw2011.txt
+6,2011,paper,Energy-efficient foreground object detection on embedded smart cameras by hardware-level operations,Mauricio Casares; Paolo Santinelli; Senem Velipasalar; Andrea Prati; Rita Cucchiara,,,evw2011.txt
+6,2011,paper,Implementation and evaluation of FAST corner detection on the massively parallel embedded processor MX-G,Yushi Moko; Yoshihiro Watanabe; Takashi Komuro; Masatoshi Ishikawa; Masami Nakajima; Kazutami Arimoto,,,evw2011.txt
+6,2011,paper,Photorealistic 3D face modeling on a smartphone,Won Beom Lee; Man Hee Lee; In Kyu Park,,,evw2011.txt
+6,2011,paper,Stereo and IMU assisted visual odometry on an OMAP3530 for small robots,Steve B. Goldberg; Larry H. Matthies,,,evw2011.txt
+6,2011,paper,Invited paper: Adapting algorithms for hardware implementation,Donald G. Bailey,,,evw2011.txt
+7,2012,paper,Single-view obstacle detection for smart back-up camera systems,Jeffrey Lalonde; Robert Laganière; Luc Martel,,,evw2012.txt
+7,2012,paper,High-speed line-scan camera with multi-line CMOS color sensor,Ernst Bodenstorfer; Ylber Hasani; Johannes Fürtler; Jörg Brodersen; Konrad J. Mayer,,,evw2012.txt
+7,2012,paper,Stereo Vision embedded system for Augmented Reality,Eduardo Gudis; Gooitzen S. van der Wal; Sujit Kuthirummal; Sek M. Chai; Supun Samarasekera; Rakesh Kumar; Vlad Branzoi,,,evw2012.txt
+7,2012,paper,Feature detection and matching on an SIMD/MIMD hybrid embedded processor,Alejandro Nieto; David López Vilariño; Víctor M. Brea,,,evw2012.txt
+7,2012,paper,Head-tracking virtual 3-D display for mobile devices,Miguel Bordallo López; Jari Hannuksela; Olli Silvén; Lixin Fan,,,evw2012.txt
+7,2012,paper,Spatiotemporal multiple persons tracking using Dynamic Vision Sensor,Ewa Piatkowska; Ahmed Nabil Belbachir; Stephan Schraml; Margrit Gelautz,,,evw2012.txt
+7,2012,paper,SURF cascade face detection acceleration on Sandy Bridge processor,Eric Li; Liu Yang; Bin Wang; Jianguo Li; Ya-ti Peng,,,evw2012.txt
+7,2012,paper,Real-time body motion analysis for dance pattern recognition,Bernhard Kohn; Aneta Nowakowska; Ahmed Nabil Belbachir,,,evw2012.txt
+7,2012,paper,Embedded smart sensor for outdoor parking lot lighting control,Zhong Zhang; Amit Mistry; Weihong Yin; Péter L. Venetianer,,,evw2012.txt
+7,2012,paper,Embedded fall detection with a neural network and bio-inspired stereo vision,Martin Humenberger; Stephan Schraml; Christoph Sulzbachner; Ahmed Nabil Belbachir; Ágoston Srp; Ferenc Vajda,,,evw2012.txt
+7,2012,paper,A GPU accelerated Fast Directional Chamfer Matching algorithm and a detailed comparison with a highly optimized CPU implementation,Michael Rauter; David Schreiber,,,evw2012.txt
+7,2012,paper,Event-driven embodied system for feature extraction and object recognition in robotic applications,Georg Wiesmann; Stephan Schraml; Martin Litzenberger; Ahmed Nabil Belbachir; Michael Hofstätter; Chiara Bartolozzi,,,evw2012.txt
+7,2012,paper,A CPU-GPU hybrid people counting system for real-world airport scenarios using arbitrary oblique view cameras,David Schreiber; Michael Rauter,,,evw2012.txt
+7,2012,paper,The challenge of putting vision algorithms into a car,Fridtjof Stein,,,evw2012.txt
+8,2013,paper,GPU-SHOT: Parallel Optimization for Real-Time 3D Local Description,Daniele Palossi; Federico Tombari; Samuele Salti; Martino Ruggiero; Luigi Di Stefano; Luca Benini,,,evw2013.txt
+8,2013,paper,Scalable Frame to Block Based Automatic Converter for Efficient Embedded Vision Processing,Senthil Kumar Yogamani; B. H. Pawan Prasad; Rajesh Narasimha,,,evw2013.txt
+8,2013,paper,An Embedded Vision Services Framework for Heterogeneous Accelerators,Eduardo Gudis; Pullan Lu; David Berends; Kevin Kaighn; Gooitzen S. van der Wal; Gregory Buchanan; Sek M. Chai; Michael R. Piacentino,,,evw2013.txt
+8,2013,paper,Vision-Based Lane Analysis: Exploration of Issues and Approaches for Embedded Realization,Ravi Kumar Satzoda; Mohan M. Trivedi,,,evw2013.txt
+8,2013,paper,Next Generation FPGAs and SOCs - How Embedded Systems Can Profit,Felix Eberli,,,evw2013.txt
+8,2013,paper,GPU-Accelerated Human Detection Using Fast Directional Chamfer Matching,David Schreiber; Csaba Beleznai; Michael Rauter,,,evw2013.txt
+8,2013,paper,Pedestrian Detection at Warp Speed: Exceeding 500 Detections per Second,Floris De Smedt; Kristof Van Beeck; Tinne Tuytelaars; Toon Goedemé,,,evw2013.txt
+8,2013,paper,FPGA-Based Real-Time Pedestrian Detection on High-Resolution Images,Michael Hahnle; Frerk Saxen; Matthias Hisung; Ulrich Brunsmann; Konrad Doll,,,evw2013.txt
+8,2013,paper,Stereo Vision Algorithms for FPGAs,Stefano Mattoccia,,,evw2013.txt
+8,2013,paper,Efficient GPU-Based Graph Cuts for Stereo Matching,Young-kyu Choi; In Kyu Park,,,evw2013.txt
+8,2013,paper,Ground Truth Evaluation for Event-Based Silicon Retina Stereo Data,Jürgen Kogler; Florian Eibensteiner; Martin Humenberger; Margrit Gelautz; Josef Scharinger,,,evw2013.txt
+9,2014,paper,"The Sightfield: Visualizing Computer Vision, and Seeing Its Capacity to ""See""",Steve Mann,,,evw2014.txt
+9,2014,paper,Brain-Inspired Classroom Occupancy Monitoring on a Low-Power Mobile Platform,Francesco Conti; Antonio Pullini; Luca Benini,,,evw2014.txt
+9,2014,paper,Fast LBP Face Detection on Low-Power SIMD Architectures,Olexa Bilaniuk; Ehsan Fazl Ersi; Robert Laganière; Christina Xu; Daniel Laroche; Craig Moulder,,,evw2014.txt
+9,2014,paper,A High-Performance Hardware Architecture for a Frameless Stereo Vision Algorithm Implemented on a FPGA Platform,Florian Eibensteiner; Jürgen Kogler; Josef Scharinger,,,evw2014.txt
+9,2014,paper,Towards Autonomous Navigation of Miniature UAV,Roland Brockers; Martin Humenberger; Stephan Weiss; Larry H. Matthies,,,evw2014.txt
+9,2014,paper,A Train Station Surveillance System: Challenges and Solutions,I. Burak Özer; Wayne H. Wolf,,,evw2014.txt
+9,2014,paper,Addressing System-Level Optimization with OpenVX Graphs,Erik Rainey; Jesse Villarreal; Göksel Dedeoglu; Kari Pulli; Thierry Lepley; Frank Brill,,,evw2014.txt
+9,2014,paper,A Compute-Efficient Algorithm for Robust Eyebrow Detection,Supriya Sathyanarayana; Ravi Kumar Satzoda; Suchitra Sathyanarayana; Thambipillai Srikanthan,,,evw2014.txt
+9,2014,paper,An Embedded Solution to Visual Mapping for Consumer Drones,Guyue Zhou; Ang Liu; Kang Yang; Tao Wang; Zexiang Li,,,evw2014.txt
+9,2014,paper,A Surround View Camera Solution for Embedded Systems,Buyue Zhang; Vikram V. Appia; Ibrahim Pekkucuksen; Yucheng Liu; Aziz Umit Batur; Pavan Shastry; Stanley Liu; Shiju Sivasankaran; Kedar Chitnis,,,evw2014.txt
+9,2014,paper,FPGA-Based Fast Response Image Analysis for Autonomous or Semi-autonomous Indoor Flight,Robert Ladig; Kazuhiro Shimonomura,,,evw2014.txt
+9,2014,paper,Exploiting Traffic Scene Disparity Statistics for Stereo Vision,Stefan K. Gehrig; Nicolai Schneider; Uwe Franke,,,evw2014.txt
+9,2014,paper,A 240 G-ops/s Mobile Coprocessor for Deep Neural Networks,Vinayak Gokhale; Jonghoon Jin; Aysegul Dundar; Berin Martini; Eugenio Culurciello,,,evw2014.txt
+9,2014,paper,Gesture Recognition in Ego-centric Videos Using Dense Trajectories and Hand Segmentation,Lorenzo Baraldi; Francesco Paci; Giuseppe Serra; Luca Benini; Rita Cucchiara,,,evw2014.txt
+9,2014,paper,Efficient Lane and Vehicle Detection with Integrated Synergies (ELVIS),Ravi Kumar Satzoda; Mohan M. Trivedi,,,evw2014.txt
+10,2015,paper,On-board real-time tracking of pedestrians on a UAV,Floris De Smedt; Dries Hulens; Toon Goedemé,,,evw2015.txt
+10,2015,paper,Guidance: A visual sensing platform for robotic applications,Guyue Zhou; Lu Fang; Ketan Tang; Honghui Zhang; Kai Wang; Kang Yang,,,evw2015.txt
+10,2015,paper,Off-the-shelf sensor integration for mono-SLAM on smart devices,Philipp Tiefenbacher; Timo Schulze; Gerhard Rigoll,,,evw2015.txt
+10,2015,paper,Retrieving gray-level information from a Binary Sensor and its application to gesture detection,Orazio Gallo; Iuri Frosio; Leonardo Gasparini; Kari Pulli; Massimo Gottardi,,,evw2015.txt
+10,2015,paper,Recursive edge-aware filters for stereo matching,Cevahir Çigla,,,evw2015.txt
+10,2015,paper,A real-time high dynamic range HD video camera,Rajesh Narasimha; Aziz Umit Batur,,,evw2015.txt
+10,2015,paper,FPGA acceleration for feature based processing applications,Gooitzen S. van der Wal; David C. Zhang; Indu Kandaswamy; James Marakowitz; Kevin Kaighn; Joe Zhang; Sek M. Chai,,,evw2015.txt
+10,2015,paper,Locally non-rigid registration for mobile HDR photography,Orazio Gallo; Alejandro J. Troccoli; Jun Hu; Kari Pulli; Jan Kautz,,,evw2015.txt
+10,2015,paper,Real-time embedded age and gender classification in unconstrained video,Ramin Azarmehr; Robert Laganière; Won-Sook Lee; Christina Xu; Daniel Laroche,,,evw2015.txt
+10,2015,paper,FPGA-based pedestrian detection under strong distortions,D. Tasson; Alessio Montagnini; R. Marzotto; Michela Farenzena; Marco Cristani,,,evw2015.txt
+11,2016,paper,A Diverse Low Cost High Performance Platform for Advanced Driver Assistance System (ADAS) Applications,Prashanth Viswanath; Kedar Chitnis; Pramod Swami; Mihir N. Mody; Sujith Shivalingappa; Soyeb Nagori; Manu Mathew; Kumar Desappan; Shyam Jagannathan; Deepak Poddar; Anshu Jain; Hrushikesh Garud; Vikram V. Appia; Mayank Mangla; Shashank Dabral,,,evw2016.txt
+11,2016,paper,A Visual Attention Algorithm Designed for Coupled Oscillator Acceleration,Christopher Thomas; Adriana Kovashka; Donald M. Chiarulli; Steven P. Levitan,,,evw2016.txt
+11,2016,paper,Embedded Motion Detection via Neural Response Mixture Background Modeling,Mohammad Javad Shafiee; Parthipan Siva; Paul W. Fieguth; Alexander Wong,,,evw2016.txt
+11,2016,paper,A Scalable High-Performance Hardware Architecture for Real-Time Stereo Vision by Semi-Global Matching,Jaco A. Hofmann; Jens Korinth; Andreas Koch,,,evw2016.txt
+11,2016,paper,Vision Based Autonomous Orientational Control for Aerial Manipulation via On-board FPGA,Leewiwatwong Suphachart; Syohei Shimahara; Robert Ladig; Kazuhiro Shimonomura,,,evw2016.txt
+11,2016,paper,Embedded Vision System for Atmospheric Turbulence Mitigation,Ajinkya D. Deshmukh; Gaurav Bhosale; Swarup S. Medasani; Karthik Reddy; P. Hemantha Kumar; A. Chandrasekhar; P. Kiran Kumar; K. Vijayasagar,,,evw2016.txt
+11,2016,paper,Approximated Prediction Strategy for Reducing Power Consumption of Convolutional Neural Network Processor,Takayuki Ujiie; Masayuki Hiromoto; Takashi Sato,,,evw2016.txt
+11,2016,paper,Visual Monocular Obstacle Avoidance for Small Unmanned Vehicles,Levente Kovács,,,evw2016.txt
+11,2016,paper,"Real-Time, Embedded Scene Invariant Crowd Counting Using Scale-Normalized Histogram of Moving Gradients (HoMG)",Parthipan Siva; Mohammad Javad Shafiee; Michael Jamieson; Alexander Wong,,,evw2016.txt
+11,2016,paper,3DCapture: 3D Reconstruction for a Smartphone,Oleg Muratov; Yury Slynko; Vitaly Chernov; Maria Lyubimtseva; Artem Shamsuarov; Victor Bucha,,,evw2016.txt
+11,2016,paper,Embedded Computing Framework for Vision-Based Real-Time Surround Threat Analysis and Driver Assistance,Frankie Lu; Sean Lee; Ravi Kumar Satzoda; Mohan M. Trivedi,,,evw2016.txt
+12,2017,paper,"Fast, Accurate Thin-Structure Obstacle Detection for Autonomous Mobile Robots",Chen Zhou; Jiaolong Yang; Chunshui Zhao; Gang Hua,,,evw2017.txt
+12,2017,paper,"Sparse, Quantized, Full Frame CNN for Low Power Embedded Devices",Manu Mathew; Kumar Desappan; Pramod Swami; Soyeb Nagori,,,evw2017.txt
+12,2017,paper,Reconstructing Intensity Images from Binary Spatial Gradient Cameras,Suren Jayasuriya; Orazio Gallo; Jinwei Gu; Timo Aila; Jan Kautz,,,evw2017.txt
+12,2017,paper,Binarized Convolutional Neural Networks with Separable Filters for Efficient Hardware Acceleration,Jeng-Hau Lin; Tianwei Xing; Ritchie Zhao; Zhiru Zhang; Mani B. Srivastava; Zhuowen Tu; Rajesh K. Gupta,,,evw2017.txt
+12,2017,paper,Joint Mobile-Cloud Video Stabilization,Gbolahan S. Adesoye; Oliver Wang,,,evw2017.txt
+12,2017,paper,Embedded Robust Visual Obstacle Detection on Autonomous Lawn Mowers,Mathias Franzius; Mark Dunn; Nils Einecke; Roman Dirnberger,,,evw2017.txt
+12,2017,paper,Improved Cooperative Stereo Matching for Dynamic Vision Sensors with Ground Truth Evaluation,Ewa Piatkowska; Jürgen Kogler; Ahmed Nabil Belbachir; Margrit Gelautz,,,evw2017.txt
+12,2017,paper,Diagnostic Mechanism and Robustness of Safety Relevant Automotive Deep Convolutional Networks,Robert Krutsch; Rolf Schlagenhaft,,,evw2017.txt
+12,2017,paper,Hand Gesture Based Region Marking for Tele-Support Using Wearables,Archie Gupta; Shreyash Mohatta; Jitender Maurya; Ramakrishna Perla; Ramya Hebbalaguppe; Ehtesham Hassan,,,evw2017.txt
+12,2017,paper,Even More Confident Predictions with Deep Machine-Learning,Matteo Poggi; Fabio Tosi; Stefano Mattoccia,,,evw2017.txt
+12,2017,paper,Low-Complexity Global Motion Estimation for Aerial Vehicles,Nirmala Ramakrishnan; Alok Prakash; Thambipillai Srikanthan,,,evw2017.txt
+12,2017,paper,LCDet: Low-Complexity Fully-Convolutional Neural Networks for Object Detection in Embedded Systems,Subarna Tripathi; Gokce Dane; Byeongkeun Kang; Vasudev Bhaskaran; Truong Q. Nguyen,,,evw2017.txt
+12,2017,paper,Image-Based Visual Perception and Representation for Collision Avoidance,Cevahir Çigla; Roland Brockers; Larry H. Matthies,,,evw2017.txt
+12,2017,paper,Pruning ConvNets Online for Efficient Specialist Models,Jia Guo; Miodrag Potkonjak,,,evw2017.txt
+12,2017,paper,Real-Time Driver Drowsiness Detection for Embedded System Using Model Compression of Deep Neural Networks,Bhargava Reddy; Ye-Hoon Kim; Sojung Yun; Chanwon Seo; Junik Jang,,,evw2017.txt
+12,2017,paper,"SqueezeDet: Unified, Small, Low Power Fully Convolutional Neural Networks for Real-Time Object Detection for Autonomous Driving",Bichen Wu; Forrest N. Iandola; Peter H. Jin; Kurt Keutzer,,,evw2017.txt
+12,2017,paper,Training Sparse Neural Networks,Suraj Srinivas; Akshayvarun Subramanya; R. Venkatesh Babu,,,evw2017.txt
+12,2017,paper,SqueezeMap: Fast Pedestrian Detection on a Low-Power Automotive Processor Using Efficient Convolutional Neural Networks,Rytis Verbickas; Robert Laganière; Daniel Laroche; Changyun Zhu; Xiaoyin Xu; Ali Ors,,,evw2017.txt
+13,2018,paper,A Comparative Study of Real-Time Semantic Segmentation for Autonomous Driving,Mennatullah Siam; Mostafa Gamal; Moemen Abdel-Razek; Senthil Kumar Yogamani; Martin Jägersand; Hong Zhang,,,evw2018.txt
+13,2018,paper,Efficient Semantic Segmentation Using Gradual Grouping,Nikitha Vallurupalli; Sriharsha Annamaneni; Girish Varma; C. V. Jawahar; Manu Mathew; Soyeb Nagori,,,evw2018.txt
+13,2018,paper,IFQ-Net: Integrated Fixed-Point Quantization Networks for Embedded Vision,Hongxing Gao; Wei Tao; Dongchao Wen; Tse-Wei Chen; Kinya Osa; Masami Kato,,,evw2018.txt
+13,2018,paper,Interpolation-Based Object Detection Using Motion Vectors for Embedded Real-Time Tracking Systems,Takayuki Ujiie; Masayuki Hiromoto; Takashi Sato,,,evw2018.txt
+13,2018,paper,Onboard Stereo Vision for Drone Pursuit or Sense and Avoid,Cevahir Çigla; Rohan Thakker; Larry H. Matthies,,,evw2018.txt
+13,2018,paper,Light Field Depth Estimation on Off-the-Shelf Mobile GPU,Andre Ivan; Williem; In Kyu Park,,,evw2018.txt
+13,2018,paper,"Pseudo-Labels for Supervised Learning on Dynamic Vision Sensor Data, Applied to Object Detection Under Ego-Motion",Nicholas F. Y. Chen,,,evw2018.txt
+13,2018,paper,GPU Based Video Object Tracking on PTZ Cameras,Cevahir Çigla; Kemal E. Sahin; Fikret Alim,,,evw2018.txt
+13,2018,paper,Analysis of Efficient CNN Design Techniques for Semantic Segmentation,Alexandre Briot; Prashanth Viswanath; Senthil Kumar Yogamani,,,evw2018.txt
+13,2018,paper,Design of a Reconfigurable 3D Pixel-Parallel Neuromorphic Architecture for Smart Image Sensor,Pankaj Bhowmik; Md Jubaer Hossain Pantho; Marjan Asadinia; Christophe Bobda,,,evw2018.txt
+13,2018,paper,KCNN: Extremely-Efficient Hardware Keypoint Detection With a Compact Convolutional Neural Network,Paolo Di Febbo; Carlo Dal Mutto; Kinh Tieu; Stefano Mattoccia,,,evw2018.txt
+14,2019,paper,Condensation-Net: Memory-Efficient Network Architecture With Cross-Channel Pooling Layers and Virtual Feature Maps,Tse-Wei Chen; Motoki Yoshinaga; Hongxing Gao; Wei Tao; Dongchao Wen; Junjie Liu; Kinya Osa; Masami Kato,,,evw2019.txt
+14,2019,paper,Leveraging Confident Points for Accurate Depth Refinement on Embedded Systems,Fabio Tosi; Matteo Poggi; Stefano Mattoccia,,,evw2019.txt
+14,2019,paper,DupNet: Towards Very Tiny Quantized CNN With Improved Accuracy for Face Detection,Hongxing Gao; Wei Tao; Dongchao Wen; Junjie Liu; Tse-Wei Chen; Kinya Osa; Masami Kato,,,evw2019.txt
+15,2021,paper,CASSOD-Net: Cascaded and Separable Structures of Dilated Convolution for Embedded Vision Systems and Applications,Tse-Wei Chen; Deyu Wang; Wei Tao; Dongchao Wen; Lingxiao Yin; Tadayuki Ito; Kinya Osa; Masami Kato,,,evw2021.txt
+15,2021,paper,Combining Weight Pruning and Knowledge Distillation for CNN Compression,Nima Aghli; Eraldo Ribeiro,,,evw2021.txt
+15,2021,paper,Phase Selective Convolution,Jamie Menjay Lin; Parham Noorzad; Yang Yang; Nojun Kwak; Fatih Porikli,,,evw2021.txt
+15,2021,paper,Automotive Radar Interference Mitigation With Unfolded Robust PCA Based on Residual Overcomplete Auto-Encoder Blocks,Nicolae-Catalin Ristea; Andrei Anghel; Radu Tudor Ionescu; Yonina C. Eldar,,,evw2021.txt
+15,2021,paper,"Depth Distillation: Unsupervised Metric Depth Estimation for UAVs by Finding Consensus Between Kinematics, Optical Flow and Deep Learning",Mihai Cristian Pîrvu; Victor Robu; Vlad Licaret; Dragos Costea; Alina Marcu; Emil Slusanschi; Rahul Sukthankar; Marius Leordeanu,,,evw2021.txt
+16,2022,paper,SymDNN: Simple & Effective Adversarial Robustness for Embedded Systems,Swarnava Dey; Pallab Dasgupta; Partha Pratim Chakrabarti,,,evw2022.txt
+16,2022,paper,Real-time Hyper-Dimensional Reconfiguration at the Edge using Hardware Accelerators,Indhumathi Kandaswamy; Saurabh Farkya; Zachary Daniels; Gooitzen van der Wal; Aswin Raghavan; Yuzheng Zhang; Jun Hu; Michael Lomnitz; Michael A. Isnardi; David C. Zhang; Michael R. Piacentino,,,evw2022.txt
+16,2022,paper,Does Interference Exist When Training a Once-For-All Network?,Jordan Shipard; Arnold Wiliem; Clinton Fookes,,,evw2022.txt
+16,2022,paper,On-Sensor Binarized Fully Convolutional Neural Network for Localisation and Coarse Segmentation,Yanan Liu; Yao Lu,,,evw2022.txt
+16,2022,paper,Efficient Multi-Purpose Cross-Attention Based Image Alignment Block for Edge Devices,Bahri Batuhan Bilecen; Alparslan Fisne; Mustafa Ayazoglu,,,evw2022.txt
+16,2022,paper,ImageSig: A signature transform for ultra-lightweight image recognition,Mohamed R. Ibrahim; Terry J. Lyons,,,evw2022.txt
+16,2022,paper,MAPLE-Edge: A Runtime Latency Predictor for Edge Devices,Saeejith Nair; Saad Abbasi; Alexander Wong; Mohammad Javad Shafiee,,,evw2022.txt
+16,2022,paper,Multi-Dimensional Vision Transformer Compression via Dependency Guided Gaussian Process Search,Zejiang Hou; Sun-Yuan Kung,,,evw2022.txt
+17,2023,paper,ES3Net: Accurate and Efficient Edge-based Self-Supervised Stereo Matching Network,I-Sheng Fang; Hsiao-Chieh Wen; Chia-Lun Hsu; Po-Chung Jen; Ping-Yang Chen; Yong-Sheng Chen,,,evw2023.txt
+17,2023,paper,Hardware-Aware Pruning for FPGA Deep Learning Accelerators,Jef Plochaet; Toon Goedemé,,,evw2023.txt
+17,2023,paper,Uncertainty in Real-Time Semantic Segmentation on Embedded Systems,Ethan Goan; Clinton Fookes,,,evw2023.txt
+17,2023,paper,Fully-Binarized Distance Computation based On-device Few-Shot Learning for XR applications,Vivek Parmar; Sandeep Kaur Kingra; Syed Shakib Sarwar; Ziyun Li; Barbara De Salvo; Manan Suri,,,evw2023.txt
+18,2024,paper,Dedicated Inference Engine and Binary-Weight Neural Networks for Lightweight Instance Segmentation,Tse-Wei Chen; Wei Tao; Dongyue Zhao; Kazuhiro Mima; Tadayuki Ito; Kinya Osa; Masami Kato,,,evw2024.txt
+18,2024,paper,Lightweight Maize Disease Detection through Post-Training Quantization with Similarity Preservation,Carlos Victorino Padeiro; Tse-Wei Chen; Takahiro Komamizu; Ichiro Ide,,,evw2024.txt
+18,2024,paper,"Multi-bit, Black-box Watermarking of Deep Neural Networks in Embedded Applications",Sam Leroux; Stijn Vanassche; Pieter Simoens,,,evw2024.txt
+18,2024,paper,Pruning as a Binarization Technique,Lukas Frickenstein; Pierpaolo Morì; Shambhavi Balamuthu Sampath; Moritz Thoma; Nael Fasfous; Manoj Rohit Vemparala; Alexander Frickenstein; Christian Unger; Claudio Passerone; Walter Stechele,,,evw2024.txt
+18,2024,paper,Neuromorphic Lip-Reading with Signed Spiking Gated Recurrent Units,Manon Dampfhoffer; Thomas Mesquida,,,evw2024.txt
+18,2024,paper,Efficient Video Stabilization via Partial Block Phase Correlation on Edge GPUs,Cevahir Çigla,,,evw2024.txt
+18,2024,paper,SciFlow: Empowering Lightweight Optical Flow Models with Self-Cleaning Iterations,Jamie Menjay Lin; Jisoo Jeong; Hong Cai; Risheek Garrepalli; Kai Wang; Fatih Porikli,,,evw2024.txt
+18,2024,paper,Structured Sparse Back-propagation for Lightweight On-Device Continual Learning on Microcontroller Units,Francesco Paissan; Davide Nadalini; Manuele Rusci; Alberto Ancilotto; Francesco Conti; Luca Benini; Elisabetta Farella,,,evw2024.txt
+18,2024,paper,Multi-resolution Rescored ByteTrack for Video Object Detection on Ultra-low-power Embedded Systems,Luca Bompani; Manuele Rusci; Daniele Palossi; Francesco Conti; Luca Benini,,,evw2024.txt
+18,2024,paper,ED-DCFNet: an unsupervised encoder-decoder neural model for event-driven feature extraction and object tracking,Raz Ramon; Hadar Cohen Duwek; Elishai Ezra Tsur,,,evw2024.txt
+18,2024,paper,RAVN: Reinforcement Aided Adaptive Vector Quantization of Deep Neural Networks,Anamika Jha; Aratrik Chattopadhyay; Mrinal Banerji; Disha Jain,,,evw2024.txt
+18,2024,paper,Prune Efficiently by Soft Pruning,Parakh Agarwal; Manu Mathew; Kunal Ranjan Patel; Varun Tripathi; Pramod Swami,,,evw2024.txt
+18,2024,paper,Content-aware Input Scaling and Deep Learning Computation Offloading for Low-Latency Embedded Vision,Omkar Prabhune; Tianen Chen; Younghyun Kim,,,evw2024.txt
+19,2026,paper,Token-Space Mask Prediction for Efficient Vision Transformer Segmentation,Calvin Galagain; Martyna Poreba; Francois Goulette,,,evw2026.txt
+19,2026,paper,EdgeVTP: Exploration of Latency-efficient Trajectory Prediction for Edge-based Embedded Vision Applications,Seungjin Kim; Reza Jafarpourmarzouni; Christopher Neff; Hamed Tabkhi; Vinit Amrutlal Katariya,,,evw2026.txt
+19,2026,paper,TinyDEVO: Deep Event-based Visual Odometry on Ultra-low-power Multi-core Microcontrollers,Alessandro Marchei; Lorenzo Lamberti; Daniele Palossi; Luca Benini,,,evw2026.txt
+19,2026,paper,BlankSkip: Early-exit Object Detection onboard Nano-drones,Carlo Marra; Beatrice Alessandra Motetti; Alessio Burrello; Enrico Macii; Massimo Poncino; Daniele Jahier Pagliari,,,evw2026.txt
+19,2026,paper,"Dynamic 3D CNN Pruning: Joint Frame, Channel, and Feature Adaptation for Energy Efficiency on the Edge",Mohamed Mejri; Ashiqur Rasul; Abhijit Chatterjee,,,evw2026.txt
+19,2026,paper,EventGuard: Sparsity-Aware In-Sensor Denoising for Frame-Based Event Vision Sensors,Jaehyeon So; Woosung Chung; Chanwook Hwang; Jong Hwan Ko,,,evw2026.txt
+19,2026,paper,Hardware-Aware Neural Feature Extraction for Resource-Constrained Devices,Francesco Tosini; Simone Pedroni; Christian Veronesi; Pietro Bartoli; Andrea Giudici; Marco Paracchini; Marco Marcon; Diana Trojaniello,,,evw2026.txt

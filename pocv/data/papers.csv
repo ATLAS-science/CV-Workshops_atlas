@@ -1,0 +1,79 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,An Overview of the 2004 Workshop on Perceptual Organization in Computer Vision,Anthony Hoogs; Gérard G. Medioni,,,pocv2004.txt
+1,2004,paper,Challenges in Segmentation of Human Forms in Outdoor Video,Zongyi Liu; Sudeep Sarkar,,,pocv2004.txt
+1,2004,paper,A Bayesian Network Framework for Real-Time Object Selection,Eric N. Mortensen; Jin Jia,,,pocv2004.txt
+1,2004,paper,Normalized Texture Motifs and Their Application to Statistical Object Modeling,Shawn D. Newsam; B. S. Manjunath,,,pocv2004.txt
+1,2004,paper,Combining Top-Down and Bottom-Up Segmentation,Eran Borenstein; Eitan Sharon; Shimon Ullman,,,pocv2004.txt
+1,2004,paper,Medial Visual Fragments as an Intermediate Image Representation for Segmentation and Perceptual Grouping,Amir Tamrakar; Benjamin B. Kimia,,,pocv2004.txt
+1,2004,paper,Efficient Computation of Closed Contours using Modified Baum-Welch Updating,Leigh A. Johnston; James H. Elder,,,pocv2004.txt
+1,2004,paper,Fitting Superellipses to Incomplete Contours,Mihai Osian; Tinne Tuytelaars; Luc Van Gool,,,pocv2004.txt
+1,2004,paper,Learning a Probabilistic Similarity Function for Segmentation,Chris Stauffer,,,pocv2004.txt
+1,2004,paper,An Embodied Approach to Perceptual Grouping,Artur M. Arsénio,,,pocv2004.txt
+1,2004,paper,Towards Perceptually Driven Segmentation Evaluation Metrics,Elisa Drelie Gelasca; Touradj Ebrahimi; Mylène C. Q. Farias; Marco Carli; Sanjit K. Mitra,,,pocv2004.txt
+1,2004,paper,Automatic Single View Building Reconstruction by Integrating Segmentation,Feng Han; Song-Chun Zhu,,,pocv2004.txt
+1,2004,paper,Graph Partitioning Active Contours for Knowledge-Based Geo-Spatial Segmentation,Baris Sumengen; Sitaram Bhagavathy; B. S. Manjunath,,,pocv2004.txt
+1,2004,paper,Accurate Automatic Localization of Surfaces of Revolution for Self-Calibration and Metric Reconstruction,Carlo Colombo; Dario Comanducci; Alberto Del Bimbo; Federico Pernici,,,pocv2004.txt
+1,2004,paper,Junction Inference and Classification for Figure Completion using Tensor Voting,Philippos Mordohai; Gérard G. Medioni,,,pocv2004.txt
+1,2004,paper,Matching and Interpretation of Planar Motion Using Tensor Voting,Changki Min; Gérard G. Medioni,,,pocv2004.txt
+1,2004,paper,Maximum Response Filters for Texture Analysis,Geert Caenen; Luc Van Gool,,,pocv2004.txt
+1,2004,paper,Threshold Selection as a Function of Region Count Stability,Li Yu; Adam W. Hoover,,,pocv2004.txt
+1,2004,paper,Learning Perceptual Organization with a Developmental Robot,Remi Driancourt,,,pocv2004.txt
+2,2006,paper,Synergy in the multi-local statistics of gradient directions in images,Alexandre James Nasrallah; Lewis D. Griffin,,,pocv2006.txt
+2,2006,paper,Learning Association Fields from Natural Images,Francesco Orabona; Giorgio Metta; Giulio Sandini,,,pocv2006.txt
+2,2006,paper,Saliency and Segregation Without Feature Gradient: New Insights for Segmentation from Orientation-Defined Textures,Ohad Ben-Shahar,,,pocv2006.txt
+2,2006,paper,"Good Continuation in Layers: Shading flows, color flows, surfaces and shadows",Ohad Ben-Shahar; Andreas Glaser; Steven W. Zucker,,,pocv2006.txt
+2,2006,paper,Mutual Segmentation with Level Sets,Tammy Riklin-Raviv; Nir A. Sochen; Nahum Kiryati,,,pocv2006.txt
+2,2006,paper,Gabor Filter Analysis for Texture Segmentation,Roman Sandler; Michael Lindenbaum,,,pocv2006.txt
+2,2006,paper,Fast and Adaptive Pairwise Similarities for Graph Cuts-based Image Segmentation,Baris Sumengen; Luca Bertelli; B. S. Manjunath,,,pocv2006.txt
+2,2006,paper,Multiscale Modeling and Constraints for Max-flow/Min-cut Problems in Computer Vision,Matthew W. Turek; Daniel Freedman,,,pocv2006.txt
+2,2006,paper,Perceptual Information of Images and the Bias in Homogeneity-based Segmentation,Hui Zhang; Sally A. Goldman,,,pocv2006.txt
+2,2006,paper,Boundary Extraction in Natural Images Using Ultrametric Contour Maps,Pablo Arbeláez,,,pocv2006.txt
+2,2006,paper,Multi-Scale Contour Extraction Based on Natural Image Statistics,Francisco J. Estrada; James H. Elder,,,pocv2006.txt
+2,2006,paper,Robust Boundary DetectionWith Adaptive Grouping,Francisco J. Estrada; Allan D. Jepson,,,pocv2006.txt
+2,2006,paper,A Min-Cover Approach for Finding Salient Curves,Pedro F. Felzenszwalb; David A. McAllester,,,pocv2006.txt
+2,2006,paper,Consistency of location and gradient judgments of visually-interpolated contours,Jacqueline M. Fulvio; Manish Singh; Laurence T. Maloney,,,pocv2006.txt
+2,2006,paper,Globally Optimal Interactive Boundary Extraction Using Markov Chain Modeling,Christina Pavlopoulou; Avi Kak,,,pocv2006.txt
+2,2006,paper,Contour extrapolation using probabilistic cue combination,Manish Singh; Jacqueline M. Fulvio,,,pocv2006.txt
+2,2006,paper,Combinatorial Grouping of Edges using Geometric Consistency in a Lagrangian Framework,Amir Tamrakar; Benjamin B. Kimia,,,pocv2006.txt
+2,2006,paper,Salient Contour Detection using a Global Contour Discontinuity Measurement,Hongzhi Wang; John Oliensis,,,pocv2006.txt
+2,2006,paper,Detecting Bilateral Symmetry in Perspective,Hugo Cornelius; Gareth Loy,,,pocv2006.txt
+2,2006,paper,Finding Minimal Parameterizations of Cylindrical Image Manifolds,Michael Dixon; Nathan Jacobs; Robert Pless,,,pocv2006.txt
+2,2006,paper,Object Recognition Using a Generalized Robust Invariant Feature and Gestalt's Law of Proximity and Similarity,Sungho Kim; Kuk-Jin Yoon; In-So Kweon,,,pocv2006.txt
+2,2006,paper,Learning Top-Down Grouping of Compositional Hierarchies for Recognition,Björn Ommer; Michael Sauter; Joachim M. Buhmann,,,pocv2006.txt
+2,2006,paper,Multi-modal Scene Reconstruction using Perceptual Grouping Constraints,Nicolas Pugeault; Florentin Wörgötter; Norbert Krüger,,,pocv2006.txt
+2,2006,paper,Tree Trunks as Landmarks for Outdoor Vision SLAM,Daniel C. Asmar; John S. Zelek; Samer M. Abdallah,,,pocv2006.txt
+2,2006,paper,Background Initialization in Cluttered Sequences,Andrea Colombari; Andrea Fusiello; Vittorio Murino,,,pocv2006.txt
+2,2006,paper,A Framework for Evaluating Video Object Segmentation Algorithms,Elisa Drelie Gelasca; Touradj Ebrahimi; Mustafa Karaman; Thomas Sikora,,,pocv2006.txt
+2,2006,paper,Motion Segmentation by Spatiotemporal Smoothness Using 5D Tensor Voting,Changki Min; Gérard G. Medioni,,,pocv2006.txt
+2,2006,paper,Audiovisual Gestalts,Gianluca Monaci; Pierre Vandergheynst,,,pocv2006.txt
+2,2006,paper,Moving Object Segmentation using Scene Understanding,A. G. Amitha Perera; Glen Brooksby; Anthony Hoogs; Gianfranco Doretto,,,pocv2006.txt
+2,2006,paper,Transitivity-based Removal of Correspondence Outliers for Motion Analysis,Antonio Robles-Kelly; Yael Moses,,,pocv2006.txt
+3,2008,paper,Unsupervised learning of categorical segments in image collections,Marco Andreetto; Lihi Zelnik-Manor; Pietro Perona,,,pocv2008.txt
+3,2008,paper,Towards unconstrained face recognition,Gary B. Huang; Manjunath Narayana; Erik G. Learned-Miller,,,pocv2008.txt
+3,2008,paper,Investigating how and when perceptual organization cues improve boundary detection in natural images,Leandro A. Loss; George Bebis; Mircea Nicolescu; Alexei N. Skurikhin,,,pocv2008.txt
+3,2008,paper,Towards understanding what makes 3D objects appear simple or complex,Sreenivas R. Sukumar; David L. Page; Andreas F. Koschan; Mongi A. Abidi,,,pocv2008.txt
+3,2008,paper,Detecting mirror-symmetry of a volumetric shape from its single 2D image,Tadamasa Sawada; Zygmunt Pizlo,,,pocv2008.txt
+3,2008,paper,Inferring spatial layout from a single image via depth-ordered grouping,Stella X. Yu; Hao Zhang; Jitendra Malik,,,pocv2008.txt
+3,2008,paper,Open boundary capable edge grouping with feature maps,Joachim S. Stahl; Kenton Oliver; Song Wang,,,pocv2008.txt
+3,2008,paper,Model-based perceptual grouping and shape abstraction,Pablo Sala; Sven J. Dickinson,,,pocv2008.txt
+3,2008,paper,Hierarchical image segmentation by polygon grouping,Lakshman Prasad; Sriram Swaminarayan,,,pocv2008.txt
+3,2008,paper,Anytimeness avoids parameters in detecting closed convex polygons,Michael Zillich; Markus Vincze,,,pocv2008.txt
+3,2008,paper,Efficient anisotropic α-Kernels decompositions and flows,Micha Feigin; Nir A. Sochen; Baba C. Vemuri,,,pocv2008.txt
+3,2008,paper,Detecting multiple moving objects in crowded environments with coherent motion regions,Anil M. Cheriyadat; Budhendra L. Bhaduri; Richard J. Radke,,,pocv2008.txt
+4,2010,paper,Sparse semi-supervised learning for perceptual grouping,Yi Hong; Jiayan Jiang; Zhuowen Tu,,,pocv2010.txt
+4,2010,paper,Shape centered interest points for feature grouping,David Engel; Cristóbal Curio,,,pocv2010.txt
+4,2010,paper,A fully statistical framework for shape detection in image primitives,Jingyong Su; Zhiqiang Zhu; Anuj Srivastava; Fred W. Huffer,,,pocv2010.txt
+4,2010,paper,Top-down pairwise potentials for piecing together multi-class segmentation puzzles,Sudheendra Vijayanarasimhan; Kristen Grauman,,,pocv2010.txt
+4,2010,paper,Detecting intended human objects in human-captured videos,Yuta Nakashima; Noboru Babaguchi; Jianping Fan,,,pocv2010.txt
+4,2010,paper,Syntactic image parsing using ontology and semantic descriptions,Ifeoma Nwogu; Venu Govindaraju; Christopher Brown,,,pocv2010.txt
+4,2010,paper,Design and perceptual validation of performance measures for salient object segmentation,Vida Movahedi; James H. Elder,,,pocv2010.txt
+4,2010,paper,Fixation driven contour completion with angular ordering,Toshiro Kubota,,,pocv2010.txt
+4,2010,paper,A new player-enabled rapid video navigation method using temporal quantization and repeated weighted boosting search,Junfeng Jiang; Xiao-Ping (Steven) Zhang,,,pocv2010.txt
+4,2010,paper,Scene classification of images and video via semantic segmentation,Heather Dunlop,,,pocv2010.txt
+5,2012,paper,Probabilistic tensor voting for robust perceptual grouping,Dian Gong; Gérard G. Medioni,,,pocv2012.txt
+5,2012,paper,On evaluating methods for recovering image curve fragments,Yuliang Guo; Benjamin B. Kimia,,,pocv2012.txt
+5,2012,paper,PartBook for image parsing,Kuiyuan Yang; Lei Zhang; Yong Rui; Hong-Jiang Zhang,,,pocv2012.txt
+5,2012,paper,Nonparametric discovery of activity patterns from video collections,Michael C. Hughes; Erik B. Sudderth,,,pocv2012.txt
+5,2012,paper,A grammar for hierarchical object descriptions in logic programs,Toufiq Parag; Claus Bahlmann; Vinay D. Shet; Maneesh Singh,,,pocv2012.txt
+5,2012,paper,The differential geometry of shape from shading: Biology reveals curvature structure,Benjamin Kunsberg; Steven W. Zucker,,,pocv2012.txt
+5,2012,paper,To complete or not to complete: Gap completion in real images,Maruthi Narayanan; Benjamin B. Kimia,,,pocv2012.txt

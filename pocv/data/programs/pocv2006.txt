@@ -1,0 +1,34 @@
+# POCV 2006, held with CVPR 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Synergy in the multi-local statistics of gradient directions in images | Alexandre James Nasrallah {Alexandre James Nasrallah Dblpbhcxfagc}; Lewis D. Griffin {Lewis D. Griffin Dblpjdxjba}
+Learning Association Fields from Natural Images | Francesco Orabona {Francesco Orabona Dblpiaxdhja}; Giorgio Metta {Giorgio Metta Dblpddxfdec}; Giulio Sandini {Giulio Sandini Dblpfexghc}
+Saliency and Segregation Without Feature Gradient: New Insights for Segmentation from Orientation-Defined Textures | Ohad Ben-Shahar {Ohad Ben-Shahar Dblpfjxdibi}
+Good Continuation in Layers: Shading flows, color flows, surfaces and shadows | Ohad Ben-Shahar {Ohad Ben-Shahar Dblpfjxdibi}; Andreas Glaser {Andreas Glaser Dblphbxcbce}; Steven W. Zucker {Steven W. Zucker Dblpeaxbaeb}
+Mutual Segmentation with Level Sets | Tammy Riklin-Raviv {Tammy Riklin-Raviv Dblpihxgich}; Nir A. Sochen {Nir A. Sochen Dblpsxnirasochen}; Nahum Kiryati {Nahum Kiryati Dblpgjxbigi}
+Gabor Filter Analysis for Texture Segmentation | Roman Sandler {Roman Sandler Dblpidxdhfh}; Michael Lindenbaum {Michael Lindenbaum Dblpdfxgbic}
+Fast and Adaptive Pairwise Similarities for Graph Cuts-based Image Segmentation | Baris Sumengen {Baris Sumengen Dblpgexdfjj}; Luca Bertelli {Luca Bertelli Dblpeixfbdi}; B. S. Manjunath {B. S. Manjunath Dblpmxbsmanjunath}
+Multiscale Modeling and Constraints for Max-flow/Min-cut Problems in Computer Vision | Matthew W. Turek {Matthew W. Turek Dblphjxbeib}; Daniel Freedman {Daniel Freedman Dblpfjxbigf}
+Perceptual Information of Images and the Bias in Homogeneity-based Segmentation | Hui Zhang {Hui Zhang Dblpzxhuizhangba}; Sally A. Goldman {Sally A. Goldman Dblpfixgdei}
+Boundary Extraction in Natural Images Using Ultrametric Contour Maps | Pablo Arbeláez {Pablo Arbeláez Dblpebxgdj}
+Multi-Scale Contour Extraction Based on Natural Image Statistics | Francisco J. Estrada {Francisco J. Estrada Dblpcaxbjcf}; James H. Elder {James H. Elder Dblpcbxcjhh}
+Robust Boundary DetectionWith Adaptive Grouping | Francisco J. Estrada {Francisco J. Estrada Dblpcaxbjcf}; Allan D. Jepson {Allan D. Jepson Dblpjdxeceb}
+A Min-Cover Approach for Finding Salient Curves | Pedro F. Felzenszwalb {Pedro F. Felzenszwalb Dblphcxfcjb}; David A. McAllester {David A. McAllester Dblpmxdavidamcallester}
+Consistency of location and gradient judgments of visually-interpolated contours | Jacqueline M. Fulvio {Jacqueline M. Fulvio Dblpbffxdffg}; Manish Singh {Manish Singh Dblphixefjyb}; Laurence T. Maloney {Laurence T. Maloney Dblpbfxbagjj}
+Globally Optimal Interactive Boundary Extraction Using Markov Chain Modeling | Christina Pavlopoulou {Christina Pavlopoulou Dblpacxfihfyb}; Avi Kak {Avi Kak Dblpkxakak}
+Contour extrapolation using probabilistic cue combination | Manish Singh {Manish Singh Dblphixefjyb}; Jacqueline M. Fulvio {Jacqueline M. Fulvio Dblpbffxdffg}
+Combinatorial Grouping of Edges using Geometric Consistency in a Lagrangian Framework | Amir Tamrakar {Amir Tamrakar Dblpiexddc}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}
+Salient Contour Detection using a Global Contour Discontinuity Measurement | Hongzhi Wang {Hongzhi Wang Dblpibxjeayc}; John Oliensis {John Oliensis Dblpjjxfahg}
+Detecting Bilateral Symmetry in Perspective | Hugo Cornelius {Hugo Cornelius Dblphjxbfec}; Gareth Loy {Gareth Loy Dblpcexgagf}
+Finding Minimal Parameterizations of Cylindrical Image Manifolds | Michael Dixon {Michael Dixon Dblphixcifg}; Nathan Jacobs {Nathan Jacobs Dblpicxdbea}; Robert Pless {Robert Pless Dblphgxbjgh}
+Object Recognition Using a Generalized Robust Invariant Feature and Gestalt's Law of Proximity and Similarity | Sungho Kim {Sungho Kim Dblpaexhhfyd}; Kuk-Jin Yoon {Kuk-Jin Yoon Dblpecxfghh}; In-So Kweon {In-So Kweon Dblphexejbh}
+Learning Top-Down Grouping of Compositional Hierarchies for Recognition | Björn Ommer {Björn Ommer Dblpbbxeaji}; Michael Sauter {Michael Sauter Dblpbgfxicde}; Joachim M. Buhmann {Joachim M. Buhmann Dblpbxjmbuhmann}
+Multi-modal Scene Reconstruction using Perceptual Grouping Constraints | Nicolas Pugeault {Nicolas Pugeault Dblpdfxbdei}; Florentin Wörgötter {Florentin Wörgötter Dblpdhxfdfd}; Norbert Krüger {Norbert Krüger Dblpcdxgiea}
+Tree Trunks as Landmarks for Outdoor Vision SLAM | Daniel C. Asmar {Daniel C. Asmar Dblpgjxbedh}; John S. Zelek {John S. Zelek Dblpibxhaab}; Samer M. Abdallah {Samer M. Abdallah Dblpdixfee}
+Background Initialization in Cluttered Sequences | Andrea Colombari {Andrea Colombari Dblpjbxficc}; Andrea Fusiello {Andrea Fusiello Dblpfxandreafusiello}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+A Framework for Evaluating Video Object Segmentation Algorithms | Elisa Drelie Gelasca {Elisa Drelie Gelasca Dblphixch}; Touradj Ebrahimi {Touradj Ebrahimi Dblphcxgjgf}; Mustafa Karaman {Mustafa Karaman Dblphbxfjif}; Thomas Sikora {Thomas Sikora Dblpsxthomassikora}
+Motion Segmentation by Spatiotemporal Smoothness Using 5D Tensor Voting | Changki Min {Changki Min Dblpjgxdahb}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Audiovisual Gestalts | Gianluca Monaci {Gianluca Monaci Dblpcdxjad}; Pierre Vandergheynst {Pierre Vandergheynst Dblpbgxdff}
+Moving Object Segmentation using Scene Understanding | A. G. Amitha Perera {A. G. Amitha Perera Dblpbdxcici}; Glen Brooksby {Glen Brooksby Dblpghxcche}; Anthony Hoogs {Anthony Hoogs Dblpbfxfghb}; Gianfranco Doretto {Gianfranco Doretto Dblpgbxdifh}
+Transitivity-based Removal of Correspondence Outliers for Motion Analysis | Antonio Robles-Kelly {Antonio Robles-Kelly Dblpahxdhje}; Yael Moses {Yael Moses Dblphhxehde}

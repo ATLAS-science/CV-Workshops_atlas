@@ -1,0 +1,36 @@
+# WAD 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Autonomous_Driving (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# listed twice, kept once: Complexer-YOLO: Real-Time 3D Object Detection and Tracking on Semantic Point Clouds
+# listed twice, kept once: MultiNet++: Multi-Stream Feature Aggregation and Geometric Loss Strategy for Multi-Task Learning
+# listed twice, kept once: Unsupervised Domain Adaptation for Semantic Segmentation of Urban Scenes
+# listed twice, kept once: RailSem19: A Dataset for Semantic Rail Scene Understanding
+# listed twice, kept once: Sensor Fusion for Joint 3D Object Detection and Semantic Segmentation
+# listed twice, kept once: 6D-VNet: End-To-End 6-DoF Vehicle Pose Estimation From Monocular RGB Images
+# listed twice, kept once: RGB-D Indoor Mapping Using Deep Features
+# listed twice, kept once: DistanceNet: Estimating Traveled Distance From Monocular Images Using a Recurrent Convolutional Neural Network
+# listed twice, kept once: ROADS: Randomization for Obstacle Avoidance and Driving in Simulation
+# listed twice, kept once: Real-Time Physics-Based Removal of Shadows and Shading From Road Surfaces
+# listed twice, kept once: Spatial Sampling Network for Fast Scene Understanding
+# listed twice, kept once: Attentional PointNet for 3D-Object Detection in Point Clouds
+# listed twice, kept once: Accurate Visual Localization for Automotive Applications
+# listed twice, kept once: DSCnet: Replicating Lidar Point Clouds With Deep Sensor Cloning
+# listed twice, kept once: Attention-Based Hierarchical Deep Reinforcement Learning for Lane Change Behaviors in Autonomous Driving
+# listed twice, kept once: Arguing Machines: Human Supervision of Black Box AI Systems That Make Life-Critical Decisions
+Complexer YOLO: Real-Time 3D Object Detection and Tracking on Semantic Point Clouds | Martin Simon {Martin Simon Dblpbeexcbec}; Karl Amende {Karl Amende Dblpcacxgefe}; Andrea Kraus {Andrea Kraus Dblpcdjxfgig}; Jens Honer {Jens Honer Dblpcahxhjab}; Timo Sämann {Timo Sämann Dblpcdaxhigi}; Hauke Kaulbersch {Hauke Kaulbersch Dblpbjfxbieh}; Stefan Milz {Stefan Milz Dblpfaxeeea}; Horst-Michael Gross {Horst-Michael Gross Dblpgxhorstmichaelgross}
+MultiNet++: Multi-Stream Feature Aggregation and Geometric Loss Strategy for Multi-Task Learning | Sumanth Chennupati {Sumanth Chennupati Dblpbicxegfh}; Ganesh Sistu {Ganesh Sistu Dblpcdcxihcg}; Senthil Kumar Yogamani {Senthil Kumar Yogamani Dblpbebxbdai}; Samir A. Rawashdeh {Samir A. Rawashdeh Dblpbgcxdibc}
+Unsupervised Domain Adaptation for Semantic Segmentation of Urban Scenes | Matteo Biasetton {Matteo Biasetton Dblpbjgxeihe}; Umberto Michieli {Umberto Michieli Dblpcbhxbgbb}; Gianluca Agresti {Gianluca Agresti Dblpbjjxahjc}; Pietro Zanuttigh {Pietro Zanuttigh Dblpbixhjh}
+RailSem19: A Dataset for Semantic Rail Scene Understanding | Oliver Zendel {Oliver Zendel Dblpbeaxedeb}; Markus Murschitz {Markus Murschitz Dblpbeaxefeg}; Marcel Zeilinger {Marcel Zeilinger Dblpcfaxfegh}; Daniel Steininger {Daniel Steininger Dblpcchxehaj}; Sara Abbasi {Sara Abbasi Dblpcfaxfefe}; Csaba Beleznai {Csaba Beleznai Dblpiixeafb}
+Sensor Fusion for Joint 3D Object Detection and Semantic Segmentation | Gregory P. Meyer {Gregory P. Meyer Dblpbedxcahc}; Jake Charland {Jake Charland Dblpcdjxidbc}; Darshan Hegde {Darshan Hegde Dblpbegxafeg}; Ankit Laddha {Ankit Laddha Dblpbgjxeihj}; Carlos Vallespi-Gonzalez {Carlos Vallespi-Gonzalez Dblpehxbagcf}
+6D-VNet: End-to-End 6-DoF Vehicle Pose Estimation From Monocular RGB Images | Di Wu {Di Wu Dblpfcxdciyj}; Zhaoyong Zhuang {Zhaoyong Zhuang Dblpcfaxfgcd}; Canqun Xiang {Canqun Xiang Dblpcabxabcg}; Wenbin Zou {Wenbin Zou Dblpbcgxahbiyb}; Xia Li {Xia Li Dblpjhxdayg}
+RGB-D Indoor Mapping Using Deep Features | Oguzhan Guclu {Oguzhan Guclu Dblpbddxjeaj}; Ali Caglayan {Ali Caglayan Dblpbddxjeei}; Ahmet Burak Can {Ahmet Burak Can Dblpffxigbf}
+DistanceNet: Estimating Traveled Distance From Monocular Images Using a Recurrent Convolutional Neural Network | Robin Kreuzig {Robin Kreuzig Dblpcdjxgaeb}; Matthias Ochs {Matthias Ochs Dblpbffxbgji}; Rudolf Mester {Rudolf Mester Dblpaexchch}
+ROADS: Randomization for Obstacle Avoidance and Driving in Simulation | Samira Pouyanfar {Samira Pouyanfar Dblpbgjxhdci}; Muneeb Saleem {Muneeb Saleem Dblpcfaxfhfj}; Nikhil George {Nikhil George Dblpcbdxaead}; Shu-Ching Chen {Shu-Ching Chen Dblpcxshuchingchen}
+Real-Time Physics-Based Removal of Shadows and Shading From Road Surfaces | Bruce A. Maxwell {Bruce A. Maxwell Dblpfexcehd}; Casey A. Smith {Casey A. Smith Dblpcixfdbc}; Maan Qraitem {Maan Qraitem Dblpcfaxffij}; Spencer Whitt {Spencer Whitt Dblpbecxcdgh}; Ross Messing {Ross Messing Dblpabxfggg}; Nicholas Thien {Nicholas Thien Dblpcfaxfehc}; Richard M. Friedhoff {Richard M. Friedhoff Dblpejxgeie}
+Spatial Sampling Network for Fast Scene Understanding | Davide Mazzini {Davide Mazzini Dblpbgfxihdg}; Raimondo Schettini {Raimondo Schettini Dblpehxdabe}
+Attentional PointNet for 3D-Object Detection in Point Clouds | Anshul Paigwar {Anshul Paigwar Dblpcadxjjcg}; Özgür Erkent {Özgür Erkent Dblpidxdehd}; Christian Wolf {Christian Wolf Dblpdixcgagyb}; Christian Laugier {Christian Laugier Dblpjfxfjhb}
+Accurate Visual Localization for Automotive Applications | Eli Brosh {Eli Brosh Dblphfxbffc}; Matan Friedmann {Matan Friedmann Dblpcebxfcff}; Ilan Kadar {Ilan Kadar Dblpefxedeb}; Lev Yitzhak Lavy {Lev Yitzhak Lavy Dblpcebxfcga}; Elad Levi {Elad Levi Dblpcdcxceca}; Shmuel Rippa {Shmuel Rippa Dblpdexbbdd}; Yair Lempert {Yair Lempert Dblpcebxfbah}; Bruno Fernandez-Ruiz {Bruno Fernandez-Ruiz Dblpcebxfeid}; Roei Herzig {Roei Herzig Dblpcbfxfbgf}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+DSCnet: Replicating Lidar Point Clouds With Deep Sensor Cloning | Paden Tomasello {Paden Tomasello Dblpcdaxeddd}; Sammy Sidhu {Sammy Sidhu Dblpcdaxecib}; Anting Shen {Anting Shen Dblpbgjxjicj}; Matthew W. Moskewicz {Matthew W. Moskewicz Dblpafxbjif}; Nobie Redmon {Nobie Redmon Dblpcdaxebch}; Gayatri Joshi {Gayatri Joshi Dblpcdaxiabd}; Romi Phadte {Romi Phadte Dblpcdaxebeg}; Paras Jain {Paras Jain Dblpbfexjfbe}; Forrest N. Iandola {Forrest N. Iandola Dblpijxbacdi}
+Attention-Based Hierarchical Deep Reinforcement Learning for Lane Change Behaviors in Autonomous Driving | Yilun Chen {Yilun Chen Dblpigxcfdb}; Chiyu Dong {Chiyu Dong Dblpbhdxgdef}; Praveen Palanisamy {Praveen Palanisamy Dblpccdxeccj}; Priyantha Mudalige {Priyantha Mudalige Dblpfixfgdf}; Katharina Muelling {Katharina Muelling Dblpcfxidgh}; John M. Dolan {John M. Dolan Dblpfcxfdc}
+Arguing Machines: Human Supervision of Black Box AI Systems That Make Life-Critical Decisions | Lex Fridman {Lex Fridman Dblpgfxbffc}; Li Ding {Li Ding Dblpfixefedyba}; Benedikt Jenik {Benedikt Jenik Dblpcacxcfjf}; Bryan Reimer {Bryan Reimer Dblpbhxfhf}

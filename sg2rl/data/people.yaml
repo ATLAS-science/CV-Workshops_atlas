@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anant-khandelwal-dblpcfgxfeca, dblp: "256/5420"}
+  - {id: name:bowen-zhang-dblpifxheddyf, dblp: "85/7433-5"}
+  - {id: name:chaoyi-zhang-dblpbbgxhifcyb, dblp: "116/7852-1"}
+  - {id: name:cindy-x-le-dblpdgaxdjff, dblp: "360/3955"}
+  - {id: name:congrui-hetang-dblpcbaxbadi, dblp: "210/1038"}
+  - {id: name:fu-jen-chu-dblpbggxbfji, dblp: "166/1598"}
+  - {id: name:haoru-xue-dblpdejxajfh, dblp: "349/0957"}
+  - {id: name:hefan-zhang-dblpdfbxdjeeyb, dblp: "351/3944-1"}
+  - {id: name:ji-hou-dblpbfcxedbb, dblp: "152/4311"}
+  - {id: name:jiaqi-gan-dblpdhfxgahc, dblp: "375/6072"}
+  - {id: name:jose-m-rojas-chaves-dblpdhfxbejb, dblp: "375/1491"}
+  - {id: name:julian-lorenz-dblpajxcjje, dblp: "09/2994"}
+  - {id: name:katja-ludwig-dblpcgdxaibj, dblp: "263/0819"}
+  - {id: name:kris-kitani-dblpecxbgd, dblp: "42/163"}
+  - {id: name:ming-cheng-dblpicxbaeye, dblp: "82/104-4"}
+  - {id: name:rainer-lienhart-dblplxrainerlienhart, dblp: "l/RainerLienhart"}
+  - {id: name:robin-schon-dblpcjixabih, dblp: "298/0187"}
+  - {id: name:subarna-tripathi-dblpidxdcid, dblp: "83/3283"}
+  - {id: name:tianwei-yue-dblpcahxhfid, dblp: "207/7583"}
+  - {id: name:weidong-cai-dblpcxweidongcai, dblp: "c/WeidongCai"}
+  - {id: name:weiqi-feng-dblpcjfxdbhd, dblp: "295/3173"}
+  - {id: name:wenping-wang-dblpejxeajg, dblp: "49/4096"}
+  - {id: name:xingjian-diao-dblpdfdxjafe, dblp: "353/9054"}
+  - {id: name:xitong-yang-dblpbgixiifb, dblp: "168/8851"}
+  - {id: name:yi-lyu-dblpbffxahbe, dblp: "155/0714"}
+  - {id: name:yihui-he-dblpcbxbagef, dblp: "21/10645"}
+  - {id: name:ziang-ren-dblpcifxejih, dblp: "285/4987"}
+  - {id: name:ziyi-zhou-dblpcdxiejb, dblp: "23/8491"}
+  - {id: name:ziyu-wang-dblphdxegij, dblp: "73/4689"}

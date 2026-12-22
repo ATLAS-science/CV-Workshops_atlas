@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhinav-dhall-dblpafxhfjb, dblp: "05/7591"}
+  - {id: name:afzel-noore-dblpebxghfj, dblp: "41/6759"}
+  - {id: name:ajay-kumar-dblpifxegha, dblp: "85/4670"}
+  - {id: name:aleksandr-melnikov-dblpbghxahfe, dblp: "167/0754"}
+  - {id: name:andrei-oleinik-dblpbicxcjed, dblp: "182/2943"}
+  - {id: name:ankan-bansal-dblpbggxbfjf, dblp: "166/1595"}
+  - {id: name:carlos-domingo-castillo-dblpcxcarlosdcastillo, dblp: "c/CarlosDCastillo"}
+  - {id: name:daksha-yadav-dblpbebxbdaa, dblp: "141/1300"}
+  - {id: name:elizaveta-ivanova-dblpcdaxccdg, dblp: "230/2236"}
+  - {id: name:eugene-luckyanets-dblpbghxajjd, dblp: "167/0993"}
+  - {id: name:evgeny-smirnov-dblpcbdxeaca, dblp: "213/4020"}
+  - {id: name:ilya-kalinovskiy-dblpcdaxccgb, dblp: "230/2261"}
+  - {id: name:jun-liu-dblpjfxdhdgyga, dblp: "95/3736-60"}
+  - {id: name:kaipeng-zhang-dblpbhjxcbcg, dblp: "179/2126"}
+  - {id: name:maneet-singh-dblpbecxbfgi, dblp: "142/1568"}
+  - {id: name:mayank-vatsa-dblpfixdcd, dblp: "58/323"}
+  - {id: name:nalini-k-ratha-dblpfdxfbhb, dblp: "53/5171"}
+  - {id: name:naman-kohli-dblpbedxcidc, dblp: "143/2832"}
+  - {id: name:rajeev-ranjan-dblpihxgidayd, dblp: "87/6830-3"}
+  - {id: name:rama-chellappa-dblpcxramachellappa, dblp: "c/RamaChellappa"}
+  - {id: name:richa-singh-dblphfxdfbc, dblp: "75/3512"}
+  - {id: name:skand-vishwanath-peri-dblpcbixgaba, dblp: "218/6010"}
+  - {id: name:vineet-kushwaha-dblpegxbacca, dblp: "46/10220"}
+  - {id: name:winston-h-hsu-dblpbgxfggi, dblp: "16/5668"}
+  - {id: name:ya-liang-chang-dblpcdaxcabd, dblp: "230/2013"}
