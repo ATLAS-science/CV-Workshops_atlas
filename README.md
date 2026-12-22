@@ -13,7 +13,8 @@ The list of the workshops is in [WORKSHOPS.md](WORKSHOPS.md). Workshops that wer
 
 ## What is inside
 
-The papers of the workshops held with CVPR from 2003 to 2026. The workshops held with other conferences are not here yet.
+The papers of the workshops held with CVPR from 2003 to 2026. HVU and MAR were also held with NeurIPS (2024, 2025): these
+editions are here with their papers, talks and organizers. The workshops held with other conferences are not here yet.
 
 ## Where the data come from
 
@@ -22,10 +23,11 @@ The papers of the workshops held with CVPR from 2003 to 2026. The workshops held
 - The [open archive of the Computer Vision Foundation](https://openaccess.thecvf.com/): which paper belongs to which
   workshop (2013-2026), and the workshop papers of 2026. The books of 2003-2012 do not name the workshop of a paper:
   there the papers are told apart by their order, pages and topics.
+- The pages of the workshops on [neurips.cc](https://neurips.cc/) (HVU 2025, MAR 2024 and 2025).
 
 ## What is missing
 
-- The workshops held with other conferences than CVPR.
+- The workshops held with other conferences than CVPR and NeurIPS.
 - The programmes: sessions, session chairs and invited talks.
 - Some author names of 2024-2026 fit no single person in dblp and are written as printed.
 

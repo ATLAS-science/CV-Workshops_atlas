@@ -58,7 +58,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [GDUG](https://atlas-science.github.io/CV-Workshops_atlas/gdug/) | Workshop on Graphic Design Understanding and Generation | 2024 | 5 |
 | [HANDS](https://atlas-science.github.io/CV-Workshops_atlas/hands/) | International Workshop on Observing and Understanding Hands in Action | 2015-2016 | 10 |
 | [HiGen](https://atlas-science.github.io/CV-Workshops_atlas/higen/) | Workshop on Human-Interactive Generation and Editing | 2026 | 14 |
-| [HVU](https://atlas-science.github.io/CV-Workshops_atlas/hvu/) | International Workshop on Large Scale Holistic Video Understanding | 2021, 2023 | 10 |
+| [HVU](https://atlas-science.github.io/CV-Workshops_atlas/hvu/) | International Workshop on Large Scale Holistic Video Understanding | 2021, 2023, 2025 | 14 |
 | [ISIC](https://atlas-science.github.io/CV-Workshops_atlas/isic/) | ISIC Skin Image Analysis Workshop | 2019-2021 | 24 |
 | [IWMV](https://atlas-science.github.io/CV-Workshops_atlas/iwmv/) | International Workshop on Mobile Vision | 2010, 2013-2014 | 36 |
 | [JRDB](https://atlas-science.github.io/CV-Workshops_atlas/jrdb/) | Workshop on Visual Perception for Navigation in Human Environments: The JackRabbot Dataset and Benchmark (Robot Visual Perception in Human Crowded Environments 2024) | 2021, 2024 | 9 |
@@ -68,7 +68,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [LSVSM](https://atlas-science.github.io/CV-Workshops_atlas/lsvsm/) | International Workshop on Large-Scale Video Search and Mining | 2012 | 8 |
 | [LXCV](https://atlas-science.github.io/CV-Workshops_atlas/lxcv/) | LatinX in Computer Vision Research Workshop | 2021-2025 | 40 |
 | [MaCVi](https://atlas-science.github.io/CV-Workshops_atlas/macvi/) | Workshop on Maritime Computer Vision | 2026 | 15 |
-| [MAR](https://atlas-science.github.io/CV-Workshops_atlas/mar/) | Multimodal Algorithmic Reasoning Workshop | 2024-2026 | 17 |
+| [MAR](https://atlas-science.github.io/CV-Workshops_atlas/mar/) | Multimodal Algorithmic Reasoning Workshop | 2024-2026 | 64 |
 | [MBCCV](https://atlas-science.github.io/CV-Workshops_atlas/mbccv/) | Workshop on Mutual Benefits of Cognitive and Computer Vision | 2018-2019 | 21 |
 | [MCV](https://atlas-science.github.io/CV-Workshops_atlas/mcv/) | IEEE Workshop on Medical Computer Vision | 2012 | 13 |
 | [MDDE](https://atlas-science.github.io/CV-Workshops_atlas/mdde/) | International Workshop on Multimedia Data and Document Engineering | 2004 | 13 |

@@ -22,3 +22,5 @@ None open.
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
 - Tan-Hanh Pham (2025) / Tan-Huong Pham (2025)
+- Haopeng Zhang (2025) / Haoquan Zhang (2025)
+- Ruiyi Zhang (2025) / Ruiyi Zhang (2025)

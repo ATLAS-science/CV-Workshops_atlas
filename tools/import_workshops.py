@@ -13,6 +13,7 @@ It reads these tables of data/sources/ (TAB-separated; the first lines of every 
 - workshop-series.tsv    the workshops: id, short name, full name, what it is about;
 - workshop-papers.tsv    which workshop every paper belongs to: conference, year, workshop, key of the paper;
 - extra-workshops.tsv    the papers that dblp lacks, in the same columns as the dblp table;
+- workshop-items.tsv     what was given at the workshops held with NeurIPS: papers, talks, panels, organizers, with the people;
 - workshop-pages.tsv     the pages of the workshops in the open archive of the Computer Vision Foundation;
 - hosts.tsv              days and places of the conferences.
 
@@ -130,6 +131,42 @@ def write_programme(path, label, year, host, recs, who, page):
     return True
 
 
+def write_items(path, label, year, host, items, who):
+    """the programme of a workshop from the table workshop-items.tsv: the papers, the talks and panels, the organizers"""
+    lines, left, seen = collections.defaultdict(list), [], set()
+    for kind, title, authors, _, _ in items:
+        title, people = clean_title(title), who(authors)
+        if FRONT.search(title) and kind == "paper" or not people:
+            left.append(f"# front matter or no authors, left out: {title}")
+        elif kind == "paper" and title_key(title) in seen:
+            left.append(f"# listed twice, kept once: {title}")
+        elif kind == "organizer":
+            lines[kind].append(f"@talk {title} | {'; '.join(p + ' [organizer]' for p in people)}")
+        else:
+            if kind == "paper":
+                seen.add(title_key(title))
+            lines[kind].append(f"{'' if kind == 'paper' else '@' + kind + ' '}{title} | {'; '.join(people)}")
+    if not lines:
+        return 0
+    head = [f"# {label} {year}, held with {host} {year}"]
+    for link in sorted({i[4] for i in items if "neurips.cc" in i[4]}):
+        head.append(f"# source: {link} (read {READ})")
+    if any(i[3] for i in items):
+        head.append(f"# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read {READ})")
+    if year < 2020 and not any(i[3] for i in items):
+        head.append("# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the"
+                    " organizers and the papers whose title is in dblp.")
+    elif not lines["paper"]:
+        head.append("# GAP: the page of the workshop names no papers.")
+    body = lines["paper"]
+    if lines["invited"] or lines["talk"] or lines["panel"]:
+        body = body + ["@session Talks and panels |"] + lines["invited"] + lines["talk"] + lines["panel"]
+    if lines["organizer"]:
+        body = body + ["@session Organizers |"] + lines["organizer"]
+    path.write_text("\n".join(head + left + body) + "\n", encoding="utf-8")
+    return len(lines["paper"])
+
+
 def write_meta(sub, wid, short, name, about, eds, repo, hosts):
     label = short.split(" (")[0]
     held = collections.defaultdict(set)
@@ -206,7 +243,7 @@ td:first-child {{ font-weight: 600; }}
 <p>These {len(index)} workshops were held together with several computer vision conferences (CVPR, ICCV, ECCV and others).
 Each has its own organizers and programme committee, so each has a map of its own: every circle is a person, and a line
 joins two people who wrote a paper together. Click a workshop to open its map.</p>
-<p>Here now: the papers of the workshops held with CVPR (2003-2026). All conferences on one map:
+<p>Here now: the papers of the workshops held with CVPR (2003-2026), and HVU and MAR held with NeurIPS (2024, 2025). All conferences on one map:
 <a href="https://zebozebo702.github.io/Atlas_Science/">Atlas of Science Conferences</a>.</p>
 <table>
 <thead><tr><th>Workshop</th><th>Full name</th><th>Years</th><th>Papers</th></tr></thead>
@@ -240,6 +277,10 @@ def main():
     held = collections.defaultdict(lambda: collections.defaultdict(list))
     for conf, year, wid, key in table("workshop-papers.tsv", 4):
         held[wid][int(year), conf].append(recs[key])
+    items = collections.defaultdict(list)                # editions read from the pages of the workshops
+    for conf, year, wid, *item in table("workshop-items.tsv", 8):
+        items[wid, int(year), conf].append(item)         # kind, title, authors, dblp key, link
+        held[wid][int(year), conf]                       # the edition exists, though it has no papers in the first table
     index, total = [], 0
     for wid, short, name, about in table("workshop-series.tsv", 4):
         sub = REPO / wid / "data"
@@ -253,6 +294,11 @@ def main():
                     n, _, pid = a.rpartition("#")
                     if pid:
                         spell[pid][SUFFIX.sub("", n).strip()] += 1
+        for (w, _, _), rows in items.items():
+            for a in ";".join(i[2] for i in rows if w == wid).split(";"):
+                n, _, pid = a.rpartition("#")
+                if pid:
+                    spell[pid][SUFFIX.sub("", n).strip()] += 1
         main_name = {p: min(c, key=lambda n: (-c[n], n)) for p, c in spell.items()}
         pid_of = {}
 
@@ -273,6 +319,12 @@ def main():
         for (year, conf), fs in sorted(held[wid].items()):
             prog = f"{wid}{year}{'' if sum(1 for y, _ in held[wid] if y == year) == 1 else conf}.txt"
             page = pages.get((conf, year, wid), "")
+            given = items.get((wid, year, conf))
+            if given:
+                total += write_items(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], given, who)
+                eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
+                            "web": given[0][4], "program": prog})
+                continue
             if write_programme(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], fs, who, page):
                 eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
                             "web": page or f"https://dblp.org/db/conf/{conf}/", "program": prog})
@@ -283,7 +335,9 @@ def main():
             page.write_text(pathlib.Path(args.page).read_text(encoding="utf-8"), encoding="utf-8")
         write_meta(sub, wid, short, name, about, eds, args.repo, hosts)
         write_people(sub, pid_of)
-        index.append((short, name, wid, spans({e["year"] for e in eds}), sum(len(x) for x in held[wid].values())))
+        index.append((short, name, wid, spans({e["year"] for e in eds}), 
+                      sum(len(x) for x in held[wid].values())
+                      + sum(i[0] == "paper" for (w, _, _), rows in items.items() if w == wid for i in rows)))
     rows = [f"| [{s}](https://atlas-science.github.io/{args.repo}/{w}/) | {n} | {y} | {k} |" for s, n, w, y, k in
             sorted(index, key=lambda r: r[0].lower())]
     (REPO / "WORKSHOPS.md").write_text(
