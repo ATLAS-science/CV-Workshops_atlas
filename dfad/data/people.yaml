@@ -1,0 +1,49 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aashish-chandra-k-dblpdigxjdcj, dblp: "386/9329"}
+  - {id: name:aashutosh-a-v-dblpdigxjegd, dblp: "386/9463"}
+  - {id: name:abhijit-das-dblphdxbihbyb, dblp: "73/1871-1"}
+  - {id: name:akshay-agarwal-dblpbfcxdghcyb, dblp: "152/3672-1"}
+  - {id: name:alberto-del-bimbo-dblpbxalbertodelbimbo, dblp: "b/AlbertoDelBimbo"}
+  - {id: name:alvaro-lopez-pellcier-dblpdiaxfjig, dblp: "380/5986"}
+  - {id: name:andrea-ciamarra-dblpdcaxeheg, dblp: "320/4746"}
+  - {id: name:andrea-panzino-dblpcjhxghac, dblp: "297/6702"}
+  - {id: name:anxhelo-diko-dblpcjdxdfge, dblp: "293/3564"}
+  - {id: name:carsten-maple-dblpafxccgd, dblp: "05/2263"}
+  - {id: name:federico-fontana-dblpifxjdg, dblp: "85/936"}
+  - {id: name:gian-luca-marcialis-dblpchxdich, dblp: "27/3827"}
+  - {id: name:giovanni-puglisi-dblpcdxfibd, dblp: "23/5813"}
+  - {id: name:giulia-orru-dblpcbhxcdfe, dblp: "217/2354"}
+  - {id: name:gregory-epiphaniou-dblpggxhjej, dblp: "66/7949"}
+  - {id: name:jean-michel-morel-dblpbexdhff, dblp: "14/3755"}
+  - {id: name:luigi-cinque-dblpgexebhg, dblp: "64/4176"}
+  - {id: name:marco-raoul-marini-dblpcahxaaia, dblp: "207/0080"}
+  - {id: name:marina-gardella-dblpcjgxcdje, dblp: "296/2394"}
+  - {id: name:martin-steinebach-dblpsxmartinsteinebach, dblp: "s/MartinSteinebach"}
+  - {id: name:miguel-colom-dblpbfixjfae, dblp: "158/9504"}
+  - {id: name:nalini-k-ratha-dblpfdxfbhb, dblp: "53/5171"}
+  - {id: name:plamen-angelov-dblpbgxgcci, dblp: "16/6228"}
+  - {id: name:quentin-bammey-dblpcccxfheh, dblp: "222/5747"}
+  - {id: name:rafael-grompone-von-gioi-dblpjdxfdea, dblp: "93/5340"}
+  - {id: name:raphael-antonius-frick-dblpchbxeiif, dblp: "271/4885"}
+  - {id: name:roberto-caldelli-dblpfcxfaei, dblp: "52/5048"}
+  - {id: name:roberto-casula-dblpegxhaah, dblp: "46/7007"}
+  - {id: name:roberto-leyva-dblpbgbxfdej, dblp: "161/5349"}
+  - {id: name:romeo-lanzino-dblpdcjxhjbf, dblp: "329/7915"}
+  - {id: name:sara-concas-dblpcjhxghid, dblp: "297/6783"}
+  - {id: name:simone-maurizio-la-cava-dblpcfhxdedc, dblp: "257/3432"}
+  - {id: name:srijan-das-dblpbhdxaagc, dblp: "173/0062"}
+  - {id: name:tina-nikoukhah-dblpcccxfhdh, dblp: "222/5737"}
+  - {id: name:victor-sanchez-dblpjgxcfhe, dblp: "96/2574"}
+  - {id: name:yanhao-li-dblpccbxigij, dblp: "221/8689"}
+  - {id: name:yi-li-dblpfjxihbyeh, dblp: "59/871-47"}

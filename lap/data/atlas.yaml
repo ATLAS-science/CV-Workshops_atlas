@@ -1,0 +1,24 @@
+# Settings of the ChaLearn LAP atlas. It has no repository of its own: it lives in
+# the folder lap/ of the atlas of computer vision workshops, and its page is docs/lap/
+# (build: ATLAS_SUB=lap). Made by tools/import_workshops.py.
+id: lap
+short: "ChaLearn LAP"
+name: "ChaLearn Looking at People Workshop and Challenge"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/lap/
+intro: >-
+  Every circle is a person who gave a paper at ChaLearn LAP, the ChaLearn Looking at People Workshop and Challenge.
+  It is about competitions on recognizing people, poses, actions and faces.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2015-2017, 2021), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops, and the workshops held with other conferences than CVPR.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

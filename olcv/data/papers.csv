@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,On-line Simultaneous Learning and Tracking of Visual Feature Graphs,Arnaud Declercq; Justus H. Piater,,,olcv2007.txt
+1,2007,paper,Online Spatial-temporal Data Fusion for Robust Adaptive Tracking,Jixu Chen; Qiang Ji,,,olcv2007.txt
+1,2007,paper,Practical Online Active Learning for Classification,Claire Monteleoni; Matti Kääriäinen,,,olcv2007.txt
+1,2007,paper,Online Learning for Human-Robot Interaction,Bogdan Raducanu; Jordi Vitrià,,,olcv2007.txt
+1,2007,paper,A Bayesian Non-Gaussian Mixture Analysis: Application to Eye Modeling,Nizar Bouguila; Djemel Ziou; Riad I. Hammoud,,,olcv2007.txt
+1,2007,paper,A Bio-inspired Learning Approach for the Classification of Risk Zones in a Smart Space,Alessio Dore; Matteo Pinasco; Carlo S. Regazzoni,,,olcv2007.txt
+1,2007,paper,Fast Sparse Gaussian Processes Learning for Man-Made Structure Classification,Hang Zhou; David Suter,,,olcv2007.txt
+1,2007,paper,Online Detection of Fire in Video,B. Ugur Töreyin; A. Enis Çetin,,,olcv2007.txt
+2,2008,paper,Multi-scale Conditional Random Fields for over-segmented irregular 3D point clouds classification,Ee Hui Lim; David Suter,,,olcv2008.txt
+2,2008,paper,Online random forests based on CorrFS and CorrBE,Hassab Elgawi Osman,,,olcv2008.txt
+2,2008,paper,Integration of active learning in a collaborative CRF,Oscar Martinez; Gabriel Tsechpenakis,,,olcv2008.txt
+2,2008,paper,Online training of object detectors from unlabeled surveillance video,Hasan Celik; Alan Hanjalic; Emile A. Hendriks; Sabri Boughorbel,,,olcv2008.txt
+2,2008,paper,Entropy-based active learning for object recognition,Alex Holub; Pietro Perona; Michael C. Burl,,,olcv2008.txt
+2,2008,paper,Active sampling via tracking,Peter M. Roth; Horst Bischof,,,olcv2008.txt
+2,2008,paper,Multiple cue integration in transductive confidence machines for head pose classification,Vineeth N. Balasubramanian; Sethuraman Panchanathan; Shayok Chakraborty,,,olcv2008.txt
+3,2010,paper,Online multiple classifier boosting for object tracking,Tae-Kyun Kim; Thomas Woodley; Björn Stenger; Roberto Cipolla,,,olcv2010.txt
+3,2010,paper,"Online learning for attention, recognition, and tracking by a single developmental framework",Juyang Weng; Matthew D. Luciw,,,olcv2010.txt
+3,2010,paper,Online semi-supervised perception: Real-time learning without explicit feedback,Branislav Kveton; Matthai Philipose; Michal Valko; Ling Huang,,,olcv2010.txt
+3,2010,paper,TransientBoost: On-line boosting with transient data,Sabine Sternig; Martin Godec; Peter M. Roth; Horst Bischof,,,olcv2010.txt
+3,2010,paper,An efficient fashion-driven learning approach to model user preferences in on-line shopping scenarios,Orhan Çamoglu; Tian-Li Yu; Luca Bertelli; Diem Vu; Muralidharan V; Salih Gokturk,,,olcv2010.txt
+3,2010,paper,Online learning for parameter selection in large scale image search,M. Aly,,,olcv2010.txt
+3,2010,paper,OM-2: An online multi-class Multi-Kernel Learning algorithm Luo Jie,Francesco Orabona; Marco Fornoni; Barbara Caputo; Nicolò Cesa-Bianchi,,,olcv2010.txt

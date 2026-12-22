@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:arne-schumann-dblpbbjxiegb, dblp: "119/8461"}
+  - {id: name:bedirhan-uzun-dblpcehxijdh, dblp: "247/8937"}
+  - {id: name:bernard-ghanem-dblpdhxcfbg, dblp: "37/2516"}
+  - {id: name:burak-benligiray-dblpbbjxjfai, dblp: "119/9508"}
+  - {id: name:burak-oguz-ozkalayci-dblpcfaxfejc, dblp: "250/5492"}
+  - {id: name:cevahir-cigla-dblphgxdbea, dblp: "76/3140"}
+  - {id: name:christos-kyrkou-dblpjfxjggd, dblp: "95/9663"}
+  - {id: name:dominik-l-michels-dblpbdbxdbeh, dblp: "131/3147"}
+  - {id: name:f-ozge-unel-dblpcfaxfgfh, dblp: "250/5657"}
+  - {id: name:guohao-li-dblpcbbxhbhfyb, dblp: "211/7175-1"}
+  - {id: name:hakan-cevikalp-dblpbexgcba, dblp: "14/6210"}
+  - {id: name:hasan-saribas-dblpccfxdcgd, dblp: "225/3263"}
+  - {id: name:huaiyang-huang-dblpcbgxighb, dblp: "216/8671"}
+  - {id: name:jianhao-jiao-dblpcahxccib, dblp: "207/2281"}
+  - {id: name:jie-pan-dblpebxbbcc, dblp: "41/1122"}
+  - {id: name:jurgen-beyerer-dblpaaxfagj, dblp: "00/5069"}
+  - {id: name:lars-sommer-dblpbiaxdgfj, dblp: "180/3659"}
+  - {id: name:marc-van-droogenbroeck-dblpidxehda, dblp: "83/4730"}
+  - {id: name:matthias-muller-dblpbgjxegigyb, dblp: "169/4686-1"}
+  - {id: name:michael-fonder-dblpcfaxfgfc, dblp: "250/5652"}
+  - {id: name:ming-liu-dblpcaxcadjyb, dblp: "20/2039-1"}
+  - {id: name:neil-smith-dblpcixbfba, dblp: "28/1510"}
+  - {id: name:onur-eker-dblpbiaxhbeg, dblp: "180/7146"}
+  - {id: name:rainer-stiefelhagen-dblpdbxegjj, dblp: "31/4699"}
+  - {id: name:rui-fan-dblpadxbiafyb, dblp: "03/1805-1"}
+  - {id: name:shaojie-shen-dblpahxjjgi, dblp: "07/9968"}
+  - {id: name:theocharis-theocharides-dblpfjxdjdd, dblp: "59/3933"}
+  - {id: name:tobias-ringwald-dblpcfaxfeea, dblp: "250/5440"}
+  - {id: name:vincent-casser-dblpcafxcgeh, dblp: "205/2647"}
+  - {id: name:yash-akhauri-dblpcebxjebe, dblp: "241/9414"}

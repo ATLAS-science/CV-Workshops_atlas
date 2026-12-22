@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmet-enis-cetin-dblphexggae, dblp: "74/6604"}
+  - {id: name:alexander-shekhovtsov-dblpgbxfdig, dblp: "61/5386"}
+  - {id: name:anastasiia-livochka-dblpdaaxcbcj, dblp: "300/2129"}
+  - {id: name:arthur-j-redfern-dblpegxecfg, dblp: "46/4256"}
+  - {id: name:damien-querlioz-dblpidxbbcbd, dblp: "83/11213"}
+  - {id: name:diaa-badawi-dblpccgxfddd, dblp: "226/5333"}
+  - {id: name:eyyub-sari-dblpcdexiihh, dblp: "234/8877"}
+  - {id: name:farinaz-koushanfar-dblpkxfarinazkoushanfar, dblp: "k/FarinazKoushanfar"}
+  - {id: name:gregoire-morin-dblpcejxfffh, dblp: "249/5557"}
+  - {id: name:hongyi-pan-dblpacxhidc, dblp: "02/7832"}
+  - {id: name:jeremie-laydevant-dblpchgxgiag, dblp: "276/6806"}
+  - {id: name:julie-grollier-dblpbejxfaah, dblp: "149/5007"}
+  - {id: name:ke-huang-dblpeaxedifyb, dblp: "40/4385-1"}
+  - {id: name:lijun-zhu-dblpijxeaje, dblp: "89/4094"}
+  - {id: name:maxence-ernoult-dblpcebxjhad, dblp: "241/9703"}
+  - {id: name:mohammad-samragh-dblpbjjxihef, dblp: "199/8745"}
+  - {id: name:molly-k-newquist-dblpchgxaaci, dblp: "276/0028"}
+  - {id: name:ryan-razani-dblpccbxffgi, dblp: "221/5568"}
+  - {id: name:siam-u-hussain-dblpbfexcjfd, dblp: "154/2953"}
+  - {id: name:tianlong-chen-dblpgixbafhfyb, dblp: "68/10575-1"}
+  - {id: name:vahid-partovi-nia-dblpbhixajbc, dblp: "178/0912"}
+  - {id: name:xinqiao-zhang-dblpbjdxiedf, dblp: "193/8435"}
+  - {id: name:xu-ouyang-dblpcbbxhaji, dblp: "211/7098"}
+  - {id: name:zechun-liu-dblpbhfxcbce, dblp: "175/2124"}
+  - {id: name:zhangyang-wang-dblpbbjxeacg, dblp: "119/4026"}
+  - {id: name:zhenyu-zhang-dblpabxbieeybf, dblp: "01/1844-15"}
+  - {id: name:zhiqiang-shen-dblpbejxfchd, dblp: "149/5273"}

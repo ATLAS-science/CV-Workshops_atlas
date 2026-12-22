@@ -1,0 +1,86 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,An Empirical Evaluation Study on the Training of SDC Features for Dense Pixel Matching,René Schuster; Oliver Wasenmüller; Christian Unger; Didier Stricker,,,saiad2019.txt
+1,2019,paper,DSC: Dense-Sparse Convolution for Vectorized Inference of Convolutional Neural Networks,Alexander Frickenstein; Manoj Rohit Vemparala; Christian Unger; Fatih Ayar; Walter Stechele,,,saiad2019.txt
+1,2019,paper,Uncertainty Measures and Prediction Quality Rating for the Semantic Segmentation of Nested Multi Resolution Street Scene Images,Matthias Rottmann; Marius Schubert,,,saiad2019.txt
+1,2019,paper,The Attack Generator: A Systematic Approach Towards Constructing Adversarial Attacks,Felix Assion; Peter Schlicht; Florens Greßner; Wiebke Günther; Fabian Hüger; Nico M. Schmidt; Umair Rasheed,,,saiad2019.txt
+1,2019,paper,On the Robustness of Redundant Teacher-Student Frameworks for Semantic Segmentation,Andreas Bär; Fabian Hüger; Peter Schlicht; Tim Fingscheidt,,,saiad2019.txt
+1,2019,paper,Leveraging Semantic Embeddings for Safety-Critical Applications,Thomas Brunner; Frederik Diehl; Michael Truong-Le; Alois Knoll,,,saiad2019.txt
+1,2019,paper,The Ethical Dilemma When (Not) Setting up Cost-Based Decision Rules in Semantic Segmentation,Robin Chan; Matthias Rottmann; Radin Dardashti; Fabian Hüger; Peter Schlicht; Hanno Gottschalk,,,saiad2019.txt
+1,2019,paper,Unsupervised Domain Adaptation to Improve Image Segmentation Quality Both in the Source and Target Domain,Jan-Aike Bolte; Markus Kamp; Antonia Breuer; Silviu Homoceanu; Peter Schlicht; Fabian Hüger; Daniel Lipinski; Tim Fingscheidt,,,saiad2019.txt
+2,2020,paper,Evaluating Scalable Bayesian Deep Learning Methods for Robust Computer Vision,Fredrik K. Gustafsson; Martin Danelljan; Thomas B. Schön,,,saiad2020.txt
+2,2020,paper,Improved Noise and Attack Robustness for Semantic Segmentation by Using Multi-Task Training with Self-Supervised Depth Estimation,Marvin Klingner; Andreas Bär; Tim Fingscheidt,,,saiad2020.txt
+2,2020,paper,Attentional Bottleneck: Towards an Interpretable Deep Driving Network,Jinkyu Kim; Mayank Bansal,,,saiad2020.txt
+2,2020,paper,Leveraging combinatorial testing for safety-critical computer vision datasets,Christoph Gladisch; Christian Heinzemann; Martin Herrmann; Matthias Woehrle,,,saiad2020.txt
+2,2020,paper,Multivariate Confidence Calibration for Object Detection,Fabian Küppers; Jan Kronenberger; Amirhossein Shantia; Anselm Haselhoff,,,saiad2020.txt
+2,2020,paper,Detection and Retrieval of Out-of-Distribution Objects in Semantic Segmentation,Philipp Oberdiek; Matthias Rottmann; Gernot A. Fink,,,saiad2020.txt
+2,2020,paper,Generating Socially Acceptable Perturbations for Efficient Evaluation of Autonomous Vehicles,Songan Zhang; Huei Peng; Subramanya Nageshrao; H. Eric Tseng,,,saiad2020.txt
+2,2020,paper,Robust Semantic Segmentation by Redundant Networks With a Layer-Specific Loss Contribution and Majority Vote,Andreas Bär; Marvin Klingner; Serin Varghese; Fabian Hüger; Peter Schlicht; Tim Fingscheidt,,,saiad2020.txt
+2,2020,paper,Self-Supervised Domain Mismatch Estimation for Autonomous Perception,Jonas Löhdefink; Justin Fehrling; Marvin Klingner; Fabian Hüger; Peter Schlicht; Nico M. Schmidt; Tim Fingscheidt,,,saiad2020.txt
+2,2020,paper,Unsupervised Temporal Consistency Metric for Video Segmentation in Highly-Automated Driving,Serin Varghese; Yasin Bayzidi; Andreas Bär; Nikhil Kapoor; Sounak Lahiri; Jan David Schneider; Nico M. Schmidt; Peter Schlicht; Fabian Hüger; Tim Fingscheidt,,,saiad2020.txt
+2,2020,paper,Mind the Gap - A Benchmark for Dense Depth Prediction Beyond Lidar,Hendrik Schilling; Marcel Gutsche; Alexander Brock; Dane Späth; Carsten Rother; Karsten Krispin,,,saiad2020.txt
+2,2020,paper,Explaining Autonomous Driving by Learning End-to-End Visual Attention,Luca Cultrera; Lorenzo Seidenari; Federico Becattini; Pietro Pala; Alberto Del Bimbo,,,saiad2020.txt
+2,2020,paper,Using Mixture of Expert Models to Gain Insights into Semantic Segmentation,Svetlana Pavlitskaya; Christian Hubschneider; Michael Weber; Ruby Moritz; Fabian Hüger; Peter Schlicht; J. Marius Zöllner,,,saiad2020.txt
+3,2021,paper,Improving Online Performance Prediction for Semantic Segmentation,Marvin Klingner; Andreas Bär; Marcel Mross; Tim Fingscheidt,,,saiad2021.txt
+3,2021,paper,An Unsupervised Temporal Consistency (TC) Loss To Improve the Performance of Semantic Segmentation Networks,Serin Varghese; Sharat Gujamagadi; Marvin Klingner; Nikhil Kapoor; Andreas Bär; Jan David Schneider; Kira Maag; Peter Schlicht; Fabian Hüger; Tim Fingscheidt,,,saiad2021.txt
+3,2021,paper,Towards Black-Box Explainability With Gaussian Discriminant Knowledge Distillation,Anselm Haselhoff; Jan Kronenberger; Fabian Küppers; Jonas Schneider,,,saiad2021.txt
+3,2021,paper,Reevaluating the Safety Impact of Inherent Interpretability on Deep Neural Networks for Pedestrian Detection,Patrick Feifel; Frank Bonarens; Frank Köster,,,saiad2021.txt
+3,2021,paper,From Evaluation to Verification: Towards Task-Oriented Relevance Metrics for Pedestrian Detection in Safety-Critical Domains,Maria Lyssenko; Christoph Gladisch; Christian Heinzemann; Matthias Woehrle; Rudolph Triebel,,,saiad2021.txt
+3,2021,paper,Out-of-Distribution Detection and Generation Using Soft Brownian Offset Sampling and Autoencoders,Felix Möller; Diego Botache; Denis Huseljic; Florian Heidecker; Maarten Bieshaar; Bernhard Sick,,,saiad2021.txt
+3,2021,paper,Patch Shortcuts: Interpretable Proxy Models Efficiently Find Black-Box Vulnerabilities,Julia Rosenzweig; Joachim Sicking; Sebastian Houben; Michael Mock; Maram Akila,,,saiad2021.txt
+3,2021,paper,Adversarial Robust Model Compression Using In-Train Pruning,Manoj Rohit Vemparala; Nael Fasfous; Alexander Frickenstein; Sreetama Sarkar; Qi Zhao; Sabine Kuhn; Lukas Frickenstein; Anmol Singh; Christian Unger; Naveen Shankar Nagaraja; Christian Wressnegger; Walter Stechele,,,saiad2021.txt
+3,2021,paper,Sparse Activation Maps for Interpreting 3D Object Detection,Qiuxiao Chen; Pengfei Li; Meng Xu; Xiaojun Qi,,,saiad2021.txt
+3,2021,paper,Plants Don't Walk on the Street: Common-Sense Reasoning for Reliable Semantic Segmentation,Linara Adilova; Elena Schulz; Maram Akila; Sebastian Houben; Jan David Schneider; Fabian Hüger; Tim Wirtz,,,saiad2021.txt
+3,2021,paper,Boosting Adversarial Robustness Using Feature Level Stochastic Smoothing,Sravanti Addepalli; Samyak Jain; Gaurang Sriramanan; R. Venkatesh Babu,,,saiad2021.txt
+3,2021,paper,SafeSO: Interpretable and Explainable Deep Learning Approach for Seat Occupancy Classification in Vehicle Interior,Joanna Jaworek-Korjakowska; Aleksander Kostuch; Pawel Skruch,,,saiad2021.txt
+3,2021,paper,Detecting Anomalies in Semantic Segmentation With Prototypes,Dario Fontanel; Fabio Cermelli; Massimiliano Mancini; Barbara Caputo,,,saiad2021.txt
+3,2021,paper,Simulation Driven Design and Test for Safety of AI Based Autonomous Vehicles,Vasu Singh; Siva Kumar Sastry Hari; Timothy Tsai; Mandar Pitale,,,saiad2021.txt
+3,2021,paper,Development Methodologies for Safety Critical Machine Learning Applications in the Automotive Domain: A Survey,Martin Rabe; Stefan Milz; Patrick Mäder,,,saiad2021.txt
+4,2023,paper,Uncovering the Inner Workings of STEGO for Safe Unsupervised Semantic Segmentation,Alexander Koenig; Maximilian Schambach; Johannes S. Otterbach,,,saiad2023.txt
+4,2023,paper,Coherent Concept-based Explanations in Medical Image and Its Application to Skin Lesion Diagnosis,Cristiano Patrício; João C. Neves; Luís F. Teixeira,,,saiad2023.txt
+4,2023,paper,Maximum Entropy Information Bottleneck for Uncertainty-aware Stochastic Embedding,Sungtae An; Nataraj Jammalamadaka; Eunji Chong,,,saiad2023.txt
+4,2023,paper,Optimizing Explanations by Network Canonization and Hyperparameter Search,Frederik Pahde; Galip Ümit Yolcu; Alexander Binder; Wojciech Samek; Sebastian Lapuschkin,,,saiad2023.txt
+4,2023,paper,Revealing Hidden Context Bias in Segmentation and Object Detection through Concept-specific Explanations,Maximilian Dreyer; Reduan Achtibat; Thomas Wiegand; Wojciech Samek; Sebastian Lapuschkin,,,saiad2023.txt
+4,2023,paper,Investigating CLIP Performance for Meta-data Generation in AD Datasets,Sujan Sai Gannamaneni; Arwin Sadaghiani; Rohil Prakash Rao; Michael Mock; Maram Akila,,,saiad2023.txt
+4,2023,paper,A Novel Benchmark for Refinement of Noisy Localization Labels in Autolabeled Datasets for Object Detection,Andreas Bär; Jonas Uhrig; Jeethesh Pai Umesh; Marius Cordts; Tim Fingscheidt,,,saiad2023.txt
+4,2023,paper,RL-CAM: Visual Explanations for Convolutional Networks using Reinforcement Learning,Soumyendu Sarkar; Ashwin Ramesh Babu; Sajad Mousavi; Sahand Ghorbanpour; Vineet Gundecha; Antonio Guillen; Ricardo Luna; Avisek Naug,,,saiad2023.txt
+4,2023,paper,Category Differences Matter: A Broad Analysis of Inter-Category Error in Semantic Segmentation,Jingxing Zhou; Jürgen Beyerer,,,saiad2023.txt
+4,2023,paper,Beyond AUROC & co. for evaluating out-of-distribution detection performance,Galadrielle Humblot-Renaux; Sergio Escalera; Thomas B. Moeslund,,,saiad2023.txt
+4,2023,paper,Interpretable Model-Agnostic Plausibility Verification for 2D Object Detectors Using Domain-Invariant Concept Bottleneck Models,Mert Keser; Gesina Schwalbe; Azarm Nowzad; Alois Knoll,,,saiad2023.txt
+5,2024,paper,"Look, Listen, and Attack: Backdoor Attacks Against Video Action Recognition",Hasan Abed Al Kader Hammoud; Shuming Liu; Mohammed Alkhrashi; Fahad Albalawi; Bernard Ghanem,,,saiad2024.txt
+5,2024,paper,Understanding ReLU Network Robustness Through Test Set Certification Performance,Nicola Franco; Jeanette Miriam Lorenz; Karsten Roscher; Stephan Günnemann,,,saiad2024.txt
+5,2024,paper,Reliable Trajectory Prediction and Uncertainty Quantification with Conditioned Diffusion Models,Marion Neumeier; Sebastian Dorn; Michael Botsch; Wolfgang Utschick,,,saiad2024.txt
+5,2024,paper,Hinge-Wasserstein: Estimating Multimodal Aleatoric Uncertainty in Regression Tasks,Ziliang Xiong; Arvi Jonnarth; Abdelrahman Eldesokey; Joakim Johnander; Bastian Wandt; Per-Erik Forssén,,,saiad2024.txt
+5,2024,paper,AdvDenoise: Fast Generation Framework of Universal and Robust Adversarial Patches Using Denoise,Jing Li; Zigan Wang; Jinliang Li,,,saiad2024.txt
+5,2024,paper,Understanding the (Extra-)Ordinary: Validating Deep Model Decisions with Prototypical Concept-based Explanations,Maximilian Dreyer; Reduan Achtibat; Wojciech Samek; Sebastian Lapuschkin,,,saiad2024.txt
+5,2024,paper,Situation Monitor: Diversity-Driven Zero-Shot Out-of-Distribution Detection using Budding Ensemble Architecture for Object Detection,Syed Sha Qutub; Michael Paulitsch; Kay-Ulrich Scholl; Neslihan Köse Cihangir; Korbinian Hagn; Fabian Oboril; Gereon Hinz; Alois Knoll,,,saiad2024.txt
+5,2024,paper,The Penalized Inverse Probability Measure for Conformal Classification,Paul Melki; Lionel Bombrun; Boubacar Diallo; Jérôme Dias; Jean-Pierre Da Costa,,,saiad2024.txt
+5,2024,paper,Run-time Monitoring of 3D Object Detection in Automated Driving Systems Using Early Layer Neural Activation Patterns,Hakan Yekta Yatbaz; Mehrdad Dianati; Konstantinos Koufos; Roger Woodman,,,saiad2024.txt
+5,2024,paper,Reactive Model Correction: Mitigating Harm to Task-Relevant Features via Conditional Bias Suppression,Dilyara Bareeva; Maximilian Dreyer; Frederik Pahde; Wojciech Samek; Sebastian Lapuschkin,,,saiad2024.txt
+5,2024,paper,Investigating Calibration and Corruption Robustness of Post-hoc Pruned Perception CNNs: An Image Classification Benchmark Study,Pallavi Mitra; Gesina Schwalbe; Nadja Klein,,,saiad2024.txt
+5,2024,paper,Towards Weakly-Supervised Domain Adaptation for Lane Detection,Jingxing Zhou; Chongzhe Zhang; Jürgen Beyerer,,,saiad2024.txt
+5,2024,paper,Towards Engineered Safe AI with Modular Concept Models,Lena Heidemann; Iwo Kurzidem; Maureen Monnet; Karsten Roscher; Stephan Günnemann,,,saiad2024.txt
+5,2024,paper,Conformal Semantic Image Segmentation: Post-hoc Quantification of Predictive Uncertainty,Luca Mossina; Joseba Dalmau; Léo Andéol,,,saiad2024.txt
+5,2024,paper,A Comprehensive Analysis of Factors Impacting Membership Inference,Daniel DeAlcala; Gonzalo Mancera; Aythami Morales; Julian Fiérrez; Ruben Tolosana; Javier Ortega-Garcia,,,saiad2024.txt
+5,2024,paper,Exploiting CLIP Self-Consistency to Automate Image Augmentation for Safety Critical Scenarios,Sujan Sai Gannamaneni; Frederic Klein; Michael Mock; Maram Akila,,,saiad2024.txt
+6,2025,paper,Out-of-Distribution Segmentation in Autonomous Driving: Problems and State of the Art,Youssef Shoeb; Azarm Nowzad; Hanno Gottschalk,,,saiad2025.txt
+6,2025,paper,Improving Weather-based OOD Generalisation in Lidar-based Object Detection Models via Adversarial Training,Ben Batten; Alessio Lomuscio,,,saiad2025.txt
+6,2025,paper,Universal Shape of Strong Remote Adversarial Patches for Object Detection with Convolutional Neural Networks,Kento Oonishi; Tsunato Nakai,,,saiad2025.txt
+6,2025,paper,Detecting Localized Deepfake Manipulations Using Action Unit-Guided Video Representations,Tharun Anand; Siva Sankar; Pravin Nair,,,saiad2025.txt
+6,2025,paper,CTC: Contribution to Classification of Complex Features,Sophia Kalanovska; Michael Luck; Christopher Hampson,,,saiad2025.txt
+6,2025,paper,Robustness Evaluation for Video Models with Reinforcement Learning,Ashwin Ramesh Babu; Sajad Mousavi; Vineet Gundecha; Sahand Ghorbanpour; Avisek Naug; Antonio Guillen; Ricardo Luna; Soumyendu Sarkar,,,saiad2025.txt
+6,2025,paper,How Much Noise is there in Labels Generated by Humans? A Method to Validate Automatically Generated Bounding Boxes,Mariusz Karol Nowak; Jacek Cyranka; Natalia Maslany; Aleksander Kostuch; Jakub Derbisz; Mateusz Komorkiewicz; Patryk Siwek; Mateusz Wójcik; Dariusz Marchewka; Pawel Skruch,,,saiad2025.txt
+6,2025,paper,"Traffic Sign Recognition Under Visual Perturbations: Shadows, Light Patches, and Simulated Obstructions",Muneeb Ahmed Khan; Yujin Choi; Jiho Eum; Heemin Park,,,saiad2025.txt
+6,2025,paper,Out-of-Distribution Detection with Adversarial Outlier Exposure,Thomas Botschen; Konstantin Kirchheim; Frank Ortmeier,,,saiad2025.txt
+6,2025,paper,Uncertainty Aware Training to Improve Uncertainty Active Learning for Semantic Segmentation,Moritz Thoma; Tobias Preintner; Emad Aghajanzadeh; Shambhavi Balamuthu Sampath; Pierpaolo Morì; Nael Fasfous; Manoj Rohit Vemparala; Alexander Frickenstein; Daniel Mueller-Gritschneder; Ulf Schlichtmann,,,saiad2025.txt
+7,2026,paper,Generative Texture Diversification of 3D Pedestrians for Robust Autonomous Driving Perception,Arka Bhowmick; Enes Özeren; Ahmed Abdullah; Oliver Wasenmüller,,,saiad2026.txt
+7,2026,paper,Forecasting the Past: Gradient-Based Distribution Shift Detection in Trajectory Prediction,Michele De Vita; Julian Wiederer; Vasileios Belagiannis,,,saiad2026.txt
+7,2026,paper,Does Knowledge About Perceptual Uncertainty Help an Agent in Automated Driving?,Natalie Grabowsky; Annika Mütze; Matthias Rottmann,,,saiad2026.txt
+7,2026,paper,Rethinking Skip Connections in Diffusion Models for Replication Mitigation,Chenghao Li; Yuke Zhang; Dake Chen; Jingqi Xu; Peter A. Beerel,,,saiad2026.txt
+7,2026,paper,Robust Detection of Directional Adversarial Attacks in Deep Neural Networks for Radiological Imaging,Tristan Malatyński; Joanna Jaworek-Korjakowska,,,saiad2026.txt
+7,2026,paper,Monte Carlo Stochastic Depth for Uncertainty Estimation in Deep Learning,Adam T. Müller; Tobias Rögelein; Nicolaj C. Stache,,,saiad2026.txt
+7,2026,paper,Long-Tailed Backdoor Attack Using Dynamic Data Augmentation Operations,Lu Pang; Tao Sun; Weimin Lyu; Haibin Ling; Chao Chen,,,saiad2026.txt
+7,2026,paper,Design and Behavior of Sparse Mixture-of-Experts Layers in CNN-based Semantic Segmentation,Svetlana Pavlitskaya; Haixi Fan; Konstantin Ditschuneit; J. Marius Zöllner,,,saiad2026.txt
+7,2026,paper,Lost in Fog: Sensor Perturbations Expose Reasoning Fragility in Driving VLAs,Abhinaw Priyadershi; Jelena Frtunikj,,,saiad2026.txt
+7,2026,paper,Assessing Visual Privacy Risks in Multimodal AI: A Novel Taxonomy-Grounded Evaluation of Vision-Language Models,Efthymios Tsaprazlis; Tiantian Feng; Anil Ramakrishna; Rahul Gupta; Shrikanth Narayanan,,,saiad2026.txt
+7,2026,paper,RetroMotion: Retrocausal Motion Forecasting Models are Instructable,Royden Wagner; Omer Sahin Tas; Felix Hauser; Marlon Steiner; Dominik Strutz; Abhishek Vivekanandan; Jaime Villa; Yinzhe Shen; Carlos Fernandez; Christoph Stiller,,,saiad2026.txt
+7,2026,paper,Knowledge-Guided Failure Prediction: Detecting When Object Detectors Miss Safety-Critical Objects,Jakob Zimmermann; Gerrit Holzbach; David Lerch,,,saiad2026.txt

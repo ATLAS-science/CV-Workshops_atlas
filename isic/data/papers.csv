@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,A Customized Camera Imaging Pipeline for Dermatological Imaging,Hakki Can Karaimer; Iman Khodadad; Farnoud Kazemzadeh; Michael S. Brown,,,isic2019.txt
+1,2019,paper,Towards Automated Melanoma Detection With Deep Learning: Data Purification and Augmentation,Devansh Bisla; Anna Choromanska; Russell S. Berman; Jennifer A. Stein; David Polsky,,,isic2019.txt
+1,2019,paper,Interpreting Fine-Grained Dermatological Classification by Deep Learning,Sourav Mishra; Hideaki Imaizumi; Toshihiko Yamasaki,,,isic2019.txt
+1,2019,paper,Segmentation of Prognostic Tissue Structures in Cutaneous Melanoma Using Whole Slide Images,Adon Phillips; Iris Teo; Jochen Lang,,,isic2019.txt
+1,2019,paper,Melanoma Thickness Prediction Based on Convolutional Neural Network With VGG-19 Model Transfer Learning,Joanna Jaworek-Korjakowska; Pawel Kleczek; Marek Gorgon,,,isic2019.txt
+1,2019,paper,Deep Attention Model for the Hierarchical Diagnosis of Skin Lesions,Catarina Barata; Jorge S. Marques; M. Emre Celebi,,,isic2019.txt
+1,2019,paper,(De)Constructing Bias on Skin Lesion Datasets,Alceu Bissoto; Michel Fornaciali; Eduardo Valle; Sandra Avila,,,isic2019.txt
+1,2019,paper,Solo or Ensemble? Choosing a CNN Architecture for Melanoma Classification,Fábio Perez; Sandra Avila; Eduardo Valle,,,isic2019.txt
+2,2020,paper,Illumination-based Transformations Improve Skin Lesion Segmentation in Dermoscopic Images,Kumar Abhishek; Ghassan Hamarneh; Mark S. Drew,,,isic2020.txt
+2,2020,paper,Meta-DermDiagnosis: Few-Shot Skin Disease Identification using Meta-Learning,Kushagra Mahajan; Monika Sharma; Lovekesh Vig,,,isic2020.txt
+2,2020,paper,On Out-of-Distribution Detection Algorithms with Deep Neural Skin Cancer Classifiers,André G. C. Pacheco; Chandramouli Shama Sastry; Thomas Trappenberg; Sageev Oore; Renato A. Krohling,,,isic2020.txt
+2,2020,paper,Interpreting mechanisms of prediction for skin cancer diagnosis using multi-task learning,Davide Coppola; Hwee Kuan Lee; Cuntai Guan,,,isic2020.txt
+2,2020,paper,Agreement Between Saliency Maps and Human-Labeled Regions of Interest: Applications to Skin Disease Classification,Nalini Singh; Kang Lee; David Coz; Christof Angermüller; Susan Huang; Aaron Loh; Yuan Liu,,,isic2020.txt
+2,2020,paper,Less is More: Sample Selection and Label Conditioning Improve Skin Lesion Segmentation,Vinícius Ribeiro; Sandra Avila; Eduardo Valle,,,isic2020.txt
+2,2020,paper,Debiasing Skin Lesion Datasets and Models? Not So Fast,Alceu Bissoto; Eduardo Valle; Sandra Avila,,,isic2020.txt
+2,2020,paper,How Important Is Each Dermoscopy Image?,Catarina Barata; Carlos Santiago,,,isic2020.txt
+2,2020,paper,Uncertainty Estimation in Deep Neural Networks for Dermoscopic Image Classification,Marc Combalia; Ferran Hueto; Susana Puig; Josep Malvehy; Verónica Vilaplana,,,isic2020.txt
+2,2020,paper,Learning A Meta-Ensemble Technique For Skin Lesion Classification And Novel Class Detection,Subhranil Bagchi; Anurag Banerjee; Deepti R. Bathula,,,isic2020.txt
+3,2021,paper,Towards Domain-Specific Explainable AI: Model Interpretation of a Skin Image Classifier Using a Human Approach,Fabian Stieler; Fabian Rabe; Bernhard Bauer,,,isic2021.txt
+3,2021,paper,Conditional Dependence Tests Reveal the Usage of ABCD Rule Features and Bias Variables in Automatic Skin Lesion Classification,Christian Reimers; Niklas Penzel; Paul Bodesheim; Jakob Runge; Joachim Denzler,,,isic2021.txt
+3,2021,paper,Evaluating Deep Neural Networks Trained on Clinical Images in Dermatology With the Fitzpatrick 17k Dataset,Matthew Groh; Caleb Harris; Luis Soenksen; Felix Lau; Rachel Han; Aerin Kim; Arash Koochek; Omar Badri,,,isic2021.txt
+3,2021,paper,Can Self-Training Identify Suspicious Ugly Duckling Lesions?,Mohammadreza Mohseni; Jordan Yap; William Yolland; Arash Koochek; M. Stella Atkins,,,isic2021.txt
+3,2021,paper,D-LEMA: Deep Learning Ensembles From Multiple Annotations - Application to Skin Lesion Segmentation,Zahra Mirikharaji; Kumar Abhishek; Saeed Izadi; Ghassan Hamarneh,,,isic2021.txt
+3,2021,paper,GAN-Based Data Augmentation and Anonymization for Skin-Lesion Analysis: A Critical Review,Alceu Bissoto; Eduardo Valle; Sandra Avila,,,isic2021.txt

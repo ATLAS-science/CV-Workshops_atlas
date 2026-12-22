@@ -1,0 +1,34 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amit-vaisman-dblpdiaxchaj, dblp: "380/2709"}
+  - {id: name:anshul-rai-dblpbbixdefd, dblp: "118/3453"}
+  - {id: name:arpan-mahara-dblpdhexefcf, dblp: "374/4525"}
+  - {id: name:birendra-kathariya-dblpcbfxhaed, dblp: "215/7043"}
+  - {id: name:dae-yeol-lee-dblpbcgxefgc, dblp: "126/4562"}
+  - {id: name:drake-du-dblpebfxdcjb, dblp: "415/3291"}
+  - {id: name:gal-kesten-pomeranz-dblpecaxedfg, dblp: "420/4356"}
+  - {id: name:georgia-fargetta-dblpcgjxdjbj, dblp: "269/3919"}
+  - {id: name:guan-ming-su-dblpagxgjbd, dblp: "06/6913"}
+  - {id: name:hao-huang-dblpaexfgbgyd, dblp: "04/5616-3"}
+  - {id: name:johayra-prithula-dblpdhfxifgc, dblp: "375/8562"}
+  - {id: name:julian-tanke-dblpcbhxcahh, dblp: "217/2077"}
+  - {id: name:marcos-v-conde-dblpcfexbaaa, dblp: "254/1000"}
+  - {id: name:mengyu-wang-dblpbhjxidbjyb, dblp: "179/8319-1"}
+  - {id: name:naphtali-rishe-dblprxnaphtalirishe, dblp: "r/NaphtaliRishe"}
+  - {id: name:navin-ranjan-dblpcggxecid, dblp: "266/4283"}
+  - {id: name:radu-timofte-dblpcexigbg, dblp: "24/8616"}
+  - {id: name:raz-lapid-dblpdccxjcad, dblp: "322/9203"}
+  - {id: name:sebastiano-battiato-dblpbxsbattiato, dblp: "b/SBattiato"}
+  - {id: name:sutanu-bera-dblpccixjefa, dblp: "228/9450"}
+  - {id: name:yan-luo-dblpcfxccaiyc, dblp: "25/2208-2"}
+  - {id: name:yi-fang-dblpjgxdgbyg, dblp: "96/361-6"}

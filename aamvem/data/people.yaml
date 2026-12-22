@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adarsh-jamadandi-dblpcfaxfffd, dblp: "250/5553"}
+  - {id: name:andrew-king-dblpbejxfjdj, dblp: "149/5939"}
+  - {id: name:aviad-p-scheinin-dblpcdaxbjfj, dblp: "230/1959"}
+  - {id: name:brian-m-hopkinson-dblpcdaxbjij, dblp: "230/1989"}
+  - {id: name:chien-hung-chen-dblpcexbcbb, dblp: "24/1211"}
+  - {id: name:chu-song-chen-dblpghxbaah, dblp: "67/1007"}
+  - {id: name:dan-tchernov-dblpcdaxcbde, dblp: "230/2134"}
+  - {id: name:deborah-levy-dblpcdaxcaif, dblp: "230/2085"}
+  - {id: name:elad-osherov-dblpcbbxhcce, dblp: "211/7224"}
+  - {id: name:eyal-bigal-dblpcdaxbjge, dblp: "230/1964"}
+  - {id: name:hagai-nativ-dblpcdaxbjej, dblp: "230/1949"}
+  - {id: name:joakim-bruslund-haurum-dblpcabxacjg, dblp: "201/0296"}
+  - {id: name:keng-hao-liu-dblpghxbadeb, dblp: "67/10341"}
+  - {id: name:malte-pedersen-dblpbidxdgac, dblp: "183/3602"}
+  - {id: name:niels-madsen-dblpcdaxcbfe, dblp: "230/2154"}
+  - {id: name:rikke-gade-dblpgaxbbedc, dblp: "60/11432"}
+  - {id: name:stefan-bengtson-dblpcegxagag, dblp: "246/0606"}
+  - {id: name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar, dblp: "b/SuchendraMBhandarkar"}
+  - {id: name:tali-treibitz-dblpffxeaf, dblp: "55/405"}
+  - {id: name:thomas-b-moeslund-dblpbcxghib, dblp: "12/6781"}
+  - {id: name:uma-mudenagudi-dblphfxfeji, dblp: "75/5498"}
+  - {id: name:yi-min-chou-dblpccaxddcc, dblp: "220/3322"}
+  - {id: name:yuval-belfer-dblpcdaxcdai, dblp: "230/2308"}

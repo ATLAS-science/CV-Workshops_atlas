@@ -1,0 +1,26 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmet-iscen-dblpbeaxhfca, dblp: "140/7520"}
+  - {id: name:anil-armagan-dblpbdixaigb, dblp: "138/0861"}
+  - {id: name:cesar-a-hidalgo-dblpbdxbajca, dblp: "13/10920"}
+  - {id: name:faisal-z-qureshi-dblpdixhfhe, dblp: "38/7574"}
+  - {id: name:irfan-a-essa-dblpexirfanaessa, dblp: "e/IrfanAEssa"}
+  - {id: name:jade-philipoom-dblpbfixfiba, dblp: "158/5810"}
+  - {id: name:ken-q-pu-dblpcaxcaed, dblp: "20/2043"}
+  - {id: name:mohamed-a-helala-dblpbbjxiddj, dblp: "119/8339"}
+  - {id: name:neeraj-kumar-dblpaexidjfyg, dblp: "04/8395-6"}
+  - {id: name:nikhil-naik-dblpedxhhjhyd, dblp: "43/7797-3"}
+  - {id: name:pinar-duygulu-dblpbgxejad, dblp: "16/4903"}
+  - {id: name:ramesh-raskar-dblprxrameshraskar, dblp: "r/RameshRaskar"}
+  - {id: name:steven-m-seitz-dblpsxstevenmseitz, dblp: "s/StevenMSeitz"}
+  - {id: name:unaiza-ahsan-dblpbfixfiae, dblp: "158/5804"}

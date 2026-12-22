@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,One class classification-based quality assurance of organs-at-risk delineation in radiotherapy,Yihao Zhao; Cuiyun Yuan; Ying Liang; Yang Li; Chunxia Li; Man Zhao; Jun Hu; Ningze Zhong; Chenbin Liu,,,pharos2024.txt
+1,2024,paper,"Domain adaptation, Explainability & Fairness in AI for Medical Image Analysis: Diagnosis of COVID-19 based on 3-D Chest CT-scans",Dimitrios Kollias; Anastasios Arsenos; Stefanos D. Kollias,,,pharos2024.txt
+1,2024,paper,Comparative Analysis of Generalization and Harmonization Methods for 3D Brain fMRI Images: A Case Study on OpenBHB Dataset,Soroosh Safari Loaliyan; Greg Ver Steeg,,,pharos2024.txt
+1,2024,paper,A Closer Look at Spatial-Slice Features Learning for COVID-19 Detection,Chih-Chung Hsu; Chia-Ming Lee; Yang Fan Chiang; Yi-Shiuan Chou; Chih-Yu Jiang; Shen-Chieh Tai; Chi-Han Tsai,,,pharos2024.txt
+1,2024,paper,Interpreting COVID Lateral Flow Tests' Results with Foundation Models,Stuti Pandey; Josh Myers-Dean; Jarek Reynolds; Danna Gurari,,,pharos2024.txt
+1,2024,paper,Fetal ECG Extraction on Time-Frequency Domain using Conditional GAN,Vuong D. Nguyen,,,pharos2024.txt
+1,2024,paper,Focusing on What Matters: Fine-grained Medical Activity Recognition for Trauma Resuscitation via Actor Tracking,Wenjin Zhang; Keyi Li; Sen Yang; Sifan Yuan; Ivan Marsic; Genevieve J. Sippel; Mary S. Kim; Randall S. Burd,,,pharos2024.txt
+1,2024,paper,How SAM Perceives Different mp-MRI Brain Tumor Domains?,Cecilia Diana-Albelda; Roberto Alcover-Couso; Álvaro García-Martín; Jesús Bescós,,,pharos2024.txt
+1,2024,paper,LaPA: Latent Prompt Assist Model for Medical Visual Question Answering,Tiancheng Gu; Kaicheng Yang; Dongnan Liu; Weidong Cai,,,pharos2024.txt
+1,2024,paper,SegFormer3D: an Efficient Transformer for 3D Medical Image Segmentation,Shehan Perera; Pouyan Navard; Alper Yilmaz,,,pharos2024.txt
+1,2024,paper,PP-SAM: Perturbed Prompts for Robust Adaption of Segment Anything Model for Polyp Segmentation,Md Mostafijur Rahman; Mustafa Munir; Debesh Jha; Ulas Bagci; Radu Marculescu,,,pharos2024.txt
+1,2024,paper,Using Counterfactual Information for Breast Classification Diagnosis,Miguel Cardoso; Carlos Santiago; Jacinto C. Nascimento,,,pharos2024.txt
+1,2024,paper,FPN-IAIA-BL: A Multi-Scale Interpretable Deep Learning Model for Classification of Mass Margins in Digital Mammography,Julia Yang; Alina Jade Barnett; Jon Donnelly; Satvik Kishore; Jerry Fang; Fides Regina Schwartz; Chaofan Chen; Joseph Y. Lo; Cynthia Rudin,,,pharos2024.txt
+1,2024,paper,Source-free Domain Adaptation for Video Object Detection Under Adverse Image Conditions,Xingguang Zhang; Chih-Hsien Chou,,,pharos2024.txt
+1,2024,paper,Evaluating Confidence Calibration in Endoscopic Diagnosis Models,Nikoo Dehghani; Ayla Thijssen; Quirine E. W. van der Zander; Ramon-Michel Schreuder; Erik J. Schoon; Fons van der Sommen; Peter H. N. de With,,,pharos2024.txt
+1,2024,paper,Enhancing Ki-67 Cell Segmentation with Dual U-Net Models: A Step Towards Uncertainty-Informed Active Learning,David Anglada-Rotger; Julia Sala; Ferran Marqués; Philippe Salembier; Montse Pardàs,,,pharos2024.txt
+1,2024,paper,Complex Style Image Transformations for Domain Generalization in Medical Images,Nikolaos Spanos; Anastasios Arsenos; Paraskevi-Antonia Theofilou; Paraskevi K. Tzouveli; Athanasios Voulodimos; Stefanos D. Kollias,,,pharos2024.txt
+1,2024,paper,Medical Image Segmentation with InTEnt: Integrated Entropy Weighting for Single Image Test-Time Adaptation,Haoyu Dong; Nicholas Konz; Hanxue Gu; Maciej A. Mazurowski,,,pharos2024.txt
+1,2024,paper,Prototype-based Interpretable Model for Glaucoma Detection,Mohana Singh; Vivek B. S.; Jayavardhana Gubbi; Arpan Pal,,,pharos2024.txt
+1,2024,paper,Unsupervised Domain Adaptation for Multi-Stain Cell Detection in Breast Cancer with Transformers,Oscar Pina; Verónica Vilaplana,,,pharos2024.txt
+1,2024,paper,A Deep Biclustering Framework for Brain Network Analysis,Md Abdur Rahaman; Zening Fu; Armin Iraji; Vince D. Calhoun,,,pharos2024.txt
+1,2024,paper,Residual-based Language Models are Free Boosters for Biomedical Imaging Tasks,Zhixin Lai; Jing Wu; Suiyao Chen; Yucheng Zhou; Naira Hovakimyan,,,pharos2024.txt
+1,2024,paper,Deep-Adaptation: Ensembling and Test Augmentation for Covid-19 Detection and Covid-19 Domain Adaptation from 3D CT-Scans,Fares Bougourzi; Feryal Windal Moulai; Halim Benhabiles; Fadi Dornaika; Abdelmalik Taleb-Ahmed,,,pharos2024.txt
+1,2024,paper,ConPro: Learning Severity Representation for Medical Images using Contrastive Learning and Preference Optimization,Hong Nguyen; Hoang Nguyen; Melinda Chang; Hieu H. Pham; Shrikanth Narayanan; Michael Pazzani,,,pharos2024.txt
+1,2024,paper,"Dr-SAM: An End-to-End Framework for Vascular Segmentation, Diameter Estimation, and Anomaly Detection on Angiography Images",Vazgen Zohranyan; Vagner Navasardyan; Hayk Navasardyan; Jan Borggrefe; Shant Navasardyan,,,pharos2024.txt
+1,2024,paper,Cluster Triplet Loss for Unsupervised Domain Adaptation on Histology Images,Ruby Wood; Enric Domingo; Viktor Hendrik Koelzer; Timothy S. Maughan; Jens Rittscher,,,pharos2024.txt
+1,2024,paper,Bridging Domains in Melanoma Diagnostics: Predicting BRAF Mutations and Sentinel Lymph Node Positivity with Attention-Based Models in Histological Images,Carlos Hernández-Pérez; Lauren Jimenez-Martin; Verónica Vilaplana,,,pharos2024.txt
+1,2024,paper,Domain Adaptation Using Pseudo Labels for COVID-19 Detection,Runtian Yuan; Qingqiu Li; Junlin Hou; Jilan Xu; Yuejie Zhang; Rui Feng; Hao Chen,,,pharos2024.txt
+1,2024,paper,Advancing COVID-19 Detection in 3D CT Scans,Qingqiu Li; Runtian Yuan; Junlin Hou; Jilan Xu; Yuejie Zhang; Rui Feng; Hao Chen,,,pharos2024.txt
+1,2024,paper,Achieving Reliable and Fair Skin Lesion Diagnosis via Unsupervised Domain Adaptation,Janet Wang; Yunbei Zhang; Zhengming Ding; Jihun Hamm,,,pharos2024.txt
+1,2024,paper,Classification of 2D Ultrasound Breast Cancer Images with Deep Learning,Jack Ellis; Kofi Appiah; Emmanuel Amankwaa-Frempong; Sze Chai Kwok,,,pharos2024.txt
+1,2024,paper,DCE-diff: Diffusion Model for Synthesis of Early and Late Dynamic Contrast-Enhanced MR Images from Non-Contrast Multimodal Inputs,Kishore Kumar M; Sriprabha Ramanarayanan; Sadhana S; Arunima Sarkar; Matcha Naga Gayathri; Keerthi Ram; Mohanasankar Sivaprakasam,,,pharos2024.txt
+1,2024,paper,Test-Time Adaptation with SaLIP: A Cascade of SAM and CLIP for Zero-shot Medical Image Segmentation,Sidra Aleem; Fangyijie Wang; Mayug Maniparambil; Eric Arazo; Julia Dietlmeier; Kathleen M. Curran; Noel E. O'Connor; Suzanne Little,,,pharos2024.txt
+1,2024,paper,Improving Consistency in Cardiovascular Disease Risk Assessment: Cross-Camera Adaptation for Retinal Images,Weiyi Zhang; Danli Shi; Mingguang He,,,pharos2024.txt
+1,2024,paper,EfficientNet-SAM: A Novel EffecientNet with Spatial Attention Mechanism for COVID-19 Detection in Pulmonary CT Scans,Ramy Farag; Parth Upadhay; Jacket Demby's; Yixiang Gao; Katherin Garces Montoya; Seyed Mohamad Ali Tousi; Gbenga Omotara; Guilherme N. DeSouza,,,pharos2024.txt
+1,2024,paper,A Multimodal Approach Integrating Convolutional and Recurrent Neural Networks for Alzheimer's Disease Temporal Progression Prediction,Durga Supriya HL; Swetha Mary Thomas; Sowmya Kamath S.,,,pharos2024.txt
+1,2024,paper,Separating lungs in CT scans for improved COVID19 detection,Robert Turnbull; Simon J. Mutch,,,pharos2024.txt
+1,2024,paper,Blurry-Consistency Segmentation Framework with Selective Stacking on Differential Interference Contrast 3D Breast Cancer Spheroid,Thanh-Huy Nguyen; Thi Kim Ngan Ngo; Mai Anh Vu; Ting-Yuan Tu,,,pharos2024.txt
+1,2024,paper,Key Patches Are All You Need: A Multiple Instance Learning Framework For Robust Medical Diagnosis,Diogo J. Araújo; Maria Rita Verdelho; Alceu Bissoto; Jacinto C. Nascimento; Carlos Santiago; Catarina Barata,,,pharos2024.txt
+1,2024,paper,IMIL: Interactive Medical Image Learning Framework,Adrit Rao; Andrea Fisher; Ken Chang; John Christopher Panagides; Katherine McNamara; Joon-Young Lee; Oliver O. Aalami,,,pharos2024.txt
+1,2024,paper,Motion-aware Needle Segmentation in Ultrasound Images,Raghavv Goel; Cecilia G. Morales; Manpreet Singh; Artur Dubrawski; Jonh Galeotti; Howie Choset,,,pharos2024.txt
+2,2026,paper,Medical Vision-Language Models for Robust Disease Diagnosis,Ali Algumaei; Wassim Bouachir; Nizar Bouguila,,,pharos2026.txt
+2,2026,paper,Extending ZACH-ViT to Robust Medical Imaging: Corruption and Adversarial Stress Testing in Low-Data Regimes,Athanasios Angelakis; Marta Gomez-Barrero,,,pharos2026.txt
+2,2026,paper,Machine Learning enabled Breast Cancer Multidisciplinary Team Treatment Planner,Kofi Appiah; Emmanuel Amankwaa-Frempong; Yaw B Mensah; Joe-Nat Clegg-Lamptey; Patrick Akakpo; Bernard K Seshie; Sze Chai Kwok,,,pharos2026.txt
+2,2026,paper,Vision-Language Model Based Multi-Expert Fusion for CT Image Classification,Jianfa Bai; Kejin Lu; Runtian Yuan; Qingqiu Li; Jilan Xu; Junlin Hou; Yuejie Zhang; Rui Feng,,,pharos2026.txt
+2,2026,paper,Do XAI Metrics Agree in Digital Pathology? A Cross-Dataset Study of Explainer Evaluation in Clinically Relevant Histology Models,Aishwarya Budhkar; Trishita Dhara,,,pharos2026.txt
+2,2026,paper,Scaling In-Context Segmentation with Hierarchical Supervision,Tidiane Camaret Ndir; Marco Reisert; Robin T. Schirrmeister,,,pharos2026.txt
+2,2026,paper,Unpaired-to-Paired Data Synthesis: Learning to Model Disease Effects via Contrastive Analysis of Neuroimaging-derived Features,Sai Spandana Chintapalli; Pratik Chaudhari; Christos Davatzikos,,,pharos2026.txt
+2,2026,paper,Cross-Modal Knowledge Distillation for PET-Free Amyloid-Beta Detection from MRI,Francesco Chiumento; Julia Dietlmeier; Ronan P. Killeen; Kathleen M. Curran; Noel E. O'Connor; Mingming Liu,,,pharos2026.txt
+2,2026,paper,Genetically-influenced multi-scale brain organization via self-supervised learning,Marilena De Pian; Junhao Wen; Christos Davatzikos,,,pharos2026.txt
+2,2026,paper,Anomaly-Driven Prompting for Label-Free Skin Lesion Segmentation Using Foundation Models,Mulham Fawakherji; Sapthak Mohajon Turjya,,,pharos2026.txt
+2,2026,paper,FAM-Match: Fractal-Aligned Manifold Matching with Adaptive Routing Framework for Semi-Supervised Medical Image Classification,Soumyajit Gayen; Utathya Aich; Dmitrii Minenkov; Dmitrii Kaplun; Ram Sarkar,,,pharos2026.txt
+2,2026,paper,Are Natural-Domain Foundation Models Effective for Accelerated Cardiac MRI Reconstruction?,Anam Hashmi; Mayug Maniparambil; Julia Dietlmeier; Kathleen M. Curran; Noel E. O'Connor,,,pharos2026.txt
+2,2026,paper,SAM for Robust Mitochondria Instance Segmentation in Fluorescence Microscopy,Suyog Jadhav; Dilip K. Prasad; Krishna Agarwal,,,pharos2026.txt
+2,2026,paper,Towards Fair and Robust Volumetric CT Classification via KL-Regularised Group Distributionally Robust Optimisation,Samuel Johnny; Blessed Guda; Goodness Obasi; Aaron Emmanuel; Moise Busogi,,,pharos2026.txt
+2,2026,paper,A Human-in-the-Loop Framework for Efficient Prompt Selection in Microscopy Vision-Language Models,Abhiram Kandiyana; Ankur Mali; Lawrence O. Hall; Peter R. Mouton; Dmitry Goldgof,,,pharos2026.txt
+2,2026,paper,A comparison study between a machine learning model for breast cancer detection in ultrasound images and a manifold based classification of breast cancerous forms,Theodoros Karagiannis; Georgios Karagiannis; Aikaterini Skouroliakou; Elias Zois,,,pharos2026.txt
+2,2026,paper,Hierarchical Uncertainty-Aware Deep Simplex Classification for Open-Set Medical Image Recognition,Amirreza Khoshbakht; Erchan Aptoula,,,pharos2026.txt
+2,2026,paper,PHAROS-AIF-MIH: Transparent and Secure Use of AI in Medical Imaging and Healthcare,Dimitrios Kollias; Anastasios Arsenos; Stefanos Kollias,,,pharos2026.txt
+2,2026,paper,EntroMix: Clinically-Aware Self-Paced Generative Augmentation for Imbalanced Medical Image Classification,Ritik Kumar; Habibur Rahaman; Sumit Kumar Jha; Debasmita Saha; Soumen Basu; Hafizur Rahaman,,,pharos2026.txt
+2,2026,paper,ProtoMedAgent: Multimodal Clinical Interpretability via Privacy-Aware Agentic Workflows,Alvaro Lopez Pellicer; Plamen Angelov; Marwan Bukhari; Yi Li; Eduardo Soares; Jemma Kerns,,,pharos2026.txt
+2,2026,paper,Clinical Priors Guided Lung Disease Detection in 3D CT Scans,Kejin Lu; Jianfa Bai; Qingqiu Li; Runtian Yuan; Jilan Xu; Junlin Hou; Yuejie Zhang; Rui Feng,,,pharos2026.txt
+2,2026,paper,One-Shot Medical Image Segmentation via Error-driven Spatial Weighting Boosting,Takuma Ozaki; Kazuhito Hotta,,,pharos2026.txt
+2,2026,paper,Few-Shot Learning based Multimodal Skin Lesion Classification,Saptarshi Pani; Ananya Saha; Aleksandr Sinitca; Dmitrii Kaplun; Ram Sarkar,,,pharos2026.txt
+2,2026,paper,Parameter Efficient Fine-tuning for Domain-specific Gastrointestinal Disease Recognition,Sanjaya Poudel; Nikita Kunwor; Raj Simkhada; Mustafa Munir; Manish Dhakal; Khem Poudel,,,pharos2026.txt
+2,2026,paper,CrossStream-Seg: A Cross-Guided Two-Stream Learning for Boundary-Sensitive ROI Segmentation,Nasir Rahim; Muzammal Shafique; Ghaus Malik; Khalid Malik,,,pharos2026.txt
+2,2026,paper,Few-Shot Joint Segmentation and Classification of Lung Nodules in CT with Self-Supervised Correlation Transformers,Mohammad Asifur Rahim; Muhammad Awais; Mufti Mahmud,,,pharos2026.txt
+2,2026,paper,Multimodal Abnormality Classifier Using Anatomy-Guided Connection for 3D Medical Images,M. Berk Sahin; Yoshihisa Shinagawa; Halid Ziya Yerebakan; Abolfazl Hashemi; Behzad Sharif; Gerardo Hermosillo,,,pharos2026.txt
+2,2026,paper,Phase-map synthesis from magnitude-only MR images using conditional score-based diffusion models with application in training of accelerated MRI reconstruction models,M. Berk Sahin; Dilek Yalcinkaya; Abolfazl Hashemi; Behzad Sharif,,,pharos2026.txt
+2,2026,paper,OPBNet: Oscillatory Phase-Binding Networks for Interpretable Zero-Shot Medical Visual Reasoning Without Pretraining,Ayan Sar; Pranav Singh Puri; Sumit Aich; Sampurna Roy; Tanupriya Choudhury; Ajith Abraham,,,pharos2026.txt
+2,2026,paper,ARAN: Leveraging Foundation Models for Vasculature-Tree-Informed ARtery-Aware Intracranial ANeurysm Detection in 3D CTA and ToF-MRA,Muzammal Shafique; Nasir Rahim; Muhammad Saad Saeed; Ghous Malik; Khalid Malik,,,pharos2026.txt
+2,2026,paper,Temporal M-Protein Trajectory Phenotyping and Progression Risk Prediction in Monoclonal Gammopathies via Multivariate Longitudinal Machine Learning,Akshath Sharma; Tanush Shastry,,,pharos2026.txt
+2,2026,paper,Geometry-Aware Coreset Selection and Perceptual-Constrained Adversarial Attacks for Efficient and Robust Medical Imaging,Tushar Shinde,,,pharos2026.txt
+2,2026,paper,Debiasing Ultrasound Video Learning via Motion-Aware State-Space Modeling,Richa Thakur; Chetan Arora; Aditya Nigam,,,pharos2026.txt
+2,2026,paper,A Heterogeneous Ensemble for Multi-Center COVID-19 Classification from Chest CT Scans,Bhavesh Thapar; Anant Agrawal; Aadit Nilay; Mohammad Nayeem Teli,,,pharos2026.txt
+2,2026,paper,Continual Learning in 3D Vision: Mitigating Catastrophic Forgetting and Domain Shift via Deep Latent Adapters and Covariate-Guided Fusion,Paraskevi-Antonia Theofilou; Paraskevi Tzouveli; Stefanos Kollias,,,pharos2026.txt
+2,2026,paper,Learning What To Ask For When: Image Ordering for In-Context Interactive Medical Image Segmentation,Gianna Torpey; John Guttag; Hallee E. Wong,,,pharos2026.txt
+2,2026,paper,Can We Go Beyond Visual Features? Neural Tissue Relation Modeling for Relational Graph Analysis in Non-Melanoma Skin Histology,Shravan Venkatraman; Muthu Subash Kavitha; Joe Dhanith P R; V Manikandarajan; Jia Wu,,,pharos2026.txt
+2,2026,paper,IonMorphNet: Generalizable Learning of Ion Image Morphologies for Peak Picking in Mass Spectrometry Imaging,Philipp Weigand; Niels Nawrot; Nikolas Ebert; Carsten Hopf; Oliver Wasenmüller,,,pharos2026.txt
+2,2026,paper,Attention Consistent Longitudinal Medical Visual Question Answering Guided by Vision Foundation Models,Jialin Wu; Qianru Zhang; Georges El Fakhri; Xiaofeng Liu,,,pharos2026.txt
+2,2026,paper,Halfway to 3D: Ensembling 2.5D and 3D Models for Robust COVID-19 CT Diagnosis,Tuan-Anh Yang; Bao V. Q. Bui; Chanh-Quang Vo-Van; Truong-Son Hy,,,pharos2026.txt
+2,2026,paper,Machine Learning-Based Localization of Point Sources in Photon Scattering Medical Imaging,Fengyuan Ye; Marta Vallejo,,,pharos2026.txt
+2,2026,paper,Physics-Grounded Interpretable Semi-Supervised Medical Image Segmentation via Annotation-Free Structure Tensor Regularization,Jiahui Zheng; Yan Chen,,,pharos2026.txt
+2,2026,paper,A Robust Spatial-Temporal Multitask Deep Learning Pipeline to Predict CT Perfusion Parameters,Boan Zhu; Bohuai Wu; Elizabeth Tong; S.-H. Gary Chan,,,pharos2026.txt

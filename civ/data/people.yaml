@@ -1,0 +1,36 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:dan-roth-dblprxdanroth, dblp: "r/DanRoth"}
+  - {id: name:fei-wu-dblpiexdcfeyb, dblp: "84/3254-1"}
+  - {id: name:hongming-zhang-dblpeixifjyj, dblp: "48/859-9"}
+  - {id: name:hongxia-yang-dblpgjxdadg, dblp: "69/3036"}
+  - {id: name:jianke-zhu-dblpbaxeabg, dblp: "10/4016"}
+  - {id: name:jin-yu-dblpadxfbac, dblp: "03/5102"}
+  - {id: name:kun-kuang-dblpbjexecefyb, dblp: "194/4245-1"}
+  - {id: name:matthew-j-vowels-dblpcfexbcag, dblp: "254/1206"}
+  - {id: name:necati-cihan-camgoz-dblpbgaxcicd, dblp: "160/2823"}
+  - {id: name:pranoy-panda-dblpcdcxceef, dblp: "232/2445"}
+  - {id: name:qinghao-huang-dblpcgaxaegj, dblp: "260/0469"}
+  - {id: name:richard-bowden-dblpbxrichardbowden, dblp: "b/RichardBowden"}
+  - {id: name:sai-srinivas-kancheti-dblpchhxfdjd, dblp: "277/5393"}
+  - {id: name:shengyu-zhang-dblpehxdefjyb, dblp: "47/3459-1"}
+  - {id: name:siliang-tang-dblpeexfgjd, dblp: "44/5693"}
+  - {id: name:tan-jiang-dblpcgaxacbg, dblp: "260/0216"}
+  - {id: name:tan-wang-dblpbixgidj, dblp: "18/6839"}
+  - {id: name:vineeth-n-balasubramanian-dblpiixegjb, dblp: "88/4691"}
+  - {id: name:xinran-zhao-dblpbffxafgc, dblp: "155/0562"}
+  - {id: name:yangqiu-song-dblpigxcbfj, dblp: "86/2159"}
+  - {id: name:yi-yang-dblpddxeifeyb, dblp: "33/4854-1"}
+  - {id: name:yintong-huo-dblpcibxghga, dblp: "281/6760"}
+  - {id: name:zhou-zhao-dblphfxhhifyb, dblp: "75/7785-1"}
+  - {id: name:ziqi-tan-dblpcfjxjjhc, dblp: "259/9972"}

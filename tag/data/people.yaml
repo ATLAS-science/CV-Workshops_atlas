@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ainkaran-santhirasekaram-dblpdaexeaed, dblp: "304/4043"}
+  - {id: name:amit-chattopadhyay-dblpaixbbbij, dblp: "08/11189"}
+  - {id: name:andac-demir-dblpcebxdija, dblp: "241/3890"}
+  - {id: name:andrea-g-rockall-dblpbihxgccb, dblp: "187/6221"}
+  - {id: name:audun-myers-dblpcdjxgedc, dblp: "239/6432"}
+  - {id: name:avinash-kori-dblpcbfxdhgd, dblp: "215/3763"}
+  - {id: name:bastian-rieck-dblpbbjxiiga, dblp: "119/8860"}
+  - {id: name:ben-glocker-dblpigxcija, dblp: "86/2890"}
+  - {id: name:bulent-kiziltan-dblpddcxfcdj, dblp: "332/5239"}
+  - {id: name:christina-m-cole-dblpddexeeed, dblp: "334/4443"}
+  - {id: name:christopher-peterson-dblpjixdajb, dblp: "98/3091"}
+  - {id: name:davis-brown-dblpdaexdbee, dblp: "304/3144"}
+  - {id: name:elie-massaad-dblpdefxihcg, dblp: "345/8726"}
+  - {id: name:francesca-toni-dblptxfrancescatoni, dblp: "t/FrancescaToni"}
+  - {id: name:francisco-acosta-dblpbjxjfig, dblp: "19/9586"}
+  - {id: name:henry-kvinge-dblpccdxedfg, dblp: "223/4356"}
+  - {id: name:huma-jamil-dblpcjdxihie, dblp: "293/8784"}
+  - {id: name:kalyan-varma-nadimpalli-dblpddhxjjfd, dblp: "337/9953"}
+  - {id: name:khanh-dao-duc-dblpbgbxeafh, dblp: "161/4057"}
+  - {id: name:manu-s-madhav-dblpddexbehg, dblp: "334/1476"}
+  - {id: name:mathias-winkler-dblpdaexdgde, dblp: "304/3634"}
+  - {id: name:michael-kirby-dblphjxcjhg, dblp: "79/2976"}
+  - {id: name:nathaniel-blanchard-dblpbefxhhcj, dblp: "145/7729"}
+  - {id: name:nina-miolane-dblpbgbxiejd, dblp: "161/8493"}
+  - {id: name:sebastian-kurtek-dblpbjxfjjh, dblp: "19/5997"}
+  - {id: name:sophia-sanborn-dblpcbcxfbdh, dblp: "212/5137"}
+  - {id: name:tegan-emerson-dblpbfjxjfja, dblp: "159/9590"}
+  - {id: name:turgay-caglar-dblpdegxabhd, dblp: "346/0173"}
+  - {id: name:yajing-liu-dblpiaxbageg, dblp: "80/10646"}
+  - {id: name:yi-tang-chen-dblpdfexibdc, dblp: "354/8132"}

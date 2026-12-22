@@ -1,0 +1,48 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmed-bilal-ashraf-dblpbjxgcci, dblp: "19/6228"}
+  - {id: name:ajmal-mian-dblpgdxiah, dblp: "63/807"}
+  - {id: name:alessandro-l-koerich-dblpdhxeddf, dblp: "37/4335"}
+  - {id: name:alex-mihailidis-dblpjdxbggi, dblp: "93/1668"}
+  - {id: name:aniket-bera-dblpjdxbbehg, dblp: "93/11476"}
+  - {id: name:anindya-das-antar-dblpccjxbjdf, dblp: "229/1935"}
+  - {id: name:ankith-jain-rakesh-kumar-dblpcefxcjei, dblp: "245/2948"}
+  - {id: name:azin-asgarian-dblpcafxdccg, dblp: "205/3226"}
+  - {id: name:babak-taati-dblpdcxebbg, dblp: "32/4116"}
+  - {id: name:bir-bhanu-dblpbxbirbhanu, dblp: "b/BirBhanu"}
+  - {id: name:daniel-s-messinger-dblpeaxjfbe, dblp: "40/9514"}
+  - {id: name:dinesh-manocha-dblpmxdineshmanocha, dblp: "m/DineshManocha"}
+  - {id: name:eric-granger-dblpigxcdag, dblp: "86/2306"}
+  - {id: name:gang-ren-dblphfxdjdbye, dblp: "75/3931-4"}
+  - {id: name:ghulam-mubashar-hassan-dblpfdxciae, dblp: "53/2804"}
+  - {id: name:jeffrey-f-cohn-dblpfexbbhb, dblp: "54/1171"}
+  - {id: name:justine-cassell-dblpgbxbgde, dblp: "61/1634"}
+  - {id: name:katherine-b-martin-dblpcfaxfeif, dblp: "250/5485"}
+  - {id: name:kenneth-m-prkachin-dblpjhxhfgg, dblp: "97/7566"}
+  - {id: name:m-erin-browne-dblpcdhxbdjc, dblp: "237/1392"}
+  - {id: name:marco-pedersoli-dblpibxefad, dblp: "81/4503"}
+  - {id: name:md-atiqur-rahman-ahad-dblpaexbbfi, dblp: "04/1158"}
+  - {id: name:mitsunori-ogihara-dblpoxmitsunoriogihara, dblp: "o/MitsunoriOgihara"}
+  - {id: name:muhammad-haseeb-aslam-dblpcbgxeegj, dblp: "216/4469"}
+  - {id: name:muhammad-osama-zeeshan-dblpdabxdcaa, dblp: "301/3200"}
+  - {id: name:omar-peraza-dblpcfaxfffi, dblp: "250/5558"}
+  - {id: name:omar-shahid-dblpcfaxffgi, dblp: "250/5568"}
+  - {id: name:rajkumar-theagarajan-dblpbjcxehhe, dblp: "192/4774"}
+  - {id: name:sania-zahan-dblpdbaxgbeg, dblp: "310/6146"}
+  - {id: name:shun-zhao-dblpcdhxbeaf, dblp: "237/1405"}
+  - {id: name:simon-bacon-dblpbdcxjifi, dblp: "132/9858"}
+  - {id: name:syed-zulqarnain-gilani-dblpedxheah, dblp: "43/7407"}
+  - {id: name:tanmay-randhavane-dblpbegxaajc, dblp: "146/0092"}
+  - {id: name:thomas-hadjistavropoulos-dblpcdhxbecc, dblp: "237/1422"}
+  - {id: name:xiang-xiang-dblpidxcgigyb, dblp: "83/2686-1"}
+  - {id: name:zakia-hammal-dblpfjxfcei, dblp: "59/5248"}

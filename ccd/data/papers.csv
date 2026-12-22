@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Recovering spectral reflectance under commonly available lighting conditions,Jun Jiang; Jinwei Gu,,,ccd2012.txt
+1,2012,paper,Geometry-corrected light field rendering for creating a holographic stereogram,Joel Jurik; Thomas Burnett; Michael Klug; Paul E. Debevec,,,ccd2012.txt
+1,2012,paper,Capturing relightable images using computer monitors,Prabath Gunawardane; Steven Scher; James Davis,,,ccd2012.txt
+1,2012,paper,"Light field denoising, light field superresolution and stereo camera based refocussing using a GMM light field patch prior",Kaushik Mitra; Ashok Veeraraghavan,,,ccd2012.txt
+1,2012,paper,A kaleidoscopic approach to surround geometry and reflectance acquisition,Ivo Ihrke; Ilya Reshetouski; Alkhazur Manakov; Art Tevs; Michael Wand; Hans-Peter Seidel,,,ccd2012.txt
+2,2013,paper,Projection Based Real-Time Material Appearance Manipulation,Toshiyuki Amano,,,ccd2013.txt
+2,2013,paper,Practical Non-linear Photometric Projector Compensation,Anselm Grundhöfer,,,ccd2013.txt
+2,2013,paper,Physical Avatars in a Projector-Camera Tangible User Interface Enhance Quantitative Simulation Analysis and Engagement,Joshua D. Nasman; Barbara Cutler,,,ccd2013.txt
+2,2013,paper,Optical Computing System for Fast Non-uniform Image Deblurring,Tao Yue; Jin-Li Suo; Xiangyang Ji; Qionghai Dai,,,ccd2013.txt
+2,2013,paper,An Analysis of Focus Sweep for Improved 2D Motion Invariance,Yosuke Bando,,,ccd2013.txt
+2,2013,paper,Design of a Chromatic 3D Camera with an End-to-End Performance Model Approach,Pauline Trouvé; Frédéric Champagnat; Guy Le Besnerais; Guillaume Druart; Jérôme Idier,,,ccd2013.txt
+3,2014,paper,A Novel HDR Depth Camera for Real-Time 3D 360° Panoramic Vision,Ahmed Nabil Belbachir; Stephan Schraml; Manfred Mayerhofer; Michael Hofstätter,,,ccd2014.txt
+3,2014,paper,Separating Texture and Illumination for Single-Shot Structured Light Reconstruction,Minh Vo; Srinivasa G. Narasimhan; Yaser Sheikh,,,ccd2014.txt
+3,2014,paper,Light Field Scale-Depth Space Transform for Dense Depth Estimation,Ivana Tosic; Kathrin Berkner,,,ccd2014.txt
+3,2014,paper,Projection Center Calibration for a Co-located Projector Camera System,Toshiyuki Amano,,,ccd2014.txt
+3,2014,paper,Dictionary Learning Based Color Demosaicing for Plenoptic Cameras,Xiang Huang; Oliver Cossairt,,,ccd2014.txt
+4,2015,paper,SparkleVision: Seeing the world through random specular microfacets,Zhengdong Zhang; Phillip Isola; Edward H. Adelson,,,ccd2015.txt
+4,2015,paper,Efficient 3D kernel estimation for non-uniform camera shake removal using perpendicular camera system,Tao Yue; Jin-Li Suo; Qionghai Dai,,,ccd2015.txt
+4,2015,paper,Reconstruction-free inference on compressive measurements,Suhas Lohit; Kuldeep Kulkarni; Pavan K. Turaga; Jian Wang; Aswin C. Sankaranarayanan,,,ccd2015.txt
+4,2015,paper,Dense sampling of 3D color transfer functions using HDR photography,Marcel Heinz; Guido Brunnett,,,ccd2015.txt
+4,2015,paper,Fresnel lens imaging with post-capture image processing,Artem V. Nikonorov; Roman V. Skidanov; Vladimir Fursov; Maksim V. Petrov; Sergey A. Bibikov; Yuriy V. Yuzifovich,,,ccd2015.txt
+4,2015,paper,Video stitching with spatial-temporal content-preserving warping,Wei Jiang; Jinwei Gu,,,ccd2015.txt
+4,2015,paper,Video compressive sensing with on-chip programmable subsampling,Leonidas Spinoulas; Kuan He; Oliver Cossairt; Aggelos K. Katsaggelos,,,ccd2015.txt
+4,2015,paper,Fast single-frequency time-of-flight range imaging,Ryan Crabb; Roberto Manduchi,,,ccd2015.txt
+4,2015,paper,High Speed Sequential Illumination With Electronic Rolling Shutter Cameras,Matis Hudon; Paul Kerbiriou; Arno Schubert; Kadi Bouatouch,,,ccd2015.txt
+5,2016,paper,Depth Camera Based on Color-Coded Aperture,Vladimir Paramonov; Ivan Panchenko; Victor Bucha; Andrey Drogolyub; Sergey Zagoruyko,,,ccd2016.txt
+5,2016,paper,SparkleGeometry: Glitter Imaging for 3D Point Tracking,Abby Stylianou; Robert Pless,,,ccd2016.txt
+5,2016,paper,Time-Offset Conversations on a Life-Sized Automultiscopic Projector Array,Andrew Jones; Koki Nagano; Jay Busch; Xueming Yu; Hsuan-Yueh Peng; Joseph Barreto; Oleg Alexander; Mark T. Bolas; Paul E. Debevec; Jonas Unger,,,ccd2016.txt
+5,2016,paper,Avoiding the Deconvolution: Framework Oriented Color Transfer for Enhancing Low-Light Images,Laura Florea; Corneliu Florea; Ciprian Ionascu,,,ccd2016.txt
+5,2016,paper,Power-Efficient Cameras Using Natural Image Statistics,Roni Feldman; Yair Weiss; Yonina C. Eldar,,,ccd2016.txt
+5,2016,paper,Strategies for Resolving Camera Metamers Using 3+1 Channel,Dilip K. Prasad,,,ccd2016.txt
+6,2017,paper,Intel(R) RealSense(TM) Stereoscopic Depth Cameras,Leonid Keselman; John Iselin Woodfill; Anders Grunnet-Jepsen; Achintya Bhowmik,,,ccd2017.txt
+6,2017,paper,Compressive Light Field Reconstructions Using Deep Learning,Mayank Gupta; Arjun Jauhari; Kuldeep Kulkarni; Suren Jayasuriya; Alyosha C. Molnar; Pavan K. Turaga,,,ccd2017.txt
+6,2017,paper,Generating 5D Light Fields in Scattering Media for Representing 3D Images,Eri Yuasa; Fumihiko Sakaue; Jun Sato,,,ccd2017.txt
+6,2017,paper,The Stereoscopic Zoom,Sergi Pujades; Frederic Devernay; Laurent Boiron; Rémi Ronfard,,,ccd2017.txt
+7,2018,paper,Space-Time-Brightness Sampling Using an Adaptive Pixel-Wise Coded Exposure,Hajime Nagahara; Toshiki Sonoda; Dengyu Liu; Jinwei Gu,,,ccd2018.txt
+7,2018,paper,Multi-Capture Dynamic Calibration of Multi-Camera Systems,Avinash Kumar; Manjula Gururaj; Kalpana Seshadrinathan; Ramkumar Narayanswamy,,,ccd2018.txt
+7,2018,paper,Jittered Exposures for Image Super-Resolution,Nianyi Li; Scott McCloskey; Jingyi Yu,,,ccd2018.txt

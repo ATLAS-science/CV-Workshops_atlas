@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Measuring the Effects of Temporal Coherence in Depth Estimation for Dynamic Scenes,Iraklis Tsekourakis; Philippos Mordohai,,,pcv2019.txt
+1,2019,paper,IsMo-GAN: Adversarial Learning for Monocular Non-Rigid 3D Reconstruction,Soshi Shimada; Vladislav Golyanik; Christian Theobalt; Didier Stricker,,,pcv2019.txt
+1,2019,paper,"Learn Stereo, Infer Mono: Siamese Networks for Self-Supervised, Monocular, Depth Estimation",Matan Goldman; Tal Hassner; Shai Avidan,,,pcv2019.txt
+1,2019,paper,Robustifying Relative Orientations With Respect to Repetitive Structures and Very Short Baselines for Global SfM,Xin Wang; Teng Xiao; Michael Gruber; Christian Heipke,,,pcv2019.txt
+1,2019,paper,A Digital Image Processing Pipeline for Modelling of Realistic Noise in Synthetic Images,Oleksandra Bielova; Ronny Hänsch; Andreas Ley; Olaf Hellwich,,,pcv2019.txt
+2,2023,paper,DeFlow: Self-supervised 3D Motion Estimation of Debris Flow,Liyuan Zhu; Yuru Jia; Shengyu Huang; Nicholas Meyer; Andreas Wieser; Konrad Schindler; Jordan Aaron,,,pcv2023.txt
+2,2023,paper,Pointless Global Bundle Adjustment With Relative Motions Hessians,Ewelina Rupnik; Marc Pierrot-Deseilligny,,,pcv2023.txt
+2,2023,paper,PSMNet-FusionX3: LiDAR-Guided Deep Learning Stereo Dense Matching On Aerial Images,Teng Wu; Bruno Vallet; Marc Pierrot-Deseilligny,,,pcv2023.txt
+2,2023,paper,TransFusion: Multi-modal Fusion Network for Semantic Segmentation,Abhisek Maiti; Sander Oude Elberink; George Vosselman,,,pcv2023.txt
+2,2023,paper,Scan2LoD3: Reconstructing semantic 3D building models at LoD3 using ray casting and Bayesian networks,Olaf Wysocki; Yan Xia; Magdalena Wysocki; Eleonora Grilli; Ludwig Hoegner; Daniel Cremers; Uwe Stilla,,,pcv2023.txt
+2,2023,paper,Few-Shot Depth Completion Using Denoising Diffusion Probabilistic Model,Weihang Ran; Wei Yuan; Ryosuke Shibasaki,,,pcv2023.txt
+2,2023,paper,Fusion-SUNet: Spatial Layout Consistency for 3D Semantic Segmentation,Maryam Jameela; Gunho Sohn; Sunghwan Yoo,,,pcv2023.txt
+2,2023,paper,Human Vision Based 3D Point Cloud Semantic Segmentation of Large-Scale Outdoor Scenes,Sunghwan Yoo; Yeonjeong Jeong; Maryam Jameela; Gunho Sohn,,,pcv2023.txt

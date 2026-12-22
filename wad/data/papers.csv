@@ -1,0 +1,125 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,The ApolloScape Dataset for Autonomous Driving,Xinyu Huang; Xinjing Cheng; Qichuan Geng; Binbin Cao; Dingfu Zhou; Peng Wang; Yuanqing Lin; Ruigang Yang,,,wad2018.txt
+1,2018,paper,Scene Understanding Networks for Autonomous Driving Based on Around View Monitoring System,JeongYeol Baek; Ioana Veronica Chelu; Livia Iordache; Vlad Paunescu; HyunJoo Ryu; Alexandru Ghiuta; Andrei Petreanu; YunSung Soh; Andrei Leica; ByeongMoon Jeon,,,wad2018.txt
+1,2018,paper,Training Deep Networks With Synthetic Data: Bridging the Reality Gap by Domain Randomization,Jonathan Tremblay; Aayush Prakash; David Acuna; Mark Brophy; Varun Jampani; Cem Anil; Thang To; Eric Cameracci; Shaad Boochoon; Stan Birchfield,,,wad2018.txt
+1,2018,paper,On the Iterative Refinement of Densely Connected Representation Levels for Semantic Segmentation,Arantxa Casanova; Guillem Cucurull; Michal Drozdzal; Adriana Romero; Yoshua Bengio,,,wad2018.txt
+1,2018,paper,Minimizing Supervision for Free-Space Segmentation,Satoshi Tsutsui; Tommi Kerola; Shunta Saito; David J. Crandall,,,wad2018.txt
+1,2018,paper,Error Correction for Dense Semantic Image Labeling,Yu-Hui Huang; Xu Jia; Stamatios Georgoulis; Tinne Tuytelaars; Luc Van Gool,,,wad2018.txt
+1,2018,paper,On the Importance of Stereo for Accurate Depth Estimation: An Efficient Semi-Supervised Deep Neural Network Approach,Nikolai Smolyanskiy; Alexey Kamenev; Stan Birchfield,,,wad2018.txt
+1,2018,paper,Accurate Deep Direct Geo-Localization From Ground Imagery and Phone-Grade GPS,Shaohui Sun; Ramesh Sarukkai; Jack Kwok; Vinay D. Shet,,,wad2018.txt
+1,2018,paper,Efficient and Safe Vehicle Navigation Based on Driver Behavior Classification,Ernest Cheung; Aniket Bera; Dinesh Manocha,,,wad2018.txt
+1,2018,paper,Detection of Distracted Driver Using Convolutional Neural Network,Bhakti Baheti; Suhas S. Gajre; Sanjay N. Talbar,,,wad2018.txt
+1,2018,paper,Classifying Group Emotions for Socially-Aware Autonomous Vehicle Navigation,Aniket Bera; Tanmay Randhavane; Austin Wang; Dinesh Manocha; Emily Kubin; Kurt Gray,,,wad2018.txt
+1,2018,paper,"AutonoVi-Sim: Autonomous Vehicle Simulation Platform With Weather, Sensing, and Traffic Control",Andrew Best; Sahil Narang; Lucas Pasqualin; Daniel Barber; Dinesh Manocha,,,wad2018.txt
+1,2018,paper,Learning Hierarchical Models for Class-Specific Reconstruction From Natural Data,Arun C. S. Kumar; Suchendra M. Bhandarkar; Mukta Prasad,,,wad2018.txt
+1,2018,paper,Subset Replay Based Continual Learning for Scalable Improvement of Autonomous Systems,Pratik Prabhanjan Brahma; Adrienne Othon,,,wad2018.txt
+2,2019,paper,Complexer YOLO: Real-Time 3D Object Detection and Tracking on Semantic Point Clouds,Martin Simon; Karl Amende; Andrea Kraus; Jens Honer; Timo Sämann; Hauke Kaulbersch; Stefan Milz; Horst-Michael Gross,,,wad2019.txt
+2,2019,paper,MultiNet++: Multi-Stream Feature Aggregation and Geometric Loss Strategy for Multi-Task Learning,Sumanth Chennupati; Ganesh Sistu; Senthil Kumar Yogamani; Samir A. Rawashdeh,,,wad2019.txt
+2,2019,paper,Unsupervised Domain Adaptation for Semantic Segmentation of Urban Scenes,Matteo Biasetton; Umberto Michieli; Gianluca Agresti; Pietro Zanuttigh,,,wad2019.txt
+2,2019,paper,RailSem19: A Dataset for Semantic Rail Scene Understanding,Oliver Zendel; Markus Murschitz; Marcel Zeilinger; Daniel Steininger; Sara Abbasi; Csaba Beleznai,,,wad2019.txt
+2,2019,paper,Sensor Fusion for Joint 3D Object Detection and Semantic Segmentation,Gregory P. Meyer; Jake Charland; Darshan Hegde; Ankit Laddha; Carlos Vallespi-Gonzalez,,,wad2019.txt
+2,2019,paper,6D-VNet: End-to-End 6-DoF Vehicle Pose Estimation From Monocular RGB Images,Di Wu; Zhaoyong Zhuang; Canqun Xiang; Wenbin Zou; Xia Li,,,wad2019.txt
+2,2019,paper,RGB-D Indoor Mapping Using Deep Features,Oguzhan Guclu; Ali Caglayan; Ahmet Burak Can,,,wad2019.txt
+2,2019,paper,DistanceNet: Estimating Traveled Distance From Monocular Images Using a Recurrent Convolutional Neural Network,Robin Kreuzig; Matthias Ochs; Rudolf Mester,,,wad2019.txt
+2,2019,paper,ROADS: Randomization for Obstacle Avoidance and Driving in Simulation,Samira Pouyanfar; Muneeb Saleem; Nikhil George; Shu-Ching Chen,,,wad2019.txt
+2,2019,paper,Real-Time Physics-Based Removal of Shadows and Shading From Road Surfaces,Bruce A. Maxwell; Casey A. Smith; Maan Qraitem; Spencer Whitt; Ross Messing; Nicholas Thien; Richard M. Friedhoff,,,wad2019.txt
+2,2019,paper,Spatial Sampling Network for Fast Scene Understanding,Davide Mazzini; Raimondo Schettini,,,wad2019.txt
+2,2019,paper,Attentional PointNet for 3D-Object Detection in Point Clouds,Anshul Paigwar; Özgür Erkent; Christian Wolf; Christian Laugier,,,wad2019.txt
+2,2019,paper,Accurate Visual Localization for Automotive Applications,Eli Brosh; Matan Friedmann; Ilan Kadar; Lev Yitzhak Lavy; Elad Levi; Shmuel Rippa; Yair Lempert; Bruno Fernandez-Ruiz; Roei Herzig; Trevor Darrell,,,wad2019.txt
+2,2019,paper,DSCnet: Replicating Lidar Point Clouds With Deep Sensor Cloning,Paden Tomasello; Sammy Sidhu; Anting Shen; Matthew W. Moskewicz; Nobie Redmon; Gayatri Joshi; Romi Phadte; Paras Jain; Forrest N. Iandola,,,wad2019.txt
+2,2019,paper,Attention-Based Hierarchical Deep Reinforcement Learning for Lane Change Behaviors in Autonomous Driving,Yilun Chen; Chiyu Dong; Praveen Palanisamy; Priyantha Mudalige; Katharina Muelling; John M. Dolan,,,wad2019.txt
+2,2019,paper,Arguing Machines: Human Supervision of Black Box AI Systems That Make Life-Critical Decisions,Lex Fridman; Li Ding; Benedikt Jenik; Bryan Reimer,,,wad2019.txt
+3,2020,paper,SMOKE: Single-Stage Monocular 3D Object Detection via Keypoint Estimation,Zechen Liu; Zizhang Wu; Roland Tóth,,,wad2020.txt
+3,2020,paper,Wasserstein Loss based Deep Object Detection,Yuzhuo Han; Xiaofeng Liu; Zhenfei Sheng; Yutao Ren; Xu Han; Jane You; Risheng Liu; Zhongxuan Luo,,,wad2020.txt
+3,2020,paper,Learning Depth-Guided Convolutions for Monocular 3D Object Detection,Mingyu Ding; Yuqi Huo; Hongwei Yi; Zhe Wang; Jianping Shi; Zhiwu Lu; Ping Luo,,,wad2020.txt
+3,2020,paper,Feudal Steering: Hierarchical Learning for Steering Angle Prediction,Faith M. Johnson; Kristin J. Dana,,,wad2020.txt
+3,2020,paper,Self-supervised Object Motion and Depth Estimation from Video,Qi Dai; Vaishakh Patil; Simon Hecker; Dengxin Dai; Luc Van Gool; Konrad Schindler,,,wad2020.txt
+3,2020,paper,End-to-End Lane Marker Detection via Row-wise Classification,Seungwoo Yoo; Heeseok Lee; Heesoo Myeong; Sungrack Yun; Hyoungwoo Park; Janghoon Cho; Duck Hoon Kim,,,wad2020.txt
+3,2020,paper,An Extensible Multi-Sensor Fusion Framework for 3D Imaging,Talha Ahmad Siddiqui; Rishi Madhok; Matthew O'Toole,,,wad2020.txt
+3,2020,paper,Topometric Imitation Learning For Route Following Under Appearance Change,Shaojun Cai; Yingjia Wan,,,wad2020.txt
+4,2021,paper,Occlusion Guided Scene Flow Estimation on 3D Point Clouds,Bojun Ouyang; Dan Raviv,,,wad2021.txt
+4,2021,paper,Rethinking of Radar's Role: A Camera-Radar Dataset and Systematic Annotator via Coordinate Alignment,Yizhou Wang; Gaoang Wang; Hung-Min Hsu; Hui Liu; Jenq-Neng Hwang,,,wad2021.txt
+4,2021,paper,Video Class Agnostic Segmentation Benchmark for Autonomous Driving,Mennatullah Siam; Alex Kendall; Martin Jägersand,,,wad2021.txt
+4,2021,paper,Latent Space Regularization for Unsupervised Domain Adaptation in Semantic Segmentation,Francesco Barbato; Marco Toldo; Umberto Michieli; Pietro Zanuttigh,,,wad2021.txt
+4,2021,paper,Soft Cross Entropy Loss and Bottleneck Tri-Cost Volume for Efficient Stereo Depth Prediction,Tyler Nuanes; Matt Elsey; Aswin Sankaranarayanan; John Shen,,,wad2021.txt
+4,2021,paper,Accurate 3D Object Detection Using Energy-Based Models,Fredrik K. Gustafsson; Martin Danelljan; Thomas B. Schön,,,wad2021.txt
+4,2021,paper,MVFuseNet: Improving End-to-End Object Detection and Motion Forecasting Through Multi-View Fusion of LiDAR Data,Ankit Laddha; Shivam Gautam; Stefan Palombo; Shreyash Pandey; Carlos Vallespi-Gonzalez,,,wad2021.txt
+4,2021,paper,RAD: Realtime and Accurate 3D Object Detection on Embedded Systems,Hamed H. Aghdam; Elnaz Jahani Heravi; Selameab S. Demilew; Robert Laganière,,,wad2021.txt
+4,2021,paper,Semi-Synthesis: A Fast Way To Produce Effective Datasets for Stereo Matching,Ju He; Enyu Zhou; Liusheng Sun; Fei Lei; Chenyang Liu; Wenxiu Sun,,,wad2021.txt
+4,2021,paper,LCCNet: LiDAR and Camera Self-Calibration Using Cost Volume Network,Xudong Lv; Boya Wang; Ziwen Dou; Dong Ye; Shuo Wang,,,wad2021.txt
+4,2021,paper,Multi-Task Learning With Attention for End-to-End Autonomous Driving,Keishi Ishihara; Anssi Kanervisto; Jun Miura; Ville Hautamäki,,,wad2021.txt
+5,2022,paper,Reconstruct from Top View: A 3D Lane Detection Approach based on Geometry Structure Prior,Chenguang Li; Jia Shi; Ya Wang; Guangliang Cheng,,,wad2022.txt
+5,2022,paper,Multi-level Domain Adaptation for Lane Detection,Chenguang Li; Boheng Zhang; Jia Shi; Guangliang Cheng,,,wad2022.txt
+5,2022,paper,PseudoProp: Robust Pseudo-Label Generation for Semi-Supervised Object Detection in Autonomous Driving Systems,Shu Hu; Chun-Hao Liu; Jayanta Dutta; Ming-Ching Chang; Siwei Lyu; Naveen Ramakrishnan,,,wad2022.txt
+5,2022,paper,Performance Prediction for Semantic Segmentation by a Self-Supervised Image Reconstruction Decoder,Andreas Bär; Marvin Klingner; Jonas Löhdefink; Fabian Hüger; Peter Schlicht; Tim Fingscheidt,,,wad2022.txt
+5,2022,paper,Raising context awareness in motion forecasting,Hedi Ben-Younes; Éloi Zablocki; Mickaël Chen; Patrick Pérez; Matthieu Cord,,,wad2022.txt
+5,2022,paper,PointMotionNet: Point-Wise Motion Learning for Large-Scale LiDAR Point Clouds Sequences,Jun Wang; Xiaolong Li; Alan Sullivan; A. Lynn Abbott; Siheng Chen,,,wad2022.txt
+5,2022,paper,Towards Robust Semantic Segmentation of Accident Scenes via Multi-Source Mixed Sampling and Meta-Learning,Xinyu Luo; Jiaming Zhang; Kailun Yang; Alina Roitberg; Kunyu Peng; Rainer Stiefelhagen,,,wad2022.txt
+5,2022,paper,RoadSaW: A Large-Scale Dataset for Camera-Based Road Surface and Wetness Estimation,Kai Cordes; Christoph Reinders; Paul Hindricks; Jonas Lammers; Bodo Rosenhahn; Hellward Broszio,,,wad2022.txt
+5,2022,paper,K-Lane: Lidar Lane Dataset and Benchmark for Urban Roads and Highways,Dong-Hee Paek; Seung-Hyun Kong; Kevin Tirta Wijaya,,,wad2022.txt
+5,2022,paper,H-Net: Unsupervised Attention-based Stereo Depth Estimation Leveraging Epipolar Geometry,Baoru Huang; Jian-Qing Zheng; Stamatia Giannarou; Daniel S. Elson,,,wad2022.txt
+5,2022,paper,Trust Your IMU: Consequences of Ignoring the IMU Drift,Marcus Valtonen Örnhag; Patrik Persson; Mårten Wadenbäck; Kalle Åström; Anders Heyden,,,wad2022.txt
+5,2022,paper,Multi-modal 3D Human Pose Estimation with 2D Weak Supervision in Autonomous Driving,Jingxiao Zheng; Xinwei Shi; Alexander N. Gorban; Junhua Mao; Yang Song; Charles R. Qi; Ting Liu; Visesh Chari; Andre Cornman; Yin Zhou; Congcong Li; Dragomir Anguelov,,,wad2022.txt
+5,2022,paper,Anomaly Detection in Autonomous Driving: A Survey,Daniel Bogdoll; Maximilian Nitsche; J. Marius Zöllner,,,wad2022.txt
+5,2022,paper,TripletTrack: 3D Object Tracking using Triplet Embeddings and LSTM,Nicola Marinello; Marc Proesmans; Luc Van Gool,,,wad2022.txt
+5,2022,paper,Scene Representation in Bird's-Eye View from Surrounding Cameras with Transformers,Yun Zhao; Yu Zhang; Zhan Gong; Hong Zhu,,,wad2022.txt
+5,2022,paper,CarlaScenes: A synthetic dataset for odometry in autonomous driving,Andreas Kloukiniotis; Andreas Papandreou; Christos Anagnostopoulos; Aris S. Lalos; Petros Kapsalas; Duong Nguyen Van; Konstantinos Moustakas,,,wad2022.txt
+5,2022,paper,Proposal-free Lidar Panoptic Segmentation with Pillar-level Affinity,Qi Chen; Sourabh Vora,,,wad2022.txt
+5,2022,paper,MUTR3D: A Multi-camera Tracking Framework via 3D-to-2D Queries,Tianyuan Zhang; Xuanyao Chen; Yue Wang; Yilun Wang; Hang Zhao,,,wad2022.txt
+6,2023,paper,DPPD: Deformable Polar Polygon Object Detection,Yang Zheng; Oles Andrienko; Yonglei Zhao; Minwoo Park; Trung Pham,,,wad2023.txt
+6,2023,paper,Joint Camera and LiDAR Risk Analysis,Oliver Zendel; Johannes Huemer; Markus Murschitz; Gustavo Fernández Domínguez; Amadeus Lobe,,,wad2023.txt
+6,2023,paper,Exploiting the Complementarity of 2D and 3D Networks to Address Domain-Shift in 3D Semantic Segmentation,Adriano Cardace; Pierluigi Zama Ramirez; Samuele Salti; Luigi Di Stefano,,,wad2023.txt
+6,2023,paper,Training Strategies for Vision Transformers for Object Detection,Apoorv Singh,,,wad2023.txt
+6,2023,paper,EGA-Depth: Efficient Guided Attention for Self-Supervised Multi-Camera Depth Estimation,Yunxiao Shi; Hong Cai; Amin Ansari; Fatih Porikli,,,wad2023.txt
+6,2023,paper,Improving Rare Classes on nuScenes LiDAR segmentation Through Targeted Domain Adaptation,Vickram Rajendran; Chuck Tang; Frits van Paasschen,,,wad2023.txt
+6,2023,paper,Does Image Anonymization Impact Computer Vision Training?,Håkon Hukkelås; Frank Lindseth,,,wad2023.txt
+6,2023,paper,MotionTrack: End-to-End Transformer-based Multi-Object Tracking with LiDAR-Camera Fusion,Ce Zhang; Chengjie Zhang; Yiluan Guo; Lingji Chen; Michael Happold,,,wad2023.txt
+6,2023,paper,HazardNet: Road Debris Detection by Augmentation of Synthetic Models,Tae Eun Choe; Jane Wu; Xiaolin Lin; Karen Kwon; Minwoo Park,,,wad2023.txt
+6,2023,paper,FUTR3D: A Unified Sensor Fusion Framework for 3D Detection,Xuanyao Chen; Tianyuan Zhang; Yue Wang; Yilun Wang; Hang Zhao,,,wad2023.txt
+6,2023,paper,RadarGNN: Transformation Invariant Graph Neural Network for Radar-based Perception,Felix Fent; Philipp Bauerschmidt; Markus Lienkamp,,,wad2023.txt
+6,2023,paper,MobileDeRainGAN: An Efficient Semi-Supervised Approach to Single Image Rain Removal for Task-Driven Applications,Ruphan Swaminathan; Pradyot V. N. Korupolu,,,wad2023.txt
+6,2023,paper,TorchSparse++: Efficient Point Cloud Engine,Haotian Tang; Shang Yang; Zhijian Liu; Ke Hong; Zhongming Yu; Xiuyu Li; Guohao Dai; Yu Wang; Song Han,,,wad2023.txt
+6,2023,paper,Ultra-Sonic Sensor based Object Detection for Autonomous Vehicles,Tommaso Nesti; Santhosh Boddana; Burhaneddin Yaman,,,wad2023.txt
+6,2023,paper,Improvements to Image Reconstruction-Based Performance Prediction for Semantic Segmentation in Highly Automated Driving,Andreas Bär; Daniel Kusuma; Tim Fingscheidt,,,wad2023.txt
+6,2023,paper,LiDAR-Based Localization on Highways Using Raw Data and Pole-Like Object Features,Sheng-Cheng Lee; Victor Lu; Chieh-Chih Wang; Wen-Chieh Lin,,,wad2023.txt
+7,2024,paper,Do More With What You Have: Transferring Depth-Scale from Labeled to Unlabeled Domains,Alexandra Dana; Nadav Carmel; Amit Shomer; Ofer Manela; Tomer Peleg,,,wad2024.txt
+7,2024,paper,CenterPoint Transformer for BEV Object Detection with Automotive Radar,Loveneet Saini; Yu Su; Hasan Tercan; Tobias Meisen,,,wad2024.txt
+7,2024,paper,Are NeRFs ready for autonomous driving? Towards closing the real-to-simulation gap,Carl Lindström; Georg Hess; Adam Lilja; Maryam Fatemi; Lars Hammarstrand; Christoffer Petersson; Lennart Svensson,,,wad2024.txt
+7,2024,paper,Multi-Stream Cellular Test-Time Adaptation of Real-Time Models Evolving in Dynamic Environments,Benoît Gérin; Anaïs Halin; Anthony Cioppa; Maxim Henry; Bernard Ghanem; Benoît Macq; Christophe De Vleeschouwer; Marc Van Droogenbroeck,,,wad2024.txt
+7,2024,paper,TrajFine: Predicted Trajectory Refinement for Pedestrian Trajectory Forecasting,Kuan-Lin Wang; Li-Wu Tsao; Jhih-Ciang Wu; Hong-Han Shuai; Wen-Huang Cheng,,,wad2024.txt
+7,2024,paper,OccFeat: Self-supervised Occupancy Feature Prediction for Pretraining BEV Segmentation Networks,Sophia Sirko-Galouchenko; Alexandre Boulch; Spyros Gidaris; Andrei Bursuc; Antonín Vobecký; Patrick Pérez; Renaud Marlet,,,wad2024.txt
+7,2024,paper,Potential Risk Localization via Weak Labeling out of Blind Spot,Kota Shimomura; Tsubasa Hirakawa; Takayoshi Yamashita; Hironobu Fujiyoshi,,,wad2024.txt
+7,2024,paper,"Click, Crop & Detect: One-Click Offline Annotation for Human-in-the-Loop 3D Object Detection on Point Clouds",Nitin Kumar Saravana Kannan; Matthias Reuse; Martin Simon,,,wad2024.txt
+7,2024,paper,Lift-Attend-Splat: Bird's-eye-view camera-lidar fusion using transformers,James Gunn; Zygmunt Lenyk; Anuj Sharma; Andrea Donati; Alexandru Buburuzan; John Redford; Romain Mueller,,,wad2024.txt
+7,2024,paper,DuST: Dual Swin Transformer for Multi-modal Video and Time-Series Modeling,Liang Shi; Yixin Chen; Meimei Liu; Feng Guo,,,wad2024.txt
+7,2024,paper,TFNet: Exploiting Temporal Cues for Fast and Accurate LiDAR Semantic Segmentation,Rong Li; Shijie Li; Xieyuanli Chen; Teli Ma; Juergen Gall; Junwei Liang,,,wad2024.txt
+7,2024,paper,CaBins: CLIP-based Adaptive Bins for Monocular Depth Estimation,Eunjin Son; Sang Jun Lee,,,wad2024.txt
+7,2024,paper,Exploring Real World Map Change Generalization of Prior-Informed HD Map Prediction Models,Samuel M. Bateman; Ning Xu; H. Charles Zhao; Yael Ben Shalom; Vince Gong; Greg Long; Will Maddern,,,wad2024.txt
+7,2024,paper,MULi-Ev: Maintaining Unperturbed LiDAR-Event Calibration,Mathieu Cocheteux; Julien Moreau; Franck Davoine,,,wad2024.txt
+8,2025,paper,AttentiveGRU: Recurrent Spatio-Temporal Modeling for Advanced Radar-Based BEV Object Detection,Loveneet Saini; Mirko Meuter; Hasan Tercan; Tobias Meisen,,,wad2025.txt
+8,2025,paper,Inferring Driving Maps by Deep Learning-based Trail Map Extraction,Michael Hubbertz; Pascal Colling; Qi Han; Tobias Meisen,,,wad2025.txt
+8,2025,paper,LMFormer: Lane based Motion Prediction Transformer,Harsh Yadav; Maximilian Schäfer; Kun Zhao; Tobias Meisen,,,wad2025.txt
+8,2025,paper,TB-Bench: Training and Testing Multi-Modal AI for Understanding Spatio-Temporal Traffic Behaviors from Dashcam Images/Videos,Korawat Charoenpitaks; Van-Quang Nguyen; Masanori Suganuma; Kentaro Arai; Seiji Totsuka; Hiroshi Ino; Takayuki Okatani,,,wad2025.txt
+8,2025,paper,PatchContrast: Self-Supervised Pre-Training for 3D Object Detection,Oren Shrout; Ori Nizan; Yizhak Ben-Shabat; Ayellet Tal,,,wad2025.txt
+8,2025,paper,PS4PRO: Pixel-to-pixel Supervision for Photorealistic Rendering and Optimization,Yezhi Shen; Qiuchen Zhai; Fengqing Zhu,,,wad2025.txt
+8,2025,paper,Exploring Semi-Supervised Learning for Online Mapping,Adam Lilja; Erik Wallin; Junsheng Fu; Lars Hammarstrand,,,wad2025.txt
+8,2025,paper,NeuRadar: Neural Radiance Fields for Automotive Radar Point Clouds,Mahan Rafidashti; Ji Lan; Maryam Fatemi; Junsheng Fu; Lars Hammarstrand; Lennart Svensson,,,wad2025.txt
+8,2025,paper,Multimodal 3D Object Detection on Unseen Domains,Deepti Hegde; Suhas Lohit; Kuan-Chuan Peng; Michael Jones; Vishal Patel,,,wad2025.txt
+8,2025,paper,DySS: Dynamic Queries and State-Space Learning for Efficient 3D Object Detection from Multi-Camera Videos,Rajeev Yasarla; Shizhong Han; Hong Cai; Fatih Porikli,,,wad2025.txt
+8,2025,paper,Camera-Only 3D Panoptic Scene Completion for Autonomous Driving through Differentiable Object Shapes,Nicola Marinello; Simen Cassiman; Jonas Heylen; Marc Proesmans; Luc Van Gool,,,wad2025.txt
+8,2025,paper,What is the Added Value of UDA in the VFM Era?,Brunó Bence Englert; Tommie Kerssies; Gijs Dubbelman,,,wad2025.txt
+8,2025,paper,TrajGNAS: Heterogeneous Multiagent Trajectory Prediction Based on a Graph Neural Architecture Search,Yunheng Xu; Jie Chen; Shuoheng Wang; Xinwen Wang,,,wad2025.txt
+8,2025,paper,CE-NPBG: Connectivity Enhanced Neural Point-Based Graphics for Novel View Synthesis in Autonomous Driving Scenes,Mohammad Altillawi; Fengyi Shen; Liudi Yang; Sai Manoj Prakhya; Ziyuan Liu,,,wad2025.txt
+8,2025,paper,DuoSpaceNet: Leveraging Both Bird's-Eye-View and Perspective View Representations for 3D Object Detection,Zhe Huang; Yizhe Zhao; Hao Xiao; Chenyan Wu; Lingting Ge,,,wad2025.txt
+8,2025,paper,Data Scaling Laws for End-to-End Autonomous Driving,Alexander Naumann; Xunjiang Gu; Tolga Dimlioglu; Mariusz Bojarski; Alperen Degirmenci; Alexander Popov; Devansh Bisla; Marco Pavone; Urs Muller; Boris Ivanovic,,,wad2025.txt
+8,2025,paper,Nexar Dashcam Collision Prediction Dataset and Challenge,Daniel C. Moura; Shizhan Zhu; Orly Zvitia,,,wad2025.txt
+9,2026,paper,Edge-Efficient Vision-Language Models for Autonomous Driving Using Distillation and RAG-Based Connectors,Alexandra Chiu; Tanvi Aggarwal; Qidao Lian; Sabyasachi Gupta; Kevin Nowka,,,wad2026.txt
+9,2026,paper,SafeDrive: Improving Adverse-Weather Robustness in Autonomous Driving via Geometry-Aware Diffusion Augmentation,Syeda Fiza Rubab; Arslan Abdul Ghaffar; Ingyu Lee; Gyu Sang Choi,,,wad2026.txt
+9,2026,paper,When Does Adaptive Guidance Help? Belief-Aware Privileged Distillation for Autonomous Driving Under Partial Observability,Mehmet Haklidir,,,wad2026.txt
+9,2026,paper,CCLSTM: Coupled Convolutional Long-Short Term Memory Network for Occupancy Flow Forecasting,Peter Lengyel,,,wad2026.txt
+9,2026,paper,R3D2: Realistic 3D Asset Insertion via Diffusion for Autonomous Driving Simulation,William Ljungbergh; Bernardo Taveira; Wenzhao Zheng; Adam Tonderski; Chensheng Peng; Fredrik Kahl; Christoffer Petersson; Michael Felsberg; Kurt Keutzer; Masayoshi Tomizuka; Wei Zhan,,,wad2026.txt
+9,2026,paper,Traffic Scene Generation from Natural Language Description for Autonomous Vehicles with Large Language Model,Bo-Kai Ruan; Hao-Tang Tsui; Yung-Hui Li; Hong-Han Shuai,,,wad2026.txt
+9,2026,paper,BePo: Dual Representation for 3D Occupancy Prediction,Yunxiao Shi; Hong Cai; Jisoo Jeong; Yinhao Zhu; Shizhong Han; Amin Ansari; Fatih Porikli,,,wad2026.txt
+9,2026,paper,InCaRPose: In-Cabin Relative Camera Pose Estimation Model and Dataset,Felix Stillger; Lukas Hahn; Frederik Hasecke; Tobias Meisen,,,wad2026.txt
+9,2026,paper,CogAD: Cognitive-Hierarchy Guided End-to-End Autonomous Driving,Zhennan Wang; Jianing Teng; Canqun Xiang; Kangliang Chen; Xing Pan; Lu Deng; Weihao Gu,,,wad2026.txt
+9,2026,paper,Localization-Guided Foreground Augmentation in Autonomous Driving,Jiawei Yong; Deyuan Qu; Qi Chen; Kentaro Oguchi; Shintaro Fukushima,,,wad2026.txt

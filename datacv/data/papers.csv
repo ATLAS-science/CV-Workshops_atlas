@@ -1,0 +1,62 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Delving into High-Quality Synthetic Face Occlusion Segmentation Datasets,Kenny T. R. Voo; Liming Jiang; Chen Change Loy,,,datacv2022.txt
+1,2022,paper,A Challenging Benchmark of Anime Style Recognition,Haotang Li; Shengtao Guo; Kailin Lyu; Xiao Yang; Tianchen Chen; Jianqing Zhu; Huanqiang Zeng,,,datacv2022.txt
+1,2022,paper,Rethinking Illumination for Person Re-Identification: A Unified View,Suncheng Xiang; Guanjie You; Leqi Li; Mengyuan Guan; Ting Liu; Dahong Qian; Yuzhuo Fu,,,datacv2022.txt
+1,2022,paper,What's in a Caption? Dataset-Specific Linguistic Diversity and Its Effect on Visual Description Models and Metrics,David M. Chan; Austin Myers; Sudheendra Vijayanarasimhan; David A. Ross; Bryan Seybold; John F. Canny,,,datacv2022.txt
+1,2022,paper,Dataset Distillation by Matching Training Trajectories,George Cazenavette; Tongzhou Wang; Antonio Torralba; Alexei A. Efros; Jun-Yan Zhu,,,datacv2022.txt
+1,2022,paper,Can the Mathematical Correctness of Object Configurations Affect the Accuracy of Their Perception?,Han Jiang; Zeqian Li; Jacob Whitehill,,,datacv2022.txt
+1,2022,paper,Few-Shot Image Classification Benchmarks are Too Far From Reality: Build Back Better with Semantic Task Sampling,Etienne Bennequin; Myriam Tami; Antoine Toubhans; Céline Hudelot,,,datacv2022.txt
+1,2022,paper,BigDetection: A Large-scale Benchmark for Improved Object Detector Pre-training,Likun Cai; Zhi Zhang; Yi Zhu; Li Zhang; Mu Li; Xiangyang Xue,,,datacv2022.txt
+1,2022,paper,Towards Explaining Image-Based Distribution Shifts,Sean Kulinski; David I. Inouye,,,datacv2022.txt
+1,2022,paper,deepPIC: Deep Perceptual Image Clustering For Identifying Bias In Vision Datasets,Nikita Jaipuria; Katherine Stevo; Xianling Zhang; Meghana L. Gaopande; Ian Calle Garcia; Jinesh Jain; Vidya N. Murali,,,datacv2022.txt
+1,2022,paper,On the Choice of Data for Efficient Training and Validation of End-to-End Driving Models,Marvin Klingner; Konstantin Müller; Mona Mirzaie; Jasmin Breitenstein; Jan-Aike Termöhlen; Tim Fingscheidt,,,datacv2022.txt
+1,2022,paper,Can we trust bounding box annotations for object detection?,Jeffri Murrugarra-Llerena; Lucas N. Kirsten; Cláudio R. Jung,,,datacv2022.txt
+1,2022,paper,Why Object Detectors Fail: Investigating the Influence of the Dataset,Dimity Miller; Georgia Goode; Callum Bennie; Peyman Moghadam; Raja Jurdak,,,datacv2022.txt
+1,2022,paper,Dark Corner on Skin Lesion Image Dataset: Does it matter?,Samuel William Pewton; Moi Hoon Yap,,,datacv2022.txt
+1,2022,paper,Mitigating Paucity of Data in Sinusoid Characterization Using Generative Synthetic Noise,Sam Sattarzadeh; Shervin Manzuri Shalmani; Shervin Azad,,,datacv2022.txt
+1,2022,paper,The Effect of Improving Annotation Quality on Object Detection Datasets: A Preliminary Study,Jiaxin Ma; Yoshitaka Ushiku; Miori Sagara,,,datacv2022.txt
+1,2022,paper,The Topology and Language of Relationships in the Visual Genome Dataset,David Abou Chacra; John S. Zelek,,,datacv2022.txt
+1,2022,paper,Analysis of Temporal Tensor Datasets on Product Grassmann Manifold,Bojan Batalo; Lincon S. Souza; Bernardo B. Gatto; Naoya Sogi; Kazuhiro Fukui,,,datacv2022.txt
+1,2022,paper,A3D: Studying Pretrained Representations with Programmable Datasets,Ye Wang; Norman Mu; Daniele Grandi; Nicolas Savva; Jacob Steinhardt,,,datacv2022.txt
+1,2022,paper,Investigating Neural Architectures by Synthetic Dataset Design,Adrien Courtois; Jean-Michel Morel; Pablo Arias,,,datacv2022.txt
+1,2022,paper,Self-supervision versus synthetic datasets: which is the lesser evil in the context of video denoising?,Valéry Dewil; Arnaud Barral; Gabriele Facciolo; Pablo Arias,,,datacv2022.txt
+1,2022,paper,Video Action Detection: Analysing Limitations and Challenges,Rajat Modi; Aayush Jung Rana; Akash Kumar; Praveen Tirupattur; Shruti Vyas; Yogesh Rawat; Mubarak Shah,,,datacv2022.txt
+2,2023,paper,Consistency and Accuracy of CelebA Attribute Values,Haiyu Wu; Grace Bezold; Manuel Günther; Terrance E. Boult; Michael C. King; Kevin W. Bowyer,,,datacv2023.txt
+2,2023,paper,Compensation Learning in Semantic Segmentation,Timo Kaiser; Christoph Reinders; Bodo Rosenhahn,,,datacv2023.txt
+2,2023,paper,Scoring Your Prediction on Unseen Data,Yuhao Chen; Shen Zhang; Renjie Song,,,datacv2023.txt
+2,2023,paper,Digital Twin Tracking Dataset (DTTD): A New RGB+Depth 3D Dataset for Longer-Range Object Tracking Applications,Weiyu Feng; Seth Z. Zhao; Chuanyu Pan; Adam Chang; Yichen Chen; Zekun Wang; Allen Y. Yang,,,datacv2023.txt
+2,2023,paper,K-means Clustering Based Feature Consistency Alignment for Label-free Model Evaluation,Shuyu Miao; Lin Zheng; Jingjing Liu; Hong Jin,,,datacv2023.txt
+2,2023,paper,Exploring Video Frame Redundancies for Efficient Data Sampling and Annotation in Instance Segmentation,Jihun Yoon; Min-Kook Choi,,,datacv2023.txt
+2,2023,paper,WEDGE: A multi-weather autonomous driving dataset built from generative vision-language models,Aboli Marathe; Deva Ramanan; Rahee Walambe; Ketan Kotecha,,,datacv2023.txt
+3,2024,paper,Improving Noisy Fine-Grained Datasets using Active Label Cleaning Framework,Avik Pal,,,datacv2024.txt
+3,2024,paper,DTLLM-VLT: Diverse Text Generation for Visual Language Tracking Based on LLM,Xuchen Li; Xiaokun Feng; Shiyu Hu; Meiqi Wu; Dailing Zhang; Jing Zhang; Kaiqi Huang,,,datacv2024.txt
+3,2024,paper,ALINA: Advanced Line Identification and Notation Algorithm,Mohammed Abdul Hafeez Khan; Parth Ganeriwala; Siddhartha Bhattacharyya; Natasha A. Neogi; Raja Muthalagu,,,datacv2024.txt
+3,2024,paper,Grounding Stylistic Domain Generalization with Quantitative Domain Shift Measures and Synthetic Scene Images,Yiran Luo; Joshua Feinglass; Tejas Gokhale; Kuan-Cheng Lee; Chitta Baral; Yezhou Yang,,,datacv2024.txt
+3,2024,paper,A Survey of Video Datasets for Grounded Event Understanding,Kate Sanders; Benjamin Van Durme,,,datacv2024.txt
+3,2024,paper,DDOS: The Drone Depth and Obstacle Segmentation Dataset,Benedikt Kolbeinsson; Krystian Mikolajczyk,,,datacv2024.txt
+3,2024,paper,Classifier Guided Cluster Density Reduction for Dataset Selection,Cheng Chang; Keyu Long; Zijian Li; Himanshu Rai,,,datacv2024.txt
+3,2024,paper,Optimizing Object Detection via Metric-driven Training Data Selection,Changyuan Zhou; Yumin Guo; Qinxue Lv; Ji Yuan,,,datacv2024.txt
+3,2024,paper,Collaborative Blind Image Deblurring,Thomas Eboli; Jean-Michel Morel; Gabriele Facciolo,,,datacv2024.txt
+3,2024,paper,OpenStory: A Large-Scale Open-Domain Dataset for Subject-Driven Visual Storytelling,Zilyu Ye; Jinxiu Liu; Jinjin Cao; Zhiyang Chen; Ziwei Xuan; Mingyuan Zhou; Qi Liu; Guo-Jun Qi,,,datacv2024.txt
+4,2026,paper,Which Frames Matter? Frame Selection for Training Object Detectors on Driving Videos,Vinicius Avena; João Victor D Sobrinho; Douglas Castilho; Rodrigo S. Couto; Miguel E M Campista; Luis H M. K. Costa; Andre C P L F Carvalho,,,datacv2026.txt
+4,2026,paper,"Edit, Crop, and Prompt: Training-Free Visual Question Answering via Preprocessing Pipelines for Real-World Visual Illusions",Jingwei Bao; Yunhui Deng,,,datacv2026.txt
+4,2026,paper,Gen-SIS: Generative Self-augmentation Improves Self-supervised Learning,Varun Belagali; Srikar Yellapragada; Alexandros Graikos; Saarthak Kapse; Zilinghan Li; Tarak Nath Nandi; Ravi K Madduri; Prateek Prasanna; Joel Saltz; Dimitris Samaras,,,datacv2026.txt
+4,2026,paper,Real-Wild-VLM: Prompting Large Vision-Language Models for Wildlife Recognition in Camera-Trap Videos,Yutong Deng; Qi Song; Lei Bao; Jianping Ge,,,datacv2026.txt
+4,2026,paper,"Less Detail, Better Answers: Degradation-Driven Prompting for VQA",Haoxuan Han; Weijie wang; Zeyu Zhang; Yefei He; Bohan Zhuang,,,datacv2026.txt
+4,2026,paper,Beyond Data Augmentation: Energy-Based Kuramoto Neurons for Semi-Supervised Learning,Yundi Hong; Ao Li; Xinyuan Song; Yan Zhong; Hongyang He; Victor Sanchez,,,datacv2026.txt
+4,2026,paper,VGGHeads: 3D Multi Head Alignment with a Large-Scale Synthetic Dataset,Orest Kupyn; Eugene Khvedchenya; Christian Rupprecht,,,datacv2026.txt
+4,2026,paper,Unleashing the Potential of Generative Data Augmentation for Semantic Segmentation via Intrinsic Mask Distribution Modeling,Yuqi Lin; Wenqi Shao; Shiqu Liu; Zhihong Gu; Wenxiao Wang; Xiaofei He; Kaipeng Zhang,,,datacv2026.txt
+4,2026,paper,An Approach to Enriching Surgical Video Datasets for Fine-Grained Spatial-Temporal Understanding of Vision-Language Models,Lennart Maack; Alexander Schlaefer,,,datacv2026.txt
+4,2026,paper,Enhancing Coreset Selection Via Teacher-Guided Soft Labels,Saumyaranjan Mohanty; Konda Reddy Mopuri,,,datacv2026.txt
+4,2026,paper,"IndoorCrowd: A Multi-Scene Dataset for Human Detection, Segmentation, and Tracking with an Automated Annotation Pipeline",Sebastian-Ion Nae; Radu Moldoveanu; Alexandra Ștefania Ghiță; Adina Magda Florea,,,datacv2026.txt
+4,2026,paper,When Every Label Counts: Wasserstein-Optimal Dataset Representation for Coreset Selection in Annotation-Scarce AI-Generated Image Quality Assessment,Tushar Shinde; Sreejita Roy,,,datacv2026.txt
+4,2026,paper,Analyzing Training-Free Corruption Detection for Object Detection Datasets,Christian Sieberichs; Simon Geerkens; Thomas Waschulzik; Ramesh Visvanathan; Alexander Braun,,,datacv2026.txt
+4,2026,paper,OASIS: Generating Synthetic Skin Artifacts,Elena Sizikova; Niloufar Saharkhiz; Jana G Delfino; Aldo Badano,,,datacv2026.txt
+4,2026,paper,Schema Affects Evaluation Conclusions: Metadata Context in Medical VLM Benchmarks,Daniel Vela Jarquin,,,datacv2026.txt
+4,2026,paper,BlendFusion - Scalable Synthetic Data Generation for Diffusion Model Training,Thejas Venkatesh; Suguna Varshini Velury,,,datacv2026.txt
+4,2026,paper,"Seeing the Evidence, Missing the Answer: Tool-Guided Vision-Language Models on Visual Illusions",Xuesong Wang; Harry Wang,,,datacv2026.txt
+4,2026,paper,PIVOT: Prior-Interrupting Visual Option Testing for Counterintuitive Image Understanding with Frozen VLMs,Hang Yu; Hong Sun; Xiaochen Liu; Jiahao Wen; Ruihan Wang; Shilv Cai; Haoning Alice Xi; Zhenbo Li,,,datacv2026.txt
+4,2026,paper,Illusion-Aware Visual Preprocessing and Anti-Illusion Prompting for Classic Illusion Understanding in Vision-Language Models,Junli Zha; Jiahui Wang; Xinkai Lu; Jinbo Wang,,,datacv2026.txt
+4,2026,paper,A Two-Stage ICL Pipeline for Robust Visual Illusion Understanding,Yiming Zhang; Xiongkuo Min; Guangtao Zhai,,,datacv2026.txt
+4,2026,paper,FG-PersonX: A Scalable Synthetic Dataset for Fine-Grained Person Re-Identification,Ruotian Zhang; Xiangteng He,,,datacv2026.txt
+4,2026,paper,4KLSDB: A Large-Scale Dataset for 4K Image Restoration and Text-to-Image Generation,Zihao Zhu; Kuan-Ru Huang; ZhaoMing Xu; Renjie Li; Bo Wu; Ruizheng Bai; Mingyang Wu; Sayak Paul; Zhengzhong Tu,,,datacv2026.txt

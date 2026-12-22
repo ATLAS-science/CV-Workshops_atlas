@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Parametric Shape Modeling and Skeleton Extraction With Radial Basis Functions Using Similarity Domains Network,Sedat Ozer,,,dlgc2019.txt
+1,2019,paper,SkelNetOn 2019: Dataset and Challenge on Deep Learning for Geometric Shape Understanding,Ilke Demir; Camilla Hahn; Kathryn Leonard; Géraldine Morin; Dana Rahbani; Athina Panotopoulou; Amélie Fondevilla; Elena Balashova; Bastien Durix; Adam Kortylewski,,,dlgc2019.txt
+1,2019,paper,Multi-Level 3D CNN for Learning Multi-Scale Spatial Features,Sambit Ghadai; Xian Yeow Lee; Aditya Balu; Soumik Sarkar; Adarsh Krishnamurthy,,,dlgc2019.txt
+1,2019,paper,Invariance to Affine-Permutation Distortions,Liang-Yan Gui; David A. Sepiashvili; José M. F. Moura,,,dlgc2019.txt
+1,2019,paper,A Novel Algorithm for Skeleton Extraction From Images Using Topological Graph Analysis,Liping Yang; Diane Oyen; Brendt Wohlberg,,,dlgc2019.txt
+1,2019,paper,Parametric Skeleton Generation via Gaussian Mixture Models,Chang Liu; Dezhao Luo; Yifei Zhang; Wei Ke; Fang Wan; Qixiang Ye,,,dlgc2019.txt
+1,2019,paper,Feature Hourglass Network for Skeleton Detection,Nan Jiang; Yifei Zhang; Dezhao Luo; Chang Liu; Yu Zhou; Zhenjun Han,,,dlgc2019.txt
+1,2019,paper,Pyramid U-Network for Skeleton Extraction From Shape Points,Rowel Atienza,,,dlgc2019.txt
+1,2019,paper,SkeletonNet: Shape Pixel to Skeleton Pixel,Sabari Nathan; Priya Kansal,,,dlgc2019.txt
+1,2019,paper,U-Net Based Convolutional Neural Network for Skeleton Extraction,Oleg Panichev; Alona Voloshyna,,,dlgc2019.txt
+2,2020,paper,Subpixel Dense Refinement Network for Skeletonization,Sohom Dey,,,dlgc2020.txt
+2,2020,paper,Capturing Cellular Topology in Multi-Gigapixel Pathology Images,Wenqi Lu; Simon Graham; Mohsin Bilal; Nasir M. Rajpoot; Fayyaz A. Minhas,,,dlgc2020.txt
+2,2020,paper,A Novel Local Geometry Capture in Pointnet++ for 3D Classification,Shivanand Venkanna Sheshappanavar; Chandra Kambhamettu,,,dlgc2020.txt
+3,2022,paper,Context Attention Network for Skeleton Extraction,Zixuan Huang; Yunfeng Wang; Zhiwen Chen; Xin Gao; Ruili Feng; Xiaobo Li,,,dlgc2022.txt
+3,2022,paper,CAMION: Cascade Multi-input Multi-output Network for Skeleton Extraction,Sheng Fang; Kaiyu Li; Zhe Li,,,dlgc2022.txt
+3,2022,paper,Multimodal Shape Completion via Implicit Maximum Likelihood Estimation,Himanshu Arora; Saurabh Mishra; Shichong Peng; Ke Li; Ali Mahdavi-Amiri,,,dlgc2022.txt
+3,2022,paper,GraphWalks: Efficient Shape Agnostic Geodesic Shortest Path Estimation,Rolandos Alexandros Potamias; Alexandros Neofytou; Kyriaki-Margarita Bintsi; Stefanos Zafeiriou,,,dlgc2022.txt
+3,2022,paper,VG-VAE: A Venatus Geometry Point-Cloud Variational Auto-Encoder,Tejas Anvekar; Ramesh Ashok Tabib; Dikshit Hegde; Uma Mudengudi,,,dlgc2022.txt
+3,2022,paper,Shape Enhanced Keypoints Learning with Geometric Prior for 6D Object Pose Tracking,Mateusz Majcher; Bogdan Kwolek,,,dlgc2022.txt
+3,2022,paper,Concept Activation Vectors for Generating User-Defined 3D Shapes,Stefan Druc; Aditya Balu; Peter Wooldridge; Adarsh Krishnamurthy; Soumik Sarkar,,,dlgc2022.txt
+4,2023,paper,Improving Shape Awareness and Interpretability in Deep Networks Using Geometric Moments,Rajhans Singh; Ankita Shukla; Pavan K. Turaga,,,dlgc2023.txt
+4,2023,paper,GenSim: Unsupervised Generic Garment Simulator,Lokender Tiwari; Brojeshwar Bhowmick; Sanjana Sinha,,,dlgc2023.txt
+4,2023,paper,GPr-Net: Geometric Prototypical Network for Point Cloud Few-Shot Learning,Tejas Anvekar; Dena Bazazian,,,dlgc2023.txt
+5,2024,paper,RDPN6D: Residual-based Dense Point-wise Network for 6Dof Object Pose Estimation Based on RGB-D Images,Zong-Wei Hong; Yen-Yang Hung; Chu-Song Chen,,,dlgc2024.txt
+5,2024,paper,LGAfford-Net: A Local Geometry Aware Affordance Detection Network for 3D Point Clouds,Ramesh Ashok Tabib; Dikshit Hegde; Uma Mudenagudi,,,dlgc2024.txt
+5,2024,paper,SDFConnect: Neural Implicit Surface Reconstruction of a Sparse Point Cloud with Topological Constraints,Anushrut Jignasu; Aditya Balu; Soumik Sarkar; Chinmay Hegde; Baskar Ganapathysubramanian; Adarsh Krishnamurthy,,,dlgc2024.txt
+5,2024,paper,3D Reconstruction of Protein Structures from Multi-view AFM Images using Neural Radiance Fields (NeRFs),Jaydeep Rade; Ethan Herron; Soumik Sarkar; Anwesha Sarkar; Adarsh Krishnamurthy,,,dlgc2024.txt

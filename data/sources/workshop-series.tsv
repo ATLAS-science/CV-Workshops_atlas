@@ -1,0 +1,116 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+evw	EVW	IEEE Embedded Vision Workshop	computer vision on small devices: cameras, phones, robots and special chips
+amfg	AMFG	IEEE International Workshop on Analysis and Modeling of Faces and Gestures	faces and gestures: finding, recognizing and modelling them
+procams	PROCAMS	IEEE International Workshop on Projector-Camera Systems	projectors and cameras working together
+pocv	POCV	IEEE Workshop on Perceptual Organization in Computer Vision	how separate points and edges of an image join into whole shapes
+mmbia	MMBIA	IEEE Computer Society Workshop on Mathematical Methods in Biomedical Image Analysis	mathematics for medical images
+v4hci	V4HCI (CVPRHCI, RTV4HCI)	IEEE Workshop on Vision for Human-Computer Interaction (Computer Vision and Pattern Recognition for Human-Computer Interaction 2003, Real-Time Vision for Human-Computer Interaction 2004)	controlling a computer by looks, faces and gestures
+omnivis	OMNIVIS	IEEE Workshop on Omnidirectional Vision and Camera Networks	cameras that look in all directions at once
+mdde	MDDE	International Workshop on Multimedia Data and Document Engineering	storing and searching pictures, sound and documents
+cvavi	CVAVI	IEEE Workshop on Computer Vision Applications for the Visually Impaired	computer vision that helps blind people
+eemcv	EEMCV	IEEE Workshop on Empirical Evaluation Methods in Computer Vision	how to test computer vision methods fairly
+wapcv	WAPCV	International Workshop on Attention and Performance in Computer Vision	visual attention: where to look first
+bencos	BenCOS	IEEE Workshop on Benchmarking Automated Calibration, Orientation, and Surface Reconstruction from Images	comparing methods that build 3D models from photos
+olcv	OLCV	IEEE Workshop on Online Learning for Computer Vision (Online Learning for Classification 2007-2008)	methods that keep learning while they work
+vs	Visual Surveillance	IEEE International Workshop on Visual Surveillance	watching places with cameras
+nordia	NORDIA	Workshop on Non-Rigid Shape Analysis and Deformable Image Alignment	comparing shapes that bend, such as a hand or a cat
+egovision	EgoVis (EPIC, Egocentric Vision)	International Workshop on Egocentric Perception, Interaction and Computing (Egocentric Vision until 2016, joint Ego4D and EPIC 2022, EgoVis since 2024)	video from a camera worn on the head or body
+iwmv	IWMV	International Workshop on Mobile Vision	computer vision on mobile phones
+ucvp	UCVP	International Workshop on Use of Context in Video Processing	using the surroundings to understand a video
+mlvma	MLVMA	International Workshop on Machine Learning for Vision-Based Motion Analysis	learning to understand motion in video
+mcv	MCV	IEEE Workshop on Medical Computer Vision	computer vision in medicine
+lsvsm	LSVSM	International Workshop on Large-Scale Video Search and Mining	searching in very large video collections
+ccd	CCD	IEEE International Workshop on Computational Cameras and Displays	cameras and screens in which a computer makes part of the picture
+symmetry	Symmetry Detection	Workshop on Symmetry Detection from Real World Images: A Competition	finding symmetry in photos
+vageo	VisGeo	Workshop on Visual Analysis and Geo-Localization of Large-Scale Imagery (Visual Analysis of Satellite to Street Imagery 2016)	finding the place where a photo was taken
+cvsports	CVsports	IEEE International Workshop on Computer Vision in Sports	computer vision in sport: following players and the ball
+msf	MSF	Workshop on Multi-Sensor Fusion for Dynamic Scene Understanding	joining cameras, lasers and other sensors
+vsm	VSM	International Workshop on Web-Scale Vision and Social Media	pictures of the web and of social networks
+bic	BIC	BioImage Computing Workshop	images of cells and tissues in biology
+lap	ChaLearn LAP	ChaLearn Looking at People Workshop and Challenge	competitions on recognizing people, poses, actions and faces
+cvvt	CVVT	Workshop on Computer Vision in Vehicle Technology	computer vision for cars, planes, ships and planet rovers
+hands	HANDS	International Workshop on Observing and Understanding Hands in Action	hands: their pose and what they do
+wbir	WBIR	International Workshop on Biomedical Image Registration	laying medical images over each other
+pets	PETS	IEEE International Workshop on Performance Evaluation of Tracking and Surveillance	comparing methods that follow people on camera
+cbar	CBAR	Workshop on Context-Based Affect Recognition (with Affective Face In-the-Wild 2016; Deep Affective Learning and Context Modeling 2017)	recognizing emotions with the help of the situation
+movingcam	Moving Cameras	Workshop on Moving Cameras Meet Video Surveillance: From Body-Borne Cameras to Drones	watching with cameras that move
+ntire	NTIRE	New Trends in Image Restoration and Enhancement Workshop and Challenges	making bad pictures good: sharper, cleaner, larger
+trmtmct	TRMTMCT	Workshop on Target Re-Identification and Multi-Target Multi-Camera Tracking	finding the same person or car on many cameras
+bravenew	Brave New Ideas	Workshop on Brave New Ideas for Video Understanding (for Motion and Spatio-Temporal Representations 2017)	new and unusual ideas for video
+menpo	Menpo Challenge	Faces In-the-Wild Workshop-Challenge (Menpo)	finding the points of a face in any photo
+bmtt	BMTT (MOTChallenge)	Workshop on Benchmarking Multi-Target Tracking (MOTChallenge; BMTT-PETS 2017)	comparing methods that follow many people at once
+dfw	DFW	International Workshop on Disguised Faces in the Wild	recognizing faces with glasses, masks and make-up
+aicity	AI City	AI City Challenge Workshop	cameras for clever road traffic in a city
+dl4vslam	DL4VSLAM	International Workshop on Deep Learning for Visual SLAM	a robot that draws a map and finds itself on it (SLAM), with deep learning
+wad	WAD	Workshop on Autonomous Driving	cars that drive themselves
+cvpm	CVPM	International Workshop on Computer Vision for Physiological Measurement	measuring the pulse and breathing with a camera
+aamvem	AAMVEM	Workshop on Automated Analysis of Marine Video for Environmental Monitoring	video from under the sea
+wicv	WiCV	Women in Computer Vision Workshop	the work of women in computer vision, on all topics
+mbccv	MBCCV	Workshop on Mutual Benefits of Cognitive and Computer Vision	what human sight and computer vision can teach each other
+mula	MULA	Multimodal Learning and Applications Workshop	learning from pictures, text, sound and other data together
+pcv	PCV	Photogrammetric Computer Vision Workshop	measuring by photographs
+befa	BEFA	Workshop on Bias Estimation in Face Analytics	unfair errors in face recognition
+cvpp	CVPPP	Workshop on Computer Vision Problems in Plant Phenotyping	measuring plants by pictures
+isic	ISIC	ISIC Skin Image Analysis Workshop	pictures of the skin and skin cancer
+dlgc	DLGC (SkelNetOn)	Workshop on Deep Learning for Geometric Computing (Deep Learning for Geometric Shape Understanding, SkelNetOn, 2019)	geometry and shapes with neural networks
+cefrl	CEFRL	International Workshop on Compact and Efficient Feature Representation and Learning in Computer Vision	short and fast descriptions of images
+saiad	SAIAD	Workshop on Safe Artificial Intelligence for All Domains (for Automated Driving until 2022)	artificial intelligence that is safe, for example in a car
+uavision	UAVision	International Workshop on Computer Vision for UAVs	computer vision for drones
+eventvision	EventVision	International Workshop on Event-Based Vision	event cameras, which report only the points that change
+lpcv	LPCV	Low-Power Computer Vision Challenge Workshop (Low-Power Image Recognition Challenge until 2019)	recognizing pictures with little energy
+fgahi	FGAHI	International Workshop on Face and Gesture Analysis for Health Informatics	health seen in faces and movements
+antiuav	Anti-UAV	Anti-UAV Workshop and Challenge: Catch UAVs That Want to Watch You	finding and following foreign drones
+ltvl	Long-Term Visual Localization	Joint Workshop on Long-Term Visual Localization, Visual Odometry and Geometric and Learning-Based SLAM	finding a place again after months, in another season
+clvision	CLVision	Workshop on Continual Learning in Computer Vision	learning new things without forgetting the old ones
+lxcv	LXCV	LatinX in Computer Vision Research Workshop	the work of Latin American researchers in computer vision, on all topics
+civ	CiV	Causality in Vision Workshop	cause and effect in pictures
+ai4space	AI4Space	AI for Space Workshop	computer vision in space: satellites, rovers, landing
+rcv	Responsible CV	Workshop on Responsible Computer Vision	computer vision that does no harm
+jrdb	JRDB	Workshop on Visual Perception for Navigation in Human Environments: The JackRabbot Dataset and Benchmark (Robot Visual Perception in Human Crowded Environments 2024)	a robot that moves among people
+gaze	GAZE	International Workshop on Gaze Estimation and Prediction in the Wild	where a person looks
+hvu	HVU	International Workshop on Large Scale Holistic Video Understanding	understanding a video as a whole
+cvfad	CVFAD	Workshop on Computer Vision for Fashion, Art, and Design	clothes, art and design
+bivision	BiVision	Workshop on Binary Networks for Computer Vision	neural networks that compute with single bits
+abaw	ABAW	Workshop and Competition on Affective Behavior Analysis in-the-wild	emotions and behaviour in everyday video
+datacv	DataCV (VDU)	DataCV Workshop and Challenge (Vision Datasets Understanding, VDU, until 2024)	understanding the collections of pictures used for learning
+tag	TAG-PRA	Workshop on Topological, Algebraic, and Geometric Pattern Recognition with Applications	topology, algebra and geometry for recognizing patterns
+struco3d	StruCo3D	Workshop on Structural and Compositional Learning on 3D Data	3D objects and their parts
+mipi	MIPI	Workshop on Mobile Intelligent Photography and Imaging	better photos on phones
+mdec	MDEC	Monocular Depth Estimation Challenge Workshop	distance from one photo
+pvuw	PVUW	Pixel-level Video Understanding in the Wild Challenge Workshop	telling for every point of a video what it belongs to
+visionind	VISION	Workshop on Vision-Based Industrial Inspection	checking products in a factory by camera
+fas	FAS	Face Anti-Spoofing Workshop and Challenge	telling a live face from a photo or a mask
+cv4ms	CV4MS	Workshop on Computer Vision for Materials Science	pictures of materials: metals, crystals, plastics
+gdug	GDUG	Workshop on Graphic Design Understanding and Generation	posters, covers and other graphic design
+pbdl	PBDL	Workshop on Physics Based Vision Meets Deep Learning	the physics of light together with neural networks
+mmfm	MMFM	Workshop on What is Next in Multimodal Foundation Models?	very large models for pictures, text and sound
+mar	MAR	Multimodal Algorithmic Reasoning Workshop	solving puzzles with pictures and words
+sg2rl	SG2RL	Workshop on Scene Graphs and Graph Representation Learning	a scene as a net of things and their relations
+frcsyn	FRCSyn	Face Recognition Challenge in the Era of Synthetic Data	learning to recognize faces from artificial faces
+dfad	DFAD	Workshop and Challenge on DeepFake Analysis and Detection	finding faked faces and videos
+pharos	PHAROS (DEF-AI-MIA)	Workshop on Domain Adaptation, Explainability and Fairness in AI for Medical Image Analysis (PHAROS AI Factory for Medical Imaging and Healthcare 2026)	artificial intelligence for medical pictures that is fair and explains itself
+ai4streaming	AIS	Workshop on AI for Streaming (AIS: Vision, Graphics and AI for Streaming)	better video over the Internet
+opensun3d	OpenSUN3D	Workshop on Open-World 3D Scene Understanding with Foundation Models	understanding a 3D scene in free words
+limit	LIMIT	Workshop on Representation Learning with Very Limited Images	learning from very few or artificial pictures
+cv4meta	CV4Metaverse	Workshop on Computer Vision for Metaverse	virtual worlds
+cv2games	CV2	Workshop on Computer Vision for Videogames	computer vision for video games
+uncv	UNCV	Workshop on Uncertainty Quantification for Computer Vision	computer vision that says how sure it is
+wdfm	WDFM	Workshop on Distillation of Foundation Models for Autonomous Driving (Deployment of Foundation Models for Embodied AI 2026)	large models made small enough for cars and robots
+slrtp	SLRTP	Workshop on Sign Language Recognition, Translation and Production	sign language
+drivex	DriveX	Workshop on Foundation Models for V2X-Based Cooperative Autonomous Driving	cars that talk with each other and with the road
+cveu	CVEU	Workshop on AI for Creative Visual Content Generation, Editing and Understanding	film making and editing with the help of a computer
+foundgenbio	FoundGen-Bio	Workshop on Foundation and Generative Models in Biometrics	large models for recognizing people
+svc	SVC	International Workshop and Challenge on Subtle Visual Computing	very small signs in video: hidden smiles, the pulse
+aistory	AISTORY	Workshop on Generative AI for Storytelling	telling stories with computer-made pictures
+p13n	P13N	Personalization in Generative AI Workshop	pictures made for one person, with one's own things and faces
+higen	HiGen	Workshop on Human-Interactive Generation and Editing	making and changing pictures together with a person
+adfm	ADFM	Workshop on Anomaly Detection with Foundation Models	finding what is unusual with large models
+macvi	MaCVi	Workshop on Maritime Computer Vision	computer vision at sea
+aims	AIMS	Workshop on New Trends in AI-Generated Media and Security	pictures made by artificial intelligence and safety
+cv4smalls	CV4Smalls	Workshop on Computer Vision with Small Data	computer vision with little data, for example for babies
+sauafg	SAUAFG	Workshop on Skilled Activity Understanding, Assessment and Feedback Generation	judging how well a person does something, and giving advice
+ai4va	AI4VA	AI for Visual Arts Workshop and Challenges	paintings, comics and other art
+aigens	AIGENS	Workshop on AI for Content Generation, Quality Enhancement and Streaming	making and sending better video
+mslr	MSLR	Workshop on Multimodal Sign Language Recognition	sign language
+apai	APAI	Workshop on Authenticity and Provenance in the Age of Generative AI	is this picture real, and where does it come from

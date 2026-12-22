@@ -1,0 +1,101 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,EV-SegNet: Semantic Segmentation for Event-Based Cameras,Iñigo Alonso; Ana C. Murillo,,,eventvision2019.txt
+1,2019,paper,Learning Event-Based Height From Plane and Parallax,Kenneth Chaney; Alex Zihao Zhu; Kostas Daniilidis,,,eventvision2019.txt
+1,2019,paper,Real-Time 6DOF Pose Relocalization for Event Cameras With Stacked Spatial LSTM Networks,Anh Nguyen; Thanh-Toan Do; Darwin G. Caldwell; Nikos G. Tsagarakis,,,eventvision2019.txt
+1,2019,paper,Star Tracking Using an Event Camera,Tat-Jun Chin; Samya Bagchi; Anders P. Eriksson; André van Schaik,,,eventvision2019.txt
+1,2019,paper,Asynchronous Convolutional Networks for Object Detection in Neuromorphic Cameras,Marco Cannici; Marco Ciccone; Andrea Romanoni; Matteo Matteucci,,,eventvision2019.txt
+1,2019,paper,DET: A High-Resolution DVS Dataset for Lane Extraction,Wensheng Cheng; Hao Luo; Wen Yang; Lei Yu; Shoushun Chen; Wei Li,,,eventvision2019.txt
+1,2019,demo,Live Demonstration: Joint Estimation of Optical Flow and Intensity Image From Event Sensors,Prasan A. Shedligeri; Kaushik Mitra,,,eventvision2019.txt
+1,2019,demo,Live Demonstration: A Real-Time Event-Based Fast Corner Detection Demo Based on FPGA,Min Liu; Wei-Tse Kao; Tobi Delbruck,,,eventvision2019.txt
+1,2019,demo,Live Demonstration: Face Recognition on an Ultra-Low Power Event-Driven Convolutional Neural Network ASIC,Qian Liu; Ole Richter; Carsten Nielsen; Sadique Sheik; Giacomo Indiveri; Ning Qiao,,,eventvision2019.txt
+1,2019,demo,Live Demonstration: CeleX-V: A 1M Pixel Multi-Mode Event-Based Sensor,Shoushun Chen; Menghan Guo,,,eventvision2019.txt
+1,2019,paper,CED: Color Event Camera Dataset,Cedric Scheerlinck; Henri Rebecq; Timo Stoffregen; Nick Barnes; Robert E. Mahony; Davide Scaramuzza,,,eventvision2019.txt
+1,2019,demo,"Live Demonstration: Unsupervised Event-Based Learning of Optical Flow, Depth and Egomotion",Alex Zihao Zhu; Liangzhe Yuan; Kenneth Chaney; Kostas Daniilidis,,,eventvision2019.txt
+1,2019,paper,DHP19: Dynamic Vision Sensor 3D Human Pose Dataset,Enrico Calabrese; Gemma Taverni; Christopher Awai Easthope; Sophie Skriabine; Federico Corradi; Luca Longinotti; Kynan Eng; Tobi Delbruck,,,eventvision2019.txt
+1,2019,demo,Live Demonstration: Digit Recognition on Pixel Processor Arrays,Laurie Bose; Jianing Chen; Stephen J. Carey; Piotr Dudek; Walterio W. Mayol-Cuevas,,,eventvision2019.txt
+1,2019,demo,Live Demonstration: Real-Time Vi-SLAM With High-Resolution Event Camera,Gongyu Yang; Qilin Ye; Wanjun He; Lifeng Zhou; Xinyu Chen; Lei Yu; Wen Yang; Shoushun Chen; Wei Li,,,eventvision2019.txt
+1,2019,paper,Event-Based Attention and Tracking on Neuromorphic Hardware,Alpha Renner; Matthew Evanusa; Yulia Sandamirskaya,,,eventvision2019.txt
+2,2021,paper,EFI-Net: Video Frame Interpolation From Fusion of Events and Frames,Genady Paikin; Yotam Ater; Roy Shaul; Evgeny Soloveichik,,,eventvision2021.txt
+2,2021,paper,Differentiable Event Stream Simulator for Non-Rigid 3D Tracking,Jalees Nehvi; Vladislav Golyanik; Franziska Mueller; Hans-Peter Seidel; Mohamed A. Elgharib; Christian Theobalt,,,eventvision2021.txt
+2,2021,paper,v2e: From Video Frames to Realistic DVS Events,Yuhuang Hu; Shih-Chii Liu; Tobi Delbruck,,,eventvision2021.txt
+2,2021,demo,Live Demonstration: Incremental Motion Estimation for Event-Based Cameras by Dispersion Minimisation,Urbano Miguel Nunes; Yiannis Demiris,,,eventvision2021.txt
+2,2021,paper,Feedback Control of Event Cameras,Tobi Delbruck; Rui Graca; Marcin Paluch,,,eventvision2021.txt
+2,2021,paper,Image Reconstruction From Neuromorphic Event Cameras Using Laplacian-Prediction and Poisson Integration With Spiking and Artificial Neural Networks,Hadar Cohen Duwek; Albert Shalumov; Elishai Ezra Tsur,,,eventvision2021.txt
+2,2021,paper,N-ROD: A Neuromorphic Dataset for Synthetic-to-Real Domain Adaptation,Marco Cannici; Chiara Plizzari; Mirco Planamente; Marco Ciccone; Andrea Bottino; Barbara Caputo; Matteo Matteucci,,,eventvision2021.txt
+2,2021,paper,DVS-OUTLAB: A Neuromorphic Event-Based Long Time Monitoring Dataset for Real-World Outdoor Scenarios,Tobias Bolten; Regina Pohle-Fröhlich; Klaus D. Tönnies,,,eventvision2021.txt
+2,2021,paper,Lifting Monocular Events to 3D Human Poses,Gianluca Scarpellini; Pietro Morerio; Alessio Del Bue,,,eventvision2021.txt
+2,2021,paper,Comparing Representations in Tracking for Event Camera-Based SLAM,Jianhao Jiao; Huaiyang Huang; Liang Li; Zhijian He; Yilong Zhu; Ming Liu,,,eventvision2021.txt
+2,2021,paper,"Spike Timing-Based Unsupervised Learning of Orientation, Disparity, and Motion Representations in a Spiking Neural Network",Thomas Barbier; Céline Teulière; Jochen Triesch,,,eventvision2021.txt
+2,2021,paper,Detecting Stable Keypoints From Events Through Image Gradient Prediction,Philippe Chiberre; Etienne Perot; Amos Sironi; Vincent Lepetit,,,eventvision2021.txt
+2,2021,paper,A Cortically-Inspired Architecture for Event-Based Visual Motion Processing: From Design Principles to Real-World Applications,Francesca Peveri; Simone Testa; Silvio P. Sabatini,,,eventvision2021.txt
+2,2021,paper,How To Calibrate Your Event Camera,Manasi Muglikar; Mathias Gehrig; Daniel Gehrig; Davide Scaramuzza,,,eventvision2021.txt
+3,2023,demo,Live Demonstration: PINK: Polarity-based Anti-flicker for Event Cameras,Gyubeom Im; Keunjoo Park; Junseok Kim; Bongki Son; Seungchul Shin; Haechang Lee,,,eventvision2023.txt
+3,2023,paper,Exploring Joint Embedding Architectures and Data Augmentations for Self-Supervised Representation Learning in Event-Based Vision,Sami Barchid; José Mennesson; Chaabane Djeraba,,,eventvision2023.txt
+3,2023,paper,How Many Events Make an Object? Improving Single-frame Object Detection on the 1 Mpx Dataset,Alexander Kugele; Thomas Pfeil; Michael Pfeiffer; Elisabetta Chicca,,,eventvision2023.txt
+3,2023,paper,Entropy Coding-based Lossless Compression of Asynchronous Event Sequences,Ionut Schiopu; Radu Ciprian Bilcu,,,eventvision2023.txt
+3,2023,demo,Live Demonstration: Tangentially Elongated Gaussian Belief Propagation for Event-based Incremental Optical Flow Estimation,Yusuke Sekikawa; Jun Nagata,,,eventvision2023.txt
+3,2023,paper,Within-Camera Multilayer Perceptron DVS Denoising,Antonio Rios-Navarro; S. Guo; G. Abarajithan; K. Vijayakumar; Alejandro Linares-Barranco; Thea Aarrestad; Ryan Kastner; Tobi Delbruck,,,eventvision2023.txt
+3,2023,paper,EVREAL: Towards a Comprehensive Benchmark and Analysis Suite for Event-based Video Reconstruction,Burak Ercan; Onur Eker; Aykut Erdem; Erkut Erdem,,,eventvision2023.txt
+3,2023,paper,HUGNet: Hemi-Spherical Update Graph Neural Network applied to low-latency event-based optical flow,Thomas Dalgaty; Thomas Mesquida; Damien Joubert; Amos Sironi; Pascal Vivet; Christoph Posch,,,eventvision2023.txt
+3,2023,paper,PDAVIS: Bio-inspired Polarization Event Camera,Germain Haessig; Damien Joubert; Justin Haque; Moritz B. Milde; Tobi Delbruck; Viktor Gruev,,,eventvision2023.txt
+3,2023,demo,Live Demo: E2P-Events to Polarization Reconstruction from PDAVIS Events,Tobi Delbruck; Zuowen Wang; Haiyang Mei; Germain Haessig; Damien Joubert; Justin Haque; Yingkai Chen; Moritz B. Milde; Viktor Gruev,,,eventvision2023.txt
+3,2023,paper,Event-IMU fusion strategies for faster-than-IMU estimation throughput,William Chamorro; Joan Solà; Juan Andrade-Cetto,,,eventvision2023.txt
+3,2023,paper,Density Invariant Contrast Maximization for Neuromorphic Earth Observations,Sami Arja; Alexandre Marcireau; Richard L. Balthazor; Matthew G. McHarg; Saeed Afshar; Gregory Cohen,,,eventvision2023.txt
+3,2023,demo,Live Demonstration: SCAMP-7,Laurie Bose; Piotr Dudek; Stephen J. Carey; Jianing Chen,,,eventvision2023.txt
+3,2023,paper,Predictive Coding Light: learning compact visual codes by combining excitatory and inhibitory spike timing-dependent plasticity*,Antony W. N'Dri; Thomas Barbier; Céline Teulière; Jochen Triesch,,,eventvision2023.txt
+3,2023,paper,X-maps: Direct Depth Lookup for Event-based Structured Light Systems,Wieland Morgenstern; Niklas Gard; Simon Baumann; Anna Hilsmann; Peter Eisert,,,eventvision2023.txt
+3,2023,paper,"M3ED: Multi-Robot, Multi-Sensor, Multi-Environment Event Dataset",Kenneth Chaney; Fernando Cladera Ojeda; Ziyun Wang; Anthony Bisulco; M. Ani Hsieh; Christopher M. Korpela; Vijay Kumar; Camillo J. Taylor; Kostas Daniilidis,,,eventvision2023.txt
+3,2023,paper,MoveEnet: Online High-Frequency Human Pose Estimation with an Event Camera,Gaurvi Goyal; Franco Di Pietro; Nicoló Carissimi; Arren Glover; Chiara Bartolozzi,,,eventvision2023.txt
+3,2023,demo,Live Demonstration: Integrating Event Based Hand Tracking Into TouchFree Interactions,Ryan Page,,,eventvision2023.txt
+3,2023,paper,Fast Trajectory End-Point Prediction with Event Cameras for Reactive Robot Control,Marco Monforte; Luna Gava; Massimiliano Iacono; Arren Glover; Chiara Bartolozzi,,,eventvision2023.txt
+3,2023,paper,Shining light on the DVS pixel: A tutorial and discussion about biasing and optimization,Rui Graca; Brian McReynolds; Tobi Delbruck,,,eventvision2023.txt
+3,2023,demo,Live Demonstration: Event-based Visual Microphone,Ryogo Niwa; Tatsuki Fushimi; Kenta Yamamoto; Yoichi Ochiai,,,eventvision2023.txt
+3,2023,paper,Interpolation-Based Event Visual Data Filtering Algorithms,Marcin Kowalczyk; Tomasz Kryjak,,,eventvision2023.txt
+3,2023,paper,PEDRo: an Event-based Dataset for Person Detection in Robotics,Chiara Boretti; Philippe Bich; Fabio Pareschi; Luciano Prono; Riccardo Rovatti; Gianluca Setti,,,eventvision2023.txt
+3,2023,paper,Low-latency monocular depth estimation using event timing on neuromorphic hardware,Stefano Chiavazza; Svea Marie Meyer; Yulia Sandamirskaya,,,eventvision2023.txt
+3,2023,demo,Live Demonstration: Real-time Event-based Speed Detection using Spiking Neural Networks,Arjun Roy; Manish Nagaraj; Chamika Mihiranga Liyanagedera; Kaushik Roy,,,eventvision2023.txt
+3,2023,paper,Asynchronous Events-based Panoptic Segmentation using Graph Mixer Neural Network,Sanket Kachole; Yusra Alkendi; Fariborz Baghaei Naeini; Dimitrios Makris; Yahya H. Zweiri,,,eventvision2023.txt
+3,2023,paper,Frugal event data: how small is too small? A human performance assessment with shrinking data,Amélie Gruel; Lucía Trillo Carreras; Marina Bueno García; Ewa Kupczyk; Jean Martinet,,,eventvision2023.txt
+3,2023,paper,End-to-end Neuromorphic Lip Reading,Hugo Bulzomi; Marcel Schweiker; Amélie Gruel; Jean Martinet,,,eventvision2023.txt
+3,2023,paper,Neuromorphic Event-based Facial Expression Recognition,Lorenzo Berlincioni; Luca Cultrera; Chiara Albisani; Lisa Cresti; Andrea Leonardo; Sara Picchioni; Federico Becattini; Alberto Del Bimbo,,,eventvision2023.txt
+3,2023,paper,Event-based Blur Kernel Estimation For Blind Motion Deblurring,Takuya Nakabayashi; Kunihiro Hasegawa; Masakazu Matsugu; Hideo Saito,,,eventvision2023.txt
+3,2023,paper,Neuromorphic Optical Flow and Real-time Implementation with Event Cameras,Yannick Schnider; Stanislaw Wozniak; Mathias Gehrig; Jules Lecomte; Axel von Arnim; Luca Benini; Davide Scaramuzza; Angeliki Pantazi,,,eventvision2023.txt
+3,2023,paper,Flow cytometry with event-based vision and spiking neuromorphic hardware,Steven Abreu; Muhammed Gouda; Alessio Lugnan; Peter Bienstman,,,eventvision2023.txt
+3,2023,demo,Live Demonstration: ANN vs SNN vs Hybrid Architectures for Event-based Real-time Gesture Recognition and Optical Flow Estimation,Adarsh Kumar Kosta; Marco Paul E. Apolinario; Kaushik Roy,,,eventvision2023.txt
+3,2023,paper,Sparse-E2VID: A Sparse Convolutional Model for Event-Based Video Reconstruction Trained with Real Event Noise,Pablo Rodrigo Gantier Cadena; Yeqiang Qian; Chunxiang Wang; Ming Yang,,,eventvision2023.txt
+4,2025,paper,Probabilistic Online Event Downsampling,Andreu Girbau-Xalabarder; Jun Nagata; Shinichi Sumiyoshi,,,eventvision2025.txt
+4,2025,paper,Dynamic EventNeRF: Reconstructing General Dynamic Scenes from Multi-view RGB and Event Streams,Viktor Rudnev; Gereon Fox; Mohamed A. Elgharib; Christian Theobalt; Vladislav Golyanik,,,eventvision2025.txt
+4,2025,paper,E-VLC: A Real-World Dataset for Event-based Visible Light Communication And Localization,Shintaro Shiba; Quan Kong; Norimasa Kobori,,,eventvision2025.txt
+4,2025,paper,Augmented Reality Applications Using Active Markers With An Event Camera,Shintaro Shiba; Quan Kong; Norimasa Kobori,,,eventvision2025.txt
+4,2025,paper,"Quadrocular, Neuromorphic Stereo Triangulation and Asynchronous Data Fusion for 3D Object Tracking",Jonah Sengupta,,,eventvision2025.txt
+4,2025,paper,DELTA: Dense Depth from Events and LiDAR using Transformer's Attention,Vincent Brebion; Julien Moreau; Franck Davoine,,,eventvision2025.txt
+4,2025,paper,Best Linear Unbiased Estimation for 2D and 3D Flow with Event-based Cameras,Juan Luis Valerdi; Xabier Iturbe,,,eventvision2025.txt
+4,2025,paper,Iterative Event-based Motion Segmentation by Variational Contrast Maximization,Ryo Yamaki; Shintaro Shiba; Guillermo Gallego; Yoshimitsu Aoki,,,eventvision2025.txt
+4,2025,paper,Nanoparticle Diameter Measurements With Event Camera Tracking,Michael C. Daugherty; Matthew DiSalvo; Aaron Goldfain; Alexander Peterson; Edward Kwee; Thomas Germer; Gregory Cooksey; Jagat Budhathoki; Peter Bajcsy,,,eventvision2025.txt
+4,2025,paper,Towards Low-Latency Event-based Obstacle Avoidance on a FPGA-Drone,Pietro Bonazzi; Christian Vogt; Michael Jost; Lyes Khacef; Federico Paredes-Vallés; Michele Magno,,,eventvision2025.txt
+4,2025,paper,EV-Flying: an Event-based Dataset for In-The-Wild Recognition of Flying Objects,Gabriele Magrini; Federico Becattini; Giovanni Colombo; Pietro Pala,,,eventvision2025.txt
+4,2025,demo,Demo : Point-Feature Tracking for Pixel Processor Arrays,Laurie Bose; Piotr Dudek,,,eventvision2025.txt
+4,2025,paper,Real-Time Pedestrian Detection at the Edge on a Fully Asynchronous Neuromorphic System,Hugo Bulzomi; Alimatou Sadia Memudu; Yuta Nakano; Jean Martinet,,,eventvision2025.txt
+4,2025,paper,Event-based Continuous Color Video Decompression from Single Frames,Ziyun Wang; Friedhelm Hamann; Kenneth Chaney; Wen Jiang; Guillermo Gallego; Kostas Daniilidis,,,eventvision2025.txt
+4,2025,paper,Looking into the Shadow: Recording a Total Solar Eclipse with High-resolution Event Cameras,Fernando Cladera Ojeda; Kenneth Chaney; Caroline Pritchard; M. Ani Hsieh; Vijay Kumar; Camillo J. Taylor; Kostas Daniilidis,,,eventvision2025.txt
+4,2025,paper,Seeing like a Cephalopod: Colour Vision with a Monochrome Event Camera,Sami Arja; Nimrod Kruger; Alexandre Marcireau; Nicholas Owen Ralph; Saeed Afshar; Gregory Cohen,,,eventvision2025.txt
+4,2025,paper,BiasBench: A reproducible benchmark for tuning the biases of event cameras,Andreas Ziegler; David Joseph; Thomas Gossard; Emil Moldovan; Andreas Zell,,,eventvision2025.txt
+4,2025,paper,Human-Robot Navigation using Event-based Cameras and Reinforcement Learning,Ignacio G. Bugueño-Córdova; Javier Ruiz-del-Solar; Rodrigo Verschae,,,eventvision2025.txt
+4,2025,paper,E-BARF: Bundle Adjusting Neural Radiance Fields from a Moving Event Camera,Zhipeng Tang; Shifan Zhu; Zezhou Cheng; Donghyun Kim; Erik G. Learned-Miller,,,eventvision2025.txt
+4,2025,demo,Live Demonstration: NeuroTouch - A Neuromorphic Vision-based Tactile Sensor for Real-Time Gesture Recognition,Victor Hoffmann; Valentina Cavinato; Kirk Y. W. Scheper,,,eventvision2025.txt
+4,2025,paper,Egocentric Event-Based Vision for Ping Pong Ball Trajectory Prediction,Ivan Alberico; Marco Cannici; Giovanni Cioffi; Davide Scaramuzza,,,eventvision2025.txt
+4,2025,paper,Reading in the Dark with Foveated Event Vision,Carl Brander; Giovanni Cioffi; Nico Messikommer; Davide Scaramuzza,,,eventvision2025.txt
+4,2025,paper,Making Every Event Count: Balancing Data Efficiency and Accuracy in Event Camera Subsampling,Hesam Araghi; Jan van Gemert; Nergis Tomen,,,eventvision2025.txt
+4,2025,paper,Event-Driven Dynamic Attention for Multi-Object Tracking on Neuromorphic Hardware,Muhammad Aitsam; Sergio Davies; Alessandro G. Di Nuovo,,,eventvision2025.txt
+4,2025,paper,MTevent: A Multi-Task Event Camera Dataset for 6D Pose Estimation and Moving Object Detection,Shrutarv Awasthi; Anas Gouda; Sven Franke; Jérôme Rutinowski; Frank Hoffmann; Moritz Roidl,,,eventvision2025.txt
+4,2025,paper,Perturbed State Space Feature Encoders for Optical Flow with Event Cameras,Gokul Raju Govinda Raju; Nikola Zubic; Marco Cannici; Davide Scaramuzza,,,eventvision2025.txt
+4,2025,paper,Spatio-Temporal State Space Model For Efficient Event-Based Optical Flow,Muhammad Ahmed Humais; Xiaoqian Huang; Hussain M. Sajwani; Sajid Javed; Yahya H. Zweiri,,,eventvision2025.txt
+4,2025,paper,Learning from Noise: Enhancing DNNs for Event-Based Vision through Controlled Noise Injection,Marcin Kowalczyk; Kamil Jeziorek; Tomasz Kryjak,,,eventvision2025.txt
+4,2025,demo,Live Demonstration: Real-time event-data processing with Graph Convolutional Neural Networks and SoC FPGA,Piotr Wzorek; Krzysztof Blachut; Kamil Jeziorek; Tomasz Kryjak,,,eventvision2025.txt
+4,2025,paper,Event Quality Score (EQS): Assessing the Realism of Simulated Event Camera Streams via Distance in Latent Space,Kaustav Chanda; Aayush Atul Verma; Arpitsinh Vaghela; Yezhou Yang; Bharatesh Chakravarthi,,,eventvision2025.txt
+4,2025,paper,Event-based Tracking and Imaging of Randomly Moving Objects in Dense Dynamical Scattering Media,Ning Zhang; Timothy Shea; Arto V. Nurmikko,,,eventvision2025.txt
+4,2025,paper,EV-LayerSegNet: Self-supervised Motion Segmentation using Event Cameras,Youssef Farah; Federico Paredes-Vallés; Guido de Croon; Muhammad Ahmed Humais; Hussain M. Sajwani; Yahya H. Zweiri,,,eventvision2025.txt
+4,2025,paper,BRAT: Bidirectional Relative Positional Attention Transformer for Event-based Eye tracking,Yuliang Wu; Han Han; Jinze Chen; Wei Zhai; Yang Cao; Zhengjun Zha,,,eventvision2025.txt
+4,2025,paper,Exploring Temporal Dynamics in Event-based Eye Tracker,Hongxiang Huang; Xiaopeng Lin; Hongwei Ren; Yue Zhou; Bojun Cheng,,,eventvision2025.txt
+4,2025,paper,Dual-Path Enhancements in Event-Based Eye Tracking: Augmented Robustness and Adaptive Temporal Modeling,Hoang M. Truong; Vinh-Thuan Ly; Huy G. Tran; Thuan-Phat Nguyen; Tram T. Doan,,,eventvision2025.txt
+4,2025,paper,Event-based eye tracking. Even-based Vision Workshop 2025,Qinyu Chen; Chang Gao; Min Liu; Daniele Perrone; Yan Ru Pei; Zuowen Wang; Zhuo Zou; Shihang Tan; Tao Han; Guorui Lu; Zhen Xu; Junyuan Ding; Ziteng Wang; Zongwei Wu; Han Han; Yuliang Wu; Jinze Chen; Wei Zhai; Yang Cao; Zhengjun Zha; Nuwan Bandara; Thivya Kandappu; Archan Misra; Xiaopeng Lin; Hongxiang Huang; Hongwei Ren; Bojun Cheng; Hoang M. Truong; Vinh-Thuan Ly; Huy G. Tran; Thuan-Phat Nguyen; Tram T. Doan,,,eventvision2025.txt

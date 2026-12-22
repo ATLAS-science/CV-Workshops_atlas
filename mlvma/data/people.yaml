@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury, dblp: "c/AmitKRoyChowdhury"}
+  - {id: name:bi-song-dblpbixeejf, dblp: "18/4495"}
+  - {id: name:brian-c-lovell-dblpajxcdeh, dblp: "09/2347"}
+  - {id: name:charles-christopher-horn-dblpdbcxfeab, dblp: "312/5401"}
+  - {id: name:conrad-sanderson-dblpgexiad, dblp: "64/803"}
+  - {id: name:dong-huang-dblpjexdhfgyh, dblp: "94/3756-7"}
+  - {id: name:fernando-de-la-torre-dblpdxfernandodelatorre, dblp: "d/FernandoDelaTorre"}
+  - {id: name:guoliang-fan-dblpdgjxfgfeyb, dblp: "369/5654-1"}
+  - {id: name:hussein-al-khateeb-dblpbhcxccgb, dblp: "172/2261"}
+  - {id: name:kelly-meyers-dblpdbcxedih, dblp: "312/4387"}
+  - {id: name:larry-davis-dblpdxlarrysdavis, dblp: "d/LarrySDavis"}
+  - {id: name:mahito-fujii-dblpdbxcfja, dblp: "31/2590"}
+  - {id: name:maria-petrou-dblpiaxghfj, dblp: "80/6759"}
+  - {id: name:masahide-naemura-dblpcixeicj, dblp: "28/4829"}
+  - {id: name:masaki-takahashi-dblpejxeica, dblp: "49/4820"}
+  - {id: name:massimo-piccardi-dblppxmassimopiccardi, dblp: "p/MassimoPiccardi"}
+  - {id: name:nandita-m-nayak-dblpdbxbagjj, dblp: "31/10699"}
+  - {id: name:oscar-perez-concha-dblpfcxdge, dblp: "52/364"}
+  - {id: name:radu-dondera-dblpdfxggbb, dblp: "35/6611"}
+  - {id: name:richard-y-d-xu-dblpdixdage, dblp: "38/3064"}
+  - {id: name:severine-henry-dblpdbcxfeff, dblp: "312/5455"}
+  - {id: name:shin-ichi-satoh-dblpfaxcja, dblp: "50/290"}
+  - {id: name:vikas-reddy-dblpeaxibai, dblp: "40/8108"}
+  - {id: name:xin-zhang-dblphgxbfieybd, dblp: "76/1584-13"}
+  - {id: name:zia-moghaddam-dblpfjxhiae, dblp: "59/7804"}

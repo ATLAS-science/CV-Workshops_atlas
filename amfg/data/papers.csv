@@ -1,0 +1,70 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Topological dynamic Bayesian networks: Application to human face identification across ages,Djamel Bouchaffra,,,amfg2010.txt
+1,2010,paper,A robust framework for multiview age estimation,Zhen Li; Yun Fu; Thomas S. Huang,,,amfg2010.txt
+1,2010,paper,Affect valence inference from facial action unit spectrograms,Daniel McDuff; Rana El Kaliouby; Karim Kassam; Rosalind W. Picard,,,amfg2010.txt
+1,2010,paper,Real time head pose tracking from multiple cameras with a generic model,Q. Cai; A. Sankaranarayanan; Q. Zhang; Z. Zhang; Z. Liu,,,amfg2010.txt
+1,2010,paper,Spatio-Temporal GrabCut human segmentation for face and pose recovery,Aura Hernandez; Miguel Reyes; Sergio Escalera; Petia Radeva,,,amfg2010.txt
+1,2010,paper,Tensor-Jet: A tensorial representation of Local Binary Gaussian Jet maps,John A. Ruiz-Hernandez; James L. Crowley; Augustin Lux,,,amfg2010.txt
+1,2010,paper,Facial component detection in thermal imagery,Brais Martínez; Xavier Binefa; Maja Pantic,,,amfg2010.txt
+1,2010,paper,Gender classification from unconstrained video sequences,Meltem Demirkus; Matthew Toews; James J. Clark; Tal Arbel,,,amfg2010.txt
+1,2010,paper,A taxonomy of face-models for system evaluation,V. N. Iyer; S. R. Kirkbride; Brian C. Parks; Walter J. Scheirer; Terrance E. Boult,,,amfg2010.txt
+1,2010,paper,Human age estimation: What is the influence across race and gender?,Guodong Guo; Guowang Mu,,,amfg2010.txt
+1,2010,paper,A study of large-scale ethnicity estimation with gender and age variations,Guodong Guo; Guowang Mu,,,amfg2010.txt
+1,2010,paper,Automated pose estimation in 3D point clouds applying annealing particle filters and inverse kinematics on a GPU,Nicolas H. Lehment; Dejan Arsic; Moritz Kaiser; Gerhard Rigoll,,,amfg2010.txt
+1,2010,paper,Face age estimation using model selection,Cuixian Chen; Yaw Chang; Karl Ricanek; Yishi Wang,,,amfg2010.txt
+1,2010,paper,A hierarchical approach to facial aging,Amrutha Sethuram; Karl Ricanek; Eric K. Patterson,,,amfg2010.txt
+2,2013,paper,Nonparametric Facial Feature Localization,Birgi Tamersoy; Changbo Hu; J. K. Aggarwal,,,amfg2013.txt
+2,2013,paper,Local Sparse Discriminant Analysis for Robust Face Recognition,Cuicui Kang; Shengcai Liao; Shiming Xiang; Chunhong Pan,,,amfg2013.txt
+2,2013,paper,LGE-KSVD: Flexible Dictionary Learning for Optimized Sparse Representation Classification,Raymond W. Ptucha; Andreas E. Savakis,,,amfg2013.txt
+2,2013,paper,Out-of-Sample Embedding for Manifold Learning Applied to Face Recognition,Fadi Dornaika; B. Raduncanu,,,amfg2013.txt
+2,2013,paper,Face Recognition across Poses Using a Single 3D Reference Model,Gee-Sern Hsu; Hsiao-Chia Peng,,,amfg2013.txt
+2,2013,paper,Bidirectional Warping of Active Appearance Model,Ali Mollahosseini; Mohammad H. Mahoor,,,amfg2013.txt
+2,2013,paper,"Affectiva-MIT Facial Expression Dataset (AM-FED): Naturalistic and Spontaneous Facial Expressions Collected ""In-the-Wild""",Daniel McDuff; Rana El Kaliouby; Thibaud Senechal; May Amr; Jeffrey F. Cohn; Rosalind W. Picard,,,amfg2013.txt
+2,2013,paper,Emotional Expression Classification Using Time-Series Kernels,András Lörincz; László Attila Jeni; Zoltán Szabó; Jeffrey F. Cohn; Takeo Kanade,,,amfg2013.txt
+2,2013,paper,A Semi-automatic Methodology for Facial Landmark Annotation,Christos Sagonas; Georgios Tzimiropoulos; Stefanos Zafeiriou; Maja Pantic,,,amfg2013.txt
+2,2013,paper,Evaluating Open-Universe Face Identification on the Web,Brian Christopher Becker; Enrique G. Ortiz,,,amfg2013.txt
+2,2013,paper,The Power Is in Your Hands: 3D Analysis of Hand Gestures in Naturalistic Video,Eshed Ohn-Bar; Mohan M. Trivedi,,,amfg2013.txt
+3,2015,paper,Towards robust cascaded regression for face alignment in the wild,Chengchao Qu; Hua Gao; Eduardo Monari; Jürgen Beyerer; Jean-Philippe Thiran,,,amfg2015.txt
+3,2015,paper,Multi-observation face recognition in videos based on label propagation,Bogdan Raducanu; Alireza Bosaghzadeh; Fadi Dornaika,,,amfg2015.txt
+3,2015,paper,Exemplar Hidden Markov Models for classification of facial expressions in videos,Karan Sikka; Abhinav Dhall; Marian Stewart Bartlett,,,amfg2015.txt
+3,2015,paper,Using Hankel matrices for dynamics-based facial emotion recognition and pain detection,Liliana Lo Presti; Marco La Cascia,,,amfg2015.txt
+3,2015,paper,Age and gender classification using convolutional neural networks,Gil Levi; Tal Hassner,,,amfg2015.txt
+3,2015,paper,FAME: Face Association through Model Evolution,Eren Golge; Pinar Duygulu,,,amfg2015.txt
+3,2015,paper,Head pose estimation in the wild using approximate view manifolds,Kalaivani Sundararajan; Damon L. Woodard,,,amfg2015.txt
+3,2015,paper,Mixture of parts revisited: Expressive part interactions for Pose Estimation,Anoop R. Katti; Anurag Mittal,,,amfg2015.txt
+3,2015,paper,Towards privacy-preserving activity recognition using extremely low temporal and spatial resolution cameras,Ji Dai; Jonathan Wu; Behrouz Saghafi; Janusz Konrad; Prakash Ishwar,,,amfg2015.txt
+3,2015,paper,Sparse Coding Trees with application to emotion classification,Hsieh-Chung Chen; Marcus Z. Comiter; H. T. Kung; Bradley McDanel,,,amfg2015.txt
+4,2018,paper,Recognizing American Sign Language Gestures From Within Continuous Videos,Yuancheng Ye; Yingli Tian; Matt Huenerfauth; Jingya Liu,,,amfg2018.txt
+4,2018,paper,Fine-Grained Head Pose Estimation Without Keypoints,Nataniel Ruiz; Eunji Chong; James M. Rehg,,,amfg2018.txt
+4,2018,paper,Generative Adversarial Style Transfer Networks for Face Aging,Sveinn Palsson; Eirikur Agustsson; Radu Timofte; Luc Van Gool,,,amfg2018.txt
+4,2018,paper,Empirically Analyzing the Effect of Dataset Biases on Deep Face Recognition Systems,Adam Kortylewski; Bernhard Egger; Andreas Schneider; Thomas Gerig; Andreas Morel-Forster; Thomas Vetter,,,amfg2018.txt
+4,2018,paper,Motion Fused Frames: Data Level Fusion Strategy for Hand Gesture Recognition,Okan Köpüklü; Neslihan Kose; Gerhard Rigoll,,,amfg2018.txt
+4,2018,paper,Clothing Change Aware Person Identification,Jia Xue; Zibo Meng; Karthik Katipally; Haibo Wang; Kees van Zon,,,amfg2018.txt
+4,2018,paper,A Compact Deep Learning Model for Robust Facial Expression Recognition,Chieh-Ming Kuo; Shang-Hong Lai; Michel Sarkis,,,amfg2018.txt
+4,2018,paper,FACSCaps: Pose-Independent Facial Action Coding With Capsules,Itir Önal Ertugrul; László Attila Jeni; Jeffrey F. Cohn,,,amfg2018.txt
+4,2018,paper,Unraveling Human Perception of Facial Aging Using Eye Gaze,Daksha Yadav; Naman Kohli; Ekampreet Kalsi; Mayank Vatsa; Richa Singh; Afzel Noore,,,amfg2018.txt
+4,2018,paper,Improving Viseme Recognition Using GAN-Based Frontal View Mapping,Dário Augusto Borges Oliveira; Andréa Britto Mattos; Edmilson Da Silva Morais,,,amfg2018.txt
+4,2018,paper,Light-Weight Head Pose Invariant Gaze Tracking,Rajeev Ranjan; Shalini De Mello; Jan Kautz,,,amfg2018.txt
+4,2018,paper,Implementing a Robust Explanatory Bias in a Person Re-Identification Network,Esube Bekele; Wallace E. Lawson; Zachary Horne; Sangeet Khemlani,,,amfg2018.txt
+4,2018,paper,On Detecting Domestic Abuse via Faces,Puspita Majumdar; Saheb Chhabra; Richa Singh; Mayank Vatsa,,,amfg2018.txt
+5,2019,paper,A Realistic Dataset and Baseline Temporal Model for Early Drowsiness Detection,Reza Ghoddoosian; Marnim Galib; Vassilis Athitsos,,,amfg2019.txt
+5,2019,paper,Stacked Multi-Target Network for Robust Facial Landmark Localisation,Yun Yang; Bing Yu; Xiaodong Li; Bailan Feng,,,amfg2019.txt
+5,2019,paper,Analysis of Deep Fusion Strategies for Multi-Modal Gesture Recognition,Alina Roitberg; Tim Pollert; Monica Haurilet; Manuel Martin; Rainer Stiefelhagen,,,amfg2019.txt
+5,2019,paper,LBVCNN: Local Binary Volume Convolutional Neural Network for Facial Expression Recognition From Image Sequences,Sudhakar Kumawat; Manisha Verma; Shanmuganathan Raman,,,amfg2019.txt
+5,2019,paper,Personalized Estimation of Engagement From Videos Using Active Learning With Deep Reinforcement Learning,Ognjen (Oggi) Rudovic; Hae Won Park; John Busche; Björn W. Schuller; Cynthia Breazeal; Rosalind W. Picard,,,amfg2019.txt
+5,2019,paper,APA: Adaptive Pose Alignment for Robust Face Recognition,Zhanfu An; Weihong Deng; Yaoyao Zhong; Yaohai Huang; Xunqiang Tao,,,amfg2019.txt
+5,2019,paper,Expression Classification in Children Using Mean Supervised Deep Boltzmann Machine,Shruti Nagpal; Maneet Singh; Mayank Vatsa; Richa Singh; Afzel Noore,,,amfg2019.txt
+5,2019,paper,Understanding Beauty via Deep Facial Features,Xudong Liu; Tao Li; Hao Peng; Iris Chuoying Ouyang; Taehwan Kim; Ruizhe Wang,,,amfg2019.txt
+5,2019,paper,Modelling Multi-Channel Emotions Using Facial Expression and Trajectory Cues for Improving Socially-Aware Robot Navigation,Aniket Bera; Tanmay Randhavane; Dinesh Manocha,,,amfg2019.txt
+5,2019,paper,Efficient and Accurate Face Alignment by Global Regression and Cascaded Local Refinement,Jinzhan Su; Zhe Wang; Chunyuan Liao; Haibin Ling,,,amfg2019.txt
+5,2019,paper,2D-3D Heterogeneous Face Recognition Based on Deep Coupled Spectral Regression,Yangtao Zheng; Di Huang; Weixin Li; Shupeng Wang; Yunhong Wang,,,amfg2019.txt
+5,2019,paper,Accurate 3D Face Reconstruction With Weakly-Supervised Learning: From Single Image to Image Set,Yu Deng; Jiaolong Yang; Sicheng Xu; Dong Chen; Yunde Jia; Xin Tong,,,amfg2019.txt
+6,2021,paper,EVA-GCN: Head Pose Estimation Based on Graph Convolutional Networks,Miao Xin; Shentong Mo; Yuanze Lin,,,amfg2021.txt
+6,2021,paper,Part-Aware Measurement for Robust Multi-View Multi-Human 3D Pose Estimation and Tracking,Hau Chu; Jia-Hong Lee; Yao-Chih Lee; Ching-Hsien Hsu; Jia-Da Li; Chu-Song Chen,,,amfg2021.txt
+6,2021,paper,EQFace: A Simple Explicit Quality Network for Face Recognition,Rushuai Liu; Weijun Tan,,,amfg2021.txt
+6,2021,paper,Video-Based Person Re-Identification Without Bells and Whistles,Chih-Ting Liu; Jun-Cheng Chen; Chu-Song Chen; Shao-Yi Chien,,,amfg2021.txt
+6,2021,paper,Face Parsing From RGB and Depth Using Cross-Domain Mutual Learning,Jihyun Lee; Binod Bhattarai; Tae-Kyun Kim,,,amfg2021.txt
+6,2021,paper,Micro-Expression Classification Based on Landmark Relations With Graph Attention Convolutional Network,Ankith Jain Rakesh Kumar; Bir Bhanu,,,amfg2021.txt
+6,2021,paper,ASMNet: A Lightweight Deep Neural Network for Face Alignment and Pose Estimation,Ali Pourramezan Fard; Hojjat Abdollahi; Mohammad H. Mahoor,,,amfg2021.txt
+6,2021,paper,LEGAN: Disentangled Manipulation of Directional Lighting and Facial Expressions Whilst Leveraging Human Perceptual Judgements,Sandipan Banerjee; Ajjen Joshi; Prashant Mahajan; Sneha Bhattacharya; Survi Kyal; Taniya Mishra,,,amfg2021.txt
+6,2021,paper,An Efficient 3D Synthetic Model Generation Pipeline for Human Pose Data Augmentation,Kathan Vyas; Le Jiang; Shuangjun Liu; Sarah Ostadabbas,,,amfg2021.txt

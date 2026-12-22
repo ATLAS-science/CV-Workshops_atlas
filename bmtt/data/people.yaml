@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amit-sethi-dblpdcxeff, dblp: "32/455"}
+  - {id: name:anurag-mittal-dblpfjxggbe, dblp: "59/6614"}
+  - {id: name:bodo-rosenhahn-dblpajxcjhd, dblp: "09/2973"}
+  - {id: name:gaurav-kumar-yadav-dblpidxbabcc, dblp: "83/10122"}
+  - {id: name:hao-sheng-dblphfxbahiyb, dblp: "75/1078-1"}
+  - {id: name:helmut-prendinger-dblphdxgibh, dblp: "73/6817"}
+  - {id: name:hsueh-fu-shih-dblpcacxbidd, dblp: "202/1833"}
+  - {id: name:james-m-ferryman-dblpdhxgeaf, dblp: "37/6405"}
+  - {id: name:jiahui-chen-dblpbccxfbaayb, dblp: "122/5100-1"}
+  - {id: name:jose-luis-patino-dblpidxdjgg, dblp: "83/3966"}
+  - {id: name:kotaro-nakayama-dblpdgxgced, dblp: "36/6243"}
+  - {id: name:kothapalli-vignesh-dblpcafxdjcj, dblp: "205/3929"}
+  - {id: name:miquel-marti-dblpcacxcdbc, dblp: "202/2312"}
+  - {id: name:mohammadamin-barekatain-dblpbgcxhiaj, dblp: "162/7809"}
+  - {id: name:roberto-henschel-dblpbfcxface, dblp: "152/5024"}
+  - {id: name:samuel-murray-dblpcacxbiee, dblp: "202/1844"}
+  - {id: name:santhosh-k-ramakrishnan-dblpbjjxbjbd, dblp: "199/1913"}
+  - {id: name:swarna-kamlam-ravindran-dblpbfgxachg, dblp: "156/0276"}
+  - {id: name:tahir-nawaz-dblpfbxbagjiyb, dblp: "51/10698-1"}
+  - {id: name:timo-von-marcard-dblpbicxhjcb, dblp: "182/7921"}
+  - {id: name:tom-cane-dblpbhaxagja, dblp: "170/0690"}
+  - {id: name:yang-zhang-dblpagxghifydc, dblp: "06/6785-32"}
+  - {id: name:yunzhe-zou-dblpcfaxffhj, dblp: "250/5579"}
+  - {id: name:yutaka-matsuo-dblpmxymatsuo, dblp: "m/YMatsuo"}
+  - {id: name:zhang-xiong-dblphhxgjcbyb, dblp: "77/6921-1"}

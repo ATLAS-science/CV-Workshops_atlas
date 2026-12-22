@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alice-j-o-toole-dblpdfxdiih, dblp: "35/3887"}
+  - {id: name:andrei-v-gribok-dblpaixebgb, dblp: "08/4161"}
+  - {id: name:besma-r-abidi-dblpegxdbhi, dblp: "46/3178"}
+  - {id: name:betty-edelman-dblpbhcxhifi, dblp: "172/7858"}
+  - {id: name:bruce-a-draper-dblphixfehi, dblp: "78/5478"}
+  - {id: name:caroline-pantofaru-dblphgxgdcd, dblp: "76/6323"}
+  - {id: name:daniel-gatica-perez-dblpffxbdci, dblp: "55/1328"}
+  - {id: name:dominique-valentin-dblpbfxejbe, dblp: "15/4914"}
+  - {id: name:duck-hoon-kim-dblpbcxdacb, dblp: "12/3021"}
+  - {id: name:friedrich-fraundorfer-dblpgaxccde, dblp: "60/2234"}
+  - {id: name:geof-h-givens-dblphbxbajc, dblp: "71/1092"}
+  - {id: name:herve-abdi-dblpbjxdiaj, dblp: "19/3809"}
+  - {id: name:horst-bischof-dblpgjxdhjd, dblp: "69/3793"}
+  - {id: name:il-dong-yun-dblpghxbdgh, dblp: "67/1367"}
+  - {id: name:j-ross-beveridge-dblpjhxbajb, dblp: "97/1091"}
+  - {id: name:jean-marc-odobez-dblpjixbcai, dblp: "98/1208"}
+  - {id: name:kevin-smith-dblpahxecebyb, dblp: "07/4241-1"}
+  - {id: name:kevin-w-bowyer-dblpbxkevinwbowyer, dblp: "b/KevinWBowyer"}
+  - {id: name:martial-hebert-dblphxmartialhebert, dblp: "h/MartialHebert"}
+  - {id: name:mongi-a-abidi-dblpcbxcdfg, dblp: "21/2356"}
+  - {id: name:p-jonathon-phillips-dblpigxbfga, dblp: "86/1560"}
+  - {id: name:peter-meer-dblpgaxgcja, dblp: "60/6290"}
+  - {id: name:ping-yan-dblpiixghjh, dblp: "88/6797"}
+  - {id: name:raghav-subbarao-dblpjfxeaeh, dblp: "95/4047"}
+  - {id: name:ranjith-unnikrishnan-dblpajxbjdd, dblp: "09/1933"}
+  - {id: name:sang-uk-lee-dblplxsanguklee, dblp: "l/SangUkLee"}
+  - {id: name:sileye-o-ba-dblpadxcgja, dblp: "03/2690"}
+  - {id: name:soochahn-lee-dblpdixeadi, dblp: "38/4038"}
+  - {id: name:thomas-s-stepleton-dblpicxgchb, dblp: "82/6271"}
+  - {id: name:yue-zheng-dblpehxdhic, dblp: "47/3782"}

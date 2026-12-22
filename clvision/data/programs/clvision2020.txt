@@ -1,0 +1,23 @@
+# CLVision 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w15 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Lifelong Machine Learning with Deep Streaming Linear Discriminant Analysis | Tyler L. Hayes {Tyler L. Hayes Dblpbjcxbfii}; Christopher Kanan {Christopher Kanan Dblpbexigfd}
+Cognitively-Inspired Model for Incremental Learning Using a Few Examples | Ali Ayub {Ali Ayub Dblpcbcxdggg}; Alan R. Wagner {Alan R. Wagner Dblpefxbifg}
+Continual Learning of Object Instances | Kishan Parshotam {Kishan Parshotam Dblpcgdxhdih}; Mert Kilickaya {Mert Kilickaya Dblpbfixbcgi}
+Generative Feature Replay For Class-Incremental Learning | Xialei Liu {Xialei Liu Dblpbiexggbg}; Chenshen Wu {Chenshen Wu Dblpccaxdcaa}; Mikel Menta {Mikel Menta Dblpcfgxjdgj}; Luis Herranz {Luis Herranz Dblpgexcce}; Bogdan Raducanu {Bogdan Raducanu Dblpdgxcadd}; Andrew D. Bagdanov {Andrew D. Bagdanov Dblpgexdjdf}; Shangling Jui {Shangling Jui Dblpcdjxdjih}; Joost van de Weijer {Joost van de Weijer Dblpghxddhj}
+Stream-51: Streaming Classification and Novelty Detection from Videos | Ryne Roady {Ryne Roady Dblpcfbxjfaf}; Tyler L. Hayes {Tyler L. Hayes Dblpbjcxbfii}; Hitesh Vaidya {Hitesh Vaidya Dblpchbxhchi}; Christopher Kanan {Christopher Kanan Dblpbexigfd}
+CatNet: Class Incremental 3D ConvNets for Lifelong Egocentric Gesture Recognition | Zhengwei Wang {Zhengwei Wang Dblpbgbxidbd}; Qi She {Qi She Dblpbhbxhhhd}; Tejo Chalasani {Tejo Chalasani Dblpcagxgfhd}; Aljosa Smolic {Aljosa Smolic Dblpsxaljoschasmolic}
+Dropout as an Implicit Gating Mechanism For Continual Learning | Seyed-Iman Mirzadeh {Seyed-Iman Mirzadeh Dblpcdgxfbbd}; Mehrdad Farajtabar {Mehrdad Farajtabar Dblpcbxjjii}; Hassan Ghasemzadeh {Hassan Ghasemzadeh Dblpgcxgacdyb}
+What is Happening Inside a Continual Learning Model? - A Representation-Based Evaluation of Representational Forgetting - | Kengo Murata {Kengo Murata Dblpchbxhbjd}; Tetsuya Toyota {Tetsuya Toyota Dblpbgxhjfh}; Kouzou Ohara {Kouzou Ohara Dblpedxecbd}
+M2SGD: Learning to Learn Important Weights | Nicholas I-Hsien Kuo {Nicholas I-Hsien Kuo Dblpchaxjbjc}; Mehrtash Harandi {Mehrtash Harandi Dblpjcxfjcb}; Nicolas Fourrier {Nicolas Fourrier Dblpchaxjbii}; Christian Walder {Christian Walder Dblpdfxdbh}; Gabriela Ferraro {Gabriela Ferraro Dblpjdxhbgi}; Hanna Suominen {Hanna Suominen Dblpcixdagh}
+Few-shot Image Recognition for UAV Sports Cinematography | Emmanouil Patsiouras {Emmanouil Patsiouras Dblpccgxcgih}; Anastasios Tefas {Anastasios Tefas Dblpccxgjej}; Ioannis Pitas {Ioannis Pitas Dblppxipitas}
+Generalized Class Incremental Learning | Fei Mi {Fei Mi Dblpbgbxaagi}; Lingjing Kong {Lingjing Kong Dblpbfixbjjeyb}; Tao Lin {Tao Lin Dblpgexeejcye}; Kaicheng Yu {Kaicheng Yu Dblpbjixaigb}; Boi Faltings {Boi Faltings Dblpfxboifaltings}
+StackNet: Stacking feature maps for Continual learning | Jangho Kim {Jangho Kim Dblpbbixbhhh}; Jeesoo Kim {Jeesoo Kim Dblpcbaxcdca}; Nojun Kwak {Nojun Kwak Dblpejxciag}
+Noise-based Selection of Robust Inherited Model for Accurate Continual Learning | Xiaocong Du {Xiaocong Du Dblpbifxfhih}; Zheng Li {Zheng Li Dblpbaxbbedyca}; Jae-sun Seo {Jae-sun Seo Dblpgaxcdcb}; Frank Liu {Frank Liu Dblpbixcaai}; Yu Cao {Yu Cao Dblpgixgfgdyb}
+Rehearsal-Free Continual Learning over Small Non-I.I.D. Batches | Vincenzo Lomonaco {Vincenzo Lomonaco Dblpbfhxfbch}; Davide Maltoni {Davide Maltoni Dblpijxgehd}; Lorenzo Pellegrini {Lorenzo Pellegrini Dblpceexjijg}
+Continual Reinforcement Learning in 3D Non-stationary Environments | Vincenzo Lomonaco {Vincenzo Lomonaco Dblpbfhxfbch}; Karan Desai {Karan Desai Dblpcdcxdbba}; Eugenio Culurciello {Eugenio Culurciello Dblpjjxfjib}; Davide Maltoni {Davide Maltoni Dblpijxgehd}
+Relationship Matters: Relation Guided Knowledge Transfer for Incremental Learning of Object Detectors | Kandan Ramakrishnan {Kandan Ramakrishnan Dblpjaxbbddi}; Rameswar Panda {Rameswar Panda Dblpbcgxajig}; Quanfu Fan {Quanfu Fan Dblpggxdjfa}; John Henning {John Henning Dblpcbdxhbad}; Aude Oliva {Aude Oliva Dblpjjxffdi}; Rogério Feris {Rogério Feris Dblpfxrogerioschmidtferis}
+Reducing catastrophic forgetting with learning on synthetic data | Wojciech Masarczyk {Wojciech Masarczyk Dblpceixidfc}; Ivona Tautkute {Ivona Tautkute Dblpcadxiijb}
+Continual Learning for Anomaly Detection in Surveillance Videos | Keval Doshi {Keval Doshi Dblpcebxcddi}; Yasin Yilmaz {Yasin Yilmaz Dblphfxfahhyb}
+Generating Accurate Pseudo Examples for Continual Learning | Daniel L. Silver {Daniel L. Silver Dblphaxhjb}; Sazia Mahfuz {Sazia Mahfuz Dblpgaxhchg}

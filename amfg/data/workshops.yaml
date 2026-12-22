@@ -1,0 +1,18 @@
+# All AMFG workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2010, dates: "June 13-18, 2010", place: "San Francisco, CA, USA", web: "https://dblp.org/db/conf/cvpr/", program: "amfg2010.txt", checked: true, host: cvpr}
+- {n: 2, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W16", program: "amfg2013.txt", checked: true, host: cvpr}
+- {n: 3, year: 2015, dates: "June 7-12, 2015", place: "Boston, MA, USA", web: "https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W8", program: "amfg2015.txt", checked: true, host: cvpr}
+- {n: 4, year: 2018, dates: "June 18-22, 2018", place: "Salt Lake City, UT, USA", web: "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W41", program: "amfg2018.txt", checked: true, host: cvpr}
+- {n: 5, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_AMFG", program: "amfg2019.txt", checked: true, host: cvpr}
+- {n: 6, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/AMFG", program: "amfg2021.txt", checked: true, host: cvpr}

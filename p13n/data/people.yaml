@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhinav-shrivastava-dblpgfxbafhc, dblp: "65/10572"}
+  - {id: name:angel-martinez-gonzalez-dblpeaxcha, dblp: "40/270"}
+  - {id: name:dongha-kim-dblpcdcxedce, dblp: "232/4324"}
+  - {id: name:epameinondas-antonakos-dblpbcgxeeij, dblp: "126/4489"}
+  - {id: name:gal-chechik-dblpcxgalchechik, dblp: "c/GalChechik"}
+  - {id: name:guanbin-li-dblpbcgxeefh, dblp: "126/4457"}
+  - {id: name:hamid-r-sheikh-dblpbhxbgij, dblp: "17/1689"}
+  - {id: name:hoyeon-moon-dblpdibxbabh, dblp: "381/1017"}
+  - {id: name:huan-yang-dblpigxeiedyf, dblp: "86/4843-5"}
+  - {id: name:huiguo-he-dblpchaxgeac, dblp: "270/6402"}
+  - {id: name:idan-schwartz-dblpcajxeiei, dblp: "209/4848"}
+  - {id: name:junyoung-koh-dblpebhxifeb, dblp: "417/8541"}
+  - {id: name:matthieu-guillaumin-dblpjjxbgih, dblp: "99/1687"}
+  - {id: name:michael-opitz-dblpihxgbbi, dblp: "87/6118"}
+  - {id: name:min-song-dblpjjxfhcb, dblp: "99/5721"}
+  - {id: name:nazish-naeem-dblpddgxihdb, dblp: "336/8731"}
+  - {id: name:nefeli-andreou-dblpdahxfcab, dblp: "307/5201"}
+  - {id: name:sabine-sternig-dblpfixhgfj, dblp: "58/7659"}
+  - {id: name:sanghyun-park-dblpefxchfc, dblp: "45/2752"}
+  - {id: name:seok-jun-lee-dblpjgxdffi, dblp: "96/3558"}
+  - {id: name:seungmin-lee-dblpafxfhca, dblp: "05/5720"}
+  - {id: name:vatsal-baherwani-dblpdibxfdca, dblp: "381/5320"}
+  - {id: name:weizhi-zhong-dblpicxhhhb, dblp: "82/7771"}
+  - {id: name:xinyu-yao-dblpdgxbhih, dblp: "36/1787"}
+  - {id: name:yair-shpitzer-dblpeacxafec, dblp: "402/0542"}
+  - {id: name:yejun-tang-dblpbehxbeif, dblp: "147/1485"}
+  - {id: name:yijie-zhu-dblpchexdfif, dblp: "274/3585"}
+  - {id: name:yixuan-ren-dblpccexhefd, dblp: "224/7453"}
+  - {id: name:yuhuan-zhao-dblpbcaxieei, dblp: "120/8448"}
+  - {id: name:zeeshan-nadir-dblpbfixjfhb, dblp: "158/9571"}
+  - {id: name:zheng-liu-dblpagxdfia, dblp: "06/3580"}
+  - {id: name:zhihan-chen-dblpcjfxjfcj, dblp: "295/9529"}
+  - {id: name:zijian-he-dblpgaxiiie, dblp: "60/8884"}

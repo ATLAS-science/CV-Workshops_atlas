@@ -1,0 +1,90 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Lifelong Machine Learning with Deep Streaming Linear Discriminant Analysis,Tyler L. Hayes; Christopher Kanan,,,clvision2020.txt
+1,2020,paper,Cognitively-Inspired Model for Incremental Learning Using a Few Examples,Ali Ayub; Alan R. Wagner,,,clvision2020.txt
+1,2020,paper,Continual Learning of Object Instances,Kishan Parshotam; Mert Kilickaya,,,clvision2020.txt
+1,2020,paper,Generative Feature Replay For Class-Incremental Learning,Xialei Liu; Chenshen Wu; Mikel Menta; Luis Herranz; Bogdan Raducanu; Andrew D. Bagdanov; Shangling Jui; Joost van de Weijer,,,clvision2020.txt
+1,2020,paper,Stream-51: Streaming Classification and Novelty Detection from Videos,Ryne Roady; Tyler L. Hayes; Hitesh Vaidya; Christopher Kanan,,,clvision2020.txt
+1,2020,paper,CatNet: Class Incremental 3D ConvNets for Lifelong Egocentric Gesture Recognition,Zhengwei Wang; Qi She; Tejo Chalasani; Aljosa Smolic,,,clvision2020.txt
+1,2020,paper,Dropout as an Implicit Gating Mechanism For Continual Learning,Seyed-Iman Mirzadeh; Mehrdad Farajtabar; Hassan Ghasemzadeh,,,clvision2020.txt
+1,2020,paper,What is Happening Inside a Continual Learning Model? - A Representation-Based Evaluation of Representational Forgetting -,Kengo Murata; Tetsuya Toyota; Kouzou Ohara,,,clvision2020.txt
+1,2020,paper,M2SGD: Learning to Learn Important Weights,Nicholas I-Hsien Kuo; Mehrtash Harandi; Nicolas Fourrier; Christian Walder; Gabriela Ferraro; Hanna Suominen,,,clvision2020.txt
+1,2020,paper,Few-shot Image Recognition for UAV Sports Cinematography,Emmanouil Patsiouras; Anastasios Tefas; Ioannis Pitas,,,clvision2020.txt
+1,2020,paper,Generalized Class Incremental Learning,Fei Mi; Lingjing Kong; Tao Lin; Kaicheng Yu; Boi Faltings,,,clvision2020.txt
+1,2020,paper,StackNet: Stacking feature maps for Continual learning,Jangho Kim; Jeesoo Kim; Nojun Kwak,,,clvision2020.txt
+1,2020,paper,Noise-based Selection of Robust Inherited Model for Accurate Continual Learning,Xiaocong Du; Zheng Li; Jae-sun Seo; Frank Liu; Yu Cao,,,clvision2020.txt
+1,2020,paper,Rehearsal-Free Continual Learning over Small Non-I.I.D. Batches,Vincenzo Lomonaco; Davide Maltoni; Lorenzo Pellegrini,,,clvision2020.txt
+1,2020,paper,Continual Reinforcement Learning in 3D Non-stationary Environments,Vincenzo Lomonaco; Karan Desai; Eugenio Culurciello; Davide Maltoni,,,clvision2020.txt
+1,2020,paper,Relationship Matters: Relation Guided Knowledge Transfer for Incremental Learning of Object Detectors,Kandan Ramakrishnan; Rameswar Panda; Quanfu Fan; John Henning; Aude Oliva; Rogério Feris,,,clvision2020.txt
+1,2020,paper,Reducing catastrophic forgetting with learning on synthetic data,Wojciech Masarczyk; Ivona Tautkute,,,clvision2020.txt
+1,2020,paper,Continual Learning for Anomaly Detection in Surveillance Videos,Keval Doshi; Yasin Yilmaz,,,clvision2020.txt
+1,2020,paper,Generating Accurate Pseudo Examples for Continual Learning,Daniel L. Silver; Sazia Mahfuz,,,clvision2020.txt
+2,2021,paper,Insights From the Future for Continual Learning,Arthur Douillard; Eduardo Valle; Charles Ollion; Thomas Robert; Matthieu Cord,,,clvision2021.txt
+2,2021,paper,Graph-Based Person Signature for Person Re-Identifications,Binh X. Nguyen; Binh D. Nguyen; Tuong Do; Erman Tjiputra; Quang D. Tran; Anh Nguyen,,,clvision2021.txt
+2,2021,paper,Selective Replay Enhances Learning in Online Continual Analogical Reasoning,Tyler L. Hayes; Christopher Kanan,,,clvision2021.txt
+2,2021,paper,Essentials for Class Incremental Learning,Sudhanshu Mittal; Silvio Galesso; Thomas Brox,,,clvision2021.txt
+2,2021,paper,Neural Architecture Search of Deep Priors: Towards Continual Learning Without Catastrophic Interference,Martin Mundt; Iuliia Pliushch; Visvanathan Ramesh,,,clvision2021.txt
+2,2021,paper,IB-DRR - Incremental Learning With Information-Back Discrete Representation Replay,Jian Jiang; Edoardo Cetin; Oya Çeliktutan,,,clvision2021.txt
+2,2021,paper,Dual-Teacher Class-Incremental Learning With Data-Free Generative Replay,Yoojin Choi; Mostafa El-Khamy; Jungwon Lee,,,clvision2021.txt
+2,2021,paper,Plastic and Stable Gated Classifiers for Continual Learning,Nicholas I-Hsien Kuo; Mehrtash Harandi; Nicolas Fourrier; Christian Walder; Gabriela Ferraro; Hanna Suominen,,,clvision2021.txt
+2,2021,paper,"A Tale of Two CILs: The Connections Between Class Incremental Learning and Class Imbalanced Learning, and Beyond",Chen He; Ruiping Wang; Xilin Chen,,,clvision2021.txt
+2,2021,paper,Ternary Feature Masks: Zero-Forgetting for Task-Incremental Learning,Marc Masana; Tinne Tuytelaars; Joost van de Weijer,,,clvision2021.txt
+2,2021,paper,ILCOC: An Incremental Learning Framework Based on Contrastive One-Class Classifiers,Wenju Sun; Jing Zhang; Danyu Wang; Yangli-ao Geng; Qingyong Li,,,clvision2021.txt
+2,2021,paper,Supervised Contrastive Replay: Revisiting the Nearest Class Mean Classifier in Online Class-Incremental Continual Learning,Zheda Mai; Ruiwen Li; Hyunwoo Kim; Scott Sanner,,,clvision2021.txt
+2,2021,paper,Avalanche: An End-to-End Library for Continual Learning,Vincenzo Lomonaco; Lorenzo Pellegrini; Andrea Cossu; Antonio Carta; Gabriele Graffieti; Tyler L. Hayes; Matthias De Lange; Marc Masana; Jary Pomponi; Gido M. van de Ven; Martin Mundt; Qi She; Keiland W. Cooper; Jeremy Forest; Eden Belouadah; Simone Calderara; German Ignacio Parisi; Fabio Cuzzolin; Andreas S. Tolias; Simone Scardapane; Luca Antiga; Subutai Ahmad; Adrian Popescu; Christopher Kanan; Joost van de Weijer; Tinne Tuytelaars; Davide Bacciu; Davide Maltoni,,,clvision2021.txt
+2,2021,paper,Class-Incremental Learning With Generative Classifiers,Gido M. van de Ven; Zhe Li; Andreas S. Tolias,,,clvision2021.txt
+2,2021,paper,CL-Gym: Full-Featured PyTorch Library for Continual Learning,Seyed-Iman Mirzadeh; Hassan Ghasemzadeh,,,clvision2021.txt
+2,2021,paper,Continual Learning in Cross-Modal Retrieval,Kai Wang; Luis Herranz; Joost van de Weijer,,,clvision2021.txt
+2,2021,paper,Cross-Domain Multi-Task Learning for Object Detection and Saliency Estimation,Apoorv Khattar; Srinidhi Hegde; Ramya Hebbalaguppe,,,clvision2021.txt
+2,2021,paper,Class-Incremental Experience Replay for Continual Learning Under Concept Drift,Lukasz Korycki; Bartosz Krawczyk,,,clvision2021.txt
+3,2022,paper,CSG0: Continual Urban Scene Generation with Zero Forgetting,Himalaya Jain; Tuan-Hung Vu; Patrick Pérez; Matthieu Cord,,,clvision2022.txt
+3,2022,paper,Variable Few Shot Class Incremental and Open World Learning,Touqeer Ahmad; Akshay Raj Dhamija; Mohsen Jafarzadeh; Steve Cruz; Ryan Rabinowitz; Chunchun Li; Terrance E. Boult,,,clvision2022.txt
+3,2022,paper,Modeling Missing Annotations for Incremental Learning in Object Detection,Fabio Cermelli; Antonino Geraci; Dario Fontanel; Barbara Caputo,,,clvision2022.txt
+3,2022,paper,Continual Hippocampus Segmentation with Transformers,Amin Ranem; Camila González; Anirban Mukhopadhyay,,,clvision2022.txt
+3,2022,paper,Entropy-based Stability-Plasticity for Lifelong Learning,Vladimir Araujo; Julio Hurtado; Alvaro Soto; Marie-Francine Moens,,,clvision2022.txt
+3,2022,paper,Incremental Meta-Learning via Episodic Replay Distillation for Few-Shot Image Recognition,Kai Wang; Xialei Liu; Andrew D. Bagdanov; Luis Herranz; Shangling Jui; Joost van de Weijer,,,clvision2022.txt
+3,2022,paper,Unsupervised Continual Learning for Gradually Varying Domains,Abu Md Niamul Taufique; Chowdhury Sadman Jahan; Andreas E. Savakis,,,clvision2022.txt
+3,2022,paper,Multi-Head Distillation for Continual Unsupervised Domain Adaptation in Semantic Segmentation,Antoine Saporta; Arthur Douillard; Tuan-Hung Vu; Patrick Pérez; Matthieu Cord,,,clvision2022.txt
+3,2022,paper,Spacing Loss for Discovering Novel Categories,K. J. Joseph; Sujoy Paul; Gaurav Aggarwal; Soma Biswas; Piyush Rai; Kai Han; Vineeth N. Balasubramanian,,,clvision2022.txt
+3,2022,paper,Visual Goal-Directed Meta-Imitation Learning,Corban G. Rivera; David A. Handelman; Christopher R. Ratto; David Patrone; Bart L. Paulhamus,,,clvision2022.txt
+3,2022,paper,Continual Learning with Transformers for Image Classification,Beyza Ermis; Giovanni Zappella; Martin Wistuba; Aditya Rawal; Cédric Archambeau,,,clvision2022.txt
+3,2022,paper,Attenuating Catastrophic Forgetting by Joint Contrastive and Incremental Learning,Quentin Ferdinand; Benoît Clement; Quentin Oliveau; Gilles Le Chenadec; Panagiotis Papadakis,,,clvision2022.txt
+3,2022,paper,Ex-Model: Continual Learning from a Stream of Trained Models,Antonio Carta; Andrea Cossu; Vincenzo Lomonaco; Davide Bacciu,,,clvision2022.txt
+3,2022,paper,Medusa: Universal Feature Learning via Attentional Multitasking,Jaime Spencer; Richard Bowden; Simon Hadfield,,,clvision2022.txt
+3,2022,paper,Alleviating Representational Shift for Continual Fine-tuning,Shibo Jie; Zhi-Hong Deng; Ziheng Li,,,clvision2022.txt
+3,2022,paper,"Towards Exemplar-Free Continual Learning in Vision Transformers: an Account of Attention, Functional and Weight Regularization",Francesco Pelosin; Saurav Jha; Andrea Torsello; Bogdan Raducanu; Joost van de Weijer,,,clvision2022.txt
+3,2022,paper,Online Unsupervised Domain Adaptation for Person Re-identification,Hamza Rami; Matthieu Ospici; Stéphane Lathuilière,,,clvision2022.txt
+3,2022,paper,Transferring Unconditional to Conditional GANs with Hyper-Modulation,Héctor Laria Mantecon; Yaxing Wang; Joost van de Weijer; Bogdan Raducanu,,,clvision2022.txt
+3,2022,paper,Out-Of-Distribution Detection In Unsupervised Continual Learning,Jiangpeng He; Fengqing Zhu,,,clvision2022.txt
+3,2022,paper,Continual Learning Based on OOD Detection and Task Masking,Gyuhak Kim; Sepideh Esmaeilpour; Changnan Xiao; Bing Liu,,,clvision2022.txt
+3,2022,paper,Continually Learning Self-Supervised Representations with Projected Functional Regularization,Alex Gomez-Villa; Bartlomiej Twardowski; Lu Yu; Andrew D. Bagdanov; Joost van de Weijer,,,clvision2022.txt
+3,2022,paper,CNLL: A Semi-supervised Approach For Continual Noisy Label Learning,Nazmul Karim; Umar Khalid; Ashkan Esmaeili; Nazanin Rahnavard,,,clvision2022.txt
+3,2022,paper,Multi-Task Learning for Video Surveillance with Limited Data,Keval Doshi; Yasin Yilmaz,,,clvision2022.txt
+4,2023,paper,Are Labels Needed for Incremental Instance Learning?,Mert Kilickaya; Joaquin Vanschoren,,,clvision2023.txt
+4,2023,paper,A Closer Look at Rehearsal-Free Continual Learning,James Seale Smith; Junjiao Tian; Shaunak Halbe; Yen-Chang Hsu; Zsolt Kira,,,clvision2023.txt
+4,2023,paper,D3Former: Debiased Dual Distilled Transformer for Incremental Learning,Abdelrahman Mohamed; Rushali Grandhe; K. J. Joseph; Salman H. Khan; Fahad Shahbaz Khan,,,clvision2023.txt
+4,2023,paper,How Efficient Are Today's Continual Learning Algorithms?,Md Yousuf Harun; Jhair Gallardo; Tyler L. Hayes; Christopher Kanan,,,clvision2023.txt
+4,2023,paper,Online Distillation with Continual Learning for Cyclic Domain Shifts,Joachim Houyon; Anthony Cioppa; Yasir Ghunaim; Motasem Alfarra; Anaïs Halin; Maxim Henry; Bernard Ghanem; Marc Van Droogenbroeck,,,clvision2023.txt
+4,2023,paper,Continual Learning for LiDAR Semantic Segmentation: Class-Incremental and Coarse-to-Fine strategies on Sparse Data,Elena Camuffo; Simone Milani,,,clvision2023.txt
+4,2023,paper,Continual Domain Adaptation through Pruning-aided Domain-specific Weight Modulation,Prasanna B; Sunandini Sanyal; R. Venkatesh Babu,,,clvision2023.txt
+4,2023,paper,CoVIO: Online Continual Learning for Visual-Inertial Odometry,Niclas Vödisch; Daniele Cattaneo; Wolfram Burgard; Abhinav Valada,,,clvision2023.txt
+4,2023,paper,Just a Glimpse: Rethinking Temporal Information for Video Continual Learning,Lama Alssum; Juan León Alcázar; Merey Ramazanova; Chen Zhao; Bernard Ghanem,,,clvision2023.txt
+4,2023,paper,SCALE: Online Self-Supervised Lifelong Learning without Prior Knowledge,Xiaofan Yu; Yunhui Guo; Sicun Gao; Tajana Rosing,,,clvision2023.txt
+4,2023,paper,CLVOS23: A Long Video Object Segmentation Dataset for Continual Learning,Amir Nazemi; Zeyad Moustafa; Paul W. Fieguth,,,clvision2023.txt
+4,2023,paper,Density Map Distillation for Incremental Object Counting,Chenshen Wu; Joost van de Weijer,,,clvision2023.txt
+4,2023,paper,Simulating Task-Free Continual Learning Streams From Existing Datasets,Aristotelis Chrysakis; Marie-Francine Moens,,,clvision2023.txt
+4,2023,paper,Lifelong Learning of Task-Parameter Relationships for Knowledge Transfer,Shikhar Srivastava; Mohammad Yaqub; Karthik Nandakumar,,,clvision2023.txt
+5,2024,paper,DELTA: Decoupling Long-Tailed Online Continual Learning,Siddeshwar Raghavan; Jiangpeng He; Fengqing Zhu,,,clvision2024.txt
+5,2024,paper,Unveiling the Anomalies in an Ever-Changing World: A Benchmark for Pixel-Level Anomaly Detection in Continual Learning,Nikola Bugarin; Jovana Bugaric; Manuel Barusco; Davide Dalle Pezze; Gian Antonio Susto,,,clvision2024.txt
+5,2024,paper,Calibrating Higher-Order Statistics for Few-Shot Class-Incremental Learning with Pre-trained Vision Transformers,Dipam Goswami; Bartlomiej Twardowski; Joost van de Weijer,,,clvision2024.txt
+5,2024,paper,Active Data Collection and Management for Real-World Continual Learning via Pretrained Oracle,Vivek Chavan; Paul Koch; Marian Schlüter; Clemens Briese; Jörg Krüger,,,clvision2024.txt
+5,2024,paper,Class-Incremental Mixture of Gaussians for Deep Continual Learning,Lukasz Korycki; Bartosz Krawczyk,,,clvision2024.txt
+5,2024,paper,MultIOD: Rehearsal-free Multihead Incremental Object Detector,Eden Belouadah; Arnaud Dapogny; Kevin Bailly,,,clvision2024.txt
+5,2024,paper,Wake-Sleep Energy Based Models for Continual Learning,Vaibhav Singh; Anna Choromanska; Shuang Li; Yilun Du,,,clvision2024.txt
+5,2024,paper,Continual-Zoo: Leveraging Zoo Models for Continual Classification of Medical Images,Nourhan Bayasi; Ghassan Hamarneh; Rafeef Garbi,,,clvision2024.txt
+5,2024,paper,TAME: Task Agnostic Continual Learning using Multiple Experts,Haoran Zhu; Maryam Majzoubi; Arihant Jain; Anna Choromanska,,,clvision2024.txt
+5,2024,paper,Tackling Domain Shifts in Person Re-Identification: A Survey and Analysis,Vuong D. Nguyen; Samiha Mirza; Abdollah Zakeri; Ayush Gupta; Khadija Khaldi; Rahma Aloui; Pranav Mantini; Shishir K. Shah; Fatima A. Merchant,,,clvision2024.txt
+5,2024,paper,Calibration of Continual Learning Models,Lanpei Li; Elia Piccoli; Andrea Cossu; Davide Bacciu; Vincenzo Lomonaco,,,clvision2024.txt
+5,2024,paper,VLM-PL: Advanced Pseudo Labeling approach for Class Incremental Object Detection via Vision-Language Model,Junsu Kim; Yunhoe Ku; Jihyeon Kim; Junuk Cha; Seungryul Baek,,,clvision2024.txt
+5,2024,paper,The Expanding Scope of the Stability Gap: Unveiling its Presence in Joint Incremental Learning of Homogeneous Tasks,Sandesh Kamath; Albin Soutif-Cormerais; Joost van de Weijer; Bogdan Raducanu,,,clvision2024.txt
+5,2024,paper,Continual Learning with Weight Interpolation,Jedrzej Kozal; Jan Wasilewski; Bartosz Krawczyk; Michal Wozniak,,,clvision2024.txt
+5,2024,paper,An analysis of best-practice strategies for replay and rehearsal in continual learning,Alexander Krawczyk; Alexander Gepperth,,,clvision2024.txt

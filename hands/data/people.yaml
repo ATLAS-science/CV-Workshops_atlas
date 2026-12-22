@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akshay-rangesh-dblpbhjxdibb, dblp: "179/3811"}
+  - {id: name:alexandros-makris-dblpabxdgag, dblp: "01/3606"}
+  - {id: name:alon-lerner-dblpicxfccd, dblp: "82/5223"}
+  - {id: name:antonis-a-argyros-dblpibxdhbf, dblp: "81/3715"}
+  - {id: name:arnav-bhavsar-dblpbdexjjae, dblp: "134/9904"}
+  - {id: name:cao-dong-dblpbchxdebh, dblp: "127/3417"}
+  - {id: name:darius-burschka-dblpbxdariusburschka, dblp: "b/DariusBurschka"}
+  - {id: name:edgar-a-bernal-dblpbeexhhgj, dblp: "144/7769"}
+  - {id: name:eshed-ohn-bar-dblpbcbxadaf, dblp: "121/0305"}
+  - {id: name:gershom-kutliroff-dblpbgjxjbbh, dblp: "169/9117"}
+  - {id: name:greg-slabaugh-dblpsxgregorygslabaugh, dblp: "s/GregoryGSlabaugh"}
+  - {id: name:hazem-wannous-dblpjhxfddb, dblp: "97/5331"}
+  - {id: name:j-k-aggarwal-dblpaxjakekaggarwal, dblp: "a/JakeKAggarwal"}
+  - {id: name:jan-kautz-dblpeixgcbe, dblp: "48/6214"}
+  - {id: name:jayant-kumar-dblpbexdbce, dblp: "14/3124"}
+  - {id: name:jean-philippe-vandeborre-dblpbcxbcii, dblp: "12/1288"}
+  - {id: name:kartik-gupta-dblpbddxicji, dblp: "133/8298"}
+  - {id: name:kihwan-kim-dblpahxgj, dblp: "07/69"}
+  - {id: name:mark-kliger-dblpcaxcdhd, dblp: "20/2373"}
+  - {id: name:ming-c-leu-dblpgdxbchh, dblp: "63/1277"}
+  - {id: name:mohan-m-trivedi-dblptxmohanmtrivedi, dblp: "t/MohanMTrivedi"}
+  - {id: name:muhammad-asad-dblpfgxbbeheyb, dblp: "56/11474-1"}
+  - {id: name:nikolaos-kyriazis-dblpebxjbha, dblp: "41/9170"}
+  - {id: name:pavlo-molchanov-dblpbgfxibgj, dblp: "165/8169"}
+  - {id: name:quentin-de-smedt-dblpbjbxjeaa, dblp: "191/9400"}
+  - {id: name:qun-li-dblpecxgaggyd, dblp: "42/6066-3"}
+  - {id: name:raja-bala-dblpgdxfege, dblp: "63/5464"}
+  - {id: name:shachar-fleishman-dblpfgxdedh, dblp: "56/3437"}
+  - {id: name:shalini-gupta-dblpbcxbhdi, dblp: "12/1738"}
+  - {id: name:shaohua-wan-dblpdexhfgbyc, dblp: "34/7561-2"}
+  - {id: name:survi-kyal-dblpbgfxideb, dblp: "165/8341"}
+  - {id: name:zhaozheng-yin-dblpijxegdh, dblp: "89/4637"}
