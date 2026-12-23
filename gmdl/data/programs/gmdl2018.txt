@@ -1,0 +1,25 @@
+# GMDL 2018, held with ECCV 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11015-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Scene Coordinate Regression with Angle-Based Reprojection Loss for Camera Relocalization | Xiaotian Li {Xiaotian Li Dblpbjxigdh}; Juha Ylioinas {Juha Ylioinas Dblpegxjfjg}; Jakob Verbeek {Jakob Verbeek Dblpvxjakobjverbeek}; Juho Kannala {Juho Kannala Dblpehxegfg}
+Deep Normal Estimation for Automatic Shading of Hand-Drawn Characters | Matis Hudon {Matis Hudon Dblpbidxdgfj}; Mairéad Grogan {Mairéad Grogan Dblpbhcxijgb}; Rafael Pagés {Rafael Pagés Dblpjixjdhj}; Aljosa Smolic {Aljosa Smolic Dblpsxaljoschasmolic}
+3D Surface Reconstruction by Pointillism | Olivia Wiles {Olivia Wiles Dblpbjexdbjb}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Detecting Parallel-Moving Objects in the Monocular Case Employing CNN Depth Maps | Nolang Fanani {Nolang Fanani Dblpbhdxbacf}; Matthias Ochs {Matthias Ochs Dblpbffxbgji}; Rudolf Mester {Rudolf Mester Dblpaexchch}
+Object Pose Estimation from Monocular Image Using Multi-view Keypoint Correspondence | Jogendra Nath Kundu {Jogendra Nath Kundu Dblpbifxaibc}; M. V. Rahul {M. V. Rahul Dblpccfxeged}; Aditya Ganeshan {Aditya Ganeshan Dblpcbbxhbhd}; R. Venkatesh Babu {R. Venkatesh Babu Dblpcaxgcij}
+3DContextNet: K-d Tree Guided Hierarchical Learning of Point Clouds Using Local and Global Contextual Cues | Wei Zeng {Wei Zeng Dblpiaxbjgbybg}; Theo Gevers {Theo Gevers Dblpbcxggaa}
+Evaluation of CNN-Based Single-Image Depth Estimation Methods | Tobias Koch {Tobias Koch Dblpjcxdbchyc}; Lukas Liebel {Lukas Liebel Dblpbgcxadfg}; Friedrich Fraundorfer {Friedrich Fraundorfer Dblpgaxccde}; Marco Körner {Marco Körner Dblphixbbcgb}
+A Simple Approach to Intrinsic Correspondence Learning on Unstructured 3D Meshes | Isaak Lim {Isaak Lim Dblpbeexabgc}; Alexander Dielen {Alexander Dielen Dblpcchxcgdg}; Marcel Campen {Marcel Campen Dblpbixcija}; Leif Kobbelt {Leif Kobbelt Dblpkxleifkobbelt}
+Learning Structure-from-Motion from Motion | Clément Pinard {Clément Pinard Dblpcaixhecb}; Laure Chevalley {Laure Chevalley Dblpcaixhead}; Antoine Manzanera {Antoine Manzanera Dblphdxcjfb}; David Filliat {David Filliat Dblpbdxfcij}
+Learning Spectral Transform Network on 3D Surface for Non-rigid Shape Analysis | Ruixuan Yu {Ruixuan Yu Dblpcbixbjeg}; Jian Sun {Jian Sun Dblpgixejecyj}; Huibin Li {Huibin Li Dblpghxhjejyb}
+Know What Your Neighbors Do: 3D Semantic Segmentation of Point Clouds | Francis Engelmann {Francis Engelmann Dblpbibxeahh}; Theodora Kontogianni {Theodora Kontogianni Dblpbjbxegei}; Jonas Schult {Jonas Schult Dblpccixgjdg}; Bastian Leibe {Bastian Leibe Dblpebxbcci}
+Deep Learning for Multi-path Error Removal in ToF Sensors | Gianluca Agresti {Gianluca Agresti Dblpbjjxahjc}; Pietro Zanuttigh {Pietro Zanuttigh Dblpbixhjh}
+PosIX-GAN: Generating Multiple Poses Using GAN for Pose-Invariant Face Recognition | Avishek Bhattacharjee {Avishek Bhattacharjee Dblpcdbxdecb}; Samik Banerjee {Samik Banerjee Dblpbfjxdgda}; Sukhendu Das {Sukhendu Das Dblpjgxbcei}
+Semi-supervised Semantic Matching | Zakaria Laskar {Zakaria Laskar Dblpbjbxcfij}; Juho Kannala {Juho Kannala Dblpehxegfg}
+Multi-kernel Diffusion CNNs for Graph-Based Learning on Point Clouds | Lasse Hansen {Lasse Hansen Dblpbfbxjeig}; Jasper Diesel {Jasper Diesel Dblpbddxccdb}; Mattias P. Heinrich {Mattias P. Heinrich Dblpjfxbabhb}
+Attaining Human-Level Performance with Atlas Location Autocontext for Anatomical Landmark Detection in 3D CT Data | Alison Q. O'Neil {Alison Q. O'Neil Dblpbghxjhaa}; Antanas Kascenas {Antanas Kascenas Dblpccaxdjac}; Joseph Henry {Joseph Henry Dblpbcaxgdea}; Daniel Wyeth {Daniel Wyeth Dblpbicxdeff}; Matthew Shepherd {Matthew Shepherd Dblpcabxghah}; Erin Beveridge {Erin Beveridge Dblpbgfxhifj}; Lauren Clunie {Lauren Clunie Dblpccaxecgb}; Carrie Sansom {Carrie Sansom Dblpccaxdhfb}; Evelina Seduikyte {Evelina Seduikyte Dblpccaxebec}; Keith Muir {Keith Muir Dblpcaaxafdh}; Ian Poole {Ian Poole Dblpdgxbchj}
+Deep Fundamental Matrix Estimation Without Correspondences | Omid Poursaeed {Omid Poursaeed Dblpbgdxiihf}; Guandao Yang {Guandao Yang Dblpcajxjgce}; Aditya Prakash {Aditya Prakash Dblpbdgxjiaiyf}; Qiuren Fang {Qiuren Fang Dblpccixgjhb}; Hanqing Jiang {Hanqing Jiang Dblpfdxfhib}; Bharath Hariharan {Bharath Hariharan Dblpafxiebc}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+High Quality Facial Surface and Texture Synthesis via Generative Adversarial Networks | Ron Slossberg {Ron Slossberg Dblpbggxbgad}; Gil Shamai {Gil Shamai Dblpbgdxagih}; Ron Kimmel {Ron Kimmel Dblpkxronkimmel}
+@session Organizers |
+@talk Organizing committee | Xiaowei Zhou {Xiaowei Zhou Dblpdaxbchdyb} [organizer]; Emanuele Rodolà {Emanuele Rodolà Dblpfexieab} [organizer]; Jonathan Masci {Jonathan Masci Dblpefxjccc} [organizer]; Konstantinos G. Derpanis {Konstantinos G. Derpanis Dblpdjxcfd} [organizer]

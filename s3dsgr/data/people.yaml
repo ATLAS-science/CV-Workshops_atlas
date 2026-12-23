@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ang-li-dblpddxciafyg, dblp: "33/2805-6"}
+  - {id: name:aurojit-panda-dblpffxjcf, dblp: "55/925"}
+  - {id: name:avideh-zakhor-dblpcixbjhe, dblp: "28/1974"}
+  - {id: name:buyu-liu-dblpbehxchff, dblp: "147/2755"}
+  - {id: name:chengyu-zhang-dblpdjaxgfjj, dblp: "390/6599"}
+  - {id: name:daohan-lu-dblpcgixffda, dblp: "268/5530"}
+  - {id: name:haoyang-weng-dblpdibxaiif, dblp: "381/0885"}
+  - {id: name:hexu-zhao-dblpcjdxjhbe, dblp: "293/9714"}
+  - {id: name:hongdong-li-dblpfjxeifj, dblp: "59/4859"}
+  - {id: name:jason-wang-dblpgbxibfb, dblp: "61/8151"}
+  - {id: name:jiaxin-wei-dblpdaexeghf, dblp: "304/4675"}
+  - {id: name:jinyang-li-dblphjxfhcyb, dblp: "79/572-1"}
+  - {id: name:jose-m-alvarez-dblpfjxghad, dblp: "59/6703"}
+  - {id: name:laurent-kneip-dblpcexhhde, dblp: "24/7734"}
+  - {id: name:mathieu-salzmann-dblpbixefdd, dblp: "18/4533"}
+  - {id: name:miaomiao-liu-dblpggxiagdyb, dblp: "66/8063-1"}
+  - {id: name:raja-kumar-dblpceixaggc, dblp: "248/0662"}
+  - {id: name:richard-hartley-dblphxrihartley, dblp: "h/RIHartley"}
+  - {id: name:saining-xie-dblpbcgxajga, dblp: "126/0960"}
+  - {id: name:stefan-leutenegger-dblpiexegf, dblp: "84/465"}
+  - {id: name:vanshika-vats-dblpdgexicgh, dblp: "364/8267"}
+  - {id: name:xuefan-gao-dblpdjaxgjfa, dblp: "390/6950"}
+  - {id: name:yuanbo-chen-dblpjbxbaiee, dblp: "91/10844"}

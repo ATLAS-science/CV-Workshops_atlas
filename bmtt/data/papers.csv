@@ -1,9 +1,18 @@
 edition,year,kind,title,people,session,track,programme
-1,2017,paper,PETS 2017: Dataset and Challenge,Jose Luis Patino; Tahir Nawaz; Tom Cane; James M. Ferryman,,,bmtt2017.txt
-1,2017,paper,CoMaL Tracking: Tracking Points at the Object Boundaries,Santhosh K. Ramakrishnan; Swarna Kamlam Ravindran; Anurag Mittal,,,bmtt2017.txt
-1,2017,paper,Enhancing Detection Model for Multiple Hypothesis Tracking,Jiahui Chen; Hao Sheng; Yang Zhang; Zhang Xiong,,,bmtt2017.txt
-1,2017,paper,Okutama-Action: An Aerial View Video Dataset for Concurrent Human Action Detection,Mohammadamin Barekatain; Miquel Martí; Hsueh-Fu Shih; Samuel Murray; Kotaro Nakayama; Yutaka Matsuo; Helmut Prendinger,,,bmtt2017.txt
-1,2017,paper,Abnormal Event Detection on BMTT-PETS 2017 Surveillance Challenge,Kothapalli Vignesh; Gaurav Kumar Yadav; Amit Sethi,,,bmtt2017.txt
-1,2017,paper,Loitering Behaviour Detection of Boats at Sea,Jose Luis Patino; James M. Ferryman,,,bmtt2017.txt
-2,2019,paper,Multiple People Tracking Using Body and Joint Detections,Roberto Henschel; Yunzhe Zou; Bodo Rosenhahn,,,bmtt2019.txt
-2,2019,paper,Simultaneous Identification and Tracking of Multiple People Using Video and IMUs,Roberto Henschel; Timo von Marcard; Bodo Rosenhahn,,,bmtt2019.txt
+1,2016,paper,"Performance Measures and a Data Set for Multi-target, Multi-camera Tracking",Ergys Ristani; Francesco Solera; Roger S. Zou; Rita Cucchiara; Carlo Tomasi,,,bmtt2016.txt
+1,2016,paper,POI: Multiple Object Tracking with High Performance Detection and Appearance Feature,Fengwei Yu; Wenbo Li; Quanquan Li; Yu Liu; Xiaohua Shi; Junjie Yan,,,bmtt2016.txt
+1,2016,paper,Long-Term Time-Sensitive Costs for CRF-Based Tracking by Detection,Nam Le; Alexandre Heili; Jean-Marc Odobez,,,bmtt2016.txt
+1,2016,paper,Tracking Multiple Persons Based on a Variational Bayesian Model,Yutong Ban; Sileye O. Ba; Xavier Alameda-Pineda; Radu Horaud,,,bmtt2016.txt
+1,2016,paper,Multi-class Multi-object Tracking Using Changing Point Detection,Byungjae Lee; Enkhbayar Erdenee; SongGuo Jin; Mi Young Nam; Young Giu Jung; Phill-Kyu Rhee,,,bmtt2016.txt
+1,2016,paper,Online Multi-target Tracking with Strong and Weak Detections,Ricardo Sanchez-Matilla; Fabio Poiesi; Andrea Cavallaro,,,bmtt2016.txt
+1,2016,paper,Multi-person Tracking by Multicut and Deep Matching,Siyu Tang; Bjoern Andres; Mykhaylo Andriluka; Bernt Schiele,,,bmtt2016.txt
+1,2016,session,Organizers,,,,bmtt2016.txt
+1,2016,talk,Organizing committee,Laura Leal-Taixé (organizer); Anton Milan (organizer); Konrad Schindler (organizer); Daniel Cremers (organizer); Ian Reid (organizer); Stefan Roth (organizer),Organizers,,bmtt2016.txt
+2,2017,paper,PETS 2017: Dataset and Challenge,Jose Luis Patino; Tahir Nawaz; Tom Cane; James M. Ferryman,,,bmtt2017.txt
+2,2017,paper,CoMaL Tracking: Tracking Points at the Object Boundaries,Santhosh K. Ramakrishnan; Swarna Kamlam Ravindran; Anurag Mittal,,,bmtt2017.txt
+2,2017,paper,Enhancing Detection Model for Multiple Hypothesis Tracking,Jiahui Chen; Hao Sheng; Yang Zhang; Zhang Xiong,,,bmtt2017.txt
+2,2017,paper,Okutama-Action: An Aerial View Video Dataset for Concurrent Human Action Detection,Mohammadamin Barekatain; Miquel Martí; Hsueh-Fu Shih; Samuel Murray; Kotaro Nakayama; Yutaka Matsuo; Helmut Prendinger,,,bmtt2017.txt
+2,2017,paper,Abnormal Event Detection on BMTT-PETS 2017 Surveillance Challenge,Kothapalli Vignesh; Gaurav Kumar Yadav; Amit Sethi,,,bmtt2017.txt
+2,2017,paper,Loitering Behaviour Detection of Boats at Sea,Jose Luis Patino; James M. Ferryman,,,bmtt2017.txt
+3,2019,paper,Multiple People Tracking Using Body and Joint Detections,Roberto Henschel; Yunzhe Zou; Bodo Rosenhahn,,,bmtt2019.txt
+3,2019,paper,Simultaneous Identification and Tracking of Multiple People Using Video and IMUs,Roberto Henschel; Timo von Marcard; Bodo Rosenhahn,,,bmtt2019.txt

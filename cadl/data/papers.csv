@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications,Muhammad Maaz; Abdelrahman M. Shaker; Hisham Cholakkal; Salman H. Khan; Syed Waqas Zamir; Rao Muhammad Anwer; Fahad Shahbaz Khan,,,cadl2022.txt
+1,2022,paper,Continual Inference: A Library for Efficient Online Inference with Deep Neural Networks in PyTorch,Lukas Hedegaard; Alexandros Iosifidis,,,cadl2022.txt
+1,2022,paper,Hydra Attention: Efficient Attention with Many Heads,Daniel Bolya; Cheng-Yang Fu; Xiaoliang Dai; Peizhao Zhang; Judy Hoffman,,,cadl2022.txt
+1,2022,paper,BiTAT: Neural Network Binarization with Task-Dependent Aggregated Transformation,Geon Park; Jaehong Yoon; Haiyang Zhang; Xing Zhang; Sung Ju Hwang; Yonina C. Eldar,,,cadl2022.txt
+1,2022,paper,Power Awareness in Low Precision Neural Networks,Nurit Spingarn-Eliezer; Ron Banner; Hilla Ben-Yaacov; Elad Hoffer; Tomer Michaeli,,,cadl2022.txt
+1,2022,paper,Augmenting Legacy Networks for Flexible Inference,Jason Clemons; Iuri Frosio; Maying Shen; José M. Álvarez; Stephen W. Keckler,,,cadl2022.txt
+1,2022,paper,Deep Neural Network Compression for Image Inpainting,Soyeong Kim; Do-Yeon Kim; Jaekyun Moon,,,cadl2022.txt
+1,2022,paper,QFT: Post-training Quantization via Fast Joint Finetuning of All Degrees of Freedom,Alexander Finkelstein; Ella Fuchs; Idan Tal; Mark Grobman; Niv Vosco; Eldad Meller,,,cadl2022.txt
+1,2022,paper,Searching for N:M Fine-grained Sparsity of Weights and Activations in Neural Networks,Ruth Akiva-Hochman; Shahaf E. Finder; Javier S. Turek; Eran Treister,,,cadl2022.txt
+1,2022,session,Organizers,,,,cadl2022.txt
+1,2022,talk,Organizing committee,Iuri Frosio (organizer); Sophia Shao (organizer); Lorenzo Baraldi (organizer); Claudio Baecchi (organizer); Frederic Pariente (organizer); Giuseppe Fiameni (organizer),Organizers,,cadl2022.txt
+2,2024,paper,CycleBNN: Cyclic Precision Training in Binary Neural Networks,Federico Fontana; Romeo Lanzino; Anxhelo Diko; Gian Luca Foresti; Luigi Cinque,,,cadl2024.txt
+2,2024,paper,DailyMAE: Towards Pretraining Masked Autoencoders in One Day,Jiantao Wu; Shentong Mo; Sara Atito; Zhenhua Feng; Josef Kittler; Muhammad Awais,,,cadl2024.txt
+2,2024,paper,EPTQ: Enhanced Post-training Quantization via Hessian-Guided Network-Wise Optimization,Ofir Gordon; Elad Cohen; Hai Victor Habi; Arnon Netzer,,,cadl2024.txt
+2,2024,paper,Generalized SAM: Efficient Fine-Tuning of SAM for Variable Input Image Sizes,Sota Kato; Hinako Mitsuoka; Kazuhiro Hotta,,,cadl2024.txt
+2,2024,paper,LightAvatar: Efficient Head Avatar as Dynamic Neural Light Field,Huan Wang; Feitong Tan; Ziqian Bai; Yinda Zhang; Shichen Liu; Qiangeng Xu; Menglei Chai; Anish Prabhu; Rohit Pandey; Sean Fanello; Zeng Huang; Yun Fu,,,cadl2024.txt
+2,2024,paper,Giving Each Task what it Needs Leveraging Structured Sparsity for Tailored Multi-Task Learning,Richa Upadhyay; Ronald Phlypo; Rajkumar Saini; Marcus Liwicki,,,cadl2024.txt
+2,2024,paper,ERF-NAS: Efficient Receptive Field-Based Zero-Shot NAS for Object Detection,Xinyi Yu; Runan Yin; Zhihao Lin; Yongtao Wang,,,cadl2024.txt
+2,2024,paper,CA3D: Convolutional-Attentional 3D Nets for Efficient Video Activity Recognition on the Edge,Gabriele Lagani; Fabrizio Falchi; Claudio Gennaro; Giuseppe Amato,,,cadl2024.txt
+2,2024,paper,Memory-Optimized Once-For-All Network,Maxime Girard; Victor Quétu; Samuel Tardieu; Van-Tam Nguyen; Enzo Tartaglione,,,cadl2024.txt
+2,2024,paper,Famba-V: Fast Vision Mamba with Cross-Layer Token Fusion,Hui Shen; Zhongwei Wan; Xin Wang; Mi Zhang,,,cadl2024.txt
+2,2024,paper,Latent Distillation for Continual Object Detection at the Edge,Francesco Pasti; Marina Ceccon; Davide Dalle Pezze; Francesco Paissan; Elisabetta Farella; Gian Antonio Susto; Nicola Bellotto,,,cadl2024.txt
+2,2024,paper,MCUBench: A Benchmark of Tiny Object Detectors on MCUs,Sudhakar Sah; Darshan C. Ganji; Matteo Grimaldi; Ravish Kumar; Alexander Hoffman; Honnesh Rohmetra; Ehsan Saboori,,,cadl2024.txt
+2,2024,paper,Optimizing Resource Consumption in Diffusion Models Through Hallucination Early Detection,Federico Betti; Lorenzo Baraldi; Lorenzo Baraldi; Rita Cucchiara; Nicu Sebe,,,cadl2024.txt
+2,2024,session,Organizers,,,,cadl2024.txt
+2,2024,talk,Organizing committee,Giuseppe Fiameni (organizer); Iuri Frosio (organizer); Claudio Baecchi (organizer); Laura Morselli (organizer); Lorenzo Baraldi (organizer); Dario Garcia Gasulla (organizer),Organizers,,cadl2024.txt

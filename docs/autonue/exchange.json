@@ -1,0 +1,753 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "autonue",
+  "short": "AutoNUE",
+  "name": "Workshop on Autonomous Navigation in Unconstrained Environments",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/autonue/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11021-5",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:k-madhava-krishna-dblpjaxeiee",
+   "name": "K. Madhava Krishna",
+   "aliases": [],
+   "dblp": [
+    "90/4844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akshay-rangesh-dblpbhjxdibb",
+   "name": "Akshay Rangesh",
+   "aliases": [],
+   "dblp": [
+    "179/3811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-lepoutre-dblpbdcxehhb",
+   "name": "Alexandre Lepoutre",
+   "aliases": [],
+   "dblp": [
+    "132/4771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-srivastava-dblpijxgdec",
+   "name": "Amit Srivastava",
+   "aliases": [],
+   "dblp": [
+    "89/6342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:b-ravi-kiran-dblpgbxbbcgf",
+   "name": "B. Ravi Kiran",
+   "aliases": [],
+   "dblp": [
+    "61/11265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benat-irastorza-dblpcdexbhbh",
+   "name": "Beñat Irastorza",
+   "aliases": [],
+   "dblp": [
+    "234/1717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cemalettin-ozturk-dblpbffxiaeg",
+   "name": "Cemalettin Öztürk",
+   "aliases": [],
+   "dblp": [
+    "155/8046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-trehard-dblpbfcxeabc",
+   "name": "Guillaume Trehard",
+   "aliases": [],
+   "dblp": [
+    "152/4012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ishan-gupta-dblpbfaxgicf",
+   "name": "Ishan Gupta",
+   "aliases": [],
+   "dblp": [
+    "150/6825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johnny-jacob-dblpcdexbhci",
+   "name": "Johnny Jacob",
+   "aliases": [],
+   "dblp": [
+    "234/1728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-j-joseph-dblpcchxdbgf",
+   "name": "K. J. Joseph",
+   "aliases": [],
+   "dblp": [
+    "227/3165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kohei-watanabe-dblpfixfcbi",
+   "name": "Kohei Watanabe",
+   "aliases": [],
+   "dblp": [
+    "58/5218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuniaki-saito-dblpbicxbjfh",
+   "name": "Kuniaki Saito",
+   "aliases": [],
+   "dblp": [
+    "182/1957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lai-meng-tang-dblpcdcxdiec",
+   "name": "Lai Meng Tang",
+   "aliases": [],
+   "dblp": [
+    "232/3842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-hong-lim-dblpcdcxdhjj",
+   "name": "Li Hong Lim",
+   "aliases": [],
+   "dblp": [
+    "232/3799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-roldao-dblpbhgxcebh",
+   "name": "Luis Roldão",
+   "aliases": [],
+   "dblp": [
+    "176/2417"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mahtab-sandhu-dblpccixehie",
+   "name": "Mahtab Sandhu",
+   "aliases": [],
+   "dblp": [
+    "228/4784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meha-kaushik-dblpbifxajjj",
+   "name": "Meha Kaushik",
+   "aliases": [],
+   "dblp": [
+    "185/0999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+   "name": "Mohan M. Trivedi",
+   "aliases": [],
+   "dblp": [
+    "t/MohanMTrivedi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pankaj-rabha-dblpbeexchcj",
+   "name": "Pankaj Rabha",
+   "aliases": [],
+   "dblp": [
+    "144/2729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-siebert-dblphgxgdhb",
+   "name": "Paul Siebert",
+   "aliases": [],
+   "dblp": [
+    "76/6371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajiv-chunilal-patel-dblpcdexbgie",
+   "name": "Rajiv Chunilal Patel",
+   "aliases": [],
+   "dblp": [
+    "234/1684"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rakesh-mehta-dblpbdfxdcgd",
+   "name": "Rakesh Mehta",
+   "aliases": [],
+   "dblp": [
+    "135/3263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:renzo-verastegui-dblpcchxciia",
+   "name": "Renzo Verastegui",
+   "aliases": [],
+   "dblp": [
+    "227/2880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sarthak-upadhyay-dblpbgcxgbhi",
+   "name": "Sarthak Upadhyay",
+   "aliases": [],
+   "dblp": [
+    "162/6178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-suss-dblpcdexbhde",
+   "name": "Sebastian Süss",
+   "aliases": [],
+   "dblp": [
+    "234/1734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
+   "name": "Senthil Kumar Yogamani",
+   "aliases": [],
+   "dblp": [
+    "141/1308"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shanti-medasani-dblpcbbxhgbe",
+   "name": "Shanti Medasani",
+   "aliases": [],
+   "dblp": [
+    "211/7614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tatsuya-harada-dblpbexfiej",
+   "name": "Tatsuya Harada",
+   "aliases": [],
+   "dblp": [
+    "14/5849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:uma-gupta-dblpbegxafge",
+   "name": "Uma Gupta",
+   "aliases": [],
+   "dblp": [
+    "146/0564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-talpaert-dblpcchxccdc",
+   "name": "Victor Talpaert",
+   "aliases": [],
+   "dblp": [
+    "227/2232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vineeth-n-balasubramanian-dblpiixegjb",
+   "name": "Vineeth N. Balasubramanian",
+   "aliases": [],
+   "dblp": [
+    "88/4691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshitaka-ushiku-dblpcexiied",
+   "name": "Yoshitaka Ushiku",
+   "aliases": [],
+   "dblp": [
+    "24/8843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anbumani-subramanian-dblpajxcfgg",
+   "name": "Anbumani Subramanian",
+   "aliases": [],
+   "dblp": [
+    "09/2566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anoop-m-namboodiri-dblpbgxbed",
+   "name": "Anoop M. Namboodiri",
+   "aliases": [],
+   "dblp": [
+    "16/143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:c-v-jawahar-dblpjxcvjawahar",
+   "name": "C. V. Jawahar",
+   "aliases": [],
+   "dblp": [
+    "j/CVJawahar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manmohan-chandraker-dblphjxfij",
+   "name": "Manmohan Chandraker",
+   "aliases": [],
+   "dblp": [
+    "79/589"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srikumar-ramalingam-dblpbhxecbg",
+   "name": "Srikumar Ramalingam",
+   "aliases": [],
+   "dblp": [
+    "17/4216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "autonue2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Removal of Visual Disruption Caused by Rain Using Cycle-Consistent Generative Adversarial Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lai-meng-tang-dblpcdcxdiec",
+     "as_printed": "Lai Meng Tang"
+    },
+    {
+     "id": "name:li-hong-lim-dblpcdcxdhjj",
+     "as_printed": "Li Hong Lim"
+    },
+    {
+     "id": "name:paul-siebert-dblphgxgdhb",
+     "as_printed": "Paul Siebert"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Real-Time Dynamic Object Detection for Autonomous Driving Using Prior 3D-Maps",
+   "session": "",
+   "people": [
+    {
+     "id": "name:b-ravi-kiran-dblpgbxbbcgf",
+     "as_printed": "B. Ravi Kiran"
+    },
+    {
+     "id": "name:luis-roldao-dblpbhgxcebh",
+     "as_printed": "Luis Roldão"
+    },
+    {
+     "id": "name:benat-irastorza-dblpcdexbhbh",
+     "as_printed": "Beñat Irastorza"
+    },
+    {
+     "id": "name:renzo-verastegui-dblpcchxciia",
+     "as_printed": "Renzo Verastegui"
+    },
+    {
+     "id": "name:sebastian-suss-dblpcdexbhde",
+     "as_printed": "Sebastian Süss"
+    },
+    {
+     "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
+     "as_printed": "Senthil Kumar Yogamani"
+    },
+    {
+     "id": "name:victor-talpaert-dblpcchxccdc",
+     "as_printed": "Victor Talpaert"
+    },
+    {
+     "id": "name:alexandre-lepoutre-dblpbdcxehhb",
+     "as_printed": "Alexandre Lepoutre"
+    },
+    {
+     "id": "name:guillaume-trehard-dblpbfcxeabc",
+     "as_printed": "Guillaume Trehard"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Learning Driving Behaviors for Automated Cars in Unstructured Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:meha-kaushik-dblpbifxajjj",
+     "as_printed": "Meha Kaushik"
+    },
+    {
+     "id": "name:k-madhava-krishna-dblpjaxeiee",
+     "as_printed": "K. Madhava Krishna"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Multichannel Semantic Segmentation with Unsupervised Domain Adaptation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kohei-watanabe-dblpfixfcbi",
+     "as_printed": "Kohei Watanabe"
+    },
+    {
+     "id": "name:kuniaki-saito-dblpbicxbjfh",
+     "as_printed": "Kuniaki Saito"
+    },
+    {
+     "id": "name:yoshitaka-ushiku-dblpcexiied",
+     "as_printed": "Yoshitaka Ushiku"
+    },
+    {
+     "id": "name:tatsuya-harada-dblpbexfiej",
+     "as_printed": "Tatsuya Harada"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Driving Data Collection Framework Using Low Cost Hardware",
+   "session": "",
+   "people": [
+    {
+     "id": "name:johnny-jacob-dblpcdexbhci",
+     "as_printed": "Johnny Jacob"
+    },
+    {
+     "id": "name:pankaj-rabha-dblpbeexchcj",
+     "as_printed": "Pankaj Rabha"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "3D Bounding Boxes for Road Vehicles: A One-Stage, Localization Prioritized Approach Using Single Monocular Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ishan-gupta-dblpbfaxgicf",
+     "as_printed": "Ishan Gupta"
+    },
+    {
+     "id": "name:akshay-rangesh-dblpbhjxdibb",
+     "as_printed": "Akshay Rangesh"
+    },
+    {
+     "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+     "as_printed": "Mohan M. Trivedi"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "MASON: A Model AgnoStic ObjectNess Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:k-j-joseph-dblpcchxdbgf",
+     "as_printed": "K. J. Joseph"
+    },
+    {
+     "id": "name:rajiv-chunilal-patel-dblpcdexbgie",
+     "as_printed": "Rajiv Chunilal Patel"
+    },
+    {
+     "id": "name:amit-srivastava-dblpijxgdec",
+     "as_printed": "Amit Srivastava"
+    },
+    {
+     "id": "name:uma-gupta-dblpbegxafge",
+     "as_printed": "Uma Gupta"
+    },
+    {
+     "id": "name:vineeth-n-balasubramanian-dblpiixegjb",
+     "as_printed": "Vineeth N. Balasubramanian"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Object Detection at 200 Frames per Second",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rakesh-mehta-dblpbdfxdcgd",
+     "as_printed": "Rakesh Mehta"
+    },
+    {
+     "id": "name:cemalettin-ozturk-dblpbffxiaeg",
+     "as_printed": "Cemalettin Öztürk"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Motion Segmentation Using Spectral Clustering on Indian Road Scenes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mahtab-sandhu-dblpccixehie",
+     "as_printed": "Mahtab Sandhu"
+    },
+    {
+     "id": "name:sarthak-upadhyay-dblpbgcxgbhi",
+     "as_printed": "Sarthak Upadhyay"
+    },
+    {
+     "id": "name:k-madhava-krishna-dblpjaxeiee",
+     "as_printed": "K. Madhava Krishna"
+    },
+    {
+     "id": "name:shanti-medasani-dblpcbbxhgbe",
+     "as_printed": "Shanti Medasani"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "autonue2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:manmohan-chandraker-dblphjxfij",
+     "as_printed": "Manmohan Chandraker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:c-v-jawahar-dblpjxcvjawahar",
+     "as_printed": "C. V. Jawahar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anoop-m-namboodiri-dblpbgxbed",
+     "as_printed": "Anoop M. Namboodiri",
+     "role": "organizer"
+    },
+    {
+     "id": "name:srikumar-ramalingam-dblpbhxecbg",
+     "as_printed": "Srikumar Ramalingam",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anbumani-subramanian-dblpajxcfgg",
+     "as_printed": "Anbumani Subramanian",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

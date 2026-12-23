@@ -10,14 +10,19 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhijit-das-dblphdxbihbyb, dblp: "73/1871-1"}
   - {id: name:adam-kortylewski-dblpbgbxahhc, dblp: "161/0772"}
   - {id: name:andreas-morel-forster-dblpbdexdbih, dblp: "134/3187"}
   - {id: name:andreas-schneider-dblpbcbxfafjye, dblp: "121/5059-4"}
+  - {id: name:andrew-zisserman-dblpzxandrewzisserman, dblp: "z/AndrewZisserman"}
+  - {id: name:antitza-dantcheva-dblpbdxcjig, dblp: "13/2986"}
   - {id: name:aythami-morales-dblpjbxhecb, dblp: "91/7421"}
   - {id: name:bernhard-egger-dblpeaxcehbyb, dblp: "40/2471-1"}
+  - {id: name:christoffer-nellaker-dblpdbxhbbd, dblp: "31/7113"}
   - {id: name:dana-michalski-dblpccdxbdgf, dblp: "223/1365"}
   - {id: name:david-s-bolme-dblpgbxbhe, dblp: "61/174"}
   - {id: name:ester-gonzalez-sosa-dblpbffxdbij, dblp: "155/3189"}
+  - {id: name:francois-bremond-dblpjaxgebi, dblp: "90/6418"}
   - {id: name:hugo-proenca-dblphcxdhhg, dblp: "72/3776"}
   - {id: name:joao-c-neves-dblphbxjhbj, dblp: "71/9719"}
   - {id: name:karl-ricanek-dblpdjxgaj, dblp: "39/609"}
@@ -25,11 +30,22 @@ info:
   - {id: name:krishnapriya-k-s-dblpcfaxfebg, dblp: "250/5416"}
   - {id: name:kushal-vangara-dblpcdjxeige, dblp: "239/4864"}
   - {id: name:marta-blazquez-dblpbhexbjgd, dblp: "174/1963"}
+  - {id: name:mayank-vatsa-dblpfixdcd, dblp: "58/323"}
   - {id: name:michael-c-king-dblpcbexdcia, dblp: "214/3280"}
   - {id: name:michael-king-dblpbhcxehdg, dblp: "172/4736"}
+  - {id: name:michele-merler-dblpgexgbe, dblp: "64/614"}
+  - {id: name:mohit-agarwal-dblpdixefccyh, dblp: "38/4522-7"}
+  - {id: name:mohsan-s-alvi-dblpccgxcjcf, dblp: "226/2925"}
+  - {id: name:nalini-ratha-dblpebhxcacf, dblp: "417/2025"}
   - {id: name:nisha-srinivas-dblpbbixiggj, dblp: "118/8669"}
+  - {id: name:rama-chellappa-dblpcxramachellappa, dblp: "c/RamaChellappa"}
+  - {id: name:richa-singh-dblphfxdfbc, dblp: "75/3512"}
+  - {id: name:rogerio-feris-dblpfxrogerioschmidtferis, dblp: "f/RogerioSchmidtFeris"}
   - {id: name:ruben-vera-rodriguez-dblpgcxfcaj, dblp: "62/5209"}
+  - {id: name:saket-anand-dblpbbxeheh, dblp: "11/4747"}
+  - {id: name:sanchit-sinha-dblpcddxjjig, dblp: "233/9986"}
   - {id: name:thomas-gerig-dblpbdcxchhh, dblp: "132/2777"}
   - {id: name:thomas-vetter-dblpdixfhbi, dblp: "38/5718"}
   - {id: name:vidya-muthukumar-dblpbejxaabj, dblp: "149/0019"}
+  - {id: name:vishal-patel-dblpigxehcgyb, dblp: "86/4726-1"}
   - {id: name:vitor-albiero-dblpcacxeibg, dblp: "202/4816"}

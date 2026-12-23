@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11015-4",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
    "year": 2021,
    "dates": "June 19-25, 2021",
    "place": "online",
@@ -20,7 +29,7 @@
    "host": "cvpr"
   },
   {
-   "n": 2,
+   "n": 3,
    "year": 2022,
    "dates": "June 18-24, 2022",
    "place": "New Orleans, LA, USA",
@@ -29,7 +38,7 @@
    "host": "cvpr"
   },
   {
-   "n": 3,
+   "n": 4,
    "year": 2023,
    "dates": "June 17-24, 2023",
    "place": "Vancouver, Canada",
@@ -38,7 +47,7 @@
    "host": "cvpr"
   },
   {
-   "n": 4,
+   "n": 5,
    "year": 2024,
    "dates": "June 16-22, 2024",
    "place": "Seattle, WA, USA",
@@ -90,6 +99,18 @@
    "aliases": [],
    "dblp": [
     "79/1076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:camille-couprie-dblpgjxigfi",
+   "name": "Camille Couprie",
+   "aliases": [],
+   "dblp": [
+    "69/8658"
    ],
    "orcid": "",
    "affiliations": [],
@@ -162,6 +183,18 @@
    "aliases": [],
    "dblp": [
     "204/7101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:othman-sbai-dblpcbixfdii",
+   "name": "Othman Sbai",
+   "aliases": [],
+   "dblp": [
+    "218/5388"
    ],
    "orcid": "",
    "affiliations": [],
@@ -385,6 +418,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ambrish-tyagi-dblpgcxfaba",
+   "name": "Ambrish Tyagi",
+   "aliases": [],
+   "dblp": [
+    "62/5010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-agrawal-dblpfdxddddyc",
+   "name": "Amit Agrawal",
+   "aliases": [],
+   "dblp": [
+    "53/3333-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antoine-bordes-dblpejxefhc",
+   "name": "Antoine Bordes",
+   "aliases": [],
+   "dblp": [
+    "49/4572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:antonio-d-innocente-dblpcaaxiaia",
    "name": "Antonio D'Innocente",
    "aliases": [],
@@ -445,6 +514,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:arne-knudson-dblpcdexaaff",
+   "name": "Arne Knudson",
+   "aliases": [],
+   "dblp": [
+    "234/0055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:arpan-pal-dblpbdxbgaf",
    "name": "Arpan Pal",
    "aliases": [],
@@ -457,11 +538,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:arridhana-ciptadi-dblpehxiej",
+   "name": "Arridhana Ciptadi",
+   "aliases": [],
+   "dblp": [
+    "47/849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:arthur-douillard-dblpcgdxjhha",
    "name": "Arthur Douillard",
    "aliases": [],
    "dblp": [
     "263/9770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashraf-a-kassim-dblpaixgbch",
+   "name": "Ashraf A. Kassim",
+   "aliases": [],
+   "dblp": [
+    "08/6127"
    ],
    "orcid": "",
    "affiliations": [],
@@ -613,18 +718,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:camille-couprie-dblpgjxigfi",
-   "name": "Camille Couprie",
-   "aliases": [],
-   "dblp": [
-    "69/8658"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:chang-liu-dblpfcxfhbg",
    "name": "Chang Liu",
    "aliases": [],
@@ -695,6 +788,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:cong-phuoc-huynh-dblpafxebcd",
+   "name": "Cong Phuoc Huynh",
+   "aliases": [],
+   "dblp": [
+    "05/4123"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:daniel-mckee-dblpcjaxcbec",
    "name": "Daniel McKee",
    "aliases": [],
@@ -736,6 +841,18 @@
    "aliases": [],
    "dblp": [
     "65/2751"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dipu-manandhar-dblpbibxieef",
+   "name": "Dipu Manandhar",
+   "aliases": [],
+   "dblp": [
+    "181/8445"
    ],
    "orcid": "",
    "affiliations": [],
@@ -844,6 +961,18 @@
    "aliases": [],
    "dblp": [
     "247/5939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felipe-bertrand-dblphjxbjee",
+   "name": "Felipe Bertrand",
+   "aliases": [],
+   "dblp": [
+    "79/1944"
    ],
    "orcid": "",
    "affiliations": [],
@@ -993,6 +1122,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hiroto-honda-dblpcaxihjc",
+   "name": "Hiroto Honda",
+   "aliases": [],
+   "dblp": [
+    "20/8792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hong-lu-dblpehxcdebyb",
+   "name": "Hong Lu",
+   "aliases": [],
+   "dblp": [
+    "47/2341-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:hong-han-shuai-dblpigxbacje",
    "name": "Hong-Han Shuai",
    "aliases": [],
@@ -1089,6 +1242,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jingyuan-liu-dblphhxjfeb",
+   "name": "Jingyuan Liu",
+   "aliases": [],
+   "dblp": [
+    "77/9541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jinjin-li-dblpdedxjhfb",
    "name": "Jinjin Li",
    "aliases": [],
@@ -1101,11 +1266,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jo-yew-tham-dblpeexfchj",
+   "name": "Jo Yew Tham",
+   "aliases": [],
+   "dblp": [
+    "44/5279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joo-hwee-lim-dblpfgxedc",
+   "name": "Joo-Hwee Lim",
+   "aliases": [],
+   "dblp": [
+    "56/432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:joonseok-lee-dblphhxbdbj",
    "name": "Joonseok Lee",
    "aliases": [],
    "dblp": [
     "77/1319"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jordi-berges-dblpcdexaaig",
+   "name": "Jordi Berges",
+   "aliases": [],
+   "dblp": [
+    "234/0086"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1197,6 +1398,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kenan-e-ak-dblpbicxcjdc",
+   "name": "Kenan E. Ak",
+   "aliases": [],
+   "dblp": [
+    "182/2932"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kentaro-tachibana-dblpdfxiafg",
+   "name": "Kentaro Tachibana",
+   "aliases": [],
+   "dblp": [
+    "35/8056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:kerem-turgutlu-dblpbihxfjgd",
    "name": "Kerem Turgutlu",
    "aliases": [],
@@ -1214,6 +1439,42 @@
    "aliases": [],
    "dblp": [
     "318/2866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kim-hui-yap-dblpejxbdag",
+   "name": "Kim-Hui Yap",
+   "aliases": [],
+   "dblp": [
+    "49/1306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koichi-hamada-dblpbcexihfj",
+   "name": "Koichi Hamada",
+   "aliases": [],
+   "dblp": [
+    "124/8759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-g-derpanis-dblpdjxcfd",
+   "name": "Konstantinos G. Derpanis",
+   "aliases": [],
+   "dblp": [
+    "39/253"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1329,6 +1590,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:m-hadi-kiapour-dblpbbhxehib",
+   "name": "M. Hadi Kiapour",
+   "aliases": [],
+   "dblp": [
+    "117/4781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:marc-palyart-dblpedxbacfh",
    "name": "Marc Palyart",
    "aliases": [],
@@ -1358,6 +1631,18 @@
    "aliases": [],
    "dblp": [
     "254/1000"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcus-a-brubaker-dblpbixdaga",
+   "name": "Marcus A. Brubaker",
+   "aliases": [],
+   "dblp": [
+    "18/3060"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1449,11 +1734,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:matthew-tesfaldet-dblpcacxccbi",
+   "name": "Matthew Tesfaldet",
+   "aliases": [],
+   "dblp": [
+    "202/2218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:matthieu-perrot-dblphgxdegd",
    "name": "Matthieu Perrot",
    "aliases": [],
    "dblp": [
     "76/3463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mauro-lacy-dblpcddxjjga",
+   "name": "Mauro Lacy",
+   "aliases": [],
+   "dblp": [
+    "233/9960"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1545,11 +1854,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mohamed-elhoseiny-dblpbcfxcije",
+   "name": "Mohamed Elhoseiny",
+   "aliases": [],
+   "dblp": [
+    "125/2894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammet-bastan-dblpfjxbgaj",
+   "name": "Muhammet Bastan",
+   "aliases": [],
+   "dblp": [
+    "59/1609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:muthusamy-chelliah-dblphaxddae",
    "name": "Muthusamy Chelliah",
    "aliases": [],
    "dblp": [
     "70/3304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nariman-saftarli-dblpcdexaabg",
+   "name": "Nariman Saftarli",
+   "aliases": [],
+   "dblp": [
+    "234/0016"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1653,18 +1998,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:othman-sbai-dblpcbixfdii",
-   "name": "Othman Sbai",
-   "aliases": [],
-   "dblp": [
-    "218/5388"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:p-y-mok-dblpfaxccg",
    "name": "P. Y. Mok",
    "aliases": [],
@@ -1682,6 +2015,42 @@
    "aliases": [],
    "dblp": [
     "a/ParhamAarabi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patricia-gutierrez-dblpbgxidgb",
+   "name": "Patricia Gutierrez",
+   "aliases": [],
+   "dblp": [
+    "16/8361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petar-butkovic-dblpcdexaaii",
+   "name": "Petar Butkovic",
+   "aliases": [],
+   "dblp": [
+    "234/0088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-antoine-sondag-dblpcdexaajc",
+   "name": "Pierre-Antoine Sondag",
+   "aliases": [],
+   "dblp": [
+    "234/0092"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1802,6 +2171,18 @@
    "aliases": [],
    "dblp": [
     "273/4090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robinson-piramuthu-dblpcjxbddd",
+   "name": "Robinson Piramuthu",
+   "aliases": [],
+   "dblp": [
+    "29/1333"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2061,6 +2442,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tianqi-li-dblpcjxbafjb",
+   "name": "Tianqi Li",
+   "aliases": [],
+   "dblp": [
+    "29/10591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:tingwei-gao-dblpcagxccah",
    "name": "Tingwei Gao",
    "aliases": [],
@@ -2287,6 +2680,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yann-lecun-dblplxyannlecun",
+   "name": "Yann LeCun",
+   "aliases": [],
+   "dblp": [
+    "l/YannLeCun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yao-chih-lee-dblpcjfxjiff",
    "name": "Yao-Chih Lee",
    "aliases": [],
@@ -2431,6 +2836,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yusuke-uchida-dblphgxhaie",
+   "name": "Yusuke Uchida",
+   "aliases": [],
+   "dblp": [
+    "76/7084"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:zhi-song-liu-dblpbeexihfa",
    "name": "Zhi-Song Liu",
    "aliases": [],
@@ -2453,12 +2870,516 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-courville-dblpeeexhdhc",
+   "name": "Aaron Courville",
+   "aliases": [],
+   "dblp": [
+    "444/7372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-pal-dblpefxbcbh",
+   "name": "Chris Pal",
+   "aliases": [],
+   "dblp": [
+    "45/1217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-vazquez-dblpjexigfd",
+   "name": "David Vazquez",
+   "aliases": [],
+   "dblp": [
+    "94/8653"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hui-wu-dblpbhxjjfyj",
+   "name": "Hui Wu",
+   "aliases": [],
+   "dblp": [
+    "17/995-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joy-tang",
+   "name": "Joy Tang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julia-lasserre-dblpcaxbbaab",
+   "name": "Julia Lasserre",
+   "aliases": [],
+   "dblp": [
+    "20/11001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonidas-lefakis-dblpcixdejc",
+   "name": "Leonidas Lefakis",
+   "aliases": [],
+   "dblp": [
+    "28/3492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luba-elliott-dblpcjcxjhab",
+   "name": "Luba Elliott",
+   "aliases": [],
+   "dblp": [
+    "292/9701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nana-yamazaki",
+   "name": "Nana Yamazaki",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:negar-rostamzadeh-dblpbcgxajic",
+   "name": "Negar Rostamzadeh",
+   "aliases": [],
+   "dblp": [
+    "126/0982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rogerio-feris-dblpfxrogerioschmidtferis",
+   "name": "Rogerio Feris",
+   "aliases": [],
+   "dblp": [
+    "f/RogerioSchmidtFeris"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanja-fidler-dblpaixggah",
+   "name": "Sanja Fidler",
+   "aliases": [],
+   "dblp": [
+    "08/6607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tamara-berg-dblpgdxghih",
+   "name": "Tamara Berg",
+   "aliases": [],
+   "dblp": [
+    "63/6787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-boquet-dblpcbbxhiib",
+   "name": "Thomas Boquet",
+   "aliases": [],
+   "dblp": [
+    "211/7881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xavier-snelgrove-dblpbffxjgcf",
+   "name": "Xavier Snelgrove",
+   "aliases": [],
+   "dblp": [
+    "155/9625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
   {
-   "id": "cvfad2021:000",
+   "id": "cvfad2018:000",
    "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Deep Learning for Automated Tagging of Fashion Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:patricia-gutierrez-dblpbgxidgb",
+     "as_printed": "Patricia Gutierrez"
+    },
+    {
+     "id": "name:pierre-antoine-sondag-dblpcdexaajc",
+     "as_printed": "Pierre-Antoine Sondag"
+    },
+    {
+     "id": "name:petar-butkovic-dblpcdexaaii",
+     "as_printed": "Petar Butkovic"
+    },
+    {
+     "id": "name:mauro-lacy-dblpcddxjjga",
+     "as_printed": "Mauro Lacy"
+    },
+    {
+     "id": "name:jordi-berges-dblpcdexaaig",
+     "as_printed": "Jordi Berges"
+    },
+    {
+     "id": "name:felipe-bertrand-dblphjxbjee",
+     "as_printed": "Felipe Bertrand"
+    },
+    {
+     "id": "name:arne-knudson-dblpcdexaaff",
+     "as_printed": "Arne Knudson"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Brand > Logo: Visual Analysis of Fashion Brands",
+   "session": "",
+   "people": [
+    {
+     "id": "name:m-hadi-kiapour-dblpbbhxehib",
+     "as_printed": "M. Hadi Kiapour"
+    },
+    {
+     "id": "name:robinson-piramuthu-dblpcjxbddd",
+     "as_printed": "Robinson Piramuthu"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Tiered Deep Similarity Search for Fashion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dipu-manandhar-dblpbibxieef",
+     "as_printed": "Dipu Manandhar"
+    },
+    {
+     "id": "name:muhammet-bastan-dblpfjxbgaj",
+     "as_printed": "Muhammet Bastan"
+    },
+    {
+     "id": "name:kim-hui-yap-dblpejxbdag",
+     "as_printed": "Kim-Hui Yap"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Deep Fashion Analysis with Feature Map Upsampling and Landmark-Driven Attention",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jingyuan-liu-dblphhxjfeb",
+     "as_printed": "Jingyuan Liu"
+    },
+    {
+     "id": "name:hong-lu-dblpehxcdebyb",
+     "as_printed": "Hong Lu"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "DesIGN: Design Inspiration from Generative Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:othman-sbai-dblpcbixfdii",
+     "as_printed": "Othman Sbai"
+    },
+    {
+     "id": "name:mohamed-elhoseiny-dblpbcfxcije",
+     "as_printed": "Mohamed Elhoseiny"
+    },
+    {
+     "id": "name:antoine-bordes-dblpejxefhc",
+     "as_printed": "Antoine Bordes"
+    },
+    {
+     "id": "name:yann-lecun-dblplxyannlecun",
+     "as_printed": "Yann LeCun"
+    },
+    {
+     "id": "name:camille-couprie-dblpgjxigfi",
+     "as_printed": "Camille Couprie"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "FashionSearchNet: Fashion Search with Attribute Manipulation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kenan-e-ak-dblpbicxcjdc",
+     "as_printed": "Kenan E. Ak"
+    },
+    {
+     "id": "name:ashraf-a-kassim-dblpaixgbch",
+     "as_printed": "Ashraf A. Kassim"
+    },
+    {
+     "id": "name:joo-hwee-lim-dblpfgxedc",
+     "as_printed": "Joo-Hwee Lim"
+    },
+    {
+     "id": "name:jo-yew-tham-dblpeexfchj",
+     "as_printed": "Jo Yew Tham"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "CRAFT: Complementary Recommendation by Adversarial Feature Transform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cong-phuoc-huynh-dblpafxebcd",
+     "as_printed": "Cong Phuoc Huynh"
+    },
+    {
+     "id": "name:arridhana-ciptadi-dblpehxiej",
+     "as_printed": "Arridhana Ciptadi"
+    },
+    {
+     "id": "name:ambrish-tyagi-dblpgcxfaba",
+     "as_printed": "Ambrish Tyagi"
+    },
+    {
+     "id": "name:amit-agrawal-dblpfdxddddyc",
+     "as_printed": "Amit Agrawal"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Full-Body High-Resolution Anime Generation with Progressive Structure-Conditional Generative Adversarial Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:koichi-hamada-dblpbcexihfj",
+     "as_printed": "Koichi Hamada"
+    },
+    {
+     "id": "name:kentaro-tachibana-dblpdfxiafg",
+     "as_printed": "Kentaro Tachibana"
+    },
+    {
+     "id": "name:tianqi-li-dblpcjxbafjb",
+     "as_printed": "Tianqi Li"
+    },
+    {
+     "id": "name:hiroto-honda-dblpcaxihjc",
+     "as_printed": "Hiroto Honda"
+    },
+    {
+     "id": "name:yusuke-uchida-dblphgxhaie",
+     "as_printed": "Yusuke Uchida"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Convolutional Photomosaic Generation via Multi-scale Perceptual Losses",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-tesfaldet-dblpcacxccbi",
+     "as_printed": "Matthew Tesfaldet"
+    },
+    {
+     "id": "name:nariman-saftarli-dblpcdexaabg",
+     "as_printed": "Nariman Saftarli"
+    },
+    {
+     "id": "name:marcus-a-brubaker-dblpbixdaga",
+     "as_printed": "Marcus A. Brubaker"
+    },
+    {
+     "id": "name:konstantinos-g-derpanis-dblpdjxcfd",
+     "as_printed": "Konstantinos G. Derpanis"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvfad2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hui-wu-dblpbhxjjfyj",
+     "as_printed": "Hui Wu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:negar-rostamzadeh-dblpbcgxajic",
+     "as_printed": "Negar Rostamzadeh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leonidas-lefakis-dblpcixdejc",
+     "as_printed": "Leonidas Lefakis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joy-tang",
+     "as_printed": "Joy Tang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rogerio-feris-dblpfxrogerioschmidtferis",
+     "as_printed": "Rogerio Feris",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tamara-berg-dblpgdxghih",
+     "as_printed": "Tamara Berg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luba-elliott-dblpcjcxjhab",
+     "as_printed": "Luba Elliott",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aaron-courville-dblpeeexhdhc",
+     "as_printed": "Aaron Courville",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chris-pal-dblpefxbcbh",
+     "as_printed": "Chris Pal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sanja-fidler-dblpaixggah",
+     "as_printed": "Sanja Fidler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xavier-snelgrove-dblpbffxjgcf",
+     "as_printed": "Xavier Snelgrove",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-vazquez-dblpjexigfd",
+     "as_printed": "David Vazquez",
+     "role": "organizer"
+    },
+    {
+     "id": "name:julia-lasserre-dblpcaxbbaab",
+     "as_printed": "Julia Lasserre",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-boquet-dblpcbbxhiib",
+     "as_printed": "Thomas Boquet",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nana-yamazaki",
+     "as_printed": "Nana Yamazaki",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2021:000",
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Deep Graphics Encoder for Real-Time Video Makeup Synthesis From Example",
@@ -2500,7 +3421,7 @@
   },
   {
    "id": "cvfad2021:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Modeling Fashion Compatibility With Explanation by Using Bidirectional LSTM",
@@ -2522,7 +3443,7 @@
   },
   {
    "id": "cvfad2021:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Color Me Good: Branding in the Coloring Style of Movie Posters",
@@ -2544,7 +3465,7 @@
   },
   {
    "id": "cvfad2021:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Effectively Leveraging Attributes for Visual Similarity",
@@ -2578,7 +3499,7 @@
   },
   {
    "id": "cvfad2021:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Localized Triplet Loss for Fine-Grained Fashion Image Retrieval",
@@ -2608,7 +3529,7 @@
   },
   {
    "id": "cvfad2021:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Explainable Noisy Label Flipping for Multi-Label Fashion Image Classification",
@@ -2630,7 +3551,7 @@
   },
   {
    "id": "cvfad2021:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Differentiable Rendering-Based Pose-Conditioned Human Image Generation",
@@ -2656,7 +3577,7 @@
   },
   {
    "id": "cvfad2021:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Surprising Image Compositions",
@@ -2678,7 +3599,7 @@
   },
   {
    "id": "cvfad2021:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Scalable and Explainable Outfit Generation",
@@ -2708,7 +3629,7 @@
   },
   {
    "id": "cvfad2021:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "IndoFashion: Apparel Classification for Indian Ethnic Clothes",
@@ -2726,7 +3647,7 @@
   },
   {
    "id": "cvfad2021:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Dressing in Order: Recurrent Person Image Generation for Pose Transfer, Virtual Try-On and Outfit Editing",
@@ -2748,7 +3669,7 @@
   },
   {
    "id": "cvfad2021:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Line Art Colorization With Concatenated Spatial Attention",
@@ -2766,7 +3687,7 @@
   },
   {
    "id": "cvfad2021:012",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Where Are My Clothes? A Multi-Level Approach for Evaluating Deep Instance Segmentation Architectures on Fashion Images",
@@ -2796,7 +3717,7 @@
   },
   {
    "id": "cvfad2021:013",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "CLIP-Art: Contrastive Pre-Training for Fine-Grained Art Classification",
@@ -2814,7 +3735,7 @@
   },
   {
    "id": "cvfad2021:014",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "A Study on the Relative Importance of Convolutional Neural Networks in Visually-Aware Recommender Systems",
@@ -2840,7 +3761,7 @@
   },
   {
    "id": "cvfad2021:015",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "AFRIFASHION1600: A Contemporary African Fashion Dataset for Computer Vision",
@@ -2874,7 +3795,7 @@
   },
   {
    "id": "cvfad2021:016",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Fine-Grained Visual Attribute Extraction From Fashion Wear",
@@ -2900,7 +3821,7 @@
   },
   {
    "id": "cvfad2021:017",
-   "edition": 1,
+   "edition": 2,
    "year": 2021,
    "kind": "paper",
    "title": "Leveraging Style and Content Features for Text Conditioned Image Retrieval",
@@ -2934,7 +3855,7 @@
   },
   {
    "id": "cvfad2022:000",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "UIGR: Unified Interactive Garment Retrieval",
@@ -2964,7 +3885,7 @@
   },
   {
    "id": "cvfad2022:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Neural Image Recolorization for Creative Domains",
@@ -2990,7 +3911,7 @@
   },
   {
    "id": "cvfad2022:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Dress Code: High-Resolution Multi-Category Virtual Try-On",
@@ -3024,7 +3945,7 @@
   },
   {
    "id": "cvfad2022:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Towards Detailed Characteristic-Preserving Virtual Try-On",
@@ -3046,7 +3967,7 @@
   },
   {
    "id": "cvfad2022:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "The multi-modal universe of fast-fashion: the Visuelle 2.0 benchmark",
@@ -3076,7 +3997,7 @@
   },
   {
    "id": "cvfad2022:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Dual-Branch Collaborative Transformer for Virtual Try-On",
@@ -3110,7 +4031,7 @@
   },
   {
    "id": "cvfad2022:006",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "CoRe: Color Regression for Multicolor Fashion Garments",
@@ -3132,7 +4053,7 @@
   },
   {
    "id": "cvfad2022:007",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Artistic Style Novel View Synthesis Based on A Single Image",
@@ -3154,7 +4075,7 @@
   },
   {
    "id": "cvfad2022:008",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "OutfitTransformer: Outfit Representations for Fashion Recommendation",
@@ -3192,7 +4113,7 @@
   },
   {
    "id": "cvfad2022:009",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "GP22: A Car Styling Dataset for Automotive Designers",
@@ -3214,7 +4135,7 @@
   },
   {
    "id": "cvfad2022:010",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "OutfitGAN: Learning Compatible Items for Generative Fashion Outfits",
@@ -3248,7 +4169,7 @@
   },
   {
    "id": "cvfad2022:011",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Wearable ImageNet: Synthesizing Tileable Textures via Dataset Distillation",
@@ -3278,7 +4199,7 @@
   },
   {
    "id": "cvfad2022:012",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "DAtRNet: Disentangling Fashion Attribute Embedding for Substitute Item Retrieval",
@@ -3312,7 +4233,7 @@
   },
   {
    "id": "cvfad2022:013",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "PaintInStyle: One-Shot Discovery of Interpretable Directions by Painting",
@@ -3346,7 +4267,7 @@
   },
   {
    "id": "cvfad2022:014",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Rank in Style: A Ranking-based Approach to Find Interpretable Directions",
@@ -3376,7 +4297,7 @@
   },
   {
    "id": "cvfad2023:000",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Diffusart: Enhancing Line Art Colorization with Conditional Diffusion Models",
@@ -3402,7 +4323,7 @@
   },
   {
    "id": "cvfad2023:001",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "FreqHPT: Frequency-aware attention and flow fusion for Human Pose Transfer",
@@ -3428,7 +4349,7 @@
   },
   {
    "id": "cvfad2023:002",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Fashion-Specific Ambiguous Expression Interpretation with Partial Visual-Semantic Embedding",
@@ -3450,7 +4371,7 @@
   },
   {
    "id": "cvfad2023:003",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "SkiLL: Skipping Color and Label Landscape: Self Supervised Design Representations for Products in E-commerce",
@@ -3484,7 +4405,7 @@
   },
   {
    "id": "cvfad2023:004",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "SHIFT15M: Fashion-specific dataset for set-to-set matching with several distribution shifts",
@@ -3506,7 +4427,7 @@
   },
   {
    "id": "cvfad2023:005",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "FashionVQA: A Domain-Specific Visual Question Answering System",
@@ -3528,7 +4449,7 @@
   },
   {
    "id": "cvfad2023:006",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Shape of You: Precise 3D shape estimations for diverse body types",
@@ -3554,7 +4475,7 @@
   },
   {
    "id": "cvfad2023:007",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Image Reference-guided Fashion Design with Structure-aware Transfer by Diffusion Models",
@@ -3580,7 +4501,7 @@
   },
   {
    "id": "cvfad2023:008",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Name your style: text-guided artistic style transfer",
@@ -3606,7 +4527,7 @@
   },
   {
    "id": "cvfad2023:009",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "DETR-based Layered Clothing Segmentation and Fine-Grained Attribute Recognition",
@@ -3628,7 +4549,7 @@
   },
   {
    "id": "cvfad2023:010",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "KBody: Balanced monocular whole-body estimation",
@@ -3646,7 +4567,7 @@
   },
   {
    "id": "cvfad2023:011",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Gatha: Relational Loss for enhancing text-based style transfer",
@@ -3676,7 +4597,7 @@
   },
   {
    "id": "cvfad2024:000",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Boosting Fine-grained Fashion Retrieval with Relational Knowledge Distillation",
@@ -3694,7 +4615,7 @@
   },
   {
    "id": "cvfad2024:001",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Street TryOn: Learning In-the-Wild Virtual Try-On from Unpaired Person Images",
@@ -3728,7 +4649,7 @@
   },
   {
    "id": "cvfad2024:002",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Artifact Does Matter! Low-artifact High-resolution Virtual Try-On via Diffusion-based Warp-and-Fuse Consistent Texture",
@@ -3750,7 +4671,7 @@
   },
   {
    "id": "cvfad2024:003",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "A Simple Strategy for Body Estimation from Partial-View Images",
@@ -3780,7 +4701,7 @@
   },
   {
    "id": "cvfad2024:004",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Creating an Immersive Virtual Orchestra Conducting Experience",
@@ -3798,7 +4719,7 @@
   },
   {
    "id": "cvfad2024:005",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "A Fashion Item Recommendation Model in Hyperbolic Space",
@@ -3836,7 +4757,7 @@
   },
   {
    "id": "cvfad2024:006",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Cross-modal Feature Alignment and Fusion for Composed Image Retrieval",

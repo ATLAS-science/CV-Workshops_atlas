@@ -6,6 +6,26 @@ edition,year,kind,title,people,session,track,programme
 1,2015,paper,Mining discriminative states of hands and objects to recognize egocentric actions with a wearable RGBD camera,Shaohua Wan; J. K. Aggarwal,,,hands2015.txt
 1,2015,paper,American Sign Language alphabet recognition using Microsoft Kinect,Cao Dong; Ming C. Leu; Zhaozheng Yin,,,hands2015.txt
 2,2016,paper,Skeleton-Based Dynamic Hand Gesture Recognition,Quentin De Smedt; Hazem Wannous; Jean-Philippe Vandeborre,,,hands2016.txt
-2,2016,paper,Learning Marginalization through Regression for Hand Orientation Inference,Muhammad Asad; Greg Slabaugh,,,hands2016.txt
+2,2016,paper,Learning Marginalization through Regression for Hand Orientation Inference,Muhammad Asad; Gregory G. Slabaugh,,,hands2016.txt
 2,2016,paper,Hidden Hands: Tracking Hands with an Occlusion Aware Tracker,Akshay Rangesh; Eshed Ohn-Bar; Mohan M. Trivedi,,,hands2016.txt
 2,2016,paper,Effectiveness of Grasp Attributes and Motion-Constraints for Fine-Grained Recognition of Object Manipulation Actions,Kartik Gupta; Darius Burschka; Arnav Bhavsar,,,hands2016.txt
+3,2018,paper,Hand-Tremor Frequency Estimation in Videos,Silvia L. Pintea; Jian Zheng; Xilin Li; Paulina J. M. Bank; Jacobus J. van Hilten; Jan C. van Gemert,,,hands2018.txt
+3,2018,paper,DrawInAir: A Lightweight Gestural Interface Based on Fingertip Regression,Gaurav Garg; Srinidhi Hegde; Ramakrishna Perla; Varun Jain; Lovekesh Vig; Ramya Hebbalaguppe,,,hands2018.txt
+3,2018,paper,Adapting Egocentric Visual Hand Pose Estimation Towards a Robot-Controlled Exoskeleton,Gerald Baulig; Thomas Gulde; Cristóbal Curio,,,hands2018.txt
+3,2018,paper,Estimating 2D Multi-hand Poses from Single Depth Images,Le Duan; Minmin Shen; Song Cui; Zhexiao Guo; Oliver Deussen,,,hands2018.txt
+3,2018,paper,Spatial-Temporal Attention Res-TCN for Skeleton-Based Dynamic Hand Gesture Recognition,Jingxuan Hou; Guijin Wang; Xinghao Chen; Jing-Hao Xue; Rui Zhu; Huazhong Yang,,,hands2018.txt
+3,2018,paper,Task-Oriented Hand Motion Retargeting for Dexterous Manipulation Imitation,Dafni Antotsiou; Guillermo Garcia-Hernando; Tae-Kyun Kim,,,hands2018.txt
+3,2018,paper,"HANDS18: Methods, Techniques and Applications for Hand Observation",Iason Oikonomidis; Guillermo Garcia-Hernando; Angela Yao; Antonis A. Argyros; Vincent Lepetit; Tae-Kyun Kim,,,hands2018.txt
+3,2018,session,Organizers,,,,hands2018.txt
+3,2018,talk,Organizing committee,Iason Oikonomidis (organizer); Angela Yao (organizer); Antonis A. Argyros (organizer); Vincent Lepetit (organizer); Tae-Kyun Kim (organizer),Organizers,,hands2018.txt
+4,2024,paper,✉ AirLetters 💨: An Open Vide 🎞 Dataset of Characters Drawn in the Air,Rishit Dagli; Guillaume Berger; Joanna Materzynska; Ingo Bax; Roland Memisevic,,,hands2024.txt
+4,2024,paper,RegionGrasp: A Novel Task for Contact Region Controllable Hand Grasp Generation,Yilin Wang; Chuan Guo; Li Cheng; Hai Jiang,,,hands2024.txt
+4,2024,paper,Generative Hierarchical Temporal Transformer for Hand Pose and Action Modeling,Yilin Wen; Hao Pan; Takehiko Ohkawa; Lei Yang; Jia Pan; Yoichi Sato; Taku Komura; Wenping Wang,,,hands2024.txt
+4,2024,paper,Adaptive Multi-modal Control of Digital Human Hand Synthesis Using a Region-Aware Cycle Loss,Qifan Fu; Xiaohang Yang; Muhammad Asad; Changjae Oh; Shanxin Yuan; Gregory G. Slabaugh,,,hands2024.txt
+4,2024,paper,Conditional Hand Image Generation Using Latent Space Supervision in Random Variable Variational Autoencoders,Vassilis C. Nicodemou; Iason Oikonomidis; Giorgos Karvounas; Antonis A. Argyros,,,hands2024.txt
+4,2024,paper,ChildPlay-Hand: A Dataset of Hand Manipulations in the Wild,Arya Farkhondeh; Samy Tafasca; Jean-Marc Odobez,,,hands2024.txt
+4,2024,paper,EMAG: Ego-Motion Aware and Generalizable 2D Hand Forecasting from Egocentric Videos,Masashi Hatano; Ryo Hachiuma; Hideo Saito,,,hands2024.txt
+4,2024,session,Organizers,,,,hands2024.txt
+4,2024,talk,Organizing committee,Hyung Jin Chang (organizer); Rongyu Chen (organizer); Zicong Fan (organizer); Otmar Hilliges (organizer); Kun He (organizer); Takehiko Ohkawa (organizer); Yoichi Sato (organizer); Tze Ho Elden Tse (organizer); Linlin Yang (organizer); Lixin Yang (organizer); Angela Yao (organizer); Linguang Zhang (organizer),Organizers,,hands2024.txt
+5,2026,session,Organizers,,,,hands2026.txt
+5,2026,talk,Organizing committee,Linlin Yang (organizer),Organizers,,hands2026.txt

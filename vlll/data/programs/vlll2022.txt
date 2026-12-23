@@ -1,0 +1,17 @@
+# VL3 2022, held with ECCV 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25063-7 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+SITTA: Single Image Texture Translation for Data Augmentation | Boyi Li {Boyi Li Dblpbdbxbbceyb}; Yin Cui {Yin Cui Dblpehxiacd}; Tsung-Yi Lin {Tsung-Yi Lin Dblpehxibaf}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+Learning from Noisy Labels with Coarse-to-Fine Sample Credibility Modeling | Boshen Zhang {Boshen Zhang Dblpbefxdjia}; Yuxi Li {Yuxi Li Dblpjexdfjbyj}; Yuanpeng Tu {Yuanpeng Tu Dblpdabxjhag}; Jinlong Peng {Jinlong Peng Dblpcbfxjiia}; Yabiao Wang {Yabiao Wang Dblpbhdxgdaa}; Cunlin Wu {Cunlin Wu Dblpdcdxjhgd}; Yang Xiao {Yang Xiao Dblpbibxbieiyh}; Cairong Zhao {Cairong Zhao Dblpibxigbe}
+PLMCL: Partial-Label Momentum Curriculum Learning for Multi-label Image Classification | Rabab Abdelfattah {Rabab Abdelfattah Dblpchhxaggd}; Xin Zhang {Xin Zhang Dblphgxbfie}; Zhenyao Wu {Zhenyao Wu Dblpcfjxfcej}; Xinyi Wu {Xinyi Wu Dblpjixhichyc}; Xiaofeng Wang {Xiaofeng Wang Dblpjjxcehjyh}; Song Wang {Song Wang Dblpgcxdbfbyc}
+Open-Vocabulary Semantic Segmentation Using Test-Time Distillation | Nir Zabari {Nir Zabari Dblpcgcxgcah}; Yedid Hoshen {Yedid Hoshen Dblpbdgxacia}
+SW-VAE: Weakly Supervised Learn Disentangled Representation via Latent Factor Swapping | Jiageng Zhu {Jiageng Zhu Dblpdcbxjjjb}; Hanchen Xie {Hanchen Xie Dblpciaxafbb}; Wael Abd-Almageed {Wael Abd-Almageed Dblpjjxccc}
+Learning Multiple Probabilistic Degradation Generators for Unsupervised Real World Image Super Resolution | Sangyun Lee {Sangyun Lee Dblpihxicai}; Sewoong Ahn {Sewoong Ahn Dblpbiexjefe}; Kwangjin Yoon {Kwangjin Yoon Dblpccaxfcih}
+Out-of-Distribution Detection Without Class Labels | Niv Cohen {Niv Cohen Dblpcfjxccjb}; Ron Abutbul {Ron Abutbul Dblpdajxgdai}; Yedid Hoshen {Yedid Hoshen Dblpbdgxacia}
+Unsupervised Domain Adaptive Object Detection with Class Label Shift Weighted Local Features | Andong Tan {Andong Tan Dblpccfxhbdb}; Niklas Hanselmann {Niklas Hanselmann Dblpcghxffgg}; Shuxiao Ding {Shuxiao Ding Dblpcfixafch}; Federico Tombari {Federico Tombari Dblpbgxdfdj}; Marius Cordts {Marius Cordts Dblpbfcxfbij}
+OpenCoS: Contrastive Semi-supervised Learning for Handling Open-Set Unlabeled Data | Jongjin Park {Jongjin Park Dblpdaxbhid}; Sukmin Yun {Sukmin Yun Dblpcdexjahi}; Jongheon Jeong {Jongheon Jeong Dblpcebxfjcd}; Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}
+Semi-supervised Domain Adaptation by Similarity Based Pseudo-Label Injection | Abhay Rawat {Abhay Rawat Dblpcdjxechc}; Isha Dua {Isha Dua Dblpcbdxdjgg}; Saurav Gupta {Saurav Gupta Dblpbiixgdfh}; Rahul Tallamraju {Rahul Tallamraju Dblpccaxdhfe}
+@session Organizers |
+@talk Organizing committee | Noel C. F. Codella {Noel C. F. Codella Dblpbhcxbbhe} [organizer]; Zsolt Kira {Zsolt Kira Dblpdgxebch} [organizer]; Shuai Zheng [organizer]; Judy Hoffman {Judy Hoffman Dblpefxbaddg} [organizer]; Tatiana Tommasi {Tatiana Tommasi Dblpbaxbcgg} [organizer]; Xiaojuan Qi {Xiaojuan Qi Dblpbhgxbeefyb} [organizer]; Sadeep Jayasumana {Sadeep Jayasumana Dblpbdfxeiie} [organizer]; Viraj Prabhu {Viraj Prabhu Dblpbjjxbjhd} [organizer]; Yunhui Guo {Yunhui Guo Dblpbgfxdbaf} [organizer]; Ming-Ming Cheng {Ming-Ming Cheng Dblpefxhfjc} [organizer]

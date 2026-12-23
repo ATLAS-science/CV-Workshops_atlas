@@ -21,10 +21,20 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Xiangyu Chen (2022) / Xiang Chen (2022)
 - Binnan Han (2023, 2024) / Bingjie Han (2024)
+- Jinfan Hu (2022) / Jinhan Hu (2024)
+- Jinfan Hu (2022) / Jinhui Hu (2024)
 - Jinhan Hu (2024) / Jinhui Hu (2024)
-- Shuaicheng Liu (2023) / Shuai Liu (2023)
+- Xiaowei Hu (2022) / Xiaowei Hu (2022)
+- Jun Jiang (2022) / Junjun Jiang (2024)
+- Shanglin Li (2024) / Shaocong Li (2022)
+- Shuaicheng Liu (2022, 2023) / Shuai Liu (2023)
+- Xiaohong Liu (2022) / Xiaohui Liu (2022)
 - Jiahao Qin (2024) / Jia Qin (2024)
-- Xiaobing Wang (2023) / Xiaotao Wang (2023)
+- Xiaobing Wang (2022, 2023) / Xiaotao Wang (2022, 2023)
+- Xi Wang (2022) / Xi Wang (2022)
+- Jun Xu (2022) / Junwei Xu (2022)
 - Weichen Yu (2023) / Wei Yu (2024)
-- Feng Zhang (2023) / Feng Zhang (2023)
+- Feng Zhang (2022, 2023) / Feng Zhang (2022, 2023)
+- Jing Zhang (2022) / Jinghao Zhang (2022)

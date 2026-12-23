@@ -1,0 +1,418 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "peoplecap",
+  "short": "PeopleCap",
+  "name": "Workshop on Capturing and Modeling Human Bodies, Faces and Hands",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/peoplecap/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11018-5",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aaron-s-jackson-dblpbfaxeeab",
+   "name": "Aaron S. Jackson",
+   "aliases": [],
+   "dblp": [
+    "150/4401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-chigorin-dblpbdgxihha",
+   "name": "Alexander Chigorin",
+   "aliases": [],
+   "dblp": [
+    "136/8770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ambrish-tyagi-dblpgcxfaba",
+   "name": "Ambrish Tyagi",
+   "aliases": [],
+   "dblp": [
+    "62/5010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-agrawal-dblpfdxddddyc",
+   "name": "Amit Agrawal",
+   "aliases": [],
+   "dblp": [
+    "53/3333-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bastian-wandt-dblpbgjxjbdf",
+   "name": "Bastian Wandt",
+   "aliases": [],
+   "dblp": [
+    "169/9135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bodo-rosenhahn-dblpajxcjhd",
+   "name": "Bodo Rosenhahn",
+   "aliases": [],
+   "dblp": [
+    "09/2973"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ching-hang-chen-dblpbgjxddgf",
+   "name": "Ching-Hang Chen",
+   "aliases": [],
+   "dblp": [
+    "169/3365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-manafas-dblpcchxcejg",
+   "name": "Chris Manafas",
+   "aliases": [],
+   "dblp": [
+    "227/2496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cong-phuoc-huynh-dblpafxebcd",
+   "name": "Cong Phuoc Huynh",
+   "aliases": [],
+   "dblp": [
+    "05/4123"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dylan-drover-dblpcadxcfai",
+   "name": "Dylan Drover",
+   "aliases": [],
+   "dblp": [
+    "203/2508"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-tzimiropoulos-dblpadxdchd",
+   "name": "Georgios Tzimiropoulos",
+   "aliases": [],
+   "dblp": [
+    "03/3273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hang-dai-dblpbbgxjigh",
+   "name": "Hang Dai",
+   "aliases": [],
+   "dblp": [
+    "116/9867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanno-ackermann-dblpbaxbdcc",
+   "name": "Hanno Ackermann",
+   "aliases": [],
+   "dblp": [
+    "10/1322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivan-laptev-dblpebxbife",
+   "name": "Ivan Laptev",
+   "aliases": [],
+   "dblp": [
+    "41/1854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-v-rohith-dblpiixbhgi",
+   "name": "M. V. Rohith",
+   "aliases": [],
+   "dblp": [
+    "88/1768"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-e-pears-dblppxnickepears",
+   "name": "Nick E. Pears",
+   "aliases": [],
+   "dblp": [
+    "p/NickEPears"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikolai-chinaev-dblpcchxcgbg",
+   "name": "Nikolai Chinaev",
+   "aliases": [],
+   "dblp": [
+    "227/2616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-a-p-smith-dblpiexbbcb",
+   "name": "William A. P. Smith",
+   "aliases": [],
+   "dblp": [
+    "84/1121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-pons-moll-dblpggxigfc",
+   "name": "Gerard Pons-Moll",
+   "aliases": [],
+   "dblp": [
+    "66/8652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-taylor-dblpgixghcjyb",
+   "name": "Jonathan Taylor",
+   "aliases": [],
+   "dblp": [
+    "68/6729-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "peoplecap2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "MobileFace: 3D Face Reconstruction with Efficient CNN Regression",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nikolai-chinaev-dblpcchxcgbg",
+     "as_printed": "Nikolai Chinaev"
+    },
+    {
+     "id": "name:alexander-chigorin-dblpbdgxihha",
+     "as_printed": "Alexander Chigorin"
+    },
+    {
+     "id": "name:ivan-laptev-dblpebxbife",
+     "as_printed": "Ivan Laptev"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Kinematic Chain Space for Monocular Motion Capture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bastian-wandt-dblpbgjxjbdf",
+     "as_printed": "Bastian Wandt"
+    },
+    {
+     "id": "name:hanno-ackermann-dblpbaxbdcc",
+     "as_printed": "Hanno Ackermann"
+    },
+    {
+     "id": "name:bodo-rosenhahn-dblpajxcjhd",
+     "as_printed": "Bodo Rosenhahn"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Non-rigid 3D Shape Registration Using an Adaptive Template",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hang-dai-dblpbbgxjigh",
+     "as_printed": "Hang Dai"
+    },
+    {
+     "id": "name:nick-e-pears-dblppxnickepears",
+     "as_printed": "Nick E. Pears"
+    },
+    {
+     "id": "name:william-a-p-smith-dblpiexbbcb",
+     "as_printed": "William A. P. Smith"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "3D Human Body Reconstruction from a Single Image via Volumetric Regression",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aaron-s-jackson-dblpbfaxeeab",
+     "as_printed": "Aaron S. Jackson"
+    },
+    {
+     "id": "name:chris-manafas-dblpcchxcejg",
+     "as_printed": "Chris Manafas"
+    },
+    {
+     "id": "name:georgios-tzimiropoulos-dblpadxdchd",
+     "as_printed": "Georgios Tzimiropoulos"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Can 3D Pose Be Learned from 2D Projections Alone?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dylan-drover-dblpcadxcfai",
+     "as_printed": "Dylan Drover"
+    },
+    {
+     "id": "name:m-v-rohith-dblpiixbhgi",
+     "as_printed": "M. V. Rohith"
+    },
+    {
+     "id": "name:ching-hang-chen-dblpbgjxddgf",
+     "as_printed": "Ching-Hang Chen"
+    },
+    {
+     "id": "name:amit-agrawal-dblpfdxddddyc",
+     "as_printed": "Amit Agrawal"
+    },
+    {
+     "id": "name:ambrish-tyagi-dblpgcxfaba",
+     "as_printed": "Ambrish Tyagi"
+    },
+    {
+     "id": "name:cong-phuoc-huynh-dblpafxebcd",
+     "as_printed": "Cong Phuoc Huynh"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "peoplecap2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:gerard-pons-moll-dblpggxigfc",
+     "as_printed": "Gerard Pons-Moll",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jonathan-taylor-dblpgixghcjyb",
+     "as_printed": "Jonathan Taylor",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

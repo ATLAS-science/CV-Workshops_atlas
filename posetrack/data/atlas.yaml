@@ -1,0 +1,23 @@
+# Settings of the PoseTrack atlas. It has no repository of its own: it lives in
+# the folder posetrack/ of the atlas of computer vision workshops, and its page is docs/posetrack/
+# (build: ATLAS_SUB=posetrack). Made by tools/import_workshops.py.
+id: posetrack
+short: "PoseTrack"
+name: "PoseTrack Challenge: Articulated People Tracking in the Wild"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/posetrack/
+intro: >-
+  Every circle is a person who took part in PoseTrack, the PoseTrack Challenge: Articulated People Tracking in the Wild.
+  It is about finding the joints of people and following them through a video.
+  It was held together with ECCV, the European Conference on Computer Vision (2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV.
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,4 +1,4 @@
-# Pages of the workshops in the open archive: conference, year, workshop, link
+# The page that tells which papers belong to a workshop (the open archive, the book): conference, year, workshop, link, a remark
 cvpr	2013	amfg	https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W16
 cvpr	2013	ccd	https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W18
 cvpr	2013	cvsports	https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W19
@@ -252,3 +252,167 @@ cvpr	2026	visionind	https://openaccess.thecvf.com/CVPR2026_workshops/VISION26
 cvpr	2026	wad	https://openaccess.thecvf.com/CVPR2026_workshops/WAD
 cvpr	2026	wdfm	https://openaccess.thecvf.com/CVPR2026_workshops/WDFM-EAI
 cvpr	2026	wicv	https://openaccess.thecvf.com/CVPR2026_workshops/WiCV
+cvpr	2017	cvcops	https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W16
+cvpr	2017	lfnat	https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W27
+cvpr	2018	cvcops	https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W32
+cvpr	2018	vbsd	https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W42
+cvpr	2019	cvcops	https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_CV-COPS
+cvpr	2020	dira	https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w8
+cvpr	2020	vlll	https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w54
+cvpr	2021	vlll	https://openaccess.thecvf.com/CVPR2021_workshops/LLID
+cvpr	2023	lfnat	https://openaccess.thecvf.com/CVPR2023_workshops/LFNAT
+cvpr	2024	dcami	https://openaccess.thecvf.com/CVPR2024_workshops/DCAMI
+cvpr	2025	beam	https://openaccess.thecvf.com/CVPR2025_workshops/BEAM
+cvpr	2026	lovif	https://openaccess.thecvf.com/CVPR2026_workshops/LoViF
+eccv	2022	abaw	https://link.springer.com/book/10.1007/978-3-031-25075-0
+eccv	2024	abaw	https://link.springer.com/book/10.1007/978-3-031-91581-9	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2014	acvr	https://link.springer.com/book/10.1007/978-3-319-16199-0
+eccv	2016	acvr	https://link.springer.com/book/10.1007/978-3-319-48881-3
+eccv	2018	acvr	https://link.springer.com/book/10.1007/978-3-030-11024-6
+eccv	2020	acvr	https://link.springer.com/book/10.1007/978-3-030-66823-5
+eccv	2022	acvr	https://link.springer.com/book/10.1007/978-3-031-25075-0
+eccv	2024	acvr	https://link.springer.com/book/10.1007/978-3-031-92591-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	ai4space	https://link.springer.com/book/10.1007/978-3-031-25056-9
+eccv	2024	ai4va	https://link.springer.com/book/10.1007/978-3-031-92808-6	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2020	aim	https://link.springer.com/book/10.1007/978-3-030-66823-5
+eccv	2022	aim	https://link.springer.com/book/10.1007/978-3-031-25063-7
+eccv	2024	aim	https://link.springer.com/book/10.1007/978-3-031-91856-8	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2020	arow	https://link.springer.com/book/10.1007/978-3-030-66415-2
+eccv	2022	arow	https://link.springer.com/book/10.1007/978-3-031-25056-9
+eccv	2012	artemis	https://link.springer.com/book/10.1007/978-3-642-33885-4
+eccv	2018	autonue	https://link.springer.com/book/10.1007/978-3-030-11021-5
+eccv	2024	avgenl	https://link.springer.com/book/10.1007/978-3-031-93806-1	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	avvision	https://link.springer.com/book/10.1007/978-3-031-25056-9
+eccv	2018	befa	https://link.springer.com/book/10.1007/978-3-030-11009-3
+eccv	2012	befit	https://link.springer.com/book/10.1007/978-3-642-33885-4
+eccv	2024	beyondeuclid	https://link.springer.com/book/10.1007/978-3-031-91585-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2016	bic	https://link.springer.com/book/10.1007/978-3-319-46604-0
+eccv	2018	bic	https://link.springer.com/book/10.1007/978-3-030-11024-6
+eccv	2020	bic	https://link.springer.com/book/10.1007/978-3-030-66415-2
+eccv	2022	bic	https://link.springer.com/book/10.1007/978-3-031-25069-9
+eccv	2024	bic	https://link.springer.com/book/10.1007/978-3-031-91721-9	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2016	bmtt	https://link.springer.com/book/10.1007/978-3-319-48881-3
+eccv	2016	bravenew	https://link.springer.com/book/10.1007/978-3-319-49409-8
+eccv	2022	cadl	https://link.springer.com/book/10.1007/978-3-031-25082-8
+eccv	2024	cadl	https://link.springer.com/book/10.1007/978-3-031-91979-4	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2012	cdc4cv	https://link.springer.com/book/10.1007/978-3-642-33868-7
+eccv	2014	cdc4cv	https://link.springer.com/book/10.1007/978-3-319-16178-5
+eccv	2018	cefrl	https://link.springer.com/book/10.1007/978-3-030-11018-5
+eccv	2024	cegis	https://link.springer.com/book/10.1007/978-3-031-92089-9	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	civ	https://link.springer.com/book/10.1007/978-3-031-25075-0
+eccv	2010	cpcv	https://link.springer.com/book/10.1007/978-3-642-35740-4
+eccv	2012	cpcv	https://link.springer.com/book/10.1007/978-3-642-33868-7
+eccv	2014	cpcv	https://link.springer.com/book/10.1007/978-3-319-16199-0
+eccv	2024	cv2games	https://link.springer.com/book/10.1007/978-3-031-92387-6	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2024	cv4e	https://link.springer.com/book/10.1007/978-3-031-92387-6	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	cv4meta	https://link.springer.com/book/10.1007/978-3-031-25066-8
+eccv	2024	cv4meta	https://link.springer.com/book/10.1007/978-3-031-92387-6	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2016	cvavm	https://link.springer.com/book/10.1007/978-3-319-48881-3
+eccv	2020	cvcops	https://link.springer.com/book/10.1007/978-3-030-68238-5
+eccv	2022	cveu	https://link.springer.com/book/10.1007/978-3-031-25069-9
+eccv	2018	cvfad	https://link.springer.com/book/10.1007/978-3-030-11015-4
+eccv	2010	cvgpu	https://link.springer.com/book/10.1007/978-3-642-35740-4
+eccv	2014	cvpp	https://link.springer.com/book/10.1007/978-3-319-16220-1
+eccv	2020	cvpp	https://link.springer.com/book/10.1007/978-3-030-65414-6
+eccv	2024	cvpp	https://link.springer.com/book/10.1007/978-3-031-91835-3	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2014	cvrsuad	https://link.springer.com/book/10.1007/978-3-319-16181-5
+eccv	2016	cvrsuad	https://link.springer.com/book/10.1007/978-3-319-48881-3
+eccv	2018	cvrsuad	https://link.springer.com/book/10.1007/978-3-030-11009-3
+eccv	2012	cvvt	https://link.springer.com/book/10.1007/978-3-642-33885-4
+eccv	2014	cvvt	https://link.springer.com/book/10.1007/978-3-319-16178-5
+eccv	2022	dira	https://link.springer.com/book/10.1007/978-3-031-25085-9
+eccv	2022	dsc	https://link.springer.com/book/10.1007/978-3-031-25075-0
+eccv	2016	egovision	https://link.springer.com/book/10.1007/978-3-319-46604-0
+eccv	2018	egovision	https://link.springer.com/book/10.1007/978-3-030-11021-5
+eccv	2020	egovision	https://link.springer.com/book/10.1007/978-3-030-66415-2
+eccv	2020	evw	https://link.springer.com/book/10.1007/978-3-030-68238-5
+eccv	2024	excv	https://link.springer.com/book/10.1007/978-3-031-92648-8	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2016	fa3d	https://link.springer.com/book/10.1007/978-3-319-48881-3
+eccv	2024	failed	https://link.springer.com/book/10.1007/978-3-031-92648-8	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2016	gmdl	https://link.springer.com/book/10.1007/978-3-319-49409-8
+eccv	2018	gmdl	https://link.springer.com/book/10.1007/978-3-030-11015-4
+eccv	2018	hands	https://link.springer.com/book/10.1007/978-3-030-11024-6
+eccv	2024	hands	https://link.springer.com/book/10.1007/978-3-031-91578-9	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2014	hbu	https://link.springer.com/book/10.1007/978-3-319-11839-0
+eccv	2018	hbu	https://link.springer.com/book/10.1007/978-3-030-11012-3
+eccv	2004	hciw	https://link.springer.com/book/10.1007/b97917
+eccv	2006	hciw	https://link.springer.com/book/10.1007/11754336
+eccv	2024	hcv	https://link.springer.com/book/10.1007/978-3-031-91578-9	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2010	humo	https://link.springer.com/book/10.1007/978-3-642-35749-7
+eccv	2024	ilr	https://link.springer.com/book/10.1007/978-3-031-91856-8	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	isic	https://link.springer.com/book/10.1007/978-3-031-25069-9
+eccv	2016	iwrr	https://link.springer.com/book/10.1007/978-3-319-46604-0
+eccv	2022	jrdb	https://link.springer.com/book/10.1007/978-3-031-25075-0
+eccv	2014	lap	https://link.springer.com/book/10.1007/978-3-319-16178-5
+eccv	2016	lap	https://link.springer.com/book/10.1007/978-3-319-49409-8
+eccv	2020	lap	https://link.springer.com/book/10.1007/978-3-030-65414-6
+eccv	2014	lbp	https://link.springer.com/book/10.1007/978-3-319-16181-5
+eccv	2014	lfnat	https://link.springer.com/book/10.1007/978-3-319-16181-5
+eccv	2024	lsvos	https://link.springer.com/book/10.1007/978-3-031-91856-8	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	mcv	https://link.springer.com/book/10.1007/978-3-031-25066-8
+eccv	2024	melex	https://link.springer.com/book/10.1007/978-3-031-93806-1	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	mipi	https://link.springer.com/book/10.1007/978-3-031-25072-9
+eccv	2018	mula	https://link.springer.com/book/10.1007/978-3-030-11024-6
+eccv	2024	nevi	https://link.springer.com/book/10.1007/978-3-031-92460-6	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2012	nordia	https://link.springer.com/book/10.1007/978-3-642-33863-2
+eccv	2014	nordia	https://link.springer.com/book/10.1007/978-3-319-16220-1
+eccv	2022	oodcv	https://link.springer.com/book/10.1007/978-3-031-25085-9
+eccv	2024	oodcv	https://link.springer.com/book/10.1007/978-3-031-91672-4	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2020	openeds	https://link.springer.com/book/10.1007/978-3-030-66415-2
+eccv	2024	opensun3d	https://link.springer.com/book/10.1007/978-3-031-91989-3	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2018	peoplecap	https://link.springer.com/book/10.1007/978-3-030-11018-5
+eccv	2018	pocv	https://link.springer.com/book/10.1007/978-3-030-11021-5
+eccv	2018	posetrack	https://link.springer.com/book/10.1007/978-3-030-11012-3
+eccv	2018	r3ms	https://link.springer.com/book/10.1007/978-3-030-11015-4
+eccv	2016	r6d	https://link.springer.com/book/10.1007/978-3-319-49409-8
+eccv	2018	r6d	https://link.springer.com/book/10.1007/978-3-030-11009-3
+eccv	2020	r6d	https://link.springer.com/book/10.1007/978-3-030-66096-3
+eccv	2022	r6d	https://link.springer.com/book/10.1007/978-3-031-25085-9
+eccv	2024	r6d	https://link.springer.com/book/10.1007/978-3-031-91569-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2020	rlq	https://link.springer.com/book/10.1007/978-3-030-68238-5
+eccv	2024	roadpp	https://link.springer.com/book/10.1007/978-3-031-91767-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2018	rw3d	https://link.springer.com/book/10.1007/978-3-030-11009-3
+eccv	2022	rws	https://link.springer.com/book/10.1007/978-3-031-25072-9
+eccv	2024	s3dsgr	https://link.springer.com/book/10.1007/978-3-031-91989-3	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	saiad	https://link.springer.com/book/10.1007/978-3-031-25072-9
+eccv	2020	sharp	https://link.springer.com/book/10.1007/978-3-030-66096-3
+eccv	2020	slrtp	https://link.springer.com/book/10.1007/978-3-030-66096-3
+eccv	2022	slrtp	https://link.springer.com/book/10.1007/978-3-031-25085-9
+eccv	2022	sslad	https://link.springer.com/book/10.1007/978-3-031-25069-9
+eccv	2014	taskcv	https://link.springer.com/book/10.1007/978-3-319-16199-0
+eccv	2016	taskcv	https://link.springer.com/book/10.1007/978-3-319-49409-8
+eccv	2018	taskcv	https://link.springer.com/book/10.1007/978-3-030-11012-3
+eccv	2020	taskcv	https://link.springer.com/book/10.1007/978-3-030-66415-2
+eccv	2024	tcap	https://link.springer.com/book/10.1007/978-3-031-91575-8	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2024	tradicv	https://link.springer.com/book/10.1007/978-3-031-91585-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2024	tricky	https://link.springer.com/book/10.1007/978-3-031-91569-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2018	uavision	https://link.springer.com/book/10.1007/978-3-030-11012-3
+eccv	2020	uavision	https://link.springer.com/book/10.1007/978-3-030-66823-5
+eccv	2022	uncv	https://link.springer.com/book/10.1007/978-3-031-25085-9
+eccv	2024	uncv	https://link.springer.com/book/10.1007/978-3-031-91585-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2024	unlearnme	https://link.springer.com/book/10.1007/978-3-031-91672-4	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2012	vageo	https://link.springer.com/book/10.1007/978-3-642-33863-2
+eccv	2022	vbsd	https://link.springer.com/book/10.1007/978-3-031-25085-9
+eccv	2012	vectar	https://link.springer.com/book/10.1007/978-3-642-33863-2
+eccv	2014	vectar	https://link.springer.com/book/10.1007/978-3-319-16178-5
+eccv	2020	vipriors	https://link.springer.com/book/10.1007/978-3-030-66096-3
+eccv	2022	vipriors	https://link.springer.com/book/10.1007/978-3-031-25069-9
+eccv	2018	visdrone	https://link.springer.com/book/10.1007/978-3-030-11021-5
+eccv	2024	visionind	https://link.springer.com/book/10.1007/978-3-031-92805-5	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2022	vlll	https://link.springer.com/book/10.1007/978-3-031-25063-7
+eccv	2014	vot	https://link.springer.com/book/10.1007/978-3-319-16181-5
+eccv	2016	vot	https://link.springer.com/book/10.1007/978-3-319-48881-3
+eccv	2018	vot	https://link.springer.com/book/10.1007/978-3-030-11009-3
+eccv	2020	vot	https://link.springer.com/book/10.1007/978-3-030-68238-5
+eccv	2022	vot	https://link.springer.com/book/10.1007/978-3-031-25085-9
+eccv	2024	vot	https://link.springer.com/book/10.1007/978-3-031-91767-7	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2010	vrml	https://link.springer.com/book/10.1007/978-3-642-35740-4
+eccv	2014	vs	https://link.springer.com/book/10.1007/978-3-319-16199-0
+eccv	2012	vsm	https://link.springer.com/book/10.1007/978-3-642-33863-2
+eccv	2016	vsm	https://link.springer.com/book/10.1007/978-3-319-46604-0
+eccv	2004	wapcv	https://link.springer.com/book/10.1007/b105311
+eccv	2006	wdv	https://link.springer.com/book/10.1007/978-3-540-70932-9	GAP: the book holds the papers of two workshops, WDV 2005 (held with ICCV) and WDV 2006, and does not tell them apart; all of them are shown here.
+eccv	2018	wicv	https://link.springer.com/book/10.1007/978-3-030-11018-5
+eccv	2024	wicv	https://link.springer.com/book/10.1007/978-3-031-92089-9	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2024	xai4biom	https://link.springer.com/book/10.1007/978-3-031-92089-9	The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+eccv	2018	yt8m	https://link.springer.com/book/10.1007/978-3-030-11018-5

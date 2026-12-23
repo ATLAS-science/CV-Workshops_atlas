@@ -2,7 +2,93 @@ edition,year,kind,title,people,session,track,programme
 1,2015,paper,From photography to microbiology: Eigenbiome models for skin appearance,Parneet Kaur; Kristin J. Dana; Gabriela Oana Cula,,,bic2015.txt
 1,2015,paper,Fast registration of segmented images by normal sampling,Jan Kybic; Martin Dolejsi; Jirí Borovec,,,bic2015.txt
 1,2015,paper,Deep neural networks for anatomical brain segmentation,Alexandre de Brébisson; Giovanni Montana,,,bic2015.txt
-2,2019,paper,M2U-Net: Effective and Efficient Retinal Vessel Segmentation for Real-World Applications,Tim Laibacher; Tillman Weyde; Sepehr Jalali,,,bic2019.txt
-2,2019,paper,Intersection to Overpass: Instance Segmentation on Filamentous Structures With an Orientation-Aware Neural Network and Terminus Pairing Algorithm,Yi Liu; Abhishek Kolagunda; Wayne Treible; Alex Nedo; Jeffrey Caplan; Chandra Kambhamettu,,,bic2019.txt
-2,2019,paper,Surface Parameterization and Registration for Statistical Multiscale Atlasing of Organ Development,Faïçal Selka; Jasmine Burguet; Eric Biot; Thomas Blein; Patrick Laufs; Philippe Andrey,,,bic2019.txt
-2,2019,paper,Automated Segmentation of the Vocal Folds in Laryngeal Endoscopy Videos Using Deep Convolutional Regression Networks,Ali S. Hamad; Megan Haney; Teresa E. Lever; Filiz Bunyak,,,bic2019.txt
+2,2016,paper,Single-Image Insect Pose Estimation by Graph Based Geometric Models and Random Forests,Minmin Shen; Le Duan; Oliver Deussen,,,bic2016.txt
+2,2016,paper,Feature Augmented Deep Neural Networks for Segmentation of Cells,Sajith Kecheril Sadanandan; Petter Ranefall; Carolina Wählby,,,bic2016.txt
+2,2016,paper,3-D Density Kernel Estimation for Counting in Microscopy Image Volumes Using 3-D Image Filters and Random Decision Trees,Dominic Waithe; Martin Hailstone; Mukesh Kumar Lalwani; Richard M. Parton; Lu Yang; Roger Patient; Christian Eggeling; Ilan Davis,,,bic2016.txt
+2,2016,paper,Dendritic Spine Shape Analysis: A Clustering Perspective,Muhammad Usman Ghani; Ertunç Erdil; Sümeyra Demir Kanik; Ali Özgür Argunsah; Anna Felicity Hobbiss; Inbal Israely; Devrim Ünay; Tolga Tasdizen; Müjdat Çetin,,,bic2016.txt
+2,2016,paper,Cell Counting by Regression Using Convolutional Neural Network,Yao Xue; Nilanjan Ray; Judith Hugh; Gilbert Bigras,,,bic2016.txt
+2,2016,paper,Measuring Process Dynamics and Nuclear Migration for Clones of Neural Progenitor Cells,Edgar Cardenas De La Hoz; Mark R. Winter; Maria Apostolopoulou; Sally Temple; Andrew R. Cohen,,,bic2016.txt
+2,2016,paper,Histopathology Image Categorization with Discriminative Dimension Reduction of Fisher Vectors,Yang Song; Qing Li; Heng Huang; Dagan Feng; Mei Chen; Tom Weidong Cai,,,bic2016.txt
+2,2016,paper,Automatic Detection and Segmentation of Exosomes in Transmission Electron Microscopy,Karel Stepka; Martin Maska; Jakub Jozef Pálenik; Vendula Pospíchalová; Anna Kotrbová; Ladislav Ilkovics; Dobromila Klemová; Ales Hampl; Vítezslav Bryja; Pavel Matula,,,bic2016.txt
+2,2016,paper,Poisson Point Processes for Solving Stochastic Inverse Problems in Fluorescence Microscopy,Ihor Smal; Erik Meijering,,,bic2016.txt
+2,2016,paper,Deep Convolutional Neural Networks for Human Embryonic Cell Counting,Aisha Khan; Stephen Gould; Mathieu Salzmann,,,bic2016.txt
+2,2016,session,Organizers,,,,bic2016.txt
+2,2016,talk,Organizing committee,Patrick Bouthemy (organizer); Fred Hamprecht (organizer); Erik Meijering (organizer); Thierry Pécot (organizer); Pietro Perona (organizer); Carsten Rother (organizer),Organizers,,bic2016.txt
+3,2018,paper,Automatic Classification of Low-Resolution Chromosomal Images,Swati; Monika Sharma; Lovekesh Vig,,,bic2018.txt
+3,2018,paper,Feature2Mass: Visual Feature Processing in Latent Space for Realistic Labeled Mass Generation,Jae-Hyeok Lee; Seong Tae Kim; Hakmin Lee; Yong Man Ro,,,bic2018.txt
+3,2018,paper,Ordinal Regression with Neuron Stick-Breaking for Medical Diagnosis,Xiaofeng Liu; Yang Zou; Yuhang Song; Chao Yang; Jane You; B. V. K. Vijaya Kumar,,,bic2018.txt
+3,2018,paper,Multi-level Activation for Segmentation of Hierarchically-Nested Classes,Marie Piraud; Anjany Sekuboyina; Björn H. Menze,,,bic2018.txt
+3,2018,paper,Detecting Synapse Location and Connectivity by Signed Proximity Estimation and Pruning with Deep Nets,Toufiq Parag; Daniel R. Berger; Lee Kamentsky; Benedikt Staffler; Donglai Wei; Moritz Helmstaedter; Jeff W. Lichtman; Hanspeter Pfister,,,bic2018.txt
+3,2018,paper,2D and 3D Vascular Structures Enhancement via Multiscale Fractional Anisotropy Tensor,Haifa F. Alhasson; Shuaa S. Alharbi; Boguslaw Obara,,,bic2018.txt
+3,2018,paper,Improved Dictionary Learning with Enriched Information for Biomedical Images,Shengda Luo; Alex Po Leung,,,bic2018.txt
+3,2018,paper,Visual and Quantitative Comparison of Real and Simulated Biomedical Image Data,Tereza Necasová; David Svoboda,,,bic2018.txt
+3,2018,paper,Instance Segmentation of Neural Cells,Jingru Yi; Pengxiang Wu; Menglin Jiang; Daniel J. Hoeppner; Dimitris N. Metaxas,,,bic2018.txt
+3,2018,paper,Densely Connected Stacked U-network for Filament Segmentation in Microscopy Images,Yi Liu; Wayne Treible; Abhishek Kolagunda; Alex Nedo; Philip Saponaro; Jeffrey Caplan; Chandra Kambhamettu,,,bic2018.txt
+3,2018,paper,Deep Convolutional Neural Networks Based Framework for Estimation of Stomata Density and Structure from Microscopic Images,Swati Bhugra; Deepak Mishra; Anupama Anupama; Santanu Chaudhury; Brejesh Lall; Archana Chugh; Viswanathan Chinnusamy,,,bic2018.txt
+3,2018,paper,A Fast and Scalable Pipeline for Stain Normalization of Whole-Slide Images in Histopathology,Milos Stanisavljevic; Andreea Anghel; Nikolaos Papandreou; Sonali Andani; Pushpak Pati; Jan Hendrik Rüschoff; Peter Wild; Maria Gabrani; Haralampos Pozidis,,,bic2018.txt
+3,2018,paper,A Benchmark for Epithelial Cell Tracking,Jan Funke; Lisa Mais; Andrew Champion; Natalie Dye; Dagmar Kainmueller,,,bic2018.txt
+3,2018,paper,Automatic Fusion of Segmentation and Tracking Labels,Cem Emre Akbas; Vladimír Ulman; Martin Maska; Florian Jug; Michal Kozubek,,,bic2018.txt
+3,2018,paper,Identification of C. elegans Strains Using a Fully Convolutional Neural Network on Behavioural Dynamics,Avelino Javer; André E. X. Brown; Iasonas Kokkinos; Jens Rittscher,,,bic2018.txt
+3,2018,paper,Towards Automated Multiscale Imaging and Analysis in TEM: Glomerulus Detection by Fusion of CNN and LBP Maps,Elisabeth Wetzer; Joakim Lindblad; Ida-Maria Sintorn; Kjell Hultenby; Natasa Sladoje,,,bic2018.txt
+3,2018,paper,Pre-training on Grayscale ImageNet Improves Medical Image Classification,Yiting Xie; David Richmond,,,bic2018.txt
+3,2018,session,Organizers,,,,bic2018.txt
+3,2018,talk,Organizing committee,Jens Rittscher (organizer); Anna Kreshuk (organizer); Florian Jug (organizer),Organizers,,bic2018.txt
+4,2019,paper,M2U-Net: Effective and Efficient Retinal Vessel Segmentation for Real-World Applications,Tim Laibacher; Tillman Weyde; Sepehr Jalali,,,bic2019.txt
+4,2019,paper,Intersection to Overpass: Instance Segmentation on Filamentous Structures With an Orientation-Aware Neural Network and Terminus Pairing Algorithm,Yi Liu; Abhishek Kolagunda; Wayne Treible; Alex Nedo; Jeffrey Caplan; Chandra Kambhamettu,,,bic2019.txt
+4,2019,paper,Surface Parameterization and Registration for Statistical Multiscale Atlasing of Organ Development,Faïçal Selka; Jasmine Burguet; Eric Biot; Thomas Blein; Patrick Laufs; Philippe Andrey,,,bic2019.txt
+4,2019,paper,Automated Segmentation of the Vocal Folds in Laryngeal Endoscopy Videos Using Deep Convolutional Regression Networks,Ali S. Hamad; Megan Haney; Teresa E. Lever; Filiz Bunyak,,,bic2019.txt
+5,2020,paper,A Subpixel Residual U-Net and Feature Fusion Preprocessing for Retinal Vessel Segmentation,Sohom Dey,,,bic2020.txt
+5,2020,paper,Attention Deeplabv3+: Multi-level Context Attention Mechanism for Skin Lesion Segmentation,Reza Azad; Maryam Asadi-Aghbolaghi; Mahmood Fathy; Sergio Escalera,,,bic2020.txt
+5,2020,paper,Automated Assessment of the Curliness of Collagen Fiber in Breast Cancer,David Paredes; Prateek Prasanna; Christina Preece; Rajarsi Gupta; Farzad Fereidouni; Dimitris Samaras; Tahsin M. Kurç; Richard M. Levenson; Patricia Thompson-Carino; Joel H. Saltz; Chao Chen,,,bic2020.txt
+5,2020,paper,Bionic Tracking: Using Eye Tracking to Track Biological Cells in Virtual Reality,Ulrik Günther; Kyle I. S. Harrington; Raimund Dachselt; Ivo F. Sbalzarini,,,bic2020.txt
+5,2020,paper,Cardiac MR Image Sequence Segmentation with Temporal Motion Encoding,Pengxiang Wu; Qiaoying Huang; Jingru Yi; Hui Qu; Meng Ye; Leon Axel; Dimitris N. Metaxas,,,bic2020.txt
+5,2020,paper,Classifying Nuclei Shape Heterogeneity in Breast Tumors with Skeletons,Brian Falkenstein; Adriana Kovashka; Seong Jae Hwang; S. Chakra Chennubhotla,,,bic2020.txt
+5,2020,paper,DenoiSeg: Joint Denoising and Segmentation,Tim-Oliver Buchholz; Mangal Prakash; Deborah Schmidt; Alexander Krull; Florian Jug,,,bic2020.txt
+5,2020,paper,DoubleU-Net: Colorectal Cancer Diagnosis and Gland Instance Segmentation with Text-Guided Feature Control,Pei Wang; Albert C. S. Chung,,,bic2020.txt
+5,2020,paper,Dynamic Image for 3D MRI Image Alzheimer's Disease Classification,Xin Xing; Gongbo Liang; Hunter Blanton; Muhammad Usman Rafique; Chris Wang; Ai-Ling Lin; Nathan Jacobs,,,bic2020.txt
+5,2020,paper,Feedback Attention for Cell Image Segmentation,Hiroki Tsuda; Eisuke Shibuya; Kazuhiro Hotta,,,bic2020.txt
+5,2020,paper,Improving Blind Spot Denoising for Microscopy,Anna S. Goncharova; Alf Honigmann; Florian Jug; Alexander Krull,,,bic2020.txt
+5,2020,paper,Learning to Restore ssTEM Images from Deformation and Corruption,Wei Huang; Chang Chen; Zhiwei Xiong; Yueyi Zhang; Dong Liu; Feng Wu,,,bic2020.txt
+5,2020,paper,Learning to Segment Microscopy Images with Lazy Labels,Rihuan Ke; Aurélie Bugeau; Nicolas Papadakis; Peter Schütz; Carola-Bibiane Schönlieb,,,bic2020.txt
+5,2020,paper,Multi-CryoGAN: Reconstruction of Continuous Conformations in Cryo-EM Using Generative Adversarial Networks,Harshit Gupta; Thong H. Phan; Jaejun Yoo; Michael Unser,,,bic2020.txt
+5,2020,paper,Probabilistic Deep Learning for Instance Segmentation,Josef Lorenz Rumberger; Lisa Mais; Dagmar Kainmueller,,,bic2020.txt
+5,2020,paper,Registration of Multi-modal Volumetric Images by Establishing Cell Correspondence,Manan Lalit; Mette Handberg-Thorsager; Yu-Wen Hsieh; Florian Jug; Pavel Tomancak,,,bic2020.txt
+5,2020,paper,W2S: Microscopy Data with Joint Denoising and Super-Resolution for Widefield to SIM Mapping,Ruofan Zhou; Majed El Helou; Daniel Sage; Thierry Laroche; Arne Seitz; Sabine Süsstrunk,,,bic2020.txt
+5,2020,session,Organizers,,,,bic2020.txt
+5,2020,talk,Organizing committee,Jan Funke (organizer); Dagmar Kainmueller (organizer); Florian Jug (organizer); Anna Kreshuk (organizer); Peter Bajcsy (organizer); Martin Weigert (organizer); Patrick Bouthemy (organizer); Erik Meijering (organizer),Organizers,,bic2020.txt
+6,2022,paper,Towards Structured Noise Models for Unsupervised Denoising,Benjamin Salmon; Alexander Krull,,,bic2022.txt
+6,2022,paper,Comparison of Semi-supervised Learning Methods for High Content Screening Quality Control,Umar Masud; Ethan Cohen; Ihab Bendidi; Guillaume Bollot; Auguste Genovesio,,,bic2022.txt
+6,2022,paper,Discriminative Attribution from Paired Images,Nils Eckstein; Habib Bukhari; Alexander S. Bates; Gregory S. X. E. Jefferis; Jan Funke,,,bic2022.txt
+6,2022,paper,Learning with Minimal Effort: Leveraging in Silico Labeling for Cell and Nucleus Segmentation,Thomas Bonte; Maxence Philbert; Emeline Coleno; Edouard Bertrand; Arthur Imbert; Thomas Walter,,,bic2022.txt
+6,2022,paper,Towards Better Guided Attention and Human Knowledge Insertion in Deep Convolutional Neural Networks,Ankit Gupta; Ida-Maria Sintorn,,,bic2022.txt
+6,2022,paper,Characterization of AI Model Configurations for Model Reuse,Peter Bajcsy; Michael Majurski; Thomas E. Cleveland IV; Manuel J. Carrasco; Walid Keyrouz,,,bic2022.txt
+6,2022,paper,Empirical Evaluation of Deep Learning Approaches for Landmark Detection in Fish Bioimages,Navdeep Kumar; Claudia Di Biagio; Zachary Dellacqua; Ratish Raman; Arianna Martini; Clara Boglione; Marc Muller; Pierre Geurts; Raphaël Marée,,,bic2022.txt
+6,2022,paper,PointFISH: Learning Point Cloud Representations for RNA Localization Patterns,Arthur Imbert; Florian Müller; Thomas Walter,,,bic2022.txt
+6,2022,paper,N2V2 - Fixing Noise2Void Checkerboard Artifacts with Modified Sampling Strategies and a Tweaked Network Architecture,Eva Höck; Tim-Oliver Buchholz; Anselm Brachmann; Florian Jug; Alexander Freytag,,,bic2022.txt
+6,2022,session,Organizers,,,,bic2022.txt
+6,2022,talk,Organizing committee,Jan Funke (organizer); Alexander Krull (organizer); Dagmar Kainmueller (organizer); Florian Jug (organizer); Anna Kreshuk (organizer); Martin Weigert (organizer); Virginie Uhlmann (organizer); Peter Bajcsy (organizer); Erik Meijering (organizer),Organizers,,bic2022.txt
+7,2024,paper,Fine-Tuning a Multiple Instance Learning Feature Extractor with Masked Context Modelling and Knowledge Distillation,Juan I. Pisula; Katarzyna Bozek,,,bic2024.txt
+7,2024,paper,Advancing Medical Radiograph Representation Learning: A Hybrid Pre-training Paradigm with Multilevel Semantic Granularity,Hanqi Jiang; Xixuan Hao; Yuzhou Huang; Chong Ma; Jiaxun Zhang; Yi Pan; Ruimao Zhang,,,bic2024.txt
+7,2024,paper,Can Virtual Staining for High-Throughput Screening Generalize?,Samuel Tonks; Cuong Q. Nguyen; Steve Hood; Ryan Musso; Ceridwen Hopely; Steve Titus; Minh Doan; Iain B. Styles; Alexander Krull,,,bic2024.txt
+7,2024,paper,SAM-Med3D: Towards General-Purpose Segmentation Models for Volumetric Medical Images,Haoyu Wang; Sizheng Guo; Jin Ye; Zhongying Deng; Junlong Cheng; Tianbin Li; Jianpin Chen; Yanzhou Su; Ziyan Huang; Yiqing Shen; Bin Fu; Shaoting Zhang; Junjun He; Yu Qiao,,,bic2024.txt
+7,2024,paper,A Good Feature Extractor Is All You Need for Weakly Supervised Pathology Slide Classification,Georg Wölflein; Dyke Ferber; Asier Rabasco Meneghetti; Omar S. M. El Nahhas; Daniel Truhn; Zunamys I. Carrero; David J. Harrison; Ognjen Arandjelovic; Jakob Nikolas Kather,,,bic2024.txt
+7,2024,paper,Boosting Medical Image Registration Network Inherently via Collaborative Learning,Bo Hu; Guanting Dong; Yueyi Zhang; Zhiwei Xiong,,,bic2024.txt
+7,2024,paper,Genetic Information Analysis of Age-Related Macular Degeneration Fellow Eye Using Multi-modal Selective ViT,Yoichi Furukawa; Satoshi Kamiya; Yoichi Sakurada; Kenji Kashiwagi; Kazuhiro Hotta,,,bic2024.txt
+7,2024,paper,CHOTA: A Higher Order Accuracy Metric for Cell Tracking,Timo Kaiser; Vladimír Ulman; Bodo Rosenhahn,,,bic2024.txt
+7,2024,paper,Unleashing the Potential of Synthetic Images: A Study on Histopathology Image Classification,Leire Benito-Del-Valle; Aitor Alvarez-Gila; Itziar Eguskiza; Cristina López Saratxaga,,,bic2024.txt
+7,2024,paper,Adapting Segment Anything Model to Melanoma Segmentation in Microscopy Slide Images,Qingyuan Liu; Avideh Zakhor,,,bic2024.txt
+7,2024,paper,BATseg: Boundary-Aware Multiclass Spinal Cord Tumor Segmentation on 3D MRI Scans,Hongkang Song; Zihui Zhang; Yanpeng Zhou; Jie Hu; Zishuo Wang; Hou Him Chan; Chon Lok Lei; Chen Xu; Yu Xin; Bo Yang,,,bic2024.txt
+7,2024,paper,Affinity-VAE: Incorporating Prior Knowledge in Representation Learning from Scientific Images,Marjan Famili; Jola Mirecka; Camila Rangel Smith; Anna Kostanska; Nikolai Juraschko; Beatriz Costa-Gomes; Colin M. Palmer; Jeyan Thiyagalingam; Tom Burnley; Mark Basham; Alan R. Lowe,,,bic2024.txt
+7,2024,paper,Towards the Discovery of Down Syndrome Brain Biomarkers Using Generative Models,Jordi Malé; Juan Fortea; Mateus Rozalem Aranha; Yann Heuzé; Neus Martínez-Abadías; Xavier Sevillano,,,bic2024.txt
+7,2024,paper,Going Beyond U-Net: Assessing Vision Transformers for Semantic Segmentation in Microscopy Image Analysis,Illia Tsiporenko; Pavel Chizhov; Dmytro Fishman,,,bic2024.txt
+7,2024,paper,SS-MIL: Attention-Based Selective Correlated Multiple Instance Learning for Whole Slide Image Classification,Shwet Makadiya; K. Pavan Kumar Reddy; Jayavardhana Gubbi,,,bic2024.txt
+7,2024,paper,MicroSSIM: Improved Structural Similarity for Comparing Microscopy Data,Ashesh Ashesh; Joran Deschamps; Florian Jug,,,bic2024.txt
+7,2024,paper,Generalized Segmentation for Maxillary Sinus and Mandibular Canal in Panoramic X-Rays,Jay Won Kim; Sungbin Bae,,,bic2024.txt
+7,2024,paper,MobileUNETR: A Lightweight End-to-End Hybrid Vision Transformer For Efficient Medical Image Segmentation,Shehan Perera; Yunus Erzurumlu; Deepak Gulati; Alper Yilmaz,,,bic2024.txt
+7,2024,paper,NCT-CRC-HE: Not All Histopathological Datasets are Equally Useful,Andrey Ignatov; Grigory Malivenko,,,bic2024.txt
+7,2024,paper,Tracking One-in-a-Million: Large-Scale Benchmark for Microbial Single-Cell Tracking with Experiment-Aware Robustness Metrics,Johannes Seiffarth; Luisa Blöbaum; Richard D. Paul; Nils Friederich; Angelo Jovin Yamachui Sitcheu; Ralf Mikut; Hanno Scharr; Alexander Grünberger; Katharina Nöh,,,bic2024.txt
+7,2024,paper,A Novel Approach to Linking Histology Images with DNA Methylation,Manahil Raza; Muhammad Dawood; Talha Qaiser; Nasir M. Rajpoot,,,bic2024.txt
+7,2024,session,Organizers,,,,bic2024.txt
+7,2024,talk,Organizing committee,Alexander Krull (organizer); Peter Bajcsy (organizer); Jan Funke (organizer); Dagmar Kainmueller (organizer); Khaled Khairy (organizer); Qingjie Meng (organizer); Virginie Uhlmann (organizer); Martin Weigert (organizer),Organizers,,bic2024.txt
+8,2026,session,Organizers,,,,bic2026.txt
+8,2026,talk,Organizing committee,Alexander Krull (organizer),Organizers,,bic2026.txt

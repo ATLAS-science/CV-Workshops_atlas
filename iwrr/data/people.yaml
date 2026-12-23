@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:chunhui-gu-dblpfcxhgfj, dblp: "52/7659"}
+  - {id: name:dar-shyang-lee-dblpidxdedd, dblp: "83/3433"}
+  - {id: name:dimosthenis-karatzas-dblpadxgfaj, dblp: "03/6509"}
+  - {id: name:donglai-xiang-dblpbhcxbccd, dblp: "172/1223"}
+  - {id: name:douglas-gray-dblphixchib, dblp: "78/2781"}
+  - {id: name:faisal-shafait-dblpigxdhi, dblp: "86/378"}
+  - {id: name:he-zhu-dblpfjxciac, dblp: "59/2802"}
+  - {id: name:hitomi-sato-dblpchxdech, dblp: "27/3427"}
+  - {id: name:huiyi-hu-dblpbbixebeg, dblp: "118/4146"}
+  - {id: name:ismet-zeki-yalniz-dblpjbxiegb, dblp: "91/8461"}
+  - {id: name:jiri-matas-dblpmxjirimatas, dblp: "m/JiriMatas"}
+  - {id: name:jonathan-fabrizio-dblpjaxchjj, dblp: "90/2799"}
+  - {id: name:julian-ibarz-dblpggxbafaj, dblp: "66/10509"}
+  - {id: name:koichi-kise-dblpkxkoichikise, dblp: "k/KoichiKise"}
+  - {id: name:lluis-gomez-i-bigorda-dblpbdgxeagi, dblp: "136/4068"}
+  - {id: name:marcal-rusinol-dblpjhxegea, dblp: "97/4640"}
+  - {id: name:masakazu-iwamura-dblpbhxdchc, dblp: "17/3272"}
+  - {id: name:naoyuki-morimoto-dblpcgxihje, dblp: "26/8794"}
+  - {id: name:qiang-guo-dblphcxbjif, dblp: "72/1985"}
+  - {id: name:r-manmatha-dblpmxrmanmatha, dblp: "m/RManmatha"}
+  - {id: name:ranjith-unnikrishnan-dblpajxbjdd, dblp: "09/1933"}
+  - {id: name:raymond-smith-dblpdhxehbi, dblp: "37/4718"}
+  - {id: name:sacha-arnoud-dblpbdjxajib, dblp: "139/0981"}
+  - {id: name:severine-dubuisson-dblpibxghed, dblp: "81/6743"}
+  - {id: name:sophia-lin-dblpbifxhihe, dblp: "185/7874"}
+  - {id: name:stefania-calarasanu-dblpbhbxfcaf, dblp: "171/5205"}
+  - {id: name:takahiro-matsuda-dblpmxtakahiromatsuda, dblp: "m/TakahiroMatsuda"}
+  - {id: name:weiping-li-dblphhxehei, dblp: "77/4748"}
+  - {id: name:xinxu-qiao-dblpbifxhifj, dblp: "185/7859"}
+  - {id: name:yan-xia-dblpbhxgfbi, dblp: "17/6518"}
+  - {id: name:yash-patel-dblpcbxfjhf, dblp: "21/5975"}
+  - {id: name:yuki-ikeda-dblpefxicaf, dblp: "45/8205"}

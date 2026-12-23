@@ -1,0 +1,32 @@
+# WDV 2006, held with ECCV 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-540-70932-9 (read 2026-12-23)
+# GAP: the book holds the papers of two workshops, WDV 2005 (held with ICCV) and WDV 2006, and does not tell them apart; all of them are shown here.
+# source: https://link.springer.com/book/10.1007/978-3-540-70932-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+The Space of Multibody Fundamental Matrices: Rank, Geometry and Projection | Xiaodong Fan {Xiaodong Fan Dblpdfxcbgb}; René Vidal {René Vidal Dblpvxrenevidal}
+Direct Segmentation of Multiple 2-D Motion Models of Different Types | Dheeraj Singaraju {Dheeraj Singaraju Dblphaxdhge}; René Vidal {René Vidal Dblpvxrenevidal}
+Motion Segmentation Using an Occlusion Detector | Doron Feldman {Doron Feldman Dblpcaxig}; Daphna Weinshall {Daphna Weinshall Dblpjdxbfgi}
+Robust 3D Segmentation of Multiple Moving Objects Under Weak Perspective | Levente Hajder {Levente Hajder Dblpjexejij}; Dmitry Chetverikov {Dmitry Chetverikov Dblpfhxgici}
+Nonparametric Estimation of Multiple Structures with Outliers | Wei Zhang {Wei Zhang Dblpbaxeggbybi}; Jana Kosecká {Jana Kosecká Dblpjxjanakosecka}
+Articulated Motion Segmentation Using RANSAC with Priors | Jingyu Yan {Jingyu Yan Dblpggxebciyc}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
+Articulated-Body Tracking Through Anisotropic Edge Detection | David Knossow {David Knossow Dblpcjxefdb}; Joost van de Weijer {Joost van de Weijer Dblpghxddhj}; Radu Horaud {Radu Horaud Dblpfjxcajh}; Rémi Ronfard {Rémi Ronfard Dblpcdxeaee}
+Homeomorphic Manifold Analysis: Learning Decomposable Generative Models for Human Motion Analysis | Chan-Su Lee {Chan-Su Lee Dblpjaxfbcc}; Ahmed M. Elgammal {Ahmed M. Elgammal Dblpexahmedmelgammal}
+View-Invariant Modeling and Recognition of Human Actions Using Grammars | Abhijit S. Ogale {Abhijit S. Ogale Dblpifxcdae}; Alap Karapurkar {Alap Karapurkar Dblpfbxbidh}; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+Segmenting Dynamic Textures with Ising Descriptors, ARX Models and Level Sets | Atiyeh Ghoreyshi {Atiyeh Ghoreyshi Dblpadxecjc}; René Vidal {René Vidal Dblpvxrenevidal}
+Spatial Segmentation of Temporal Texture Using Mixture Linear Models | Lee Cooper {Lee Cooper Dblpijxjhhe}; Jun Liu {Jun Liu Dblpjfxdhdgyed}; Kun Huang {Kun Huang Dblpbaxebfbyb}
+Online Video Registration of Dynamic Scenes Using Frame Prediction | Alex Rav-Acha {Alex Rav-Acha Dblpjaxcbcb}; Yael Pritch {Yael Pritch Dblpbfxbbde}; Shmuel Peleg {Shmuel Peleg Dblppxshmuelpeleg}
+Dynamic Texture Recognition Using Volume Local Binary Patterns | Guoying Zhao {Guoying Zhao Dblpdfxibe}; Matti Pietikäinen {Matti Pietikäinen Dblpjfxejff}
+A Rao-Blackwellized Parts-Constellation Tracker | Grant Schindler {Grant Schindler Dblpicxeidj}; Frank Dellaert {Frank Dellaert Dblpdxfrankdellaert}
+Bayesian Tracking with Auxiliary Discrete Processes. Application to Detection and Tracking of Objects with Occlusions | Patrick Pérez {Patrick Pérez Dblphbxbbgh}; Jaco Vermaak {Jaco Vermaak Dblpefxeeef}
+Tracking of Multiple Objects Using Optical Flow Based Multiscale Elastic Matching | Xingzhi Luo {Xingzhi Luo Dblphbxcfic}; Suchendra M. Bhandarkar {Suchendra M. Bhandarkar Dblpbxsuchendrambhandarkar}
+Real-Time Tracking with Classifiers | Thierry Chateau {Thierry Chateau Dblpejxcbhd}; Vincent Gay-Bellile {Vincent Gay-Bellile Dblpecxcchg}; Frédéric Chausse {Frédéric Chausse Dblpebxiga}; Jean-Thierry Lapresté {Jean-Thierry Lapresté Dblpdixffag}
+A Probabilistic Framework for Correspondence and Egomotion | Justin Domke {Justin Domke Dblpdjxfbig}; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+Estimating the Pose of a 3D Sensor in a Non-rigid Environment | Adrien Bartoli {Adrien Bartoli Dblpfixcage}
+A Batch Algorithm for Implicit Non-rigid Shape and Motion Recovery | Adrien Bartoli {Adrien Bartoli Dblpfixcage}; Søren I. Olsen {Søren I. Olsen Dblpbfxddc}
+Using a Connected Filter for Structure Estimation in Perspective Systems | Fredrik Nyberg {Fredrik Nyberg Dblpijxfhhe}; Ola Dahl {Ola Dahl Dblpjexegjb}; Jan Holst {Jan Holst Dblpbhxhabb}; Anders Heyden {Anders Heyden Dblpifxhbh}
+Recursive Structure from Motion Using Hybrid Matching Constraints with Error Feedback | Fredrik Nyberg {Fredrik Nyberg Dblpijxfhhe}; Anders Heyden {Anders Heyden Dblpifxhbh}
+Force/Vision Based Active Damping Control of Contact Transition in Dynamic Environments | Tomas Olsson {Tomas Olsson Dblpcaxfjdf}; Rolf Johansson {Rolf Johansson Dblpebxfbee}; Anders Robertsson {Anders Robertsson Dblpgjxcceh}
+Segmentation and Guidance of Multiple Rigid Objects for Intra-operative Endoscopic Vision | Christophe Doignon {Christophe Doignon Dblpjfxcbea}; Florent Nageotte {Florent Nageotte Dblpabxggg}; Michel de Mathelin {Michel de Mathelin Dblpcgxbchg}
+@session Organizers |
+@talk Organizing committee | René Vidal {René Vidal Dblpvxrenevidal} [organizer]; Anders Heyden {Anders Heyden Dblpifxhbh} [organizer]; Yi Ma {Yi Ma Dblpgjxbbbcyb} [organizer]

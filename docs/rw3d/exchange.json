@@ -1,0 +1,1017 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "rw3d",
+  "short": "3DRW",
+  "name": "Workshop on 3D Reconstruction in the Wild",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/rw3d/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11009-3",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hiroshi-kawasaki-dblpiexefhf",
+   "name": "Hiroshi Kawasaki",
+   "aliases": [],
+   "dblp": [
+    "84/4575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akihiko-murai-dblpegxbae",
+   "name": "Akihiko Murai",
+   "aliases": [],
+   "dblp": [
+    "46/104"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alptekin-temizel-dblpdixcbbe",
+   "name": "Alptekin Temizel",
+   "aliases": [],
+   "dblp": [
+    "38/2114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andres-almansa-dblpiaxgfib",
+   "name": "Andrés Almansa",
+   "aliases": [],
+   "dblp": [
+    "80/6581"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bertrand-le-saux-dblpegxeabj",
+   "name": "Bertrand Le Saux",
+   "aliases": [],
+   "dblp": [
+    "46/4019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cihan-ongun-dblpbfcxfhjg",
+   "name": "Cihan Öngün",
+   "aliases": [],
+   "dblp": [
+    "152/5796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daisuke-miyazaki-dblpgfxfjca",
+   "name": "Daisuke Miyazaki",
+   "aliases": [],
+   "dblp": [
+    "65/5920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diego-thomas-dblpiexjeeh",
+   "name": "Diego Thomas",
+   "aliases": [],
+   "dblp": [
+    "84/9447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-tosi-dblpcafxdjhf",
+   "name": "Fabio Tosi",
+   "aliases": [],
+   "dblp": [
+    "205/3975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filippo-aleotti-dblpccexcaag",
+   "name": "Filippo Aleotti",
+   "aliases": [],
+   "dblp": [
+    "224/2006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frederic-champagnat-dblpahxfghc",
+   "name": "Frédéric Champagnat",
+   "aliases": [],
+   "dblp": [
+    "07/5672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gianluca-agresti-dblpbjjxahjc",
+   "name": "Gianluca Agresti",
+   "aliases": [],
+   "dblp": [
+    "199/0792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:grzegorz-kurzejamski-dblpbggxeiad",
+   "name": "Grzegorz Kurzejamski",
+   "aliases": [],
+   "dblp": [
+    "166/4803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hideaki-uchiyama-dblpbexbcbc",
+   "name": "Hideaki Uchiyama",
+   "aliases": [],
+   "dblp": [
+    "14/1212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hideo-saito-dblpbcxgcbh",
+   "name": "Hideo Saito",
+   "aliases": [],
+   "dblp": [
+    "12/6217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inge-coudron-dblpcaaxaaid",
+   "name": "Inge Coudron",
+   "aliases": [],
+   "dblp": [
+    "200/0083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacek-komorowski-dblpghxieie",
+   "name": "Jacek Komorowski",
+   "aliases": [],
+   "dblp": [
+    "67/8484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joao-paulo-lima-dblpbdjxiicf",
+   "name": "João Paulo Lima",
+   "aliases": [],
+   "dblp": [
+    "139/8825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kazuhiko-sumi-dblpiixbccb",
+   "name": "Kazuhiko Sumi",
+   "aliases": [],
+   "dblp": [
+    "88/1221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kikuhito-kawasue-dblphbxgghb",
+   "name": "Kikuhito Kawasue",
+   "aliases": [],
+   "dblp": [
+    "71/6671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ko-ayusawa-dblphixdche",
+   "name": "Ko Ayusawa",
+   "aliases": [],
+   "dblp": [
+    "78/3274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konrad-czarnota-dblpcchxcjid",
+   "name": "Konrad Czarnota",
+   "aliases": [],
+   "dblp": [
+    "227/2983"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kumiko-yoshida-dblpbfbxhibg",
+   "name": "Kumiko Yoshida",
+   "aliases": [],
+   "dblp": [
+    "151/7816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukasz-dabala-dblpbehxegdh",
+   "name": "Lukasz Dabala",
+   "aliases": [],
+   "dblp": [
+    "147/4637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcela-carvalho-dblpccgxcege",
+   "name": "Marcela Carvalho",
+   "aliases": [],
+   "dblp": [
+    "226/2464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masashi-baba-dblpfexbgdb",
+   "name": "Masashi Baba",
+   "aliases": [],
+   "dblp": [
+    "54/1631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masashi-mishima-dblpbjdxjdcf",
+   "name": "Masashi Mishima",
+   "aliases": [],
+   "dblp": [
+    "193/9325"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matteo-poggi-dblpbghxahcc",
+   "name": "Matteo Poggi",
+   "aliases": [],
+   "dblp": [
+    "167/0722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maxime-lhuillier-dblplxmaximelhuillier",
+   "name": "Maxime Lhuillier",
+   "aliases": [],
+   "dblp": [
+    "l/MaximeLhuillier"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naoshi-kaneko-dblpcahxcahg",
+   "name": "Naoshi Kaneko",
+   "aliases": [],
+   "dblp": [
+    "207/2076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pauline-trouve-peloux-dblpeixbagjj",
+   "name": "Pauline Trouvé-Peloux",
+   "aliases": [],
+   "dblp": [
+    "48/10699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pietro-zanuttigh-dblpbixhjh",
+   "name": "Pietro Zanuttigh",
+   "aliases": [],
+   "dblp": [
+    "18/797"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafael-alves-roberto-dblpigxbbbib",
+   "name": "Rafael Alves Roberto",
+   "aliases": [],
+   "dblp": [
+    "86/11181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rin-ichiro-taniguchi-dblpbexbdad",
+   "name": "Rin-Ichiro Taniguchi",
+   "aliases": [],
+   "dblp": [
+    "14/1303"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryo-furukawa-dblpbcxbhidyb",
+   "name": "Ryo Furukawa",
+   "aliases": [],
+   "dblp": [
+    "12/1783-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryusuke-sagawa-dblpffxjic",
+   "name": "Ryusuke Sagawa",
+   "aliases": [],
+   "dblp": [
+    "55/982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seiya-ito-dblpcdexaaae",
+   "name": "Seiya Ito",
+   "aliases": [],
+   "dblp": [
+    "234/0004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shinsaku-hiura-dblpfjxcfec",
+   "name": "Shinsaku Hiura",
+   "aliases": [],
+   "dblp": [
+    "59/2542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-lynen-dblpbbgxgfbf",
+   "name": "Simon Lynen",
+   "aliases": [],
+   "dblp": [
+    "116/6515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-mattoccia-dblpafxgbeh",
+   "name": "Stefano Mattoccia",
+   "aliases": [],
+   "dblp": [
+    "05/6147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-puttemans-dblpbdcxcced",
+   "name": "Steven Puttemans",
+   "aliases": [],
+   "dblp": [
+    "132/2243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomasz-trzcinski-dblpafxbbeai",
+   "name": "Tomasz Trzcinski",
+   "aliases": [],
+   "dblp": [
+    "05/11408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toon-goedeme-dblpbdxbadc",
+   "name": "Toon Goedemé",
+   "aliases": [],
+   "dblp": [
+    "13/1032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:trong-phuc-truong-dblpcbdxeadf",
+   "name": "Trong Phuc Truong",
+   "aliases": [],
+   "dblp": [
+    "213/4035"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:veronica-teichrieb-dblpbcxgcge",
+   "name": "Veronica Teichrieb",
+   "aliases": [],
+   "dblp": [
+    "12/6264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-nozick-dblpjjxdghe",
+   "name": "Vincent Nozick",
+   "aliases": [],
+   "dblp": [
+    "99/3674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuma-shinohara-dblpcddxjjij",
+   "name": "Yuma Shinohara",
+   "aliases": [],
+   "dblp": [
+    "233/9989"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yusuke-yoshiyasu-dblpeaxjjii",
+   "name": "Yusuke Yoshiyasu",
+   "aliases": [],
+   "dblp": [
+    "40/9988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akihiro-sugimoto-dblpdgxedbi",
+   "name": "Akihiro Sugimoto",
+   "aliases": [],
+   "dblp": [
+    "36/4318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shohei-nobuhara-dblpccxeage",
+   "name": "Shohei Nobuhara",
+   "aliases": [],
+   "dblp": [
+    "22/4064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:takeshi-masuda-dblpjgxcbbdyb",
+   "name": "Takeshi Masuda",
+   "aliases": [],
+   "dblp": [
+    "96/2113-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tomas-pajdla-dblppxtomaspajdla",
+   "name": "Tomas Pajdla",
+   "aliases": [],
+   "dblp": [
+    "p/TomasPajdla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "rw3d2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Deep Depth from Defocus: How Can Defocus Blur Improve 3D Estimation Using Dense Neural Networks?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marcela-carvalho-dblpccgxcege",
+     "as_printed": "Marcela Carvalho"
+    },
+    {
+     "id": "name:bertrand-le-saux-dblpegxeabj",
+     "as_printed": "Bertrand Le Saux"
+    },
+    {
+     "id": "name:pauline-trouve-peloux-dblpeixbagjj",
+     "as_printed": "Pauline Trouvé-Peloux"
+    },
+    {
+     "id": "name:andres-almansa-dblpiaxgfib",
+     "as_printed": "Andrés Almansa"
+    },
+    {
+     "id": "name:frederic-champagnat-dblpahxfghc",
+     "as_printed": "Frédéric Champagnat"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Deep Modular Network Architecture for Depth Estimation from Single Indoor Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:seiya-ito-dblpcdexaaae",
+     "as_printed": "Seiya Ito"
+    },
+    {
+     "id": "name:naoshi-kaneko-dblpcahxcahg",
+     "as_printed": "Naoshi Kaneko"
+    },
+    {
+     "id": "name:yuma-shinohara-dblpcddxjjij",
+     "as_printed": "Yuma Shinohara"
+    },
+    {
+     "id": "name:kazuhiko-sumi-dblpiixbccb",
+     "as_printed": "Kazuhiko Sumi"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Generative Adversarial Networks for Unsupervised Monocular Depth Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:filippo-aleotti-dblpccexcaag",
+     "as_printed": "Filippo Aleotti"
+    },
+    {
+     "id": "name:fabio-tosi-dblpcafxdjhf",
+     "as_printed": "Fabio Tosi"
+    },
+    {
+     "id": "name:matteo-poggi-dblpbghxahcc",
+     "as_printed": "Matteo Poggi"
+    },
+    {
+     "id": "name:stefano-mattoccia-dblpafxgbeh",
+     "as_printed": "Stefano Mattoccia"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Combination of Spatially-Modulated ToF and Structured Light for MPI-Free Depth Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gianluca-agresti-dblpbjjxahjc",
+     "as_printed": "Gianluca Agresti"
+    },
+    {
+     "id": "name:pietro-zanuttigh-dblpbixhjh",
+     "as_printed": "Pietro Zanuttigh"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Robust Structured Light System Against Subsurface Scattering Effects Achieved by CNN-Based Pattern Detection and Decoding Algorithm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryo-furukawa-dblpbcxbhidyb",
+     "as_printed": "Ryo Furukawa"
+    },
+    {
+     "id": "name:daisuke-miyazaki-dblpgfxfjca",
+     "as_printed": "Daisuke Miyazaki"
+    },
+    {
+     "id": "name:masashi-baba-dblpfexbgdb",
+     "as_printed": "Masashi Baba"
+    },
+    {
+     "id": "name:shinsaku-hiura-dblpfjxcfec",
+     "as_printed": "Shinsaku Hiura"
+    },
+    {
+     "id": "name:hiroshi-kawasaki-dblpiexefhf",
+     "as_printed": "Hiroshi Kawasaki"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Robust 3D Pig Measurement in Pig Farm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kumiko-yoshida-dblpbfbxhibg",
+     "as_printed": "Kumiko Yoshida"
+    },
+    {
+     "id": "name:kikuhito-kawasue-dblphbxgghb",
+     "as_printed": "Kikuhito Kawasue"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "SConE: Siamese Constellation Embedding Descriptor for Image Matching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tomasz-trzcinski-dblpafxbbeai",
+     "as_printed": "Tomasz Trzcinski"
+    },
+    {
+     "id": "name:jacek-komorowski-dblpghxieie",
+     "as_printed": "Jacek Komorowski"
+    },
+    {
+     "id": "name:lukasz-dabala-dblpbehxegdh",
+     "as_printed": "Lukasz Dabala"
+    },
+    {
+     "id": "name:konrad-czarnota-dblpcchxcjid",
+     "as_printed": "Konrad Czarnota"
+    },
+    {
+     "id": "name:grzegorz-kurzejamski-dblpbggxeiad",
+     "as_printed": "Grzegorz Kurzejamski"
+    },
+    {
+     "id": "name:simon-lynen-dblpbbgxgfbf",
+     "as_printed": "Simon Lynen"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "RGB-D SLAM Based Incremental Cuboid Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masashi-mishima-dblpbjdxjdcf",
+     "as_printed": "Masashi Mishima"
+    },
+    {
+     "id": "name:hideaki-uchiyama-dblpbexbcbc",
+     "as_printed": "Hideaki Uchiyama"
+    },
+    {
+     "id": "name:diego-thomas-dblpiexjeeh",
+     "as_printed": "Diego Thomas"
+    },
+    {
+     "id": "name:rin-ichiro-taniguchi-dblpbexbdad",
+     "as_printed": "Rin-Ichiro Taniguchi"
+    },
+    {
+     "id": "name:rafael-alves-roberto-dblpigxbbbib",
+     "as_printed": "Rafael Alves Roberto"
+    },
+    {
+     "id": "name:joao-paulo-lima-dblpbdjxiicf",
+     "as_printed": "João Paulo Lima"
+    },
+    {
+     "id": "name:veronica-teichrieb-dblpbcxgcge",
+     "as_printed": "Veronica Teichrieb"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Semi-independent Stereo Visual Odometry for Different Field of View Cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:trong-phuc-truong-dblpcbdxeadf",
+     "as_printed": "Trong Phuc Truong"
+    },
+    {
+     "id": "name:vincent-nozick-dblpjjxdghe",
+     "as_printed": "Vincent Nozick"
+    },
+    {
+     "id": "name:hideo-saito-dblpbcxgcbh",
+     "as_printed": "Hideo Saito"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Improving Thin Structures in Surface Reconstruction from Sparse Point Cloud",
+   "session": "",
+   "people": [
+    {
+     "id": "name:maxime-lhuillier-dblplxmaximelhuillier",
+     "as_printed": "Maxime Lhuillier"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Polygonal Reconstruction of Building Interiors from Cluttered Pointclouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:inge-coudron-dblpcaaxaaid",
+     "as_printed": "Inge Coudron"
+    },
+    {
+     "id": "name:steven-puttemans-dblpbdcxcced",
+     "as_printed": "Steven Puttemans"
+    },
+    {
+     "id": "name:toon-goedeme-dblpbdxbadc",
+     "as_printed": "Toon Goedemé"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Paired 3D Model Generation with Conditional Generative Adversarial Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cihan-ongun-dblpbfcxfhjg",
+     "as_printed": "Cihan Öngün"
+    },
+    {
+     "id": "name:alptekin-temizel-dblpdixcbbe",
+     "as_printed": "Alptekin Temizel"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Predicting Muscle Activity and Joint Angle from Skin Shape",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryusuke-sagawa-dblpffxjic",
+     "as_printed": "Ryusuke Sagawa"
+    },
+    {
+     "id": "name:ko-ayusawa-dblphixdche",
+     "as_printed": "Ko Ayusawa"
+    },
+    {
+     "id": "name:yusuke-yoshiyasu-dblpeaxjjii",
+     "as_printed": "Yusuke Yoshiyasu"
+    },
+    {
+     "id": "name:akihiko-murai-dblpegxbae",
+     "as_printed": "Akihiko Murai"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rw3d2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:akihiro-sugimoto-dblpdgxedbi",
+     "as_printed": "Akihiro Sugimoto",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tomas-pajdla-dblppxtomaspajdla",
+     "as_printed": "Tomas Pajdla",
+     "role": "organizer"
+    },
+    {
+     "id": "name:takeshi-masuda-dblpjgxcbbdyb",
+     "as_printed": "Takeshi Masuda",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shohei-nobuhara-dblpccxeage",
+     "as_printed": "Shohei Nobuhara",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hiroshi-kawasaki-dblpiexefhf",
+     "as_printed": "Hiroshi Kawasaki",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,24 @@
 edition,year,kind,title,people,session,track,programme
-1,2025,paper,Cross-Modal Consistency Learning for Sign Language Recognition,Kepeng Wu; Zecheng Li; Weichao Zhao; Hezhen Hu; Wengang Zhou; Houqiang Li,,,slrtp2025.txt
-1,2025,paper,Diffusion-Based Continuous Sign Language Generation with Cluster-Specific Fine-Tuning and Motion-Adapted Transformer,Razieh Rastgoo; Kourosh Kiani; Sergio Escalera,,,slrtp2025.txt
-1,2025,paper,CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition,Sarah N. Alyami; Hamzah Luqman,,,slrtp2025.txt
-1,2025,paper,"SLRTP2025 Sign Language Production Challenge: Methodology, Results and Future Work",Harry Walsh; Edward Fish; Ozge Mercanoglu Sincan; Mohamed Ilyes Lakhal; Richard Bowden; Neil Fox; Bencie Woll; Kepeng Wu; Zecheng Li; Weichao Zhao; Haodong Wang; Wengang Zhou; Houqiang Li; Shengeng Tang; Jiayi He; Xu Wang; Ruobei Zhang; Yaxiong Wang; Lechao Cheng; Sümeyye Meryem Tasyürek; Tugçe Kiziltepe; Hacer Yalim Keles,,,slrtp2025.txt
+1,2020,paper,"SLRTP 2020: The Sign Language Recognition, Translation & Production Workshop",Necati Cihan Camgöz; Gül Varol; Samuel Albanie; Neil Fox; Richard Bowden; Andrew Zisserman; Kearsy Cormier,,,slrtp2020.txt
+1,2020,paper,Automatic Segmentation of Sign Language into Subtitle-Units,Hannah Bull; Michèle Gouiffès; Annelies Braffort,,,slrtp2020.txt
+1,2020,paper,Phonologically-Meaningful Subunits for Deep Learning-Based Sign Language Recognition,Mark Borg; Kenneth P. Camilleri,,,slrtp2020.txt
+1,2020,paper,Recognition of Affective and Grammatical Facial Expressions: A Study for Brazilian Sign Language,Emely Pujólli da Silva; Paula Dornhofer Paro Costa; Kate Mamhy Oliveira Kumada; José Mario De Martino; Gabriela Araújo Florentino,,,slrtp2020.txt
+1,2020,paper,Real-Time Sign Language Detection Using Human Pose Estimation,Amit Moryossef; Ioannis Tsochantaridis; Roee Aharoni; Sarah Ebling; Srini Narayanan,,,slrtp2020.txt
+1,2020,paper,Exploiting 3D Hand Pose Estimation in Deep Learning-Based Sign Language Recognition from RGB Videos,Maria Parelli; Katerina Papadimitriou; Gerasimos Potamianos; Georgios Pavlakos; Petros Maragos,,,slrtp2020.txt
+1,2020,paper,A Plan for Developing an Auslan Communication Technologies Pipeline,Jessica Korte; Axel Bender; Guy Edward Gallasch; Janet Wiles; Andrew D. Back,,,slrtp2020.txt
+1,2020,paper,A Multi-modal Machine Learning Approach and Toolkit to Automate Recognition of Early Stages of Dementia Among British Sign Language Users,Xing Liang; Anastassia Angelopoulou; Epaminondas Kapetanios; Bencie Woll; Reda Al-batat; Tyron Woolfe,,,slrtp2020.txt
+1,2020,paper,Score-Level Multi Cue Fusion for Sign Language Recognition,Çagri Gökçe; Ogulcan Özdemir; Ahmet Alp Kindiroglu; Lale Akarun,,,slrtp2020.txt
+1,2020,paper,Unsupervised Discovery of Sign Terms by K-Nearest Neighbours Approach,Korhan Polat; Murat Saraçlar,,,slrtp2020.txt
+1,2020,paper,Improving Keyword Search Performance in Sign Language with Hand Shape Features,Nazif Can Tamer; Murat Saraçlar,,,slrtp2020.txt
+1,2020,session,Organizers,,,,slrtp2020.txt
+1,2020,talk,Organizing committee,Necati Cihan Camgöz (organizer); Richard Bowden (organizer); Andrew Zisserman (organizer); Gül Varol (organizer); Samuel Albanie (organizer); Kearsy Cormier (organizer); Neil Fox (organizer),Organizers,,slrtp2020.txt
+2,2022,paper,"ECCV 2022 Sign Spotting Challenge: Dataset, Design and Results",Manuel Vázquez Enríquez; José Luis Alba-Castro; Laura Docío Fernández; Julio C. S. Jacques Junior; Sergio Escalera,,,slrtp2022.txt
+2,2022,paper,Hierarchical I3D for Sign Spotting,Ryan Wong; Necati Cihan Camgöz; Richard Bowden,,,slrtp2022.txt
+2,2022,paper,Multi-modal Sign Language Spotting by Multi/One-Shot Learning,Landong Liu; Wengang Zhou; Weichao Zhao; Hezhen Hu; Houqiang Li,,,slrtp2022.txt
+2,2022,paper,Sign Spotting via Multi-modal Fusion and Testing Time Transferring,Hongyu Fu; Chen Liu; Xingqun Qi; Beibei Lin; Lincheng Li; Li Zhang; Xin Yu,,,slrtp2022.txt
+2,2022,session,Organizers,,,,slrtp2022.txt
+2,2022,talk,Organizing committee,Liliane Momeni (organizer); Gül Varol (organizer); Hannah Bull (organizer); K. R. Prajwal (organizer); Neil Fox (organizer); Ben Saunders (organizer); Necati Cihan Camgöz (organizer); Richard Bowden (organizer); Andrew Zisserman (organizer); Bencie Woll (organizer); Sergio Escalera (organizer); Jose L. Alba-Castro (organizer); Thomas B. Moeslund (organizer); Julio C. S. Jacques Junior (organizer); Manuel Vázquez Enríquez (organizer),Organizers,,slrtp2022.txt
+3,2025,paper,Cross-Modal Consistency Learning for Sign Language Recognition,Kepeng Wu; Zecheng Li; Weichao Zhao; Hezhen Hu; Wengang Zhou; Houqiang Li,,,slrtp2025.txt
+3,2025,paper,Diffusion-Based Continuous Sign Language Generation with Cluster-Specific Fine-Tuning and Motion-Adapted Transformer,Razieh Rastgoo; Kourosh Kiani; Sergio Escalera,,,slrtp2025.txt
+3,2025,paper,CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition,Sarah N. Alyami; Hamzah Luqman,,,slrtp2025.txt
+3,2025,paper,"SLRTP2025 Sign Language Production Challenge: Methodology, Results and Future Work",Harry Walsh; Edward Fish; Ozge Mercanoglu Sincan; Mohamed Ilyes Lakhal; Richard Bowden; Neil Fox; Bencie Woll; Kepeng Wu; Zecheng Li; Weichao Zhao; Haodong Wang; Wengang Zhou; Houqiang Li; Shengeng Tang; Jiayi He; Xu Wang; Ruobei Zhang; Yaxiong Wang; Lechao Cheng; Sümeyye Meryem Tasyürek; Tugçe Kiziltepe; Hacer Yalim Keles,,,slrtp2025.txt

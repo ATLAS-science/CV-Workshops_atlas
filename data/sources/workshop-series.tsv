@@ -114,3 +114,79 @@ ai4va	AI4VA	AI for Visual Arts Workshop and Challenges	paintings, comics and oth
 aigens	AIGENS	Workshop on AI for Content Generation, Quality Enhancement and Streaming	making and sending better video
 mslr	MSLR	Workshop on Multimodal Sign Language Recognition	sign language
 apai	APAI	Workshop on Authenticity and Provenance in the Age of Generative AI	is this picture real, and where does it come from
+cvcops	CV-COPS	Workshop on the Bright and Dark Sides of Computer Vision: Challenges and Opportunities for Privacy and Security	computer vision, privacy and security
+vbsd	VBSD	International Workshop on Vision with Biased or Scarce Data	learning from few or one-sided pictures
+vlll	VL3 (LLID)	Workshop on Visual Learning with Limited Labels (Learning from Limited or Imperfect Data 2021)	learning from few labelled pictures
+lfnat	LFNAT (Light Fields)	Workshop on Light Fields for Computer Vision	pictures that keep the direction of every ray of light
+dira	DIRA	Workshop on Diagram Image Retrieval and Analysis: Representation, Learning, and Similarity Metrics	searching drawings and diagrams
+cvgpu	CVGPU	Workshop on Computer Vision on GPU	computer vision on graphics cards
+beam	BEAM	Workshop on Expanding Horizons in AI Benchmarking: Multimodal Approaches	how to test large models
+lovif	LoViF	Workshop on Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems	making pictures better with the newest methods
+dcami	DCAMI	Workshop on Data Curation and Augmentation in Enhancing Medical Imaging Applications	preparing medical pictures for learning
+vot	VOT (VOTS)	Visual Object Tracking Challenge Workshop (Visual Object Tracking and Segmentation since 2023)	following one object through a video; every year the methods are compared on the same videos
+cvrsuad	CVRSUAD	Workshop on Computer Vision for Road Scene Understanding and Autonomous Driving	computer vision that reads the road for cars that drive themselves
+taskcv	TASK-CV	Workshop on Transferring and Adapting Source Knowledge in Computer Vision (with the VisDA Challenge)	using what was learned on one set of pictures for pictures of another kind
+r6d	R6D	International Workshop on Recovering 6D Object Pose	finding where an object is and how it is turned, from a picture
+acvr	ACVR	International Workshop on Assistive Computer Vision and Robotics	computer vision and robots that help people with disabilities, the elderly and patients
+hbu	HBU	International Workshop on Human Behavior Understanding	understanding what people do and feel, from video and other sensors
+gmdl	GMDL	Workshop on Geometry Meets Deep Learning	joining the geometry of the world with neural networks
+posetrack	PoseTrack	PoseTrack Challenge: Articulated People Tracking in the Wild	finding the joints of people and following them through a video
+peoplecap	PeopleCap	Workshop on Capturing and Modeling Human Bodies, Faces and Hands	3D models of human bodies, faces and hands
+r3ms	3DRMS	Workshop on 3D Reconstruction Meets Semantics	3D models of a scene that also know what every part is
+visdrone	VisDrone	Vision Meets Drones: A Challenge	finding and following objects in pictures taken by drones
+autonue	AutoNUE	Workshop on Autonomous Navigation in Unconstrained Environments	cars that drive themselves on roads without clear order, as in India
+yt8m	YouTube-8M	YouTube-8M Large-Scale Video Understanding Workshop	telling what millions of videos are about
+wdv	WDV	International Workshop on Dynamical Vision	scenes in which everything moves: several objects, people, smoke, water
+cdc4cv	CDC4CV	Workshop on Consumer Depth Cameras for Computer Vision	cheap cameras that also measure distance
+vectar	VECTaR	International Workshop on Video Event Categorization, Tagging and Retrieval	naming and finding events in video
+artemis	ARTEMIS	International Workshop on Analysis and Retrieval of Tracked Events and Motion in Imagery Streams	events and motion in streams of pictures
+befit	BeFIT	International Workshop on Benchmarking Facial Image Analysis Technologies	fair comparison of the methods that analyse faces
+cpcv	CPCV (CRICV)	Workshop on Color and Photometry in Computer Vision (Color and Reflectance in Imaging and Computer Vision 2009, 2010)	colour and light in pictures
+thumos	THUMOS	THUMOS Challenge Workshop: Action Recognition with a Large Number of Classes	recognizing many kinds of actions in video
+lsvos	LSVOS (YouTube-VOS)	Large-Scale Video Object Segmentation Challenge Workshop	cutting objects out of video, frame after frame
+wider	WIDER	WIDER Face and Person Challenge Workshop	finding faces and people in crowded pictures
+fa3d	3DFAW	3D Face Alignment in the Wild Challenge Workshop	finding the points of a face in 3D
+aim	AIM	Advances in Image Manipulation Workshop and Challenges	making pictures and video better: larger, sharper, without noise
+rlq	RLQ	International Workshop on Real-World Recognition from Low-Quality Images and Videos	recognizing people and objects in poor pictures and in tiny objects
+openeds	OpenEDS (OpenEyes)	Workshop on Eye Tracking for VR and AR (OpenEyes: Eye Gaze in AR, VR, and in the Wild 2020)	following the eyes of a person, also inside glasses for virtual reality
+vipriors	VIPriors	Workshop on Visual Inductive Priors for Data-Efficient Deep Learning	learning from few pictures with the help of knowledge built in beforehand
+arow	AROW	Workshop on Adversarial Robustness in the Real World	neural networks that are not fooled by small changes of a picture
+avvision	AVVision	Workshop on Autonomous Vehicle Vision	the eyes of cars that drive themselves
+oodcv	OOD-CV	Workshop and Challenges on Out-of-Distribution Generalization in Computer Vision	methods that still work when the pictures differ from those they learned on
+sharp	SHARP	SHARP Workshop and Challenge: Shape Recovery from Partial Scans; CAD History and Parameters	completing 3D scans that have holes
+roadpp	ROAD++	ROAD Workshop and Challenge: Event Detection for Situation Awareness in Autonomous Driving	noticing what happens on the road
+beyondeuclid	BEW	Beyond Euclidean Workshop: Hyperbolic and Hyperspherical Learning for Computer Vision	learning in curved spaces, where trees and circles fit better than in the flat one
+excv	eXCV	Explainable Computer Vision Workshop: Where Are We and Where Are We Going?	explaining why a neural network answers as it does
+ilr	ILR	Instance-Level Recognition (and Generation) Workshop	recognizing one certain thing, for example this very painting and not just "a painting"
+tricky	TRICKY	Workshop on Transparent and Reflective Objects in the Wild Challenges	glass, mirrors and other objects that are hard to see for a camera
+nevi	NeVi	Workshop on Neuromorphic Vision: Advantages and Applications of Event Cameras	cameras that report only what changes, as the eye does
+hcv	HCV	Workshop on Human-Inspired Computer Vision	computer vision that learns from how people see
+failed	FAILED	Workshop on Fairness and Ethics towards Transparent AI: Facing the Challenge through Model Debiasing	removing unfair habits from trained models
+cv4e	CV4E	Workshop on Computer Vision for Ecology	counting and recognizing animals and plants
+s3dsgr	S3DSGR	Workshop on Scalable 3D Scene Generation and Geometric Scene Understanding	making and understanding large 3D scenes
+retailvision	RetailVision	RetailVision Workshop: Revolutionizing the World of Retail	computer vision in shops
+humo	Human Motion	Workshop on Human Motion: Understanding, Modeling, Capture and Animation	how people move: recording, modelling and drawing it
+vrml	VRML	Workshop on Virtual Representations and Modeling of Large-Scale Environments	3D models of streets and cities
+cvavm	CVAVM	Workshop on Computer Vision for Audio-Visual Media	computer vision for film and television
+rw3d	3DRW	Workshop on 3D Reconstruction in the Wild	building 3D models from ordinary photos
+dsc	DSC	Workshop on Distributed Smart Cameras	many cameras that work together
+neuslam	NeuSLAM	Neural SLAM Workshop	a robot that draws the map while it moves
+ai3dcc	AI3DCC	Workshop on AI for 3D Content Creation	making 3D things by a neural network
+asi	ASI	Artificial Social Intelligence Workshop and Challenge	programs that understand relations between people
+melex	MELEX	Workshop: More Exploration, Less Exploitation	new directions in computer vision
+tradicv	TradiCV	Workshop on Traditional Computer Vision in the Age of Deep Learning	what the older methods still give
+unlearnme	U&ME	Unlearning and Model Editing Workshop and Challenge	making a model forget or change one thing
+cegis	CEGIS	Workshop on Critical Evaluation of Generative Models and Their Impact on Society	what generated pictures do to people
+biscuit	BISCUIT	Workshop on Biomedical Image and Signal Computing for Unbiasedness, Interpretability and Trustworthiness	medical programs that doctors can trust
+mars2	MARS2	Workshop on Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond	large models that think step by step
+cdel	CDEL	Workshop on Curated Data for Efficient Learning	choosing a few good examples in place of many
+mmvamtc	MMVAMTC	Workshop on Multi-Modal Video Analysis and Moments in Time Challenge	understanding short videos by picture and sound
+hciw	HCI (computer vision)	International Workshop on Human-Computer Interaction (Computer Vision in Human-Computer Interaction)	computers that see the person who works with them
+sslad	SSLAD	Workshop on Self-Supervised Learning for Next-Generation Industry-Level Autonomous Driving	cars that learn to drive from data without labels
+rws	RWS	Workshop on Real-World Surveillance: Applications and Challenges	surveillance cameras in real life
+cadl	CADL	Workshop on Computational Aspects of Deep Learning	training and running neural networks fast on big and small computers
+tcap	T-CAP	Workshop Towards a Complete Analysis of People: From Face and Body to Clothes (Fine-Grained Understanding for Real-World Applications 2024)	everything a camera can tell about a person: face, body, clothes, movement
+avgenl	AVGenL	Workshop on Audio-Visual Generation and Learning	making and understanding video together with its sound
+xai4biom	xAI4Biometrics	Workshop on Explainable and Interpretable Artificial Intelligence for Biometrics	explaining how a computer recognizes a face or a fingerprint
+iwrr	IWRR	International Workshop on Robust Reading	reading text in photographs and video
+lbp	LBP	Workshop on Computer Vision with Local Binary Pattern Variants	a simple and fast way to describe texture, and its many variants

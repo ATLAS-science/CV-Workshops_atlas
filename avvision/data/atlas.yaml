@@ -1,0 +1,23 @@
+# Settings of the AVVision atlas. It has no repository of its own: it lives in
+# the folder avvision/ of the atlas of computer vision workshops, and its page is docs/avvision/
+# (build: ATLAS_SUB=avvision). Made by tools/import_workshops.py.
+id: avvision
+short: "AVVision"
+name: "Workshop on Autonomous Vehicle Vision"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/avvision/
+intro: >-
+  Every circle is a person who took part in AVVision, the Workshop on Autonomous Vehicle Vision.
+  It is about the eyes of cars that drive themselves.
+  It was held together with ECCV, the European Conference on Computer Vision (2022), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV.
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

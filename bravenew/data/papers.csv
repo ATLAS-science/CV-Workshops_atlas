@@ -1,12 +1,22 @@
 edition,year,kind,title,people,session,track,programme
-1,2017,paper,Unsupervised Human Action Detection by Action Matching,Basura Fernando; Sareh Shirazi; Stephen Gould,,,bravenew2017.txt
-1,2017,paper,RATM: Recurrent Attentive Tracking Model,Samira Ebrahimi Kahou; Vincent Michalski; Roland Memisevic; Christopher Joseph Pal; Pascal Vincent,,,bravenew2017.txt
-1,2017,paper,Interpretable 3D Human Action Analysis with Temporal Convolutional Networks,Tae Soo Kim; Austin Reiter,,,bravenew2017.txt
-1,2017,paper,Learning Dynamic GMM for Attention Distribution on Single-Face Videos,Yun Ren; Zulin Wang; Mai Xu; Haoyu Dong; Shengxi Li,,,bravenew2017.txt
-1,2017,paper,Optical Acceleration for Motion Description in Videos,Anitha Edison; C. V. Jiji,,,bravenew2017.txt
-2,2018,paper,Temporal Reasoning in Videos Using Convolutional Gated Recurrent Units,Debidatta Dwibedi; Pierre Sermanet; Jonathan Tompson,,,bravenew2018.txt
-2,2018,paper,Temporal 3D ConvNets Using Temporal Transition Layer,Ali Diba; Mohsen Fayyaz; Vivek Sharma; Amir Hossein Karami; Mohammad Mahdi Arzani; Rahman Yousefzadeh; Luc Van Gool,,,bravenew2018.txt
-2,2018,paper,ContextVP: Fully Context-Aware Video Prediction,Wonmin Byeon; Qin Wang; Rupesh Kumar Srivastava; Petros Koumoutsakos,,,bravenew2018.txt
-2,2018,paper,Towards an Unequivocal Representation of Actions,Michael Wray; Davide Moltisanti; Dima Damen,,,bravenew2018.txt
-2,2018,paper,Unsupervised Deep Representations for Learning Audience Facial Behaviors,Suman Saha; Rajitha Navarathna; Leonhard Helminger; Romann M. Weber,,,bravenew2018.txt
-2,2018,paper,I Have Seen Enough: A Teacher Student Network for Video Classification Using Fewer Frames,Shweta Bhardwaj; Mitesh M. Khapra,,,bravenew2018.txt
+1,2016,paper,Back to Basics: Unsupervised Learning of Optical Flow via Brightness Constancy and Motion Smoothness,Jason J. Yu; Adam W. Harley; Konstantinos G. Derpanis,,,bravenew2016.txt
+1,2016,paper,Human Action Recognition Without Human,Yun He; Soma Shirakabe; Yutaka Satoh; Hirokatsu Kataoka,,,bravenew2016.txt
+1,2016,paper,Motion Representation with Acceleration Images,Hirokatsu Kataoka; Yun He; Soma Shirakabe; Yutaka Satoh,,,bravenew2016.txt
+1,2016,paper,Segmentation Free Object Discovery in Video,Giovanni Cuffaro; Federico Becattini; Claudio Baecchi; Lorenzo Seidenari; Alberto Del Bimbo,,,bravenew2016.txt
+1,2016,paper,Human Pose Estimation in Space and Time Using 3D CNN,Agne Grinciunaite; Amogh Gudi; H. Emrah Tasli; Marten den Uyl,,,bravenew2016.txt
+1,2016,paper,Autonomous Driving Challenge: To Infer the Property of a Dynamic Object Based on Its Motion Pattern,Mona Fathollahi; Rangachar Kasturi,,,bravenew2016.txt
+1,2016,paper,Temporal Convolutional Networks: A Unified Approach to Action Segmentation,Colin Lea; René Vidal; Austin Reiter; Gregory D. Hager,,,bravenew2016.txt
+1,2016,paper,Making a Case for Learning Motion Representations with Phase,Silvia L. Pintea; Jan C. van Gemert,,,bravenew2016.txt
+1,2016,session,Organizers,,,,bravenew2016.txt
+1,2016,talk,Organizing committee,Efstratios Gavves (organizer); Basura Fernando (organizer); Jan C. van Gemert (organizer),Organizers,,bravenew2016.txt
+2,2017,paper,Unsupervised Human Action Detection by Action Matching,Basura Fernando; Sareh Shirazi; Stephen Gould,,,bravenew2017.txt
+2,2017,paper,RATM: Recurrent Attentive Tracking Model,Samira Ebrahimi Kahou; Vincent Michalski; Roland Memisevic; Christopher Joseph Pal; Pascal Vincent,,,bravenew2017.txt
+2,2017,paper,Interpretable 3D Human Action Analysis with Temporal Convolutional Networks,Tae Soo Kim; Austin Reiter,,,bravenew2017.txt
+2,2017,paper,Learning Dynamic GMM for Attention Distribution on Single-Face Videos,Yun Ren; Zulin Wang; Mai Xu; Haoyu Dong; Shengxi Li,,,bravenew2017.txt
+2,2017,paper,Optical Acceleration for Motion Description in Videos,Anitha Edison; C. V. Jiji,,,bravenew2017.txt
+3,2018,paper,Temporal Reasoning in Videos Using Convolutional Gated Recurrent Units,Debidatta Dwibedi; Pierre Sermanet; Jonathan Tompson,,,bravenew2018.txt
+3,2018,paper,Temporal 3D ConvNets Using Temporal Transition Layer,Ali Diba; Mohsen Fayyaz; Vivek Sharma; Amir Hossein Karami; Mohammad Mahdi Arzani; Rahman Yousefzadeh; Luc Van Gool,,,bravenew2018.txt
+3,2018,paper,ContextVP: Fully Context-Aware Video Prediction,Wonmin Byeon; Qin Wang; Rupesh Kumar Srivastava; Petros Koumoutsakos,,,bravenew2018.txt
+3,2018,paper,Towards an Unequivocal Representation of Actions,Michael Wray; Davide Moltisanti; Dima Damen,,,bravenew2018.txt
+3,2018,paper,Unsupervised Deep Representations for Learning Audience Facial Behaviors,Suman Saha; Rajitha Navarathna; Leonhard Helminger; Romann M. Weber,,,bravenew2018.txt
+3,2018,paper,I Have Seen Enough: A Teacher Student Network for Video Classification Using Fewer Frames,Shweta Bhardwaj; Mitesh M. Khapra,,,bravenew2018.txt

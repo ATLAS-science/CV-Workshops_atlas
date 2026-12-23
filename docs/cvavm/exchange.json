@@ -1,0 +1,307 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "cvavm",
+  "short": "CVAVM",
+  "name": "Workshop on Computer Vision for Audio-Visual Media",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/cvavm/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "October 11-14, 2016",
+   "place": "Amsterdam, The Netherlands",
+   "web": "https://link.springer.com/book/10.1007/978-3-319-48881-3",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jean-charles-bazin-dblpidxgaeg",
+   "name": "Jean-Charles Bazin",
+   "aliases": [],
+   "dblp": [
+    "83/6046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-david-marshall-dblpmxadavidmarshall",
+   "name": "A. David Marshall",
+   "aliases": [],
+   "dblp": [
+    "m/ADavidMarshall"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-sorkine-hornung-dblpegxebec",
+   "name": "Alexander Sorkine-Hornung",
+   "aliases": [],
+   "dblp": [
+    "46/4142"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-krause-dblpihxbidbyb",
+   "name": "Andreas Krause",
+   "aliases": [],
+   "dblp": [
+    "87/1831-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankit-gandhi-dblpbdgxdjcf",
+   "name": "Ankit Gandhi",
+   "aliases": [],
+   "dblp": [
+    "136/3925"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arijit-biswas-dblpbgxfaif",
+   "name": "Arijit Biswas",
+   "aliases": [],
+   "dblp": [
+    "16/5085"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arjun-sharma-dblpaaxejhh",
+   "name": "Arjun Sharma",
+   "aliases": [],
+   "dblp": [
+    "00/4977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-soler-dblpbiixhebc",
+   "name": "Matthias Solèr",
+   "aliases": [],
+   "dblp": [
+    "188/7412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-wang-dblpghxfjde",
+   "name": "Oliver Wang",
+   "aliases": [],
+   "dblp": [
+    "67/5934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:om-deshmukh-dblpdexhbei",
+   "name": "Om Deshmukh",
+   "aliases": [],
+   "dblp": [
+    "34/7148"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samia-dawood-dblpbiixhegg",
+   "name": "Samia Dawood",
+   "aliases": [],
+   "dblp": [
+    "188/7466"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yulia-hicks-dblphxyuliahicks",
+   "name": "Yulia Hicks",
+   "aliases": [],
+   "dblp": [
+    "h/YuliaHicks"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wilmot-li-dblpdgxefca",
+   "name": "Wilmot Li",
+   "aliases": [],
+   "dblp": [
+    "36/4520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhengyou-zhang-dblphdxfaed",
+   "name": "Zhengyou Zhang",
+   "aliases": [],
+   "dblp": [
+    "73/5043"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "cvavm2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Speech-Driven Facial Animation Using Manifold Relevance Determination",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samia-dawood-dblpbiixhegg",
+     "as_printed": "Samia Dawood"
+    },
+    {
+     "id": "name:yulia-hicks-dblphxyuliahicks",
+     "as_printed": "Yulia Hicks"
+    },
+    {
+     "id": "name:a-david-marshall-dblpmxadavidmarshall",
+     "as_printed": "A. David Marshall"
+    }
+   ]
+  },
+  {
+   "id": "cvavm2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "GeThR-Net: A Generalized Temporally Hybrid Recurrent Neural Network for Multimodal Information Fusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ankit-gandhi-dblpbdgxdjcf",
+     "as_printed": "Ankit Gandhi"
+    },
+    {
+     "id": "name:arjun-sharma-dblpaaxejhh",
+     "as_printed": "Arjun Sharma"
+    },
+    {
+     "id": "name:arijit-biswas-dblpbgxfaif",
+     "as_printed": "Arijit Biswas"
+    },
+    {
+     "id": "name:om-deshmukh-dblpdexhbei",
+     "as_printed": "Om Deshmukh"
+    }
+   ]
+  },
+  {
+   "id": "cvavm2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Suggesting Sounds for Images from Video Collections",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthias-soler-dblpbiixhebc",
+     "as_printed": "Matthias Solèr"
+    },
+    {
+     "id": "name:jean-charles-bazin-dblpidxgaeg",
+     "as_printed": "Jean-Charles Bazin"
+    },
+    {
+     "id": "name:oliver-wang-dblpghxfjde",
+     "as_printed": "Oliver Wang"
+    },
+    {
+     "id": "name:andreas-krause-dblpihxbidbyb",
+     "as_printed": "Andreas Krause"
+    },
+    {
+     "id": "name:alexander-sorkine-hornung-dblpegxebec",
+     "as_printed": "Alexander Sorkine-Hornung"
+    }
+   ]
+  },
+  {
+   "id": "cvavm2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvavm2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jean-charles-bazin-dblpidxgaeg",
+     "as_printed": "Jean-Charles Bazin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhengyou-zhang-dblphdxfaed",
+     "as_printed": "Zhengyou Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wilmot-li-dblpdgxefca",
+     "as_printed": "Wilmot Li",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

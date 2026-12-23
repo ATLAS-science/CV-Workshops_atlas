@@ -18,6 +18,15 @@
    "web": "https://openaccess.thecvf.com/CVPR2024_workshops/LIMIT",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3097",
+   "programme": true,
+   "host": "eccv"
   }
  ],
  "people": [
@@ -488,6 +497,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryousuke-yamada-dblpecexicec",
+   "name": "Ryousuke Yamada",
+   "aliases": [],
+   "dblp": [
+    "424/8242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -744,6 +765,30 @@
     {
      "id": "name:anant-khandelwal-dblpcfgxfeca",
      "as_printed": "Anant Khandelwal"
+    }
+   ]
+  },
+  {
+   "id": "limit2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "limit2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ryousuke-yamada-dblpecexicec",
+     "as_printed": "Ryousuke Yamada",
+     "role": "organizer"
     }
    ]
   }

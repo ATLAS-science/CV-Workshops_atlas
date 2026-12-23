@@ -72,6 +72,15 @@
    "web": "https://openaccess.thecvf.com/CVPR2024_workshops/AICity",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 8,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3064",
+   "programme": true,
+   "host": "eccv"
   }
  ],
  "people": [
@@ -153,6 +162,18 @@
    "aliases": [],
    "dblp": [
     "78/4381"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-tang-dblpajxgefj",
+   "name": "Zheng Tang",
+   "aliases": [],
+   "dblp": [
+    "09/6459"
    ],
    "orcid": "",
    "affiliations": [],
@@ -261,18 +282,6 @@
    "aliases": [],
    "dblp": [
     "296/7229"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:zheng-tang-dblpajxgefj",
-   "name": "Zheng Tang",
-   "aliases": [],
-   "dblp": [
-    "09/6459"
    ],
    "orcid": "",
    "affiliations": [],
@@ -16252,6 +16261,30 @@
     {
      "id": "name:vinh-nguyen-duy-dblpdffxfijg",
      "as_printed": "Vinh Nguyen Duy"
+    }
+   ]
+  },
+  {
+   "id": "aicity2026:000",
+   "edition": 8,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicity2026:001",
+   "edition": 8,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zheng-tang-dblpajxgefj",
+     "as_printed": "Zheng Tang",
+     "role": "organizer"
     }
    ]
   }

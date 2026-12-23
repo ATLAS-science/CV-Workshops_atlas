@@ -170,40 +170,53 @@ edition,year,kind,title,people,session,track,programme
 14,2019,paper,Condensation-Net: Memory-Efficient Network Architecture With Cross-Channel Pooling Layers and Virtual Feature Maps,Tse-Wei Chen; Motoki Yoshinaga; Hongxing Gao; Wei Tao; Dongchao Wen; Junjie Liu; Kinya Osa; Masami Kato,,,evw2019.txt
 14,2019,paper,Leveraging Confident Points for Accurate Depth Refinement on Embedded Systems,Fabio Tosi; Matteo Poggi; Stefano Mattoccia,,,evw2019.txt
 14,2019,paper,DupNet: Towards Very Tiny Quantized CNN With Improved Accuracy for Face Detection,Hongxing Gao; Wei Tao; Dongchao Wen; Junjie Liu; Tse-Wei Chen; Kinya Osa; Masami Kato,,,evw2019.txt
-15,2021,paper,CASSOD-Net: Cascaded and Separable Structures of Dilated Convolution for Embedded Vision Systems and Applications,Tse-Wei Chen; Deyu Wang; Wei Tao; Dongchao Wen; Lingxiao Yin; Tadayuki Ito; Kinya Osa; Masami Kato,,,evw2021.txt
-15,2021,paper,Combining Weight Pruning and Knowledge Distillation for CNN Compression,Nima Aghli; Eraldo Ribeiro,,,evw2021.txt
-15,2021,paper,Phase Selective Convolution,Jamie Menjay Lin; Parham Noorzad; Yang Yang; Nojun Kwak; Fatih Porikli,,,evw2021.txt
-15,2021,paper,Automotive Radar Interference Mitigation With Unfolded Robust PCA Based on Residual Overcomplete Auto-Encoder Blocks,Nicolae-Catalin Ristea; Andrei Anghel; Radu Tudor Ionescu; Yonina C. Eldar,,,evw2021.txt
-15,2021,paper,"Depth Distillation: Unsupervised Metric Depth Estimation for UAVs by Finding Consensus Between Kinematics, Optical Flow and Deep Learning",Mihai Cristian Pîrvu; Victor Robu; Vlad Licaret; Dragos Costea; Alina Marcu; Emil Slusanschi; Rahul Sukthankar; Marius Leordeanu,,,evw2021.txt
-16,2022,paper,SymDNN: Simple & Effective Adversarial Robustness for Embedded Systems,Swarnava Dey; Pallab Dasgupta; Partha Pratim Chakrabarti,,,evw2022.txt
-16,2022,paper,Real-time Hyper-Dimensional Reconfiguration at the Edge using Hardware Accelerators,Indhumathi Kandaswamy; Saurabh Farkya; Zachary Daniels; Gooitzen van der Wal; Aswin Raghavan; Yuzheng Zhang; Jun Hu; Michael Lomnitz; Michael A. Isnardi; David C. Zhang; Michael R. Piacentino,,,evw2022.txt
-16,2022,paper,Does Interference Exist When Training a Once-For-All Network?,Jordan Shipard; Arnold Wiliem; Clinton Fookes,,,evw2022.txt
-16,2022,paper,On-Sensor Binarized Fully Convolutional Neural Network for Localisation and Coarse Segmentation,Yanan Liu; Yao Lu,,,evw2022.txt
-16,2022,paper,Efficient Multi-Purpose Cross-Attention Based Image Alignment Block for Edge Devices,Bahri Batuhan Bilecen; Alparslan Fisne; Mustafa Ayazoglu,,,evw2022.txt
-16,2022,paper,ImageSig: A signature transform for ultra-lightweight image recognition,Mohamed R. Ibrahim; Terry J. Lyons,,,evw2022.txt
-16,2022,paper,MAPLE-Edge: A Runtime Latency Predictor for Edge Devices,Saeejith Nair; Saad Abbasi; Alexander Wong; Mohammad Javad Shafiee,,,evw2022.txt
-16,2022,paper,Multi-Dimensional Vision Transformer Compression via Dependency Guided Gaussian Process Search,Zejiang Hou; Sun-Yuan Kung,,,evw2022.txt
-17,2023,paper,ES3Net: Accurate and Efficient Edge-based Self-Supervised Stereo Matching Network,I-Sheng Fang; Hsiao-Chieh Wen; Chia-Lun Hsu; Po-Chung Jen; Ping-Yang Chen; Yong-Sheng Chen,,,evw2023.txt
-17,2023,paper,Hardware-Aware Pruning for FPGA Deep Learning Accelerators,Jef Plochaet; Toon Goedemé,,,evw2023.txt
-17,2023,paper,Uncertainty in Real-Time Semantic Segmentation on Embedded Systems,Ethan Goan; Clinton Fookes,,,evw2023.txt
-17,2023,paper,Fully-Binarized Distance Computation based On-device Few-Shot Learning for XR applications,Vivek Parmar; Sandeep Kaur Kingra; Syed Shakib Sarwar; Ziyun Li; Barbara De Salvo; Manan Suri,,,evw2023.txt
-18,2024,paper,Dedicated Inference Engine and Binary-Weight Neural Networks for Lightweight Instance Segmentation,Tse-Wei Chen; Wei Tao; Dongyue Zhao; Kazuhiro Mima; Tadayuki Ito; Kinya Osa; Masami Kato,,,evw2024.txt
-18,2024,paper,Lightweight Maize Disease Detection through Post-Training Quantization with Similarity Preservation,Carlos Victorino Padeiro; Tse-Wei Chen; Takahiro Komamizu; Ichiro Ide,,,evw2024.txt
-18,2024,paper,"Multi-bit, Black-box Watermarking of Deep Neural Networks in Embedded Applications",Sam Leroux; Stijn Vanassche; Pieter Simoens,,,evw2024.txt
-18,2024,paper,Pruning as a Binarization Technique,Lukas Frickenstein; Pierpaolo Morì; Shambhavi Balamuthu Sampath; Moritz Thoma; Nael Fasfous; Manoj Rohit Vemparala; Alexander Frickenstein; Christian Unger; Claudio Passerone; Walter Stechele,,,evw2024.txt
-18,2024,paper,Neuromorphic Lip-Reading with Signed Spiking Gated Recurrent Units,Manon Dampfhoffer; Thomas Mesquida,,,evw2024.txt
-18,2024,paper,Efficient Video Stabilization via Partial Block Phase Correlation on Edge GPUs,Cevahir Çigla,,,evw2024.txt
-18,2024,paper,SciFlow: Empowering Lightweight Optical Flow Models with Self-Cleaning Iterations,Jamie Menjay Lin; Jisoo Jeong; Hong Cai; Risheek Garrepalli; Kai Wang; Fatih Porikli,,,evw2024.txt
-18,2024,paper,Structured Sparse Back-propagation for Lightweight On-Device Continual Learning on Microcontroller Units,Francesco Paissan; Davide Nadalini; Manuele Rusci; Alberto Ancilotto; Francesco Conti; Luca Benini; Elisabetta Farella,,,evw2024.txt
-18,2024,paper,Multi-resolution Rescored ByteTrack for Video Object Detection on Ultra-low-power Embedded Systems,Luca Bompani; Manuele Rusci; Daniele Palossi; Francesco Conti; Luca Benini,,,evw2024.txt
-18,2024,paper,ED-DCFNet: an unsupervised encoder-decoder neural model for event-driven feature extraction and object tracking,Raz Ramon; Hadar Cohen Duwek; Elishai Ezra Tsur,,,evw2024.txt
-18,2024,paper,RAVN: Reinforcement Aided Adaptive Vector Quantization of Deep Neural Networks,Anamika Jha; Aratrik Chattopadhyay; Mrinal Banerji; Disha Jain,,,evw2024.txt
-18,2024,paper,Prune Efficiently by Soft Pruning,Parakh Agarwal; Manu Mathew; Kunal Ranjan Patel; Varun Tripathi; Pramod Swami,,,evw2024.txt
-18,2024,paper,Content-aware Input Scaling and Deep Learning Computation Offloading for Low-Latency Embedded Vision,Omkar Prabhune; Tianen Chen; Younghyun Kim,,,evw2024.txt
-19,2026,paper,Token-Space Mask Prediction for Efficient Vision Transformer Segmentation,Calvin Galagain; Martyna Poreba; Francois Goulette,,,evw2026.txt
-19,2026,paper,EdgeVTP: Exploration of Latency-efficient Trajectory Prediction for Edge-based Embedded Vision Applications,Seungjin Kim; Reza Jafarpourmarzouni; Christopher Neff; Hamed Tabkhi; Vinit Amrutlal Katariya,,,evw2026.txt
-19,2026,paper,TinyDEVO: Deep Event-based Visual Odometry on Ultra-low-power Multi-core Microcontrollers,Alessandro Marchei; Lorenzo Lamberti; Daniele Palossi; Luca Benini,,,evw2026.txt
-19,2026,paper,BlankSkip: Early-exit Object Detection onboard Nano-drones,Carlo Marra; Beatrice Alessandra Motetti; Alessio Burrello; Enrico Macii; Massimo Poncino; Daniele Jahier Pagliari,,,evw2026.txt
-19,2026,paper,"Dynamic 3D CNN Pruning: Joint Frame, Channel, and Feature Adaptation for Energy Efficiency on the Edge",Mohamed Mejri; Ashiqur Rasul; Abhijit Chatterjee,,,evw2026.txt
-19,2026,paper,EventGuard: Sparsity-Aware In-Sensor Denoising for Frame-Based Event Vision Sensors,Jaehyeon So; Woosung Chung; Chanwook Hwang; Jong Hwan Ko,,,evw2026.txt
-19,2026,paper,Hardware-Aware Neural Feature Extraction for Resource-Constrained Devices,Francesco Tosini; Simone Pedroni; Christian Veronesi; Pietro Bartoli; Andrea Giudici; Marco Paracchini; Marco Marcon; Diana Trojaniello,,,evw2026.txt
+15,2020,paper,Hardware Architecture of Embedded Inference Accelerator and Analysis of Algorithms for Depthwise and Large-Kernel Convolutions,Tse-Wei Chen; Wei Tao; Deyu Wang; Dongchao Wen; Kinya Osa; Masami Kato,,,evw2020.txt
+15,2020,paper,SegBlocks: Towards Block-Based Adaptive Resolution Networks for Fast Segmentation,Thomas Verelst; Tinne Tuytelaars,,,evw2020.txt
+15,2020,paper,Weight-Dependent Gates for Differentiable Neural Network Pruning,Yun Li; Weiqun Wu; Zechun Liu; Chi Zhang; Xiangyu Zhang; Haotian Yao; Baoqun Yin,,,evw2020.txt
+15,2020,paper,QuantNet: Learning to Quantize by Learning Within Fully Differentiable Framework,Junjie Liu; Dongchao Wen; Deyu Wang; Wei Tao; Tse-Wei Chen; Kinya Osa; Masami Kato,,,evw2020.txt
+15,2020,paper,An Efficient Method for Face Quality Assessment on the Edge,Sefa Burak Okcu; Burak Oguz Özkalayci; Cevahir Çigla,,,evw2020.txt
+15,2020,paper,Efficient Approximation of Filters for High-Accuracy Binary Convolutional Neural Networks,Junyong Park; Yong-Hyuk Moon; Yong-Ju Lee,,,evw2020.txt
+15,2020,paper,One Weight Bitwidth to Rule Them All,Ting-Wu Chin; Pierce I-Jen Chuang; Vikas Chandra; Diana Marculescu,,,evw2020.txt
+15,2020,paper,Real-Time Detection of Multiple Targets from a Moving 360$^{\circ }$ Panoramic Imager in the Wild,Boyan Yuan; Ahmed Nabil Belbachir,,,evw2020.txt
+15,2020,paper,Post Training Mixed-Precision Quantization Based on Key Layers Selection,Lingyan Liang,,,evw2020.txt
+15,2020,paper,Subtensor Quantization for Mobilenets,Thu Dinh; Andrey Melnikov; Vasilios Daskalopoulos; Sek Chai,,,evw2020.txt
+15,2020,paper,Feed-Forward On-Edge Fine-Tuning Using Static Synthetic Gradient Modules,Robby Neven; Marian Verhelst; Tinne Tuytelaars; Toon Goedemé,,,evw2020.txt
+15,2020,session,Organizers,,,,evw2020.txt
+15,2020,talk,Organizing committee,Tse-Wei Chen (organizer); Ahmed Nabil Belbachir (organizer); Stephan Weiss (organizer); Marius Leordeanu (organizer),Organizers,,evw2020.txt
+16,2021,paper,CASSOD-Net: Cascaded and Separable Structures of Dilated Convolution for Embedded Vision Systems and Applications,Tse-Wei Chen; Deyu Wang; Wei Tao; Dongchao Wen; Lingxiao Yin; Tadayuki Ito; Kinya Osa; Masami Kato,,,evw2021.txt
+16,2021,paper,Combining Weight Pruning and Knowledge Distillation for CNN Compression,Nima Aghli; Eraldo Ribeiro,,,evw2021.txt
+16,2021,paper,Phase Selective Convolution,Jamie Menjay Lin; Parham Noorzad; Yang Yang; Nojun Kwak; Fatih Porikli,,,evw2021.txt
+16,2021,paper,Automotive Radar Interference Mitigation With Unfolded Robust PCA Based on Residual Overcomplete Auto-Encoder Blocks,Nicolae-Catalin Ristea; Andrei Anghel; Radu Tudor Ionescu; Yonina C. Eldar,,,evw2021.txt
+16,2021,paper,"Depth Distillation: Unsupervised Metric Depth Estimation for UAVs by Finding Consensus Between Kinematics, Optical Flow and Deep Learning",Mihai Cristian Pîrvu; Victor Robu; Vlad Licaret; Dragos Costea; Alina Marcu; Emil Slusanschi; Rahul Sukthankar; Marius Leordeanu,,,evw2021.txt
+17,2022,paper,SymDNN: Simple & Effective Adversarial Robustness for Embedded Systems,Swarnava Dey; Pallab Dasgupta; Partha Pratim Chakrabarti,,,evw2022.txt
+17,2022,paper,Real-time Hyper-Dimensional Reconfiguration at the Edge using Hardware Accelerators,Indhumathi Kandaswamy; Saurabh Farkya; Zachary Daniels; Gooitzen van der Wal; Aswin Raghavan; Yuzheng Zhang; Jun Hu; Michael Lomnitz; Michael A. Isnardi; David C. Zhang; Michael R. Piacentino,,,evw2022.txt
+17,2022,paper,Does Interference Exist When Training a Once-For-All Network?,Jordan Shipard; Arnold Wiliem; Clinton Fookes,,,evw2022.txt
+17,2022,paper,On-Sensor Binarized Fully Convolutional Neural Network for Localisation and Coarse Segmentation,Yanan Liu; Yao Lu,,,evw2022.txt
+17,2022,paper,Efficient Multi-Purpose Cross-Attention Based Image Alignment Block for Edge Devices,Bahri Batuhan Bilecen; Alparslan Fisne; Mustafa Ayazoglu,,,evw2022.txt
+17,2022,paper,ImageSig: A signature transform for ultra-lightweight image recognition,Mohamed R. Ibrahim; Terry J. Lyons,,,evw2022.txt
+17,2022,paper,MAPLE-Edge: A Runtime Latency Predictor for Edge Devices,Saeejith Nair; Saad Abbasi; Alexander Wong; Mohammad Javad Shafiee,,,evw2022.txt
+17,2022,paper,Multi-Dimensional Vision Transformer Compression via Dependency Guided Gaussian Process Search,Zejiang Hou; Sun-Yuan Kung,,,evw2022.txt
+18,2023,paper,ES3Net: Accurate and Efficient Edge-based Self-Supervised Stereo Matching Network,I-Sheng Fang; Hsiao-Chieh Wen; Chia-Lun Hsu; Po-Chung Jen; Ping-Yang Chen; Yong-Sheng Chen,,,evw2023.txt
+18,2023,paper,Hardware-Aware Pruning for FPGA Deep Learning Accelerators,Jef Plochaet; Toon Goedemé,,,evw2023.txt
+18,2023,paper,Uncertainty in Real-Time Semantic Segmentation on Embedded Systems,Ethan Goan; Clinton Fookes,,,evw2023.txt
+18,2023,paper,Fully-Binarized Distance Computation based On-device Few-Shot Learning for XR applications,Vivek Parmar; Sandeep Kaur Kingra; Syed Shakib Sarwar; Ziyun Li; Barbara De Salvo; Manan Suri,,,evw2023.txt
+19,2024,paper,Dedicated Inference Engine and Binary-Weight Neural Networks for Lightweight Instance Segmentation,Tse-Wei Chen; Wei Tao; Dongyue Zhao; Kazuhiro Mima; Tadayuki Ito; Kinya Osa; Masami Kato,,,evw2024.txt
+19,2024,paper,Lightweight Maize Disease Detection through Post-Training Quantization with Similarity Preservation,Carlos Victorino Padeiro; Tse-Wei Chen; Takahiro Komamizu; Ichiro Ide,,,evw2024.txt
+19,2024,paper,"Multi-bit, Black-box Watermarking of Deep Neural Networks in Embedded Applications",Sam Leroux; Stijn Vanassche; Pieter Simoens,,,evw2024.txt
+19,2024,paper,Pruning as a Binarization Technique,Lukas Frickenstein; Pierpaolo Morì; Shambhavi Balamuthu Sampath; Moritz Thoma; Nael Fasfous; Manoj Rohit Vemparala; Alexander Frickenstein; Christian Unger; Claudio Passerone; Walter Stechele,,,evw2024.txt
+19,2024,paper,Neuromorphic Lip-Reading with Signed Spiking Gated Recurrent Units,Manon Dampfhoffer; Thomas Mesquida,,,evw2024.txt
+19,2024,paper,Efficient Video Stabilization via Partial Block Phase Correlation on Edge GPUs,Cevahir Çigla,,,evw2024.txt
+19,2024,paper,SciFlow: Empowering Lightweight Optical Flow Models with Self-Cleaning Iterations,Jamie Menjay Lin; Jisoo Jeong; Hong Cai; Risheek Garrepalli; Kai Wang; Fatih Porikli,,,evw2024.txt
+19,2024,paper,Structured Sparse Back-propagation for Lightweight On-Device Continual Learning on Microcontroller Units,Francesco Paissan; Davide Nadalini; Manuele Rusci; Alberto Ancilotto; Francesco Conti; Luca Benini; Elisabetta Farella,,,evw2024.txt
+19,2024,paper,Multi-resolution Rescored ByteTrack for Video Object Detection on Ultra-low-power Embedded Systems,Luca Bompani; Manuele Rusci; Daniele Palossi; Francesco Conti; Luca Benini,,,evw2024.txt
+19,2024,paper,ED-DCFNet: an unsupervised encoder-decoder neural model for event-driven feature extraction and object tracking,Raz Ramon; Hadar Cohen Duwek; Elishai Ezra Tsur,,,evw2024.txt
+19,2024,paper,RAVN: Reinforcement Aided Adaptive Vector Quantization of Deep Neural Networks,Anamika Jha; Aratrik Chattopadhyay; Mrinal Banerji; Disha Jain,,,evw2024.txt
+19,2024,paper,Prune Efficiently by Soft Pruning,Parakh Agarwal; Manu Mathew; Kunal Ranjan Patel; Varun Tripathi; Pramod Swami,,,evw2024.txt
+19,2024,paper,Content-aware Input Scaling and Deep Learning Computation Offloading for Low-Latency Embedded Vision,Omkar Prabhune; Tianen Chen; Younghyun Kim,,,evw2024.txt
+20,2026,paper,Token-Space Mask Prediction for Efficient Vision Transformer Segmentation,Calvin Galagain; Martyna Poreba; Francois Goulette,,,evw2026.txt
+20,2026,paper,EdgeVTP: Exploration of Latency-efficient Trajectory Prediction for Edge-based Embedded Vision Applications,Seungjin Kim; Reza Jafarpourmarzouni; Christopher Neff; Hamed Tabkhi; Vinit Amrutlal Katariya,,,evw2026.txt
+20,2026,paper,TinyDEVO: Deep Event-based Visual Odometry on Ultra-low-power Multi-core Microcontrollers,Alessandro Marchei; Lorenzo Lamberti; Daniele Palossi; Luca Benini,,,evw2026.txt
+20,2026,paper,BlankSkip: Early-exit Object Detection onboard Nano-drones,Carlo Marra; Beatrice Alessandra Motetti; Alessio Burrello; Enrico Macii; Massimo Poncino; Daniele Jahier Pagliari,,,evw2026.txt
+20,2026,paper,"Dynamic 3D CNN Pruning: Joint Frame, Channel, and Feature Adaptation for Energy Efficiency on the Edge",Mohamed Mejri; Ashiqur Rasul; Abhijit Chatterjee,,,evw2026.txt
+20,2026,paper,EventGuard: Sparsity-Aware In-Sensor Denoising for Frame-Based Event Vision Sensors,Jaehyeon So; Woosung Chung; Chanwook Hwang; Jong Hwan Ko,,,evw2026.txt
+20,2026,paper,Hardware-Aware Neural Feature Extraction for Resource-Constrained Devices,Francesco Tosini; Simone Pedroni; Christian Veronesi; Pietro Bartoli; Andrea Giudici; Marco Paracchini; Marco Marcon; Diana Trojaniello,,,evw2026.txt

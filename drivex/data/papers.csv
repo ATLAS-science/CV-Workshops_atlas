@@ -2,14 +2,16 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,V3LMA: Visual 3D-enhanced Language Model for Autonomous Driving,Jannik Lübberstedt; Esteban Rivera; Nico Uhlemann; Markus Lienkamp,,,drivex2025.txt
 1,2025,paper,Can Vision-Language Models Understand and Interpret Dynamic Gestures from Pedestrians? Pilot Datasets and Exploration Towards Instructive Nonverbal Commands for Cooperative Autonomous Vehicles,Tonko E. W. Bossen; Andreas Møgelmose; Ross Greer,,,drivex2025.txt
 1,2025,paper,Exploring Modality Guidance to Enhance VFM-based Feature Fusion for UDA in 3D Semantic Segmentation,Johannes Spöcklberger; Wei Lin; Pedro Hermosilla; Sivan Doveh; Horst Possegger; Muhammad Jehanzeb Mirza,,,drivex2025.txt
-2,2026,paper,"CrashSight: A Phase-Aware, Infrastructure-Centric Video Benchmark for Traffic Crash Scene Understanding and Reasoning",Rui Gan; Junyi Ma; Pei Li; Xingyou Yang; Kai Cheng; Sikai Chen; Bin Ran,,,drivex2026.txt
-2,2026,paper,Rethinking Intermediate Module Utilization in V2X End-to-End Autonomous Driving,Yiming Kan; Huilin Yin; Daniel Watzenig,,,drivex2026.txt
-2,2026,paper,DinoRADE: Full Spectral Radar-Camera Fusion with Vision Foundation Model Features for Multi-class Object Detection in Adverse Weather,Christof Leitgeb; Thomas Puchleitner; Max Peter Ronecker; Daniel Watzenig,,,drivex2026.txt
-2,2026,paper,V2X-UniPool: Unifying Multimodal Perception and Knowledge Reasoning for Autonomous Driving,Xuewen Luo; Fengze Yang; Ding Fan; Xiangbo Gao; Bo Yu; Zihao Li; Zhengzhong Tu; Yang Zhou; Chenxi Liu,,,drivex2026.txt
-2,2026,paper,Roadside LiDAR for Cooperative Safety Auditing at Urban Intersections: Toward Auditable V2X Infrastructure Intelligence,Bo Shang; Yiqiao Li,,,drivex2026.txt
-2,2026,paper,GaussianDet3D: Bridging Gaussian Splatting and Sparse LiDAR Detection for Multi-View 3D Object Detection,Malaz Tamim; Wenzhao Zheng; Johannes Michael Meier; Daniel Cremers; Kurt Keutzer,,,drivex2026.txt
-2,2026,paper,DRIVEXQA: Cross-modal Visual Question Answering for Adverse Driving Scene Understanding,Mingzhe Tao; Ruiping Liu; Junwei Zheng; Yufan Chen; Kedi Ying; M. Saquib Sarfraz; Kailun Yang; Jiaming Zhang; Rainer Stiefelhagen,,,drivex2026.txt
-2,2026,paper,Calibration-Free View-Agnostic Monocular 3D Object Detection for Urban Scenes,Mehmet Kerem Turkcan; Devika Gumaste; Zoran Kostic,,,drivex2026.txt
-2,2026,paper,Importance-Driven 3D Gaussian SLAM for Efficient Mapping and Communication-Aware Sharing,Zhaolin Yang; Huilin Yin; Linchuan Zhang; Mingyu Liu; Alois C Knoll,,,drivex2026.txt
-2,2026,paper,4-D Radar Meets LiDAR and Camera: Cooperative Perception under Adverse Weather,Melih Yazgan; Iramm Hamdard; Qiyuan Wu; Svetlana Pavlitska; J. Marius Zöllner,,,drivex2026.txt
-2,2026,paper,IAO-SLAM: Real-time Illumination-Aware Object SLAM for Robust Perception in Low-Light Environments,Pengju Zhen; Huilin Yin; Linchuan Zhang; Xin Su,,,drivex2026.txt
+2,2026,paper,"CrashSight: A Phase-Aware, Infrastructure-Centric Video Benchmark for Traffic Crash Scene Understanding and Reasoning",Rui Gan; Junyi Ma; Pei Li; Xingyou Yang; Kai Cheng; Sikai Chen; Bin Ran,,,drivex2026cvpr.txt
+2,2026,paper,Rethinking Intermediate Module Utilization in V2X End-to-End Autonomous Driving,Yiming Kan; Huilin Yin; Daniel Watzenig,,,drivex2026cvpr.txt
+2,2026,paper,DinoRADE: Full Spectral Radar-Camera Fusion with Vision Foundation Model Features for Multi-class Object Detection in Adverse Weather,Christof Leitgeb; Thomas Puchleitner; Max Peter Ronecker; Daniel Watzenig,,,drivex2026cvpr.txt
+2,2026,paper,V2X-UniPool: Unifying Multimodal Perception and Knowledge Reasoning for Autonomous Driving,Xuewen Luo; Fengze Yang; Ding Fan; Xiangbo Gao; Bo Yu; Zihao Li; Zhengzhong Tu; Yang Zhou; Chenxi Liu,,,drivex2026cvpr.txt
+2,2026,paper,Roadside LiDAR for Cooperative Safety Auditing at Urban Intersections: Toward Auditable V2X Infrastructure Intelligence,Bo Shang; Yiqiao Li,,,drivex2026cvpr.txt
+2,2026,paper,GaussianDet3D: Bridging Gaussian Splatting and Sparse LiDAR Detection for Multi-View 3D Object Detection,Malaz Tamim; Wenzhao Zheng; Johannes Michael Meier; Daniel Cremers; Kurt Keutzer,,,drivex2026cvpr.txt
+2,2026,paper,DRIVEXQA: Cross-modal Visual Question Answering for Adverse Driving Scene Understanding,Mingzhe Tao; Ruiping Liu; Junwei Zheng; Yufan Chen; Kedi Ying; M. Saquib Sarfraz; Kailun Yang; Jiaming Zhang; Rainer Stiefelhagen,,,drivex2026cvpr.txt
+2,2026,paper,Calibration-Free View-Agnostic Monocular 3D Object Detection for Urban Scenes,Mehmet Kerem Turkcan; Devika Gumaste; Zoran Kostic,,,drivex2026cvpr.txt
+2,2026,paper,Importance-Driven 3D Gaussian SLAM for Efficient Mapping and Communication-Aware Sharing,Zhaolin Yang; Huilin Yin; Linchuan Zhang; Mingyu Liu; Alois C Knoll,,,drivex2026cvpr.txt
+2,2026,paper,4-D Radar Meets LiDAR and Camera: Cooperative Perception under Adverse Weather,Melih Yazgan; Iramm Hamdard; Qiyuan Wu; Svetlana Pavlitska; J. Marius Zöllner,,,drivex2026cvpr.txt
+2,2026,paper,IAO-SLAM: Real-time Illumination-Aware Object SLAM for Robust Perception in Low-Light Environments,Pengju Zhen; Huilin Yin; Linchuan Zhang; Xin Su,,,drivex2026cvpr.txt
+3,2026,session,Organizers,,,,drivex2026eccv.txt
+3,2026,talk,Organizing committee,Walter Zimmer (organizer),Organizers,,drivex2026eccv.txt

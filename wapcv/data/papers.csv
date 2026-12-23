@@ -1,12 +1,31 @@
 edition,year,kind,title,people,session,track,programme
-1,2005,paper,"An Experimental Comparison of Three Guiding Principles for the Detection Salient Image Locations: Stability, Complexity, and Discrimination",Dashan Gao; Nuno Vasconcelos,,,wapcv2005.txt
-1,2005,paper,An Evaluation of Motion in Arti.cial Selective Attention,Trent J. Williams; Bruce A. Draper,,,wapcv2005.txt
-1,2005,paper,Human Learning of Contextual Priors for Object Search: Where does the time go?,Barbara Hidalgo-Sotelo; Aude Oliva; Antonio Torralba,,,wapcv2005.txt
-1,2005,paper,Contextual Learning in the Selective Attention for Identification model (CL-SAIM): Modeling contextual cueing in visual search tasks,Andreas Backhaus; Dietmar Heinke; Glyn W. Humphreys,,,wapcv2005.txt
-1,2005,paper,Gist: A Mobile Robotics Application of Context-Based Vision in Outdoor Environment,Christian Siagian; Laurent Itti,,,wapcv2005.txt
-1,2005,paper,Object-based Visual Attention: a Model for a Behaving Robot,Francesco Orabona; Giorgio Metta; Giulio Sandini,,,wapcv2005.txt
-1,2005,paper,Combining attention and recognition for rapid scene analysis,James Bonaiuto; Laurent Itti,,,wapcv2005.txt
-1,2005,paper,A Swarm-Based Volition/Attention Framework for Object Recognition,Yuri Owechko; Swarup Medasani,,,wapcv2005.txt
-1,2005,paper,Generating Sequence of Eye Fixations Using Decision-theoretic Attention Model,Erdan Gu; Jingbin Wang; Norman I. Badler,,,wapcv2005.txt
-1,2005,paper,Selective Attention in the Learning of Invariant Representation of Objects,Muhua Li; James J. Clark,,,wapcv2005.txt
-1,2005,paper,Cascaded Sequential Attention for Object Recognition with Informative Local Descriptors and Q-learning of Grouping Strategies,Lucas Paletta; Gerald Fritz; Christin Seifert,,,wapcv2005.txt
+1,2004,paper,Distributed Control of Attention,Ola Ramström; Henrik I. Christensen,,,wapcv2004.txt
+1,2004,paper,Inherent Limitations of Visual Search and the Role of Inner-Scene Similarity,Tamar Avraham; Michael Lindenbaum,,,wapcv2004.txt
+1,2004,paper,Attentive Object Detection Using an Information Theoretic Saliency Measure,Gerald Fritz; Christin Seifert; Lucas Paletta; Horst Bischof,,,wapcv2004.txt
+1,2004,paper,A Model of Object-Based Attention That Guides Active Visual Search to Behaviourally Relevant Locations,Linda J. Lanyon; Susan L. Denham,,,wapcv2004.txt
+1,2004,paper,Learning of Position-Invariant Object Representation Across Attention Shifts,Muhua Li; James J. Clark,,,wapcv2004.txt
+1,2004,paper,Combining Conspicuity Maps for hROIs Prediction,Claudio M. Privitera; Orazio Gallo; Giorgio Grimoldi; Toyomi Fujita; Lawrence W. Stark,,,wapcv2004.txt
+1,2004,paper,Human Gaze Control in RealWorld Search,Daniel A. Gajewski; Aaron M. Pearson; Michael L. Mack; Francis N. Bartlett III; John M. Henderson,,,wapcv2004.txt
+1,2004,paper,"The Computational Neuroscience ofVisual Cognition: Attention, Memory and Reward",Gustavo Deco,,,wapcv2004.txt
+1,2004,paper,Modeling Attention: From Computational Neuroscience to Computer Vision,Fred H. Hamker,,,wapcv2004.txt
+1,2004,paper,Towards a Biologically Plausible Active Visual Search Model,Andrei Zaharescu; Albert L. Rothenstein; John K. Tsotsos,,,wapcv2004.txt
+1,2004,paper,Modeling Grouping Through Interactions Between Top-Down and Bottom-Up Processes: The Grouping and Selective Attention for Identification Model (G-SAIM),Dietmar Heinke; Yaoru Sun; Glyn W. Humphreys,,,wapcv2004.txt
+1,2004,paper,TarzaNN: A General Purpose Neural Network Simulator for Visual Attention Modeling,Albert L. Rothenstein; Andrei Zaharescu; John K. Tsotsos,,,wapcv2004.txt
+1,2004,paper,Visual Attention for Object Recognition in Spatial 3D Data,Simone Frintrop; Andreas Nüchter; Hartmut Surmann,,,wapcv2004.txt
+1,2004,paper,A Visual Attention-Based Approach for Automatic Landmark Selection and Recognition,Nabil Ouerhani; Heinz Hügli; Gabriel Gruener; Alain Codourey,,,wapcv2004.txt
+1,2004,paper,Biologically Motivated Visual Selective Attention for Face Localization,Sang-Woo Ban; Minho Lee,,,wapcv2004.txt
+1,2004,paper,Accumulative Computation Method for Motion Features Extraction in Active Selective Visual Attention,Antonio Fernández-Caballero; María T. López; Miguel Angel Fernández; José Mira; Ana E. Delgado García; José M. López-Valles,,,wapcv2004.txt
+1,2004,paper,Fast Detection of Frequent Change in Focus of Human Attention,Nan Hu; Weimin Huang; Surendra Ranganath,,,wapcv2004.txt
+1,2004,session,Organizers,,,,wapcv2004.txt
+1,2004,talk,Organizing committee,Lucas Paletta (organizer); John K. Tsotsos (organizer); Erich Rome (organizer); Glyn W. Humphreys (organizer),Organizers,,wapcv2004.txt
+2,2005,paper,"An Experimental Comparison of Three Guiding Principles for the Detection Salient Image Locations: Stability, Complexity, and Discrimination",Dashan Gao; Nuno Vasconcelos,,,wapcv2005.txt
+2,2005,paper,An Evaluation of Motion in Arti.cial Selective Attention,Trent J. Williams; Bruce A. Draper,,,wapcv2005.txt
+2,2005,paper,Human Learning of Contextual Priors for Object Search: Where does the time go?,Barbara Hidalgo-Sotelo; Aude Oliva; Antonio Torralba,,,wapcv2005.txt
+2,2005,paper,Contextual Learning in the Selective Attention for Identification model (CL-SAIM): Modeling contextual cueing in visual search tasks,Andreas Backhaus; Dietmar Heinke; Glyn W. Humphreys,,,wapcv2005.txt
+2,2005,paper,Gist: A Mobile Robotics Application of Context-Based Vision in Outdoor Environment,Christian Siagian; Laurent Itti,,,wapcv2005.txt
+2,2005,paper,Object-based Visual Attention: a Model for a Behaving Robot,Francesco Orabona; Giorgio Metta; Giulio Sandini,,,wapcv2005.txt
+2,2005,paper,Combining attention and recognition for rapid scene analysis,James Bonaiuto; Laurent Itti,,,wapcv2005.txt
+2,2005,paper,A Swarm-Based Volition/Attention Framework for Object Recognition,Yuri Owechko; Swarup Medasani,,,wapcv2005.txt
+2,2005,paper,Generating Sequence of Eye Fixations Using Decision-theoretic Attention Model,Erdan Gu; Jingbin Wang; Norman I. Badler,,,wapcv2005.txt
+2,2005,paper,Selective Attention in the Learning of Invariant Representation of Objects,Muhua Li; James J. Clark,,,wapcv2005.txt
+2,2005,paper,Cascaded Sequential Attention for Object Recognition with Informative Local Descriptors and Q-learning of Grouping Strategies,Lucas Paletta; Gerald Fritz; Christin Seifert,,,wapcv2005.txt

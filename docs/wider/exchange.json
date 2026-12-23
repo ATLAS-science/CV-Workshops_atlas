@@ -1,0 +1,233 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wider",
+  "short": "WIDER",
+  "name": "WIDER Face and Person Challenge Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/wider/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11009-3",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:chen-change-loy-dblpabxfiff",
+   "name": "Chen Change Loy",
+   "aliases": [],
+   "dblp": [
+    "01/5855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dahua-lin-dblpfdxgaii",
+   "name": "Dahua Lin",
+   "aliases": [],
+   "dblp": [
+    "53/6088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dongzhan-zhou-dblpcdgxejga",
+   "name": "Dongzhan Zhou",
+   "aliases": [],
+   "dblp": [
+    "236/4960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:junjie-yan-dblpbbfxjgfg",
+   "name": "Junjie Yan",
+   "aliases": [],
+   "dblp": [
+    "115/9656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ping-luo-dblpfexejijyc",
+   "name": "Ping Luo",
+   "aliases": [],
+   "dblp": [
+    "54/4989-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qingqiu-huang-dblpcccxcabe",
+   "name": "Qingqiu Huang",
+   "aliases": [],
+   "dblp": [
+    "222/2014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:quanquan-li-dblpbfixhecd",
+   "name": "Quanquan Li",
+   "aliases": [],
+   "dblp": [
+    "158/7423"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shuo-yang-dblphixbbacyd",
+   "name": "Shuo Yang",
+   "aliases": [],
+   "dblp": [
+    "78/1102-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wanli-ouyang-dblpbhxhjjc",
+   "name": "Wanli Ouyang",
+   "aliases": [],
+   "dblp": [
+    "17/7992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wei-xia-dblpedaxhdgh",
+   "name": "Wei Xia",
+   "aliases": [],
+   "dblp": [
+    "430/7367"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuanjun-xiong-dblpbecxcgee",
+   "name": "Yuanjun Xiong",
+   "aliases": [],
+   "dblp": [
+    "142/2644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wider2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wider2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chen-change-loy-dblpabxfiff",
+     "as_printed": "Chen Change Loy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dahua-lin-dblpfdxgaii",
+     "as_printed": "Dahua Lin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wanli-ouyang-dblpbhxhjjc",
+     "as_printed": "Wanli Ouyang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuanjun-xiong-dblpbecxcgee",
+     "as_printed": "Yuanjun Xiong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shuo-yang-dblphixbbacyd",
+     "as_printed": "Shuo Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qingqiu-huang-dblpcccxcabe",
+     "as_printed": "Qingqiu Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dongzhan-zhou-dblpcdgxejga",
+     "as_printed": "Dongzhan Zhou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wei-xia-dblpedaxhdgh",
+     "as_printed": "Wei Xia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:quanquan-li-dblpbfixhecd",
+     "as_printed": "Quanquan Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ping-luo-dblpfexejijyc",
+     "as_printed": "Ping Luo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:junjie-yan-dblpbbfxjgfg",
+     "as_printed": "Junjie Yan",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1193 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "vectar",
+  "short": "VECTaR",
+  "name": "International Workshop on Video Event Categorization, Tagging and Retrieval",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/vectar/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "October 7-13, 2012",
+   "place": "Florence, Italy",
+   "web": "https://link.springer.com/book/10.1007/978-3-642-33863-2",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2014,
+   "dates": "September 6-12, 2014",
+   "place": "Zurich, Switzerland",
+   "web": "https://link.springer.com/book/10.1007/978-3-319-16178-5",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hui-zhang-dblpbibxciegygc",
+   "name": "Hui Zhang",
+   "aliases": [],
+   "dblp": [
+    "181/2846-62"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianguo-zhang-dblpjaxgebfyb",
+   "name": "Jianguo Zhang",
+   "aliases": [],
+   "dblp": [
+    "90/6415-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yun-fu-dblpaaxfibfyb",
+   "name": "Yun Raymond Fu",
+   "aliases": [
+    "Yun Fu"
+   ],
+   "dblp": [
+    "00/5815-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaoyun-liang-dblpbbjxhgbi",
+   "name": "Chaoyun Liang",
+   "aliases": [],
+   "dblp": [
+    "119/7618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengcheng-jia-dblpbejxbcha",
+   "name": "Chengcheng Jia",
+   "aliases": [],
+   "dblp": [
+    "149/1270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chun-hao-huang-dblpcijxhccd",
+   "name": "Chun-Hao Huang",
+   "aliases": [],
+   "dblp": [
+    "289/7223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dacheng-tao-dblpegxddjb",
+   "name": "Dacheng Tao",
+   "aliases": [],
+   "dblp": [
+    "46/3391"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-bremond-dblpjaxgebi",
+   "name": "François Brémond",
+   "aliases": [],
+   "dblp": [
+    "90/6418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gang-wang-dblphbxecjcybc",
+   "name": "Gang Wang",
+   "aliases": [],
+   "dblp": [
+    "71/4292-12"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gertjan-j-burghouts-dblpiexcagb",
+   "name": "Gertjan J. Burghouts",
+   "aliases": [],
+   "dblp": [
+    "84/2061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haipeng-guo-dblpejxebhj",
+   "name": "Haipeng Guo",
+   "aliases": [],
+   "dblp": [
+    "49/4179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haocheng-shen-dblpbgaxdgbd",
+   "name": "Haocheng Shen",
+   "aliases": [],
+   "dblp": [
+    "160/3613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hui-liang-dblpbgxgfabyd",
+   "name": "Hui Liang",
+   "aliases": [],
+   "dblp": [
+    "16/6501-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-cech-dblphexceda",
+   "name": "Jan Cech",
+   "aliases": [],
+   "dblp": [
+    "74/2430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ji-cai-dblpafxdgba",
+   "name": "Ji Cai",
+   "aliases": [],
+   "dblp": [
+    "05/3610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-zhang-dblpahxdbeyc",
+   "name": "Jian Zhang",
+   "aliases": [],
+   "dblp": [
+    "07/314-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-weng-dblpbgaxdhfh",
+   "name": "Jie Weng",
+   "aliases": [],
+   "dblp": [
+    "160/3757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jordi-sanchez-riera-dblphdxbeef",
+   "name": "Jordi Sanchez-Riera",
+   "aliases": [],
+   "dblp": [
+    "73/1445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-liu-dblpjfxdhdg",
+   "name": "Jun Liu",
+   "aliases": [],
+   "dblp": [
+    "95/3736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junsong-yuan-dblpecxdddc",
+   "name": "Junsong Yuan",
+   "aliases": [],
+   "dblp": [
+    "42/3332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ke-lu-dblpddxbcfe",
+   "name": "Ke Lu",
+   "aliases": [],
+   "dblp": [
+    "33/1254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klamer-schutte-dblpghxdacd",
+   "name": "Klamer Schutte",
+   "aliases": [],
+   "dblp": [
+    "67/3023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-zhang-dblpjhxihae",
+   "name": "Lei Zhang",
+   "aliases": [],
+   "dblp": [
+    "97/8704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:long-lan-dblpbcexcbdg",
+   "name": "Long Lan",
+   "aliases": [],
+   "dblp": [
+    "124/2136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manal-al-ghamdi-dblpbbjxbefb",
+   "name": "Manal Al Ghamdi",
+   "aliases": [],
+   "dblp": [
+    "119/1451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masakazu-matsugu-dblpgjxbdhf",
+   "name": "Masakazu Matsugu",
+   "aliases": [],
+   "dblp": [
+    "69/1375"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naiyang-guan-dblpchxjjff",
+   "name": "Naiyang Guan",
+   "aliases": [],
+   "dblp": [
+    "27/9955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-hanckmann-dblpdaxjgif",
+   "name": "Patrick Hanckmann",
+   "aliases": [],
+   "dblp": [
+    "30/9685"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:piotr-tadeusz-bilinski-dblpgixbabhc",
+   "name": "Piotr Tadeusz Bilinski",
+   "aliases": [],
+   "dblp": [
+    "68/10172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiang-zhou-dblpedxdbic",
+   "name": "Qiang Zhou",
+   "aliases": [],
+   "dblp": [
+    "43/3182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quanxin-chen-dblpbcgxhhae",
+   "name": "Quanxin Chen",
+   "aliases": [],
+   "dblp": [
+    "126/7704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radu-horaud-dblpfjxcajh",
+   "name": "Radu Horaud",
+   "aliases": [],
+   "dblp": [
+    "59/2097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:randy-gomez-dblpeexcbcc",
+   "name": "Randy Gomez",
+   "aliases": [],
+   "dblp": [
+    "44/2122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takashi-matsuyama-dblphaxddaj",
+   "name": "Takashi Matsuyama",
+   "aliases": [],
+   "dblp": [
+    "70/3309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tatsuya-kawahara-dblpjcxgdf",
+   "name": "Tatsuya Kawahara",
+   "aliases": [],
+   "dblp": [
+    "92/635"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tony-tung-dblpfexbajh",
+   "name": "Tony Tung",
+   "aliases": [],
+   "dblp": [
+    "54/1097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wanru-xu-dblpbeaxghbg",
+   "name": "Wanru Xu",
+   "aliases": [],
+   "dblp": [
+    "140/6716"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-pang-dblpcbxcicdyb",
+   "name": "Wei Pang",
+   "aliases": [],
+   "dblp": [
+    "21/2823-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ximin-yan-dblpbgaxdhbd",
+   "name": "Ximin Yan",
+   "aliases": [],
+   "dblp": [
+    "160/3713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinchen-yan-dblpbgaxciah",
+   "name": "Xinchen Yan",
+   "aliases": [],
+   "dblp": [
+    "160/2807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuejun-yang-dblpjixgehi",
+   "name": "Xuejun Yang",
+   "aliases": [],
+   "dblp": [
+    "98/6478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-tian-dblpjixbhhe",
+   "name": "Yi Tian",
+   "aliases": [],
+   "dblp": [
+    "98/1774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-ren-yeh-dblpebxeida",
+   "name": "Yi-Ren Yeh",
+   "aliases": [],
+   "dblp": [
+    "41/4830"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+   "name": "Yoshihiko Gotoh",
+   "aliases": [],
+   "dblp": [
+    "52/6271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-kong-dblpffxdgda",
+   "name": "Yu Kong",
+   "aliases": [],
+   "dblp": [
+    "55/3630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-chiang-frank-wang-dblpdaxbgja",
+   "name": "Yu-Chiang Frank Wang",
+   "aliases": [],
+   "dblp": [
+    "30/1690"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuhao-song-dblpbbjxbedh",
+   "name": "Yuhao Song",
+   "aliases": [],
+   "dblp": [
+    "119/1437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yun-raymond-fu-dblpbfdxccje",
+   "name": "Yun Raymond Fu",
+   "aliases": [],
+   "dblp": [
+    "153/2294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yusuke-mitarai-dblphfxdjgj",
+   "name": "Yusuke Mitarai",
+   "aliases": [],
+   "dblp": [
+    "75/3969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenjiang-miao-dblpjixgagh",
+   "name": "Zhenjiang Miao",
+   "aliases": [],
+   "dblp": [
+    "98/6067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhigang-luo-dblpacxcadj",
+   "name": "Zhigang Luo",
+   "aliases": [],
+   "dblp": [
+    "02/2039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhuo-chen-dblpcjxgejh",
+   "name": "Zhuo Chen",
+   "aliases": [],
+   "dblp": [
+    "29/6497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liang-wang-dblpfgxeejjyb",
+   "name": "Liang Wang",
+   "aliases": [],
+   "dblp": [
+    "56/4499-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ling-shao-dblphfxbcib",
+   "name": "Ling Shao",
+   "aliases": [],
+   "dblp": [
+    "75/1281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-s-huang-dblphxthomasshuang",
+   "name": "Thomas S. Huang",
+   "aliases": [],
+   "dblp": [
+    "h/ThomasSHuang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tieniu-tan-dblptxtieniutan",
+   "name": "Tieniu Tan",
+   "aliases": [],
+   "dblp": [
+    "t/TieniuTan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "vectar2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Atomic Action Features: A New Feature for Action Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:qiang-zhou-dblpedxdbic",
+     "as_printed": "Qiang Zhou"
+    },
+    {
+     "id": "name:gang-wang-dblphbxecjcybc",
+     "as_printed": "Gang Wang"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Spatio-temporal SIFT and Its Application to Human Action Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manal-al-ghamdi-dblpbbjxbefb",
+     "as_printed": "Manal Al Ghamdi"
+    },
+    {
+     "id": "name:lei-zhang-dblpjhxihae",
+     "as_printed": "Lei Zhang"
+    },
+    {
+     "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+     "as_printed": "Yoshihiko Gotoh"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Statistics of Pairwise Co-occurring Local Spatio-temporal Features for Human Action Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:piotr-tadeusz-bilinski-dblpgixbabhc",
+     "as_printed": "Piotr Tadeusz Bilinski"
+    },
+    {
+     "id": "name:francois-bremond-dblpjaxgebi",
+     "as_printed": "François Brémond"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Visual Code-Sentences: A New Video Representation Based on Image Descriptor Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yusuke-mitarai-dblphfxdjgj",
+     "as_printed": "Yusuke Mitarai"
+    },
+    {
+     "id": "name:masakazu-matsugu-dblpgjxbdhf",
+     "as_printed": "Masakazu Matsugu"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:004",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Action Recognition Robust to Background Clutter by Using Stereo Vision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jordi-sanchez-riera-dblphdxbeef",
+     "as_printed": "Jordi Sanchez-Riera"
+    },
+    {
+     "id": "name:jan-cech-dblphexceda",
+     "as_printed": "Jan Cech"
+    },
+    {
+     "id": "name:radu-horaud-dblpfjxcajh",
+     "as_printed": "Radu Horaud"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:005",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Recognizing Actions across Cameras by Exploring the Correlated Subspace",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chun-hao-huang-dblpcijxhccd",
+     "as_printed": "Chun-Hao Huang"
+    },
+    {
+     "id": "name:yi-ren-yeh-dblpebxeida",
+     "as_printed": "Yi-Ren Yeh"
+    },
+    {
+     "id": "name:yu-chiang-frank-wang-dblpdaxbgja",
+     "as_printed": "Yu-Chiang Frank Wang"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:006",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Chinese Shadow Puppetry with an Interactive Interface Using the Kinect Sensor",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hui-zhang-dblpbibxciegygc",
+     "as_printed": "Hui Zhang"
+    },
+    {
+     "id": "name:yuhao-song-dblpbbjxbedh",
+     "as_printed": "Yuhao Song"
+    },
+    {
+     "id": "name:zhuo-chen-dblpcjxgejh",
+     "as_printed": "Zhuo Chen"
+    },
+    {
+     "id": "name:ji-cai-dblpafxdgba",
+     "as_printed": "Ji Cai"
+    },
+    {
+     "id": "name:ke-lu-dblpddxbcfe",
+     "as_printed": "Ke Lu"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:007",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Group Dynamics and Multimodal Interaction Modeling Using a Smart Digital Signage",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tony-tung-dblpfexbajh",
+     "as_printed": "Tony Tung"
+    },
+    {
+     "id": "name:randy-gomez-dblpeexcbcc",
+     "as_printed": "Randy Gomez"
+    },
+    {
+     "id": "name:tatsuya-kawahara-dblpjcxgdf",
+     "as_printed": "Tatsuya Kawahara"
+    },
+    {
+     "id": "name:takashi-matsuyama-dblphaxddaj",
+     "as_printed": "Takashi Matsuyama"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:008",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Automated Textual Descriptions for a Wide Range of Video Events with 48 Human Actions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:patrick-hanckmann-dblpdaxjgif",
+     "as_printed": "Patrick Hanckmann"
+    },
+    {
+     "id": "name:klamer-schutte-dblpghxdacd",
+     "as_printed": "Klamer Schutte"
+    },
+    {
+     "id": "name:gertjan-j-burghouts-dblpiexcagb",
+     "as_printed": "Gertjan J. Burghouts"
+    }
+   ]
+  },
+  {
+   "id": "vectar2012:009",
+   "edition": 1,
+   "year": 2012,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vectar2012:010",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tieniu-tan-dblptxtieniutan",
+     "as_printed": "Tieniu Tan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ling-shao-dblphfxbcib",
+     "as_printed": "Ling Shao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jianguo-zhang-dblpjaxgebfyb",
+     "as_printed": "Jianguo Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:liang-wang-dblpfgxeejjyb",
+     "as_printed": "Liang Wang",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:000",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Grading Tai Chi Performance in Competition with RGBD Sensors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hui-zhang-dblpbibxciegygc",
+     "as_printed": "Hui Zhang"
+    },
+    {
+     "id": "name:haipeng-guo-dblpejxebhj",
+     "as_printed": "Haipeng Guo"
+    },
+    {
+     "id": "name:chaoyun-liang-dblpbbjxhgbi",
+     "as_printed": "Chaoyun Liang"
+    },
+    {
+     "id": "name:ximin-yan-dblpbgaxdhbd",
+     "as_printed": "Ximin Yan"
+    },
+    {
+     "id": "name:jun-liu-dblpjfxdhdg",
+     "as_printed": "Jun Liu"
+    },
+    {
+     "id": "name:jie-weng-dblpbgaxdhfh",
+     "as_printed": "Jie Weng"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:001",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Human Action Recognition by Random Features and Hand-Crafted Features: A Comparative Study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:haocheng-shen-dblpbgaxdgbd",
+     "as_printed": "Haocheng Shen"
+    },
+    {
+     "id": "name:jianguo-zhang-dblpjaxgebfyb",
+     "as_printed": "Jianguo Zhang"
+    },
+    {
+     "id": "name:hui-zhang-dblpbibxciegygc",
+     "as_printed": "Hui Zhang"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:002",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Modeling Supporting Regions for Close Human Interaction Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-kong-dblpffxdgda",
+     "as_printed": "Yu Kong"
+    },
+    {
+     "id": "name:yun-fu-dblpaaxfibfyb",
+     "as_printed": "Yun Fu"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:003",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Camera Calibration and Shape Recovery from Videos of Two Mirrors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:quanxin-chen-dblpbcgxhhae",
+     "as_printed": "Quanxin Chen"
+    },
+    {
+     "id": "name:hui-zhang-dblpbibxciegygc",
+     "as_printed": "Hui Zhang"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:004",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Efficient Online Spatio-Temporal Filtering for Video Event Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xinchen-yan-dblpbgaxciah",
+     "as_printed": "Xinchen Yan"
+    },
+    {
+     "id": "name:junsong-yuan-dblpecxdddc",
+     "as_printed": "Junsong Yuan"
+    },
+    {
+     "id": "name:hui-liang-dblpbgxgfabyd",
+     "as_printed": "Hui Liang"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:005",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Learning Spatio-Temporal Features for Action Recognition with Modified Hidden Conditional Random Field",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wanru-xu-dblpbeaxghbg",
+     "as_printed": "Wanru Xu"
+    },
+    {
+     "id": "name:zhenjiang-miao-dblpjixgagh",
+     "as_printed": "Zhenjiang Miao"
+    },
+    {
+     "id": "name:jian-zhang-dblpahxdbeyc",
+     "as_printed": "Jian Zhang"
+    },
+    {
+     "id": "name:yi-tian-dblpjixbhhe",
+     "as_printed": "Yi Tian"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:006",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Activity Recognition in Still Images with Transductive Non-negative Matrix Factorization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:naiyang-guan-dblpchxjjff",
+     "as_printed": "Naiyang Guan"
+    },
+    {
+     "id": "name:dacheng-tao-dblpegxddjb",
+     "as_printed": "Dacheng Tao"
+    },
+    {
+     "id": "name:long-lan-dblpbcexcbdg",
+     "as_printed": "Long Lan"
+    },
+    {
+     "id": "name:zhigang-luo-dblpacxcadj",
+     "as_printed": "Zhigang Luo"
+    },
+    {
+     "id": "name:xuejun-yang-dblpjixgehi",
+     "as_printed": "Xuejun Yang"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:007",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Mode-Driven Volume Analysis Based on Correlation of Time Series",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chengcheng-jia-dblpbejxbcha",
+     "as_printed": "Chengcheng Jia"
+    },
+    {
+     "id": "name:wei-pang-dblpcbxcicdyb",
+     "as_printed": "Wei Pang"
+    },
+    {
+     "id": "name:yun-raymond-fu-dblpbfdxccje",
+     "as_printed": "Yun Raymond Fu"
+    }
+   ]
+  },
+  {
+   "id": "vectar2014:008",
+   "edition": 2,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vectar2014:009",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tieniu-tan-dblptxtieniutan",
+     "as_printed": "Tieniu Tan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yun-fu-dblpaaxfibfyb",
+     "as_printed": "Yun Raymond Fu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ling-shao-dblphfxbcib",
+     "as_printed": "Ling Shao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jianguo-zhang-dblpjaxgebfyb",
+     "as_printed": "Jianguo Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:liang-wang-dblpfgxeejjyb",
+     "as_printed": "Liang Wang",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

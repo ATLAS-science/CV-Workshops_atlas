@@ -1,0 +1,2119 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "hciw",
+  "short": "HCI (computer vision)",
+  "name": "International Workshop on Human-Computer Interaction (Computer Vision in Human-Computer Interaction)",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/hciw/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2004,
+   "dates": "May 11-14, 2004",
+   "place": "Prague, Czech Republic",
+   "web": "https://link.springer.com/book/10.1007/b97917",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2006,
+   "dates": "May 7-13, 2006",
+   "place": "Graz, Austria",
+   "web": "https://link.springer.com/book/10.1007/11754336",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:michael-s-lew-dblpdbxjjc",
+   "name": "Michael S. Lew",
+   "aliases": [],
+   "dblp": [
+    "31/992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicu-sebe-dblpcaxdfbj",
+   "name": "Nicu Sebe",
+   "aliases": [],
+   "dblp": [
+    "20/3519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haizhou-ai-dblpaxhaizhouai",
+   "name": "Haizhou Ai",
+   "aliases": [],
+   "dblp": [
+    "a/HaizhouAi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shihong-lao-dblpiixfchd",
+   "name": "Shihong Lao",
+   "aliases": [],
+   "dblp": [
+    "88/5273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xueyin-lin-dblpfexebji",
+   "name": "Xueyin Lin",
+   "aliases": [],
+   "dblp": [
+    "54/4198"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-s-huang-dblphxthomasshuang",
+   "name": "Thomas S. Huang",
+   "aliases": [],
+   "dblp": [
+    "h/ThomasSHuang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-warwick-dblpaexcihc",
+   "name": "Kevin Warwick",
+   "aliases": [],
+   "dblp": [
+    "04/2872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-enis-cetin-dblphexggae",
+   "name": "A. Enis Çetin",
+   "aliases": [],
+   "dblp": [
+    "74/6604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akira-onozawa-dblpfcxeaci",
+   "name": "Akira Onozawa",
+   "aliases": [],
+   "dblp": [
+    "52/4028"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akira-utsumi-dblpabxdajh",
+   "name": "Akira Utsumi",
+   "aliases": [],
+   "dblp": [
+    "01/3097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-prati-dblppxandreaprati",
+   "name": "Andrea Prati",
+   "aliases": [],
+   "dblp": [
+    "p/AndreaPrati"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonis-a-argyros-dblpibxdhbf",
+   "name": "Antonis A. Argyros",
+   "aliases": [],
+   "dblp": [
+    "81/3715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arasanathan-thayananthan-dblpjaxfjhf",
+   "name": "Arasanathan Thayananthan",
+   "aliases": [],
+   "dblp": [
+    "90/5975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:attila-licsar-dblpgjxchgg",
+   "name": "Attila Licsár",
+   "aliases": [],
+   "dblp": [
+    "69/2766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:axel-pinz-dblpaaxffjf",
+   "name": "Axel Pinz",
+   "aliases": [],
+   "dblp": [
+    "00/5595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:b-ugur-toreyin-dblpidxchjj",
+   "name": "B. Ugur Töreyin",
+   "aliases": [],
+   "dblp": [
+    "83/2799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjoern-stenger-dblpsxbstenger",
+   "name": "Bjoern Stenger",
+   "aliases": [],
+   "dblp": [
+    "s/BStenger"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chang-choi-dblpgbxhace",
+   "name": "Chang Choi",
+   "aliases": [],
+   "dblp": [
+    "61/7024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chang-huang-dblpbhxcceb",
+   "name": "Chang Huang",
+   "aliases": [],
+   "dblp": [
+    "17/2241"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changsheng-xu-dblpifxbdab",
+   "name": "Changsheng Xu",
+   "aliases": [],
+   "dblp": [
+    "85/1301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengzhi-fang-dblpcjxehjh",
+   "name": "Chengzhi Fang",
+   "aliases": [],
+   "dblp": [
+    "29/4797"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chun-chen-dblpahxebicyaaab",
+   "name": "Chun Chen",
+   "aliases": [],
+   "dblp": [
+    "07/4182-0001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daijin-kim-dblpkxdaijinkim",
+   "name": "Daijin Kim",
+   "aliases": [],
+   "dblp": [
+    "k/DaijinKim"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:egon-l-van-den-broek-dblpebxha",
+   "name": "Egon L. van den Broek",
+   "aliases": [],
+   "dblp": [
+    "41/70"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eiichi-hosoya-dblphdxbfgf",
+   "name": "Eiichi Hosoya",
+   "aliases": [],
+   "dblp": [
+    "73/1565"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emanuele-perini-dblpfgxeagh",
+   "name": "Emanuele Perini",
+   "aliases": [],
+   "dblp": [
+    "56/4067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-sung-dblpgdxcefc",
+   "name": "Eric Sung",
+   "aliases": [],
+   "dblp": [
+    "63/2452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fadi-dornaika-dblpidxecia",
+   "name": "Fadi Dornaika",
+   "aliases": [],
+   "dblp": [
+    "83/4280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gengyu-ma-dblpgixdba",
+   "name": "Gengyu Ma",
+   "aliases": [],
+   "dblp": [
+    "68/310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerald-schweighofer-dblpcfxcbb",
+   "name": "Gerald Schweighofer",
+   "aliases": [],
+   "dblp": [
+    "25/211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guangyu-zhu-dblphexcgheyc",
+   "name": "Guangyu Zhu",
+   "aliases": [],
+   "dblp": [
+    "74/2674-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hagbae-kim-dblpfexfeed",
+   "name": "Hagbae Kim",
+   "aliases": [],
+   "dblp": [
+    "54/5443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannes-siegl-dblpdixgcfh",
+   "name": "Hannes Siegl",
+   "aliases": [],
+   "dblp": [
+    "38/6257"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hidenori-sato-dblpcbxcccd",
+   "name": "Hidenori Sato",
+   "aliases": [],
+   "dblp": [
+    "21/2223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hirotake-yamazoe-dblpedxebba",
+   "name": "Hirotake Yamazoe",
+   "aliases": [],
+   "dblp": [
+    "43/4110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hisao-nojima-dblpbgxggge",
+   "name": "Hisao Nojima",
+   "aliases": [],
+   "dblp": [
+    "16/6664"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyeonjoon-moon-dblpijxfifc",
+   "name": "Hyeonjoon Moon",
+   "aliases": [],
+   "dblp": [
+    "89/5852"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyung-soo-lee-dblpbaxeedb",
+   "name": "Hyung-Soo Lee",
+   "aliases": [],
+   "dblp": [
+    "10/4431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ikuko-shimizu-okatani-dblpchxcbifyb",
+   "name": "Ikuko Shimizu Okatani",
+   "aliases": [],
+   "dblp": [
+    "27/2185-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ikuo-harada-dblpcaxceie",
+   "name": "Ikuo Harada",
+   "aliases": [],
+   "dblp": [
+    "20/2484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-kleindienst-dblphjxgjig",
+   "name": "Jan Kleindienst",
+   "aliases": [],
+   "dblp": [
+    "79/6986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-sedivy-dblpbixgghi",
+   "name": "Jan Sedivý",
+   "aliases": [],
+   "dblp": [
+    "18/6678"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-van-herk-dblpjdxdhac",
+   "name": "Jan van Herk",
+   "aliases": [],
+   "dblp": [
+    "93/3702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiajun-bu-dblpfaxdbeh",
+   "name": "Jiajun Bu",
+   "aliases": [],
+   "dblp": [
+    "50/3147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-gang-wang-dblpeaxfdadyb",
+   "name": "Jian-Gang Wang",
+   "aliases": [],
+   "dblp": [
+    "40/5303-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jong-weon-lee-dblpaixhbii",
+   "name": "Jong Weon Lee",
+   "aliases": [],
+   "dblp": [
+    "08/7188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joyce-h-d-m-westerink-dblpeixccgb",
+   "name": "Joyce H. D. M. Westerink",
+   "aliases": [],
+   "dblp": [
+    "48/2261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juyang-weng-dblpwxjuyangweng",
+   "name": "Juyang Weng",
+   "aliases": [],
+   "dblp": [
+    "w/JuyangWeng"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorgen-ahlberg-dblpaxjorgenahlberg",
+   "name": "Jörgen Ahlberg",
+   "aliases": [],
+   "dblp": [
+    "a/JorgenAhlberg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-nickel-dblphexcfag",
+   "name": "Kai Nickel",
+   "aliases": [],
+   "dblp": [
+    "74/2506"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kazuhiko-sumi-dblpiixbccb",
+   "name": "Kazuhiko Sumi",
+   "aliases": [],
+   "dblp": [
+    "88/1221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kees-tuinenbreijer-dblpaaxgaj",
+   "name": "Kees Tuinenbreijer",
+   "aliases": [],
+   "dblp": [
+    "00/609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuniaki-uehara-dblphhxiai",
+   "name": "Kuniaki Uehara",
+   "aliases": [],
+   "dblp": [
+    "77/808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ladislav-seredi-dblpcexcghb",
+   "name": "Ladislav Serédi",
+   "aliases": [],
+   "dblp": [
+    "24/2671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-bai-dblpbxlibai",
+   "name": "Li Bai",
+   "aliases": [],
+   "dblp": [
+    "b/LiBai"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-zhang-dblpijxfjjc",
+   "name": "Li Zhang",
+   "aliases": [],
+   "dblp": [
+    "89/5992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucian-andrei-gheorghe-dblpdhxbgag",
+   "name": "Lucian Andrei Gheorghe",
+   "aliases": [],
+   "dblp": [
+    "37/1606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manolis-i-a-lourakis-dblpdgxbbbh",
+   "name": "Manolis I. A. Lourakis",
+   "aliases": [],
+   "dblp": [
+    "36/1117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-gasson-dblpbhxeffe",
+   "name": "Mark Gasson",
+   "aliases": [],
+   "dblp": [
+    "17/4554"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marleen-h-schut-dblpdbxfacg",
+   "name": "Marleen H. Schut",
+   "aliases": [],
+   "dblp": [
+    "31/5026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-tosas-dblpbbxedbc",
+   "name": "Martin Tosas",
+   "aliases": [],
+   "dblp": [
+    "11/4312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masahiko-yachida-dblpcdxfddc",
+   "name": "Masahiko Yachida",
+   "aliases": [],
+   "dblp": [
+    "23/5332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miki-kitabata-dblpgcxbhj",
+   "name": "Miki Kitabata",
+   "aliases": [],
+   "dblp": [
+    "62/179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingli-song-dblphbxfddd",
+   "name": "Mingli Song",
+   "aliases": [],
+   "dblp": [
+    "71/5333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miyoung-cho-dblpihxbedd",
+   "name": "Miyoung Cho",
+   "aliases": [],
+   "dblp": [
+    "87/1433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:myunggwon-hwang-dblpabxfced",
+   "name": "Myunggwon Hwang",
+   "aliases": [],
+   "dblp": [
+    "01/5243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nishimura-takuichi-dblpdgxgebj",
+   "name": "Nishimura Takuichi",
+   "aliases": [],
+   "dblp": [
+    "36/6419"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nobuji-tetsutani-dblpfexdjih",
+   "name": "Nobuji Tetsutani",
+   "aliases": [],
+   "dblp": [
+    "54/3987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pankoo-kim-dblpkxpankookim",
+   "name": "Pankoo Kim",
+   "aliases": [],
+   "dblp": [
+    "k/PanKooKim"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-cohen-dblpiixcaje",
+   "name": "Paul Cohen",
+   "aliases": [],
+   "dblp": [
+    "88/2094"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-h-s-torr-dblptxphiliphstorr",
+   "name": "Philip H. S. Torr",
+   "aliases": [],
+   "dblp": [
+    "t/PhilipHSTorr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qi-wu-dblpjgxdeegybe",
+   "name": "Qi Wu",
+   "aliases": [],
+   "dblp": [
+    "96/3446-14"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qingming-huang-dblpgixedii",
+   "name": "Qingming Huang",
+   "aliases": [],
+   "dblp": [
+    "68/4388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+   "name": "Rainer Stiefelhagen",
+   "aliases": [],
+   "dblp": [
+    "31/4699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rita-cucchiara-dblpcxritacucchiara",
+   "name": "Rita Cucchiara",
+   "aliases": [],
+   "dblp": [
+    "c/RitaCucchiara"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-cipolla-dblpcxrobertocipolla",
+   "name": "Roberto Cipolla",
+   "aliases": [],
+   "dblp": [
+    "c/RobertoCipolla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronda-venkateswarlu-dblphexfahe",
+   "name": "Ronda Venkateswarlu",
+   "aliases": [],
+   "dblp": [
+    "74/5074"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seungbin-moon-dblpgcxbiia",
+   "name": "Seungbin Moon",
+   "aliases": [],
+   "dblp": [
+    "62/1880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sidan-du-dblpccxghab",
+   "name": "Sidan Du",
+   "aliases": [],
+   "dblp": [
+    "22/6701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-soria-dblpeixcdec",
+   "name": "Simone Soria",
+   "aliases": [],
+   "dblp": [
+    "48/2342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sotaro-tsukizawa-dblpicxgjbg",
+   "name": "Sotaro Tsukizawa",
+   "aliases": [],
+   "dblp": [
+    "82/6916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sunkyoung-baek-dblpbixcbc",
+   "name": "Sunkyoung Baek",
+   "aliases": [],
+   "dblp": [
+    "18/212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taehwa-hong-dblpdixccaa",
+   "name": "Taehwa Hong",
+   "aliases": [],
+   "dblp": [
+    "38/2200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takashi-matsuyama-dblphaxddaj",
+   "name": "Takashi Matsuyama",
+   "aliases": [],
+   "dblp": [
+    "70/3309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tamas-sziranyi-dblpicxfeae",
+   "name": "Tamás Szirányi",
+   "aliases": [],
+   "dblp": [
+    "82/5404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theo-gevers-dblpbcxggaa",
+   "name": "Theo Gevers",
+   "aliases": [],
+   "dblp": [
+    "12/6600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-macek-dblphjxccfj",
+   "name": "Tomás Macek",
+   "aliases": [],
+   "dblp": [
+    "79/2259"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ugur-gudukbay-dblpcgxedbc",
+   "name": "Ugur Güdükbay",
+   "aliases": [],
+   "dblp": [
+    "26/4312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-paquin-dblpbhxbbjc",
+   "name": "Vincent Paquin",
+   "aliases": [],
+   "dblp": [
+    "17/1192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-xue-dblphfxdieb",
+   "name": "Wei Xue",
+   "aliases": [],
+   "dblp": [
+    "75/3841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-gao-dblpgxwengao",
+   "name": "Wen Gao",
+   "aliases": [],
+   "dblp": [
+    "g/WenGao"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiao-huang-dblpcfxgjc",
+   "name": "Xiao Huang",
+   "aliases": [],
+   "dblp": [
+    "25/692"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yafei-sun-dblpfgxccbb",
+   "name": "Yafei Sun",
+   "aliases": [],
+   "dblp": [
+    "56/2211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yangzhou-du-dblpeaxjfb",
+   "name": "Yangzhou Du",
+   "aliases": [],
+   "dblp": [
+    "40/951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yigithan-dedeoglu-dblpiaxehh",
+   "name": "Yigithan Dedeoglu",
+   "aliases": [],
+   "dblp": [
+    "80/477"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yingxian-ye-dblpedxfbjc",
+   "name": "Yingxian Ye",
+   "aliases": [],
+   "dblp": [
+    "43/5192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yong-guk-kim-dblpaexbidb",
+   "name": "Yong-Guk Kim",
+   "aliases": [],
+   "dblp": [
+    "04/1831"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshihiro-ban-dblpefxbfhi",
+   "name": "Yoshihiro Ban",
+   "aliases": [],
+   "dblp": [
+    "45/1578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuan-li-dblpigxgbjgycc",
+   "name": "Yuan Li",
+   "aliases": [],
+   "dblp": [
+    "86/6196-22"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aphrodite-galata-dblpdbxeeca",
+   "name": "Aphrodite Galata",
+   "aliases": [],
+   "dblp": [
+    "31/4420"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:branislav-kisacanin-dblpijxdebb",
+   "name": "Branislav Kisacanin",
+   "aliases": [],
+   "dblp": [
+    "89/3411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mathias-kolsch-dblphixgbac",
+   "name": "Mathias Kölsch",
+   "aliases": [],
+   "dblp": [
+    "78/6102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladimir-pavlovic-dblpjixcfag",
+   "name": "Vladimir Pavlovic",
+   "aliases": [],
+   "dblp": [
+    "98/2506"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "hciw2004:000",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "The State-of-the-Art in Human-Computer Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe"
+    },
+    {
+     "id": "name:michael-s-lew-dblpdbxjjc",
+     "as_printed": "Michael S. Lew"
+    },
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:001",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Practical Interface Experiments with Implant Technology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-warwick-dblpaexcihc",
+     "as_printed": "Kevin Warwick"
+    },
+    {
+     "id": "name:mark-gasson-dblpbhxeffe",
+     "as_printed": "Mark Gasson"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:002",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Motivational System for Human-Robot Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiao-huang-dblpcfxgjc",
+     "as_printed": "Xiao Huang"
+    },
+    {
+     "id": "name:juyang-weng-dblpwxjuyangweng",
+     "as_printed": "Juyang Weng"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:003",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Real-Time Person Tracking and Pointing Gesture Recognition for Human-Robot Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kai-nickel-dblphexcfag",
+     "as_printed": "Kai Nickel"
+    },
+    {
+     "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+     "as_printed": "Rainer Stiefelhagen"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:004",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "A Vision-Based Gestural Guidance Interface for Mobile Robotic Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-paquin-dblpbhxbbjc",
+     "as_printed": "Vincent Paquin"
+    },
+    {
+     "id": "name:paul-cohen-dblpiixcaje",
+     "as_printed": "Paul Cohen"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:005",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Virtual Touch Screen for Mixed Reality",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-tosas-dblpbbxedbc",
+     "as_printed": "Martin Tosas"
+    },
+    {
+     "id": "name:li-bai-dblpbxlibai",
+     "as_printed": "Li Bai"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:006",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Typical Sequences Extraction and Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gengyu-ma-dblpgixdba",
+     "as_printed": "Gengyu Ma"
+    },
+    {
+     "id": "name:xueyin-lin-dblpfexebji",
+     "as_printed": "Xueyin Lin"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:007",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Arm-Pointer: 3D Pointing Interface for Real-World Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eiichi-hosoya-dblphdxbfgf",
+     "as_printed": "Eiichi Hosoya"
+    },
+    {
+     "id": "name:hidenori-sato-dblpcbxcccd",
+     "as_printed": "Hidenori Sato"
+    },
+    {
+     "id": "name:miki-kitabata-dblpgcxbhj",
+     "as_printed": "Miki Kitabata"
+    },
+    {
+     "id": "name:ikuo-harada-dblpcaxceie",
+     "as_printed": "Ikuo Harada"
+    },
+    {
+     "id": "name:hisao-nojima-dblpbgxggge",
+     "as_printed": "Hisao Nojima"
+    },
+    {
+     "id": "name:akira-onozawa-dblpfcxeaci",
+     "as_printed": "Akira Onozawa"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:008",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Hand Gesture Recognition in Camera-Projector System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:attila-licsar-dblpgjxchgg",
+     "as_printed": "Attila Licsár"
+    },
+    {
+     "id": "name:tamas-sziranyi-dblpicxfeae",
+     "as_printed": "Tamás Szirányi"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:009",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Authentic Emotion Detection in Real-Time Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yafei-sun-dblpfgxccbb",
+     "as_printed": "Yafei Sun"
+    },
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe"
+    },
+    {
+     "id": "name:michael-s-lew-dblpdbxjjc",
+     "as_printed": "Michael S. Lew"
+    },
+    {
+     "id": "name:theo-gevers-dblpbcxggaa",
+     "as_printed": "Theo Gevers"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:010",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Hand Pose Estimation Using Hierarchical Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bjoern-stenger-dblpsxbstenger",
+     "as_printed": "Bjoern Stenger"
+    },
+    {
+     "id": "name:arasanathan-thayananthan-dblpjaxfjhf",
+     "as_printed": "Arasanathan Thayananthan"
+    },
+    {
+     "id": "name:philip-h-s-torr-dblptxphiliphstorr",
+     "as_printed": "Philip H. S. Torr"
+    },
+    {
+     "id": "name:roberto-cipolla-dblpcxrobertocipolla",
+     "as_printed": "Roberto Cipolla"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:011",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Exploring Interactions Specific to Mixed Reality 3D Modeling Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lucian-andrei-gheorghe-dblpdhxbgag",
+     "as_printed": "Lucian Andrei Gheorghe"
+    },
+    {
+     "id": "name:yoshihiro-ban-dblpefxbfhi",
+     "as_printed": "Yoshihiro Ban"
+    },
+    {
+     "id": "name:kuniaki-uehara-dblphhxiai",
+     "as_printed": "Kuniaki Uehara"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:012",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "3D Digitization of a Hand-Held Object with a Wearable Vision Sensor",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sotaro-tsukizawa-dblpicxgjbg",
+     "as_printed": "Sotaro Tsukizawa"
+    },
+    {
+     "id": "name:kazuhiko-sumi-dblpiixbccb",
+     "as_printed": "Kazuhiko Sumi"
+    },
+    {
+     "id": "name:takashi-matsuyama-dblphaxddaj",
+     "as_printed": "Takashi Matsuyama"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:013",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Location-Based Information Support System Using Multiple Cameras and LED Light Sources with the Compact Battery-Less Information Terminal (CoBIT)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ikuko-shimizu-okatani-dblpchxcbifyb",
+     "as_printed": "Ikuko Shimizu Okatani"
+    },
+    {
+     "id": "name:nishimura-takuichi-dblpdgxgebj",
+     "as_printed": "Nishimura Takuichi"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:014",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Djinn: Interaction Framework for Home Environment Using Speech and Vision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-kleindienst-dblphjxgjig",
+     "as_printed": "Jan Kleindienst"
+    },
+    {
+     "id": "name:tomas-macek-dblphjxccfj",
+     "as_printed": "Tomás Macek"
+    },
+    {
+     "id": "name:ladislav-seredi-dblpcexcghb",
+     "as_printed": "Ladislav Serédi"
+    },
+    {
+     "id": "name:jan-sedivy-dblpbixgghi",
+     "as_printed": "Jan Sedivý"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:015",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "A Novel Wearable System for Capturing User View Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hirotake-yamazoe-dblpedxebba",
+     "as_printed": "Hirotake Yamazoe"
+    },
+    {
+     "id": "name:akira-utsumi-dblpabxdajh",
+     "as_printed": "Akira Utsumi"
+    },
+    {
+     "id": "name:nobuji-tetsutani-dblpfexdjih",
+     "as_printed": "Nobuji Tetsutani"
+    },
+    {
+     "id": "name:masahiko-yachida-dblpcdxfddc",
+     "as_printed": "Masahiko Yachida"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:016",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "An AR Human Computer Interface for Object Localization in a Cognitive Vision Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hannes-siegl-dblpdixgcfh",
+     "as_printed": "Hannes Siegl"
+    },
+    {
+     "id": "name:gerald-schweighofer-dblpcfxcbb",
+     "as_printed": "Gerald Schweighofer"
+    },
+    {
+     "id": "name:axel-pinz-dblpaaxffjf",
+     "as_printed": "Axel Pinz"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:017",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "EM Enhancement of 3D Head Pose Estimated by Perspective Invariance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jian-gang-wang-dblpeaxfdadyb",
+     "as_printed": "Jian-Gang Wang"
+    },
+    {
+     "id": "name:eric-sung-dblpgdxcefc",
+     "as_printed": "Eric Sung"
+    },
+    {
+     "id": "name:ronda-venkateswarlu-dblphexfahe",
+     "as_printed": "Ronda Venkateswarlu"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:018",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Multi-View Face Image Synthesis Using Factorization Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yangzhou-du-dblpeaxjfb",
+     "as_printed": "Yangzhou Du"
+    },
+    {
+     "id": "name:xueyin-lin-dblpfexebji",
+     "as_printed": "Xueyin Lin"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:019",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Pose Invariant Face Recognition Using Linear Pose Transformation in Feature Space",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hyung-soo-lee-dblpbaxeedb",
+     "as_printed": "Hyung-Soo Lee"
+    },
+    {
+     "id": "name:daijin-kim-dblpkxdaijinkim",
+     "as_printed": "Daijin Kim"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:020",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Model-Based Head and Facial Motion Tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fadi-dornaika-dblpidxecia",
+     "as_printed": "Fadi Dornaika"
+    },
+    {
+     "id": "name:jorgen-ahlberg-dblpaxjorgenahlberg",
+     "as_printed": "Jörgen Ahlberg"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:021",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hciw2004:022",
+   "edition": 1,
+   "year": 2004,
+   "kind": "keynote",
+   "title": "Keynote address",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kevin-warwick-dblpaexcihc",
+     "as_printed": "Kevin Warwick"
+    }
+   ]
+  },
+  {
+   "id": "hciw2004:023",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hciw2004:024",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-s-lew-dblpdbxjjc",
+     "as_printed": "Michael S. Lew",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:000",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Robust Face Alignment Based on Hierarchical Classifier Network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-zhang-dblpijxfjjc",
+     "as_printed": "Li Zhang"
+    },
+    {
+     "id": "name:haizhou-ai-dblpaxhaizhouai",
+     "as_printed": "Haizhou Ai"
+    },
+    {
+     "id": "name:shihong-lao-dblpiixfchd",
+     "as_printed": "Shihong Lao"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:001",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "EigenExpress Approach in Recognition of Facial Expression Using GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:qi-wu-dblpjgxdeegybe",
+     "as_printed": "Qi Wu"
+    },
+    {
+     "id": "name:mingli-song-dblphbxfddd",
+     "as_printed": "Mingli Song"
+    },
+    {
+     "id": "name:jiajun-bu-dblpfaxdbeh",
+     "as_printed": "Jiajun Bu"
+    },
+    {
+     "id": "name:chun-chen-dblpahxebicyaaab",
+     "as_printed": "Chun Chen"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:002",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Face Representation Method Using Pixel-to-Vertex Map (PVM) for 3D Model Based Face Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:taehwa-hong-dblpdixccaa",
+     "as_printed": "Taehwa Hong"
+    },
+    {
+     "id": "name:hagbae-kim-dblpfexfeed",
+     "as_printed": "Hagbae Kim"
+    },
+    {
+     "id": "name:hyeonjoon-moon-dblpijxfifc",
+     "as_printed": "Hyeonjoon Moon"
+    },
+    {
+     "id": "name:yong-guk-kim-dblpaexbidb",
+     "as_printed": "Yong-Guk Kim"
+    },
+    {
+     "id": "name:jong-weon-lee-dblpaixhbii",
+     "as_printed": "Jong Weon Lee"
+    },
+    {
+     "id": "name:seungbin-moon-dblpgcxbiia",
+     "as_printed": "Seungbin Moon"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:003",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Robust Head Tracking with Particles Based on Multiple Cues Fusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuan-li-dblpigxgbjgycc",
+     "as_printed": "Yuan Li"
+    },
+    {
+     "id": "name:haizhou-ai-dblpaxhaizhouai",
+     "as_printed": "Haizhou Ai"
+    },
+    {
+     "id": "name:chang-huang-dblpbhxcceb",
+     "as_printed": "Chang Huang"
+    },
+    {
+     "id": "name:shihong-lao-dblpiixfchd",
+     "as_printed": "Shihong Lao"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:004",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Vision-Based Interpretation of Hand Gestures for Remote Control of a Computer Mouse",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antonis-a-argyros-dblpibxdhbf",
+     "as_printed": "Antonis A. Argyros"
+    },
+    {
+     "id": "name:manolis-i-a-lourakis-dblpdgxbbbh",
+     "as_printed": "Manolis I. A. Lourakis"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:005",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Computing Emotion Awareness Through Facial Electromyography",
+   "session": "",
+   "people": [
+    {
+     "id": "name:egon-l-van-den-broek-dblpebxha",
+     "as_printed": "Egon L. van den Broek"
+    },
+    {
+     "id": "name:marleen-h-schut-dblpdbxfacg",
+     "as_printed": "Marleen H. Schut"
+    },
+    {
+     "id": "name:joyce-h-d-m-westerink-dblpeixccgb",
+     "as_printed": "Joyce H. D. M. Westerink"
+    },
+    {
+     "id": "name:jan-van-herk-dblpjdxdhac",
+     "as_printed": "Jan van Herk"
+    },
+    {
+     "id": "name:kees-tuinenbreijer-dblpaaxgaj",
+     "as_printed": "Kees Tuinenbreijer"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:006",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Silhouette-Based Method for Object Classification and Human Action Recognition in Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yigithan-dedeoglu-dblpiaxehh",
+     "as_printed": "Yigithan Dedeoglu"
+    },
+    {
+     "id": "name:b-ugur-toreyin-dblpidxchjj",
+     "as_printed": "B. Ugur Töreyin"
+    },
+    {
+     "id": "name:ugur-gudukbay-dblpcgxedbc",
+     "as_printed": "Ugur Güdükbay"
+    },
+    {
+     "id": "name:a-enis-cetin-dblphexggae",
+     "as_printed": "A. Enis Çetin"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:007",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Voice Activity Detection Using Wavelet-Based Multiresolution Spectrum and Support Vector Machines and Audio Mixing Algorithm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-xue-dblphfxdieb",
+     "as_printed": "Wei Xue"
+    },
+    {
+     "id": "name:sidan-du-dblpccxghab",
+     "as_printed": "Sidan Du"
+    },
+    {
+     "id": "name:chengzhi-fang-dblpcjxehjh",
+     "as_printed": "Chengzhi Fang"
+    },
+    {
+     "id": "name:yingxian-ye-dblpedxfbjc",
+     "as_printed": "Yingxian Ye"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:008",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Action Recognition in Broadcast Tennis Video Using Optical Flow and Support Vector Machine",
+   "session": "",
+   "people": [
+    {
+     "id": "name:guangyu-zhu-dblphexcgheyc",
+     "as_printed": "Guangyu Zhu"
+    },
+    {
+     "id": "name:changsheng-xu-dblpifxbdab",
+     "as_printed": "Changsheng Xu"
+    },
+    {
+     "id": "name:wen-gao-dblpgxwengao",
+     "as_printed": "Wen Gao"
+    },
+    {
+     "id": "name:qingming-huang-dblpgixedii",
+     "as_printed": "Qingming Huang"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:009",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "FaceMouse: A Human-Computer Interface for Tetraplegic People",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emanuele-perini-dblpfgxeagh",
+     "as_printed": "Emanuele Perini"
+    },
+    {
+     "id": "name:simone-soria-dblpeixcdec",
+     "as_printed": "Simone Soria"
+    },
+    {
+     "id": "name:andrea-prati-dblppxandreaprati",
+     "as_printed": "Andrea Prati"
+    },
+    {
+     "id": "name:rita-cucchiara-dblpcxritacucchiara",
+     "as_printed": "Rita Cucchiara"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:010",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Object Retrieval by Query with Sensibility Based on the KANSEI-Vocabulary Scale",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sunkyoung-baek-dblpbixcbc",
+     "as_printed": "Sunkyoung Baek"
+    },
+    {
+     "id": "name:myunggwon-hwang-dblpabxfced",
+     "as_printed": "Myunggwon Hwang"
+    },
+    {
+     "id": "name:miyoung-cho-dblpihxbedd",
+     "as_printed": "Miyoung Cho"
+    },
+    {
+     "id": "name:chang-choi-dblpgbxhace",
+     "as_printed": "Chang Choi"
+    },
+    {
+     "id": "name:pankoo-kim-dblpkxpankookim",
+     "as_printed": "Pankoo Kim"
+    }
+   ]
+  },
+  {
+   "id": "hciw2006:011",
+   "edition": 2,
+   "year": 2006,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hciw2006:012",
+   "edition": 2,
+   "year": 2006,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-s-lew-dblpdbxjjc",
+     "as_printed": "Michael S. Lew",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vladimir-pavlovic-dblpjixcfag",
+     "as_printed": "Vladimir Pavlovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mathias-kolsch-dblphixgbac",
+     "as_printed": "Mathias Kölsch",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aphrodite-galata-dblpdbxeeca",
+     "as_printed": "Aphrodite Galata",
+     "role": "organizer"
+    },
+    {
+     "id": "name:branislav-kisacanin-dblpijxdebb",
+     "as_printed": "Branislav Kisacanin",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

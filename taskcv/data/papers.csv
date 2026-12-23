@@ -1,0 +1,48 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Automatic Expansion of a Food Image Dataset Leveraging Existing Categories with Domain Adaptation,Yoshiyuki Kawano; Keiji Yanai,,,taskcv2014.txt
+1,2014,paper,A Testbed for Cross-Dataset Analysis,Tatiana Tommasi; Tinne Tuytelaars,,,taskcv2014.txt
+1,2014,paper,Domain Adaptation with a Domain Specific Class Means Classifier,Gabriela Csurka; Boris Chidlovskii; Florent Perronnin,,,taskcv2014.txt
+1,2014,paper,Nonlinear Cross-View Sample Enrichment for Action Recognition,Ling Wang; Hichem Sahbi,,,taskcv2014.txt
+1,2014,paper,Multi-Modal Distance Metric Learning: ABayesian Non-parametric Approach,Behnam Babagholami-Mohamadabadi; Seyed Mahdi Roostaiyan; Ali Zarghami; Mahdieh Soleymani Baghshah,,,taskcv2014.txt
+1,2014,paper,Multi-Task Multi-Sample Learning,Yusuf Aytar; Andrew Zisserman,,,taskcv2014.txt
+1,2014,session,Organizers,,,,taskcv2014.txt
+1,2014,talk,Organizing committee,Antonio M. Lopez (organizer); Kate Saenko (organizer); Francesco Orabona (organizer); José Antonio Rodrı́guez (organizer); David Vázquez (organizer); Sebastian Ramos (organizer); Jiaolong Xu (organizer),Organizers,,taskcv2014.txt
+2,2016,paper,Best Practices for Fine-Tuning Visual Classifiers to New Domains,Brian Chu; Vashisht Madhavan; Oscar Beijbom; Judy Hoffman; Trevor Darrell,,,taskcv2016.txt
+2,2016,paper,Deep CORAL: Correlation Alignment for Deep Domain Adaptation,Baochen Sun; Kate Saenko,,,taskcv2016.txt
+2,2016,paper,Nonlinear Embedding Transform for Unsupervised Domain Adaptation,Hemanth Venkateswara; Shayok Chakraborty; Sethuraman Panchanathan,,,taskcv2016.txt
+2,2016,paper,Unsupervised Domain Adaptation with Regularized Domain Instance Denoising,Gabriela Csurka; Boris Chidlovskii; Stéphane Clinchant; Sophia Michel,,,taskcv2016.txt
+2,2016,paper,Online Heterogeneous Transfer Learning by Weighted Offline and Online Classifiers,Yuguang Yan; Qingyao Wu; Mingkui Tan; Huaqing Min,,,taskcv2016.txt
+2,2016,paper,Learning the Roots of Visual Domain Shift,Tatiana Tommasi; Martina Lanzi; Paolo Russo; Barbara Caputo,,,taskcv2016.txt
+2,2016,paper,Heterogeneous Face Recognition with CNNs,Shreyas Saxena; Jakob Verbeek,,,taskcv2016.txt
+2,2016,paper,VLAD Is not Necessary for CNN,Dan Yu; Xiao-Jun Wu,,,taskcv2016.txt
+2,2016,paper,Training a Mentee Network by Transferring Knowledge from a Mentor Network,Elnaz Jahani Heravi; Hamed Habibi Aghdam; Domenec Puig,,,taskcv2016.txt
+2,2016,paper,Lightweight Unsupervised Domain Adaptation by Convolutional Filter Reconstruction,Rahaf Aljundi; Tinne Tuytelaars,,,taskcv2016.txt
+2,2016,paper,Deep Attributes for One-Shot Face Recognition,Aishwarya Jadhav; Vinay P. Namboodiri; K. S. Venkatesh,,,taskcv2016.txt
+2,2016,paper,Hard Negative Mining for Metric Learning Based Zero-Shot Classification,Maxime Bucher; Stéphane Herbin; Frédéric Jurie,,,taskcv2016.txt
+2,2016,paper,Transfer Learning for Cell Nuclei Classification in Histopathology Images,Neslihan Bayramoglu; Janne Heikkilä,,,taskcv2016.txt
+2,2016,paper,Visual Analogies: A Framework for Defining Aspect Categorization,P. Daphne Tsatsoulis; Bryan A. Plummer; David A. Forsyth,,,taskcv2016.txt
+2,2016,session,Organizers,,,,taskcv2016.txt
+2,2016,talk,Organizing committee,Wen Li (organizer); Tatiana Tommasi (organizer); Francesco Orabona (organizer); David Vázquez (organizer); Antonio M. Lopez (organizer); Jiaolong Xu (organizer); Hugo Larochelle (organizer),Organizers,,taskcv2016.txt
+3,2018,paper,DeeSIL: Deep-Shallow Incremental Learning,Eden Belouadah; Adrian Popescu,,,taskcv2018.txt
+3,2018,paper,Dynamic Adaptation on Non-stationary Visual Domains,Sindi Shkodrani; Michael Hofmann; Efstratios Gavves,,,taskcv2018.txt
+3,2018,paper,Domain Adaptive Semantic Segmentation Through Structure Enhancement,Fengmao Lv; Qing Lian; Guowu Yang; Guosheng Lin; Sinno Jialin Pan; Lixin Duan,,,taskcv2018.txt
+3,2018,paper,Adding New Tasks to a Single Network with Weight Transformations Using Binary Masks,Massimiliano Mancini; Elisa Ricci; Barbara Caputo; Samuel Rota Bulò,,,taskcv2018.txt
+3,2018,paper,Generating Shared Latent Variables for Robots to Imitate Human Movements and Understand Their Physical Limitations,Maxime Devanne; Sao Mai Nguyen,,,taskcv2018.txt
+3,2018,paper,Model Selection for Generalized Zero-Shot Learning,Hongguang Zhang; Piotr Koniusz,,,taskcv2018.txt
+3,2018,session,Organizers,,,,taskcv2018.txt
+3,2018,talk,Organizing committee,Tatiana Tommasi (organizer); David Vázquez (organizer); Kate Saenko (organizer); Ben Usman (organizer); Xingchao Peng (organizer); Judy Hoffman (organizer); Neela Kaushik (organizer); Antonio M. Lopez (organizer); Wen Li (organizer); Francesco Orabona (organizer),Organizers,,taskcv2018.txt
+4,2020,paper,Class-Imbalanced Domain Adaptation: An Empirical Odyssey,Shuhan Tan; Xingchao Peng; Kate Saenko,,,taskcv2020.txt
+4,2020,paper,Sequential Learning for Domain Generalization,Da Li; Yongxin Yang; Yi-Zhe Song; Timothy M. Hospedales,,,taskcv2020.txt
+4,2020,paper,Generating Visual and Semantic Explanations with Multi-task Network,Wenjia Xu; Jiuniu Wang; Yang Wang; Yirong Wu; Zeynep Akata,,,taskcv2020.txt
+4,2020,paper,SpotPatch: Parameter-Efficient Transfer Learning for Mobile Object Detection,Keren Ye; Adriana Kovashka; Mark Sandler; Menglong Zhu; Andrew G. Howard; Marco Fornoni,,,taskcv2020.txt
+4,2020,paper,Using Sentences as Semantic Representations in Large Scale Zero-Shot Learning,Yannick Le Cacheux; Hervé Le Borgne; Michel Crucianu,,,taskcv2020.txt
+4,2020,paper,Adversarial Transfer of Pose Estimation Regression,Boris Chidlovskii; Assem Sadek,,,taskcv2020.txt
+4,2020,paper,Disentangled Image Generation for Unsupervised Domain Adaptation,Safa Cicek; Ning Xu; Zhaowen Wang; Hailin Jin; Stefano Soatto,,,taskcv2020.txt
+4,2020,paper,Domain Generalization Using Shape Representation,Narges Honarvar Nazari; Adriana Kovashka,,,taskcv2020.txt
+4,2020,paper,Bi-Dimensional Feature Alignment for Cross-Domain Object Detection,Zhen Zhao; Yuhong Guo; Jieping Ye,,,taskcv2020.txt
+4,2020,paper,Bayesian Zero-Shot Learning,Sarkhan Badirli; Zeynep Akata; Murat Dundar,,,taskcv2020.txt
+4,2020,paper,Self-Supervision for 3D Real-World Challenges,Antonio Alliegro; Davide Boscaini; Tatiana Tommasi,,,taskcv2020.txt
+4,2020,paper,Diversified Mutual Learning for Deep Metric Learning,Wonpyo Park; Wonjae Kim; Kihyun You; Minsu Cho,,,taskcv2020.txt
+4,2020,paper,Domain Generalization vs Data Augmentation: An Unbiased Perspective,Francesco Cappio Borlino; Antonio D'Innocente; Tatiana Tommasi,,,taskcv2020.txt
+4,2020,session,Organizers,,,,taskcv2020.txt
+4,2020,talk,Organizing committee,Tatiana Tommasi (organizer); Antonio M. Lopez (organizer); David Vázquez (organizer); Gabriela Csurka (organizer); Kate Saenko (organizer); Liang Zheng (organizer); Xingchao Peng (organizer); Weijian Deng (organizer),Organizers,,taskcv2020.txt
