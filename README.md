@@ -24,7 +24,7 @@ here with their papers, talks and organizers.
 - [dblp](https://dblp.org/db/conf/cvpr/), the computer science bibliography (licence CC0). It gives every author an id of
   their own, so two people with the same name stay two circles.
 - The [open archive of the Computer Vision Foundation](https://openaccess.thecvf.com/): which paper belongs to which
-  workshop (2013-2026), and the workshop papers of 2026. The books of CVPR 2003-2012 and ICCV 2009-2011 do not name the workshop of a paper:
+  workshop (2013-2026), and the workshop papers of 2026. The books of CVPR 2003-2012 and ICCV 2007-2011 do not name the workshop of a paper:
   there the papers are told apart by their order, pages and topics.
 - The books of the ECCV workshops at [Springer](https://link.springer.com/conference/eccv): the contents tell which paper
   belongs to which workshop, and the first pages name the organizers. The books of 2024 do not name the workshop of a
