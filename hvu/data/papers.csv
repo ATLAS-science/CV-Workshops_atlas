@@ -1,22 +1,32 @@
 edition,year,kind,title,people,session,track,programme
-1,2021,paper,IntegralAction: Pose-Driven Feature Integration for Robust Human Action Recognition in Videos,Gyeongsik Moon; Heeseung Kwon; Kyoung Mu Lee; Minsu Cho,,,hvu2021.txt
-1,2021,paper,Rethinking Training Data for Mitigating Representation Biases in Action Recognition,Kensho Hara; Yuchi Ishikawa; Hirokatsu Kataoka,,,hvu2021.txt
-1,2021,paper,MDMMT: Multidomain Multimodal Transformer for Video Retrieval,Maksim Dzabraev; Maksim Kalashnikov; Stepan Komkov; Aleksandr Petiushko,,,hvu2021.txt
-1,2021,paper,SAIL-VOS 3D: A Synthetic Dataset and Baselines for Object Detection and 3D Mesh Reconstruction From Video Data,Yuan-Ting Hu; Jiahong Wang; Raymond A. Yeh; Alexander G. Schwing,,,hvu2021.txt
-1,2021,paper,ObjectGraphs: Using Objects and a Graph Convolutional Network for the Bottom-Up Recognition and Explanation of Events in Video,Nikolaos Gkalelis; Andreas Goulas; Damianos Galanopoulos; Vasileios Mezaris,,,hvu2021.txt
-1,2021,paper,CoCon: Cooperative-Contrastive Learning,Nishant Rai; Ehsan Adeli; Kuan-Hui Lee; Adrien Gaidon; Juan Carlos Niebles,,,hvu2021.txt
-2,2023,paper,DOAD: Decoupled One Stage Action Detection Network,Shuning Chang; Pichao Wang; Fan Wang; Jiashi Feng; Mike Zheng Shou,,,hvu2023.txt
-2,2023,paper,A New Dataset and Approach for Timestamp Supervised Action Segmentation Using Human Object Interaction,Saif Iftekar Sayed; Reza Ghoddoosian; Bhaskar Trivedi; Vassilis Athitsos,,,hvu2023.txt
-2,2023,paper,Multi-Annotation Attention Model for Video Summarization,Hacene Terbouche; Maryan Morel; Mariano Rodriguez; Alice Othmani,,,hvu2023.txt
-2,2023,paper,Global Motion Understanding in Large-Scale Video Object Segmentation,Volodymyr Fedynyak; Yaroslav Romanus; Oles Dobosevych; Igor Babin; Roman Riazantsev,,,hvu2023.txt
-3,2025,paper,VideoWeave: A Data-Centric Approach for Efficient Video Understanding,Zane Durante; Silky Singh; Arpandeep Khatua; Shobhit Agarwal; Reuben Tan; Yong Jae Lee; Jianfeng Gao; Ehsan Adeli; Fei-Fei Li,,,hvu2025.txt
-3,2025,paper,Enhancing Temporal Understanding in Video-LLMs through Stacked Temporal Attention in Vision Encoders,Leibniz University Hannover L3S Research Center Ali Rasekh; Erfan Soula; Omid Daliran; Simon Gottschalk; Mohsen Fayyaz,,,hvu2025.txt
-3,2025,paper,DynaStride: Dynamic Stride Windowing with MMCoT for Multi-Scene Captioning,Eddison Pham; Prisha Priyadarshini; Adrian Maliackel; Kanishk Bandi; Cristian Meo; Kevin Zhu,,,hvu2025.txt
-3,2025,paper,AdCare-VLM: Towards a Unified and Pre-aligned Latent Representation for Healthcare Video Understanding,Asaduzzaman Jabin; Hanqi Jiang; Yiwei Li; Tianming Liu,,,hvu2025.txt
-3,2025,session,Talks and panels,,,,hvu2025.txt
-3,2025,invited,VideoLLMs are Lost in Time,Cees Snoek,Talks and panels,,hvu2025.txt
-3,2025,invited,Generating and Understanding the 3D World,Roozbeh Mottaghi,Talks and panels,,hvu2025.txt
-3,2025,invited,What Do Large Models Really Know About the World?,Shiry Ginosar,Talks and panels,,hvu2025.txt
-3,2025,invited,Advances in Multimodal Video Understanding,Hilde Kuehne,Talks and panels,,hvu2025.txt
-3,2025,session,Organizers,,,,hvu2025.txt
-3,2025,talk,Organizing committee,Mohsen Fayyaz (organizer); Vivek Sharma (organizer); Ali Diba (organizer); Shyamal Buch (organizer); Anurag Arnab (organizer); Luc V Gool (organizer); Jürgen Gall (organizer); Joao Carreira (organizer); David Ross (organizer); Ehsan Adeli (organizer); Manohar Paluri (organizer),Organizers,,hvu2025.txt
+1,2019,paper,Recurrent Convolutions for Causal 3D CNNs,Gurkirt Singh; Fabio Cuzzolin,,,hvu2019.txt
+1,2019,paper,Level Selector Network for Optimizing Accuracy-Specificity Trade-Offs,Ahsan Iqbal; Juergen Gall,,,hvu2019.txt
+1,2019,paper,End-to-End Video Captioning,Silvio Olivastri; Gurkirt Singh; Fabio Cuzzolin,,,hvu2019.txt
+1,2019,paper,Video Representation Learning by Dense Predictive Coding,Tengda Han; Weidi Xie; Andrew Zisserman,,,hvu2019.txt
+1,2019,paper,Towards Segmenting Anything That Moves,Achal Dave; Pavel Tokmakov; Deva Ramanan,,,hvu2019.txt
+1,2019,paper,Video-Text Compliance: Activity Verification Based on Natural Language Instructions,Mayoore Jaiswal; H. Peter Hofstee; Valerie Chen; Suvadip Paul; Rogério Feris; Frank Liu; Anupama Jagannathan; Anne Gattiker; Inseok Hwang; Jinho Lee; Matthew Tong; Sahil Dureja; Soham Shah,,,hvu2019.txt
+1,2019,paper,Interpretable Spatio-Temporal Attention for Video Action Recognition,Lili Meng; Bo Zhao; Bo Chang; Gao Huang; Wei Sun; Frederick Tung; Leonid Sigal,,,hvu2019.txt
+1,2019,paper,Markov Decision Process for Video Generation,Vladyslav Yushchenko; Nikita Araslanov; Stefan Roth,,,hvu2019.txt
+1,2019,session,Organizers,,,,hvu2019.txt
+1,2019,talk,Organizing committee,Vivek Sharma (organizer); Mohsen Fayyaz (organizer); Ali Diba (organizer); Luc Van Gool (organizer); Juergen Gall (organizer); Rainer Stiefelhagen (organizer); Manohar Paluri (organizer),Organizers,,hvu2019.txt
+2,2021,paper,IntegralAction: Pose-Driven Feature Integration for Robust Human Action Recognition in Videos,Gyeongsik Moon; Heeseung Kwon; Kyoung Mu Lee; Minsu Cho,,,hvu2021.txt
+2,2021,paper,Rethinking Training Data for Mitigating Representation Biases in Action Recognition,Kensho Hara; Yuchi Ishikawa; Hirokatsu Kataoka,,,hvu2021.txt
+2,2021,paper,MDMMT: Multidomain Multimodal Transformer for Video Retrieval,Maksim Dzabraev; Maksim Kalashnikov; Stepan Komkov; Aleksandr Petiushko,,,hvu2021.txt
+2,2021,paper,SAIL-VOS 3D: A Synthetic Dataset and Baselines for Object Detection and 3D Mesh Reconstruction From Video Data,Yuan-Ting Hu; Jiahong Wang; Raymond A. Yeh; Alexander G. Schwing,,,hvu2021.txt
+2,2021,paper,ObjectGraphs: Using Objects and a Graph Convolutional Network for the Bottom-Up Recognition and Explanation of Events in Video,Nikolaos Gkalelis; Andreas Goulas; Damianos Galanopoulos; Vasileios Mezaris,,,hvu2021.txt
+2,2021,paper,CoCon: Cooperative-Contrastive Learning,Nishant Rai; Ehsan Adeli; Kuan-Hui Lee; Adrien Gaidon; Juan Carlos Niebles,,,hvu2021.txt
+3,2023,paper,DOAD: Decoupled One Stage Action Detection Network,Shuning Chang; Pichao Wang; Fan Wang; Jiashi Feng; Mike Zheng Shou,,,hvu2023.txt
+3,2023,paper,A New Dataset and Approach for Timestamp Supervised Action Segmentation Using Human Object Interaction,Saif Iftekar Sayed; Reza Ghoddoosian; Bhaskar Trivedi; Vassilis Athitsos,,,hvu2023.txt
+3,2023,paper,Multi-Annotation Attention Model for Video Summarization,Hacene Terbouche; Maryan Morel; Mariano Rodriguez; Alice Othmani,,,hvu2023.txt
+3,2023,paper,Global Motion Understanding in Large-Scale Video Object Segmentation,Volodymyr Fedynyak; Yaroslav Romanus; Oles Dobosevych; Igor Babin; Roman Riazantsev,,,hvu2023.txt
+4,2025,paper,VideoWeave: A Data-Centric Approach for Efficient Video Understanding,Zane Durante; Silky Singh; Arpandeep Khatua; Shobhit Agarwal; Reuben Tan; Yong Jae Lee; Jianfeng Gao; Ehsan Adeli; Fei-Fei Li,,,hvu2025.txt
+4,2025,paper,Enhancing Temporal Understanding in Video-LLMs through Stacked Temporal Attention in Vision Encoders,Leibniz University Hannover L3S Research Center Ali Rasekh; Erfan Soula; Omid Daliran; Simon Gottschalk; Mohsen Fayyaz,,,hvu2025.txt
+4,2025,paper,DynaStride: Dynamic Stride Windowing with MMCoT for Multi-Scene Captioning,Eddison Pham; Prisha Priyadarshini; Adrian Maliackel; Kanishk Bandi; Cristian Meo; Kevin Zhu,,,hvu2025.txt
+4,2025,paper,AdCare-VLM: Towards a Unified and Pre-aligned Latent Representation for Healthcare Video Understanding,Asaduzzaman Jabin; Hanqi Jiang; Yiwei Li; Tianming Liu,,,hvu2025.txt
+4,2025,session,Talks and panels,,,,hvu2025.txt
+4,2025,invited,VideoLLMs are Lost in Time,Cees Snoek,Talks and panels,,hvu2025.txt
+4,2025,invited,Generating and Understanding the 3D World,Roozbeh Mottaghi,Talks and panels,,hvu2025.txt
+4,2025,invited,What Do Large Models Really Know About the World?,Shiry Ginosar,Talks and panels,,hvu2025.txt
+4,2025,invited,Advances in Multimodal Video Understanding,Hilde Kuehne,Talks and panels,,hvu2025.txt
+4,2025,session,Organizers,,,,hvu2025.txt
+4,2025,talk,Organizing committee,Mohsen Fayyaz (organizer); Vivek Sharma (organizer); Ali Diba (organizer); Shyamal Buch (organizer); Anurag Arnab (organizer); Luc Van Gool (organizer); Juergen Gall (organizer); Joao Carreira (organizer); David Ross (organizer); Ehsan Adeli (organizer); Manohar Paluri (organizer),Organizers,,hvu2025.txt

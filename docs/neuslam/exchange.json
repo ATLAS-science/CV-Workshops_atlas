@@ -21,6 +21,15 @@
   },
   {
    "n": 2,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/NeuSLAM",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 3,
    "year": 2026,
    "dates": "September 8-12, 2026",
    "place": "Malmö, Sweden",
@@ -30,6 +39,42 @@
   }
  ],
  "people": [
+  {
+   "id": "name:christian-homeyer-dblpdbcxefdj",
+   "name": "Christian Homeyer",
+   "aliases": [],
+   "dblp": [
+    "312/4539"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-schnorr-dblpfjxfccg",
+   "name": "Christoph Schnörr",
+   "aliases": [],
+   "dblp": [
+    "59/5226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leon-begiristain-dblpdjdxadhd",
+   "name": "Leon Begiristain",
+   "aliases": [],
+   "dblp": [
+    "393/0373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:martin-r-oswald-dblpdhxhchc",
    "name": "Martin R. Oswald",
@@ -171,8 +216,84 @@
    ]
   },
   {
-   "id": "neuslam2026:000",
+   "id": "neuslam2025:000",
    "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "DROID-Splat Combining End-to-End SLAM with 3D Gaussian Splatting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-homeyer-dblpdbcxefdj",
+     "as_printed": "Christian Homeyer"
+    },
+    {
+     "id": "name:leon-begiristain-dblpdjdxadhd",
+     "as_printed": "Leon Begiristain"
+    },
+    {
+     "id": "name:christoph-schnorr-dblpfjxfccg",
+     "as_printed": "Christoph Schnörr"
+    }
+   ]
+  },
+  {
+   "id": "neuslam2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "neuslam2025:002",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:martin-r-oswald-dblpdhxhchc",
+     "as_printed": "Martin R. Oswald",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matteo-poggi-dblpbghxahcc",
+     "as_printed": "Matteo Poggi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-tosi-dblpcafxdjhf",
+     "as_printed": "Fabio Tosi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:youmin-zhang-dblpbbjxfjbhyi",
+     "as_printed": "Youmin Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yiyi-liao-dblpbdjxahgb",
+     "as_printed": "Yiyi Liao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vladimir-yugay-dblpddbxcfab",
+     "as_printed": "Vladimir Yugay",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yue-li-dblpgbxfaaydg",
+     "as_printed": "Yue Li",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "neuslam2026:000",
+   "edition": 3,
    "year": 2026,
    "kind": "session",
    "title": "Organizers",
@@ -181,7 +302,7 @@
   },
   {
    "id": "neuslam2026:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2026,
    "kind": "talk",
    "title": "Organizing committee",

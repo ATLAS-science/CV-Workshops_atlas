@@ -12,21 +12,39 @@
  "editions": [
   {
    "n": 1,
+   "year": 2005,
+   "dates": "October 17-20, 2005",
+   "place": "Beijing, China",
+   "web": "https://link.springer.com/book/10.1007/978-3-540-70932-9",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2006,
    "dates": "May 7-13, 2006",
    "place": "Graz, Austria",
    "web": "https://link.springer.com/book/10.1007/978-3-540-70932-9",
    "programme": true,
    "host": "eccv"
+  },
+  {
+   "n": 3,
+   "year": 2009,
+   "dates": "September 27 - October 4, 2009",
+   "place": "Kyoto, Japan",
+   "web": "https://dblp.org/db/conf/iccv/",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
   {
-   "id": "name:rene-vidal-dblpvxrenevidal",
-   "name": "René Vidal",
+   "id": "name:anders-heyden-dblpifxhbh",
+   "name": "Anders Heyden",
    "aliases": [],
    "dblp": [
-    "v/ReneVidal"
+    "85/717"
    ],
    "orcid": "",
    "affiliations": [],
@@ -34,11 +52,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:anders-heyden-dblpifxhbh",
-   "name": "Anders Heyden",
+   "id": "name:rene-vidal-dblpvxrenevidal",
+   "name": "René Vidal",
    "aliases": [],
    "dblp": [
-    "85/717"
+    "v/ReneVidal"
    ],
    "orcid": "",
    "affiliations": [],
@@ -70,6 +88,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:gilad-lerman-dblpiexdifa",
+   "name": "Gilad Lerman",
+   "aliases": [],
+   "dblp": [
+    "84/3850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guangliang-chen-dblpdcxdbjc",
+   "name": "Guangliang Chen",
+   "aliases": [],
+   "dblp": [
+    "32/3192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ola-dahl-dblpjexegjb",
+   "name": "Ola Dahl",
+   "aliases": [],
+   "dblp": [
+    "94/4691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
    "name": "Yiannis Aloimonos",
    "aliases": [],
@@ -87,6 +141,18 @@
    "aliases": [],
    "dblp": [
     "85/2304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmed-elsaify-dblpihxcidh",
+   "name": "Ahmed Elsaify",
+   "aliases": [],
+   "dblp": [
+    "87/2837"
    ],
    "orcid": "",
    "affiliations": [],
@@ -118,11 +184,59 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alessandro-bevilacqua-dblpjfxgjae",
+   "name": "Alessandro Bevilacqua",
+   "aliases": [],
+   "dblp": [
+    "95/6904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-gherardi-dblpjfxfcab",
+   "name": "Alessandro Gherardi",
+   "aliases": [],
+   "dblp": [
+    "95/5201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alex-rav-acha-dblpjaxcbcb",
    "name": "Alex Rav-Acha",
    "aliases": [],
    "dblp": [
     "90/2121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-bachmann-dblpiexdidfyb",
+   "name": "Alexander Bachmann",
+   "aliases": [],
+   "dblp": [
+    "84/3835-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alper-ayvaci-dblpcjxchhc",
+   "name": "Alper Ayvaci",
+   "aliases": [],
+   "dblp": [
+    "29/2772"
    ],
    "orcid": "",
    "affiliations": [],
@@ -154,11 +268,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:benny-lo-dblplxbennypllo",
+   "name": "Benny Lo",
+   "aliases": [],
+   "dblp": [
+    "l/BennyPLLo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:chan-su-lee-dblpjaxfbcc",
    "name": "Chan-Su Lee",
    "aliases": [],
    "dblp": [
     "90/5122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cheng-chen-dblpbaxcbh",
+   "name": "Cheng Chen",
+   "aliases": [],
+   "dblp": [
+    "10/217"
    ],
    "orcid": "",
    "affiliations": [],
@@ -286,11 +424,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:guang-zhong-yang-dblpbexdgjd",
+   "name": "Guang-Zhong Yang",
+   "aliases": [],
+   "dblp": [
+    "14/3693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guoliang-fan-dblpdgjxfgfe",
+   "name": "Guoliang Fan",
+   "aliases": [],
+   "dblp": [
+    "369/5654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:guoying-zhao-dblpdfxibe",
    "name": "Guoying Zhao",
    "aliases": [],
    "dblp": [
     "35/814"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hildegard-kuehne-dblpefxejgd",
+   "name": "Hildegard Kuehne",
+   "aliases": [],
+   "dblp": [
+    "45/4963"
    ],
    "orcid": "",
    "affiliations": [],
@@ -370,6 +544,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:julian-eggert-dblpgexeejh",
+   "name": "Julian Eggert",
+   "aliases": [],
+   "dblp": [
+    "64/4497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julien-pansiot-dblpeaxgajf",
+   "name": "Julien Pansiot",
+   "aliases": [],
+   "dblp": [
+    "40/6095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jun-liu-dblpjfxdhdgyed",
    "name": "Jun Liu",
    "aliases": [],
@@ -430,6 +628,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ludovico-carozza-dblpgixfgdb",
+   "name": "Ludovico Carozza",
+   "aliases": [],
+   "dblp": [
+    "68/5631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:marc-pollefeys-dblppxmarcpollefeys",
    "name": "Marc Pollefeys",
    "aliases": [],
@@ -459,18 +669,6 @@
    "aliases": [],
    "dblp": [
     "26/1276"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:ola-dahl-dblpjexegjb",
-   "name": "Ola Dahl",
-   "aliases": [],
-   "dblp": [
-    "94/4691"
    ],
    "orcid": "",
    "affiliations": [],
@@ -538,6 +736,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:stefan-atev-dblphhxbihf",
+   "name": "Stefan Atev",
+   "aliases": [],
+   "dblp": [
+    "77/1875"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-soatto-dblpaixbcgc",
+   "name": "Stefano Soatto",
+   "aliases": [],
+   "dblp": [
+    "08/1262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
    "name": "Suchendra M. Bhandarkar",
    "aliases": [],
@@ -591,6 +813,18 @@
    "aliases": [],
    "dblp": [
     "42/2276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:volker-willert-dblpjaxhaca",
+   "name": "Volker Willert",
+   "aliases": [],
+   "dblp": [
+    "90/7020"
    ],
    "orcid": "",
    "affiliations": [],
@@ -660,8 +894,42 @@
  ],
  "items": [
   {
-   "id": "wdv2006:000",
+   "id": "wdv2005:000",
    "edition": 1,
+   "year": 2005,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wdv2005:001",
+   "edition": 1,
+   "year": 2005,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rene-vidal-dblpvxrenevidal",
+     "as_printed": "René Vidal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anders-heyden-dblpifxhbh",
+     "as_printed": "Anders Heyden",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yi-ma-dblpgjxbbbcyb",
+     "as_printed": "Yi Ma",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wdv2006:000",
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "The Space of Multibody Fundamental Matrices: Rank, Geometry and Projection",
@@ -679,7 +947,7 @@
   },
   {
    "id": "wdv2006:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Direct Segmentation of Multiple 2-D Motion Models of Different Types",
@@ -697,7 +965,7 @@
   },
   {
    "id": "wdv2006:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Motion Segmentation Using an Occlusion Detector",
@@ -715,7 +983,7 @@
   },
   {
    "id": "wdv2006:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Robust 3D Segmentation of Multiple Moving Objects Under Weak Perspective",
@@ -733,7 +1001,7 @@
   },
   {
    "id": "wdv2006:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Nonparametric Estimation of Multiple Structures with Outliers",
@@ -751,7 +1019,7 @@
   },
   {
    "id": "wdv2006:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Articulated Motion Segmentation Using RANSAC with Priors",
@@ -769,7 +1037,7 @@
   },
   {
    "id": "wdv2006:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Articulated-Body Tracking Through Anisotropic Edge Detection",
@@ -795,7 +1063,7 @@
   },
   {
    "id": "wdv2006:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Homeomorphic Manifold Analysis: Learning Decomposable Generative Models for Human Motion Analysis",
@@ -813,7 +1081,7 @@
   },
   {
    "id": "wdv2006:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "View-Invariant Modeling and Recognition of Human Actions Using Grammars",
@@ -835,7 +1103,7 @@
   },
   {
    "id": "wdv2006:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Segmenting Dynamic Textures with Ising Descriptors, ARX Models and Level Sets",
@@ -853,7 +1121,7 @@
   },
   {
    "id": "wdv2006:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Spatial Segmentation of Temporal Texture Using Mixture Linear Models",
@@ -875,7 +1143,7 @@
   },
   {
    "id": "wdv2006:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Online Video Registration of Dynamic Scenes Using Frame Prediction",
@@ -897,7 +1165,7 @@
   },
   {
    "id": "wdv2006:012",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Dynamic Texture Recognition Using Volume Local Binary Patterns",
@@ -915,7 +1183,7 @@
   },
   {
    "id": "wdv2006:013",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "A Rao-Blackwellized Parts-Constellation Tracker",
@@ -933,7 +1201,7 @@
   },
   {
    "id": "wdv2006:014",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Bayesian Tracking with Auxiliary Discrete Processes. Application to Detection and Tracking of Objects with Occlusions",
@@ -951,7 +1219,7 @@
   },
   {
    "id": "wdv2006:015",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Tracking of Multiple Objects Using Optical Flow Based Multiscale Elastic Matching",
@@ -969,7 +1237,7 @@
   },
   {
    "id": "wdv2006:016",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Real-Time Tracking with Classifiers",
@@ -995,7 +1263,7 @@
   },
   {
    "id": "wdv2006:017",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "A Probabilistic Framework for Correspondence and Egomotion",
@@ -1013,7 +1281,7 @@
   },
   {
    "id": "wdv2006:018",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Estimating the Pose of a 3D Sensor in a Non-rigid Environment",
@@ -1027,7 +1295,7 @@
   },
   {
    "id": "wdv2006:019",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "A Batch Algorithm for Implicit Non-rigid Shape and Motion Recovery",
@@ -1045,7 +1313,7 @@
   },
   {
    "id": "wdv2006:020",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Using a Connected Filter for Structure Estimation in Perspective Systems",
@@ -1071,7 +1339,7 @@
   },
   {
    "id": "wdv2006:021",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Recursive Structure from Motion Using Hybrid Matching Constraints with Error Feedback",
@@ -1089,7 +1357,7 @@
   },
   {
    "id": "wdv2006:022",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Force/Vision Based Active Damping Control of Contact Transition in Dynamic Environments",
@@ -1111,7 +1379,7 @@
   },
   {
    "id": "wdv2006:023",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "paper",
    "title": "Segmentation and Guidance of Multiple Rigid Objects for Intra-operative Endoscopic Vision",
@@ -1133,7 +1401,7 @@
   },
   {
    "id": "wdv2006:024",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "session",
    "title": "Organizers",
@@ -1142,7 +1410,7 @@
   },
   {
    "id": "wdv2006:025",
-   "edition": 1,
+   "edition": 2,
    "year": 2006,
    "kind": "talk",
    "title": "Organizing committee",
@@ -1162,6 +1430,184 @@
      "id": "name:yi-ma-dblpgjxbbbcyb",
      "as_printed": "Yi Ma",
      "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:000",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A stochastic dynamical system for optical flow estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:volker-willert-dblpjaxhaca",
+     "as_printed": "Volker Willert"
+    },
+    {
+     "id": "name:julian-eggert-dblpgexeejh",
+     "as_printed": "Julian Eggert"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:001",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Combining spatial and temporal priors for articulated human tracking with online learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cheng-chen-dblpbaxcbh",
+     "as_printed": "Cheng Chen"
+    },
+    {
+     "id": "name:guoliang-fan-dblpdgjxfgfe",
+     "as_printed": "Guoliang Fan"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:002",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Motion segmentation with occlusions on the superpixel graph",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alper-ayvaci-dblpcjxchhc",
+     "as_printed": "Alper Ayvaci"
+    },
+    {
+     "id": "name:stefano-soatto-dblpaixbcgc",
+     "as_printed": "Stefano Soatto"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:003",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "An iterative scheme for motion-based scene segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-bachmann-dblpiexdidfyb",
+     "as_printed": "Alexander Bachmann"
+    },
+    {
+     "id": "name:hildegard-kuehne-dblpefxejgd",
+     "as_printed": "Hildegard Kuehne"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:004",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A vision-based approach for high accuracy assessment of satellite attitude",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alessandro-bevilacqua-dblpjfxgjae",
+     "as_printed": "Alessandro Bevilacqua"
+    },
+    {
+     "id": "name:alessandro-gherardi-dblpjfxfcab",
+     "as_printed": "Alessandro Gherardi"
+    },
+    {
+     "id": "name:ludovico-carozza-dblpgixfgdb",
+     "as_printed": "Ludovico Carozza"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:005",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Provably convergent on-line structure and motion estimation for perspective systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anders-heyden-dblpifxhbh",
+     "as_printed": "Anders Heyden"
+    },
+    {
+     "id": "name:ola-dahl-dblpjexegjb",
+     "as_printed": "Ola Dahl"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:006",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Motion segmentation by SCC on the hopkins 155 database",
+   "session": "",
+   "people": [
+    {
+     "id": "name:guangliang-chen-dblpdcxdbjc",
+     "as_printed": "Guangliang Chen"
+    },
+    {
+     "id": "name:gilad-lerman-dblpiexdifa",
+     "as_printed": "Gilad Lerman"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:007",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Kernel Spectral Curvature Clustering (KSCC)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:guangliang-chen-dblpdcxdbjc",
+     "as_printed": "Guangliang Chen"
+    },
+    {
+     "id": "name:stefan-atev-dblphhxbihf",
+     "as_printed": "Stefan Atev"
+    },
+    {
+     "id": "name:gilad-lerman-dblpiexdifa",
+     "as_printed": "Gilad Lerman"
+    }
+   ]
+  },
+  {
+   "id": "wdv2009:008",
+   "edition": 3,
+   "year": 2009,
+   "kind": "paper",
+   "title": "RACKET: Real-time autonomous computation of kinematic elements in tennis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julien-pansiot-dblpeaxgajf",
+     "as_printed": "Julien Pansiot"
+    },
+    {
+     "id": "name:ahmed-elsaify-dblpihxcidh",
+     "as_printed": "Ahmed Elsaify"
+    },
+    {
+     "id": "name:benny-lo-dblplxbennypllo",
+     "as_printed": "Benny Lo"
+    },
+    {
+     "id": "name:guang-zhong-yang-dblpbexdgjd",
+     "as_printed": "Guang-Zhong Yang"
     }
    ]
   }

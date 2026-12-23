@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2017,
+   "dates": "October 22-29, 2017",
+   "place": "Venice, Italy",
+   "web": "https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2018,
    "dates": "September 8-14, 2018",
    "place": "Munich, Germany",
@@ -250,18 +259,6 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:christoph-lassner-dblpbeexdcac",
-   "name": "Christoph Lassner",
-   "aliases": [],
-   "dblp": [
-    "144/3202"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:eldar-insafutdinov-dblpbhcxbceg",
    "name": "Eldar Insafutdinov",
    "aliases": [],
@@ -310,6 +307,78 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:umar-iqbal-dblpaixigaeyb",
+   "name": "Umar Iqbal",
+   "aliases": [],
+   "dblp": [
+    "08/8604-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christoph-lassner-dblpbeexdcac",
+   "name": "Christoph Lassner",
+   "aliases": [],
+   "dblp": [
+    "144/3202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-papandreou-dblphjxgdc",
+   "name": "George Papandreou",
+   "aliases": [],
+   "dblp": [
+    "79/632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jia-deng-dblpahxgfcgyb",
+   "name": "Jia Deng",
+   "aliases": [],
+   "dblp": [
+    "07/6526-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-murphy-dblpcgxcfjj",
+   "name": "Kevin Murphy",
+   "aliases": [],
+   "dblp": [
+    "26/2599"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-black-dblpbxmichaeljblack",
+   "name": "Michael Black",
+   "aliases": [],
+   "dblp": [
+    "b/MichaelJBlack"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:siyu-tang-dblpccxiefyb",
    "name": "Siyu Tang",
    "aliases": [],
@@ -322,11 +391,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:umar-iqbal-dblpaixigaeyb",
-   "name": "Umar Iqbal",
+   "id": "name:yaser-sheikh-dblphbxdfbg",
+   "name": "Yaser Sheikh",
    "aliases": [],
    "dblp": [
-    "08/8604-1"
+    "71/3516"
    ],
    "orcid": "",
    "affiliations": [],
@@ -336,8 +405,131 @@
  ],
  "items": [
   {
-   "id": "posetrack2018:000",
+   "id": "posetrack2017:000",
    "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "posetrack2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jia-deng-dblpahxgfcgyb",
+     "as_printed": "Jia Deng"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yaser-sheikh-dblphbxdfbg",
+     "as_printed": "Yaser Sheikh"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kevin-murphy-dblpcgxcfjj",
+     "as_printed": "Kevin Murphy"
+    },
+    {
+     "id": "name:george-papandreou-dblphjxgdc",
+     "as_printed": "George Papandreou"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-black-dblpbxmichaeljblack",
+     "as_printed": "Michael Black"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "posetrack2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mykhaylo-andriluka-dblpfexeejf",
+     "as_printed": "Mykhaylo Andriluka",
+     "role": "organizer"
+    },
+    {
+     "id": "name:umar-iqbal-dblpaixigaeyb",
+     "as_printed": "Umar Iqbal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eldar-insafutdinov-dblpbhcxbceg",
+     "as_printed": "Eldar Insafutdinov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leonid-pishchulin-dblpgbxjgag",
+     "as_printed": "Leonid Pishchulin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anton-milan-dblpbdfxejbe",
+     "as_printed": "Anton Milan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:juergen-gall-dblpbdxgjca",
+     "as_printed": "Juergen Gall",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2018:000",
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Multi-Domain Pose Network for Multi-Person Pose Estimation and Tracking",
@@ -371,7 +563,7 @@
   },
   {
    "id": "posetrack2018:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Enhanced Two-Stage Multi-person Pose Estimation",
@@ -393,7 +585,7 @@
   },
   {
    "id": "posetrack2018:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Multi-person Pose Estimation for Pose Tracking with Enhanced Cascaded Pyramid Network",
@@ -419,7 +611,7 @@
   },
   {
    "id": "posetrack2018:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "A Top-Down Approach to Articulated Human Pose Estimation and Tracking",
@@ -445,7 +637,7 @@
   },
   {
    "id": "posetrack2018:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "session",
    "title": "Organizers",
@@ -454,7 +646,7 @@
   },
   {
    "id": "posetrack2018:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "talk",
    "title": "Organizing committee",

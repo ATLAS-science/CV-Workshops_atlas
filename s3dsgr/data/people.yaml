@@ -10,12 +10,18 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akira-kohjin-dblpecixihci, dblp: "428/8728"}
   - {id: name:ang-li-dblpddxciafyg, dblp: "33/2805-6"}
   - {id: name:aurojit-panda-dblpffxjcf, dblp: "55/925"}
   - {id: name:avideh-zakhor-dblpcixbjhe, dblp: "28/1974"}
   - {id: name:buyu-liu-dblpbehxchff, dblp: "147/2755"}
   - {id: name:chengyu-zhang-dblpdjaxgfjj, dblp: "390/6599"}
   - {id: name:daohan-lu-dblpcgixffda, dblp: "268/5530"}
+  - {id: name:david-f-fouhey-dblpcjxigbd, dblp: "29/8613"}
+  - {id: name:dorian-kempf-dblpecixihjd, dblp: "428/8793"}
+  - {id: name:el-mustapha-mouaddib-dblpahxcjde, dblp: "07/2934"}
+  - {id: name:fumio-kanehiro-dblpdaxeibe, dblp: "30/4814"}
+  - {id: name:guillaume-caron-dblpffxhhdg, dblp: "55/7736"}
   - {id: name:haoyang-weng-dblpdibxaiif, dblp: "381/0885"}
   - {id: name:hexu-zhao-dblpcjdxjhbe, dblp: "293/9714"}
   - {id: name:hongdong-li-dblpfjxeifj, dblp: "59/4859"}
@@ -24,12 +30,17 @@ info:
   - {id: name:jinyang-li-dblphjxfhcyb, dblp: "79/572-1"}
   - {id: name:jose-m-alvarez-dblpfjxghad, dblp: "59/6703"}
   - {id: name:laurent-kneip-dblpcexhhde, dblp: "24/7734"}
+  - {id: name:lingjie-liu-dblpcaexaafc, dblp: "204/0052"}
+  - {id: name:masaaki-iiyama-dblpfbxecdf, dblp: "51/4235"}
   - {id: name:mathieu-salzmann-dblpbixefdd, dblp: "18/4533"}
   - {id: name:miaomiao-liu-dblpggxiagdyb, dblp: "66/8063-1"}
+  - {id: name:motoharu-sonogashira-dblpcaaxehjf, dblp: "200/4795"}
   - {id: name:raja-kumar-dblpceixaggc, dblp: "248/0662"}
+  - {id: name:richard-e-l-higgins-dblpcijxbeba, dblp: "289/1410"}
   - {id: name:richard-hartley-dblphxrihartley, dblp: "h/RIHartley"}
   - {id: name:saining-xie-dblpbcgxajga, dblp: "126/0960"}
   - {id: name:stefan-leutenegger-dblpiexegf, dblp: "84/465"}
   - {id: name:vanshika-vats-dblpdgexicgh, dblp: "364/8267"}
   - {id: name:xuefan-gao-dblpdjaxgjfa, dblp: "390/6950"}
+  - {id: name:yasutomo-kawanishi-dblpjjxiagg, dblp: "99/8066"}
   - {id: name:yuanbo-chen-dblpjbxbaiee, dblp: "91/10844"}

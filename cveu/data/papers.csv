@@ -1,43 +1,58 @@
 edition,year,kind,title,people,session,track,programme
-1,2022,paper,STC: Spatio-Temporal Contrastive Learning for Video Instance Segmentation,Zhengkai Jiang; Zhangxuan Gu; Jinlong Peng; Hang Zhou; Liang Liu; Yabiao Wang; Ying Tai; Chengjie Wang; Liqing Zhang,,,cveu2022.txt
-1,2022,paper,Mitigating Representation Bias in Action Recognition: Algorithms and Benchmarks,Haodong Duan; Yue Zhao; Kai Chen; Yuanjun Xiong; Dahua Lin,,,cveu2022.txt
-1,2022,paper,SegTAD: Precise Temporal Action Detection via Semantic Segmentation,Chen Zhao; Merey Ramazanova; Mengmeng Xu; Bernard Ghanem,,,cveu2022.txt
-1,2022,paper,Text-Driven Stylization of Video Objects,Sebastian Loeschcke; Serge J. Belongie; Sagie Benaim,,,cveu2022.txt
-1,2022,paper,MND: A New Dataset and Benchmark of Movie Scenes Classified by Their Narrative Function,Chang Liu; Armin Shmilovici; Mark Last,,,cveu2022.txt
-1,2022,paper,Are All Combinations Equal? Combining Textual and Visual Features with Multiple Space Learning for Text-Based Video Retrieval,Damianos Galanopoulos; Vasileios Mezaris,,,cveu2022.txt
-1,2022,paper,Scene-Adaptive Temporal Stabilisation for Video Colourisation Using Deep Video Priors,Marc Górriz Blanch; Noel E. O'Connor; Marta Mrak,,,cveu2022.txt
-1,2022,paper,Movie Lens: Discovering and Characterizing Editing Patterns in the Analysis of Short Movie Sequences,Bartolomeo Vacchetti; Tania Cerquitelli,,,cveu2022.txt
-1,2022,session,Organizers,,,,cveu2022.txt
-1,2022,talk,Organizing committee,Fabian Caba (organizer); Anyi Rao (organizer); Alejandro Pardo (organizer); Linning Xu (organizer); Yu Xiong (organizer); Victor A. Escorcia (organizer); Ali Thabet (organizer); Dong Liu (organizer); Dahua Lin (organizer); Bernard Ghanem (organizer),Organizers,,cveu2022.txt
-2,2025,paper,Geometry-Aware Texture Generation for 3D Head Modeling with Artist-driven Control,Amin Fadaeinejad; Abdallah Dib; Luiz Gustavo Hafemann; Emeline Got; Trevor Anderson; Amaury Depierre; Nikolaus F. Troje; Marcus A. Brubaker; Marc-André Carbonneau,,,cveu2025.txt
-2,2025,paper,Temporal Consistent Semantic Video Color Transfer from Multiple References,Aupendu Kar; Guan-Ming Su,,,cveu2025.txt
-2,2025,paper,Semantic-Aware Local Image Editing with a Single Mask Operation,Dongchao Wen; Zijian Chen; Weihong Deng; Yujiang Tian; Hongzhi Shi; Yingjie Zhang; Xingchen Cui; Jian Zhao; Lingyan Liang; Mei Wang,,,cveu2025.txt
-2,2025,paper,OnlyFlow: Optical Flow based Motion Conditioning for Video Diffusion Models,Mathis Koroglu; Hugo Caselles-Dupré; Guillaume Jeanneret; Matthieu Cord,,,cveu2025.txt
-2,2025,paper,Training-free Color-Style Disentanglement for Constrained Text-to-Image Synthesis,Aishwarya Agarwal; Srikrishna Karanam; Balaji Vasan Srinivasan,,,cveu2025.txt
-2,2025,paper,CLIPDraw++: Text-to-Sketch Synthesis with Simple Primitives,Nityanand Mathur; Shyam Marjit; Abhra Chaudhuri; Anjan Dutta,,,cveu2025.txt
-2,2025,paper,Z-SASLM: Zero-Shot Style-Aligned SLI Blending Latent Manipulation,Alessio Borgi; Luca Maiano; Irene Amerini,,,cveu2025.txt
-2,2025,paper,Generative AI for Film Creation: A Survey of Recent Advances,Ruihan Zhang; Borou Yu; Jiajian Min; Yetong Xin; Zheng Wei; Juncheng Nemo Shi; Mingzhen Huang; Xianghao Kong; Nix Liu Xin; Shanshan Jiang; Praagya Bahuguna; Mark Chan; Khushi Hora; Lijian Yang; Yongqi Liang; Runhe Bian; Yunlei Liu; Isabela Campillo Valencia; Patricia Morales Tredinick; Ilia Kozlov; Sijia Jiang; Peiwen Huang; Na Chen; Xuanxuan Liu; Anyi Rao,,,cveu2025.txt
-2,2025,paper,Defurnishing with X-Ray Vision: Joint Removal of Furniture from Panoramas and Mesh,Alan Dolhasz; Chen Ma; Dave Gausebeck; Kevin Chen; Gregor Miller; Lucas Hayne; Gunnar Hovden; Azwad Sabik; Olaf Brandt; Mira Slavcheva,,,cveu2025.txt
-2,2025,paper,PartStickers: Generating Parts of Objects for Rapid Prototyping,Mo Zhou; Josh Myers-Dean; Danna Gurari,,,cveu2025.txt
-2,2025,paper,LAPIS: A novel dataset for personalized image aesthetic assessment,Anne-Sofie Maerten; Li-Wei Chen; Stefanie De Winter; Christophe Bossens; Johan Wagemans,,,cveu2025.txt
-2,2025,paper,WaveDIF: Wavelet sub-band based Deepfake Identification in Frequency Domain,Anurag Dutta; Arnab Kumar Das; Ruchira Naskar; Rajat Subhra Chakraborty,,,cveu2025.txt
-2,2025,paper,Progressive Autoregressive Video Diffusion Models,Desai Xie; Zhan Xu; Yicong Hong; Hao Tan; Difan Liu; Feng Liu; Arie E. Kaufman; Yang Zhou,,,cveu2025.txt
-2,2025,paper,STAM: Zero-Shot Style Transfer using Diffusion Model via Attention Modulation,Masud An Nur Islam Fahim; Nazmus Saqib; Jani Boutellier,,,cveu2025.txt
-2,2025,paper,HopNet: Harmonizing Object Placement Network for Realistic Image Generation via Object Composition,Matthew Poska; Sharon X. Huang; Bin Hwang,,,cveu2025.txt
-3,2026,paper,Mem-UniVST: Recurrent Gram Memory for Training-Free Temporally Consistent Video Stylization,Nimay Ballal; Shylaja S S,,,cveu2026.txt
-3,2026,paper,FOCUS: Optimal Control for Multi-Entity World Modeling in Text-to-Image Generation,Eric Tillmann Bill; Enis Simsar; Thomas Hofmann,,,cveu2026.txt
-3,2026,paper,LumiCtrl: Learning Illuminant Prompts for Lighting Control in Personalized Text-to-Image Models,Muhammad Atif Butt; Kai Wang; Javier Vazquez-Corral; Joost Van De Weijer,,,cveu2026.txt
-3,2026,paper,Generating Fit Check Videos with a Handheld Camera,Bowei Chen; Brian Curless; Ira Kemelmacher-Shlizerman; Steven M. Seitz,,,cveu2026.txt
-3,2026,paper,Learning Temporal Relations for Evaluating Instruction-Guided Image Editing in Vision-Language Models,Pia Donabauer; Alexander Tack; Udo Kruschwitz,,,cveu2026.txt
-3,2026,paper,Diamonds in the Sky: Pareidolic Animals in Clouds,Miriam Horovicz; Yacov Hel-Or; Yael Moses,,,cveu2026.txt
-3,2026,paper,Visual Composition Generation of Multi-Source Heterogeneous Concepts--A Practical Study Based on the AIGC Short Film: The Meeting,Shiqin Hou; Jiayan Chen; Tony Zhang; Baoyang Chen; Anyi Rao,,,cveu2026.txt
-3,2026,paper,DRA-MTransfer: Physically Realistic Video Motion Transfer with Dual-Grained Re-Adaptation,Guoli Jia; Zhiyuan Ma; Junyao Hu; Xinwei Long; Kai Tian; Kaikai Zhao; Zhaoxiang Liu; Kai Wang; Shiguang Lian; Bowen Zhou,,,cveu2026.txt
-3,2026,paper,Temporal Environment-Aware Image Generation via Latent Diffusion,Nasrin Kalanat; Yiqun Xie; Yanhua Li; Xiaowei Jia,,,cveu2026.txt
-3,2026,paper,ProFashion: Prototype-guided Fashion Video Generation with Multiple Reference Images,Xianghao Kong; Qiaosong Qi; Yuanbin Wang; Biaolong Chen; Aixi Zhang; Anyi Rao,,,cveu2026.txt
-3,2026,paper,PLATO++: Pose-Conditioned Part-Aware Object Generation via Residual Structure Learning,Varghese P Kuruvilla; Harishwar Rao J.; Ravi Kiran Sarvadevabhatla,,,cveu2026.txt
-3,2026,paper,"Hi-Light: A Path to High-fidelity, High-resolution Video Relighting With A Refined Evaluation Paradigm",Xiangrui Liu; Haoxiang Li; Yezhou Yang,,,cveu2026.txt
-3,2026,paper,LaDe: Unified Multi-Layered Graphic Media Generation and Decomposition,Vlad-Constantin Lungu-Stan; Ionuț Mironică; Mariana-Iuliana Georgescu,,,cveu2026.txt
-3,2026,paper,Towards Design Compositing,Abhinav Mahajan; Abhikhya Tripathy; Sudeeksha Reddy Pala; Vaibhav Methi; K J Joseph; Balaji Vasan Srinivasan,,,cveu2026.txt
-3,2026,paper,Faces in the Wild: GAN-Driven Normalization for Robust Facial Recognition,Mohit Mohit; Atul Kumar; Akshay Agarwal,,,cveu2026.txt
-3,2026,paper,Pseudo-Unification: Entropy Probing Reveals Divergent Information Patterns in Unified Multimodal Models,Songlin Yang; Xianghao Kong; Anyi Rao,,,cveu2026.txt
-3,2026,paper,X-Aligner: Composed Visual Retrieval without the Bells and Whistles,Yuqian Zheng; Mariana-Iuliana Georgescu,,,cveu2026.txt
+1,2021,paper,Video Transformer Network,Daniel Neimark; Omri Bar; Maya Zohar; Dotan Asselmann,,,cveu2021.txt
+1,2021,paper,TSP: Temporally-Sensitive Pretraining of Video Encoders for Localization Tasks,Humam Alwassel; Silvio Giancola; Bernard Ghanem,,,cveu2021.txt
+1,2021,paper,"Face, Body, Voice: Video Person-Clustering with Multiple Modalities",Andrew Brown; Vicky Kalogeiton; Andrew Zisserman,,,cveu2021.txt
+1,2021,paper,Video Contrastive Learning with Global Context,Haofei Kuang; Yi Zhu; Zhi Zhang; Xinyu Li; Joseph Tighe; Sören Schwertfeger; Cyrill Stachniss; Mu Li,,,cveu2021.txt
+1,2021,paper,Plots to Previews: Towards Automatic Movie Preview Retrieval using Publicly Available Meta-data,Bhagyashree Gaikwad; Ankita Sontakke; Manasi Patwardhan; Niranjan Pedanekar; Shirish Karande,,,cveu2021.txt
+1,2021,paper,Learning Where to Cut from Edited Videos,Yuzhong Huang; Xue Bai; Oliver Wang; Fabian Caba; Aseem Agarwala,,,cveu2021.txt
+1,2021,paper,VLG-Net: Video-Language Graph Matching Network for Video Grounding,Mattia Soldan; Mengmeng Xu; Sally Sisi Qu; Jesper Tegnér; Bernard Ghanem,,,cveu2021.txt
+2,2022,paper,STC: Spatio-Temporal Contrastive Learning for Video Instance Segmentation,Zhengkai Jiang; Zhangxuan Gu; Jinlong Peng; Hang Zhou; Liang Liu; Yabiao Wang; Ying Tai; Chengjie Wang; Liqing Zhang,,,cveu2022.txt
+2,2022,paper,Mitigating Representation Bias in Action Recognition: Algorithms and Benchmarks,Haodong Duan; Yue Zhao; Kai Chen; Yuanjun Xiong; Dahua Lin,,,cveu2022.txt
+2,2022,paper,SegTAD: Precise Temporal Action Detection via Semantic Segmentation,Chen Zhao; Merey Ramazanova; Mengmeng Xu; Bernard Ghanem,,,cveu2022.txt
+2,2022,paper,Text-Driven Stylization of Video Objects,Sebastian Loeschcke; Serge J. Belongie; Sagie Benaim,,,cveu2022.txt
+2,2022,paper,MND: A New Dataset and Benchmark of Movie Scenes Classified by Their Narrative Function,Chang Liu; Armin Shmilovici; Mark Last,,,cveu2022.txt
+2,2022,paper,Are All Combinations Equal? Combining Textual and Visual Features with Multiple Space Learning for Text-Based Video Retrieval,Damianos Galanopoulos; Vasileios Mezaris,,,cveu2022.txt
+2,2022,paper,Scene-Adaptive Temporal Stabilisation for Video Colourisation Using Deep Video Priors,Marc Górriz Blanch; Noel E. O'Connor; Marta Mrak,,,cveu2022.txt
+2,2022,paper,Movie Lens: Discovering and Characterizing Editing Patterns in the Analysis of Short Movie Sequences,Bartolomeo Vacchetti; Tania Cerquitelli,,,cveu2022.txt
+2,2022,session,Organizers,,,,cveu2022.txt
+2,2022,talk,Organizing committee,Fabian Caba (organizer); Anyi Rao (organizer); Alejandro Pardo (organizer); Linning Xu (organizer); Yu Xiong (organizer); Victor A. Escorcia (organizer); Ali Thabet (organizer); Dong Liu (organizer); Dahua Lin (organizer); Bernard Ghanem (organizer),Organizers,,cveu2022.txt
+3,2023,paper,Is there progress in activity progress prediction?,Frans de Boer; Jan C. van Gemert; Jouke Dijkstra; Silvia L. Pintea,,,cveu2023.txt
+3,2023,paper,Are current long-term video understanding datasets long-term?,Ombretta Strafforello; Klamer Schutte; Jan C. van Gemert,,,cveu2023.txt
+3,2023,paper,VAST: Vivify Your Talking Avatar via Zero-Shot Expressive Facial Style Transfer,Liyang Chen; Zhiyong Wu; Runnan Li; Weihong Bao; Jun Ling; Xu Tan; Sheng Zhao,,,cveu2023.txt
+3,2023,paper,PAT: Position-Aware Transformer for Dense Multi-Label Action Detection,Faegheh Sardari; Armin Mustafa; Philip J. B. Jackson; Adrian Hilton,,,cveu2023.txt
+3,2023,paper,Expressive Talking Head Video Encoding in StyleGAN2 Latent Space,Trevine Oorloff; Yaser Yacoob,,,cveu2023.txt
+3,2023,paper,Benchmarking Data Efficiency and Computational Efficiency of Temporal Action Localization Models,Jan Warchocki; Teodor Oprescu; Yunhan Wang; Alexandru Damacus; Paul Misterka; Robert-Jan Bruintjes; Attila Lengyel; Ombretta Strafforello; Jan C. van Gemert,,,cveu2023.txt
+3,2023,paper,InFusion: Inject and Attention Fusion for Multi Concept Zero-Shot Text-based Video Editing,Anant Khandelwal,,,cveu2023.txt
+3,2023,paper,LEMMS: Label Estimation of Multi-feature Movie Segments,Bartolomeo Vacchetti; Dawit Mureja Argaw; Tania Cequtelli,,,cveu2023.txt
+4,2025,paper,Geometry-Aware Texture Generation for 3D Head Modeling with Artist-driven Control,Amin Fadaeinejad; Abdallah Dib; Luiz Gustavo Hafemann; Emeline Got; Trevor Anderson; Amaury Depierre; Nikolaus F. Troje; Marcus A. Brubaker; Marc-André Carbonneau,,,cveu2025.txt
+4,2025,paper,Temporal Consistent Semantic Video Color Transfer from Multiple References,Aupendu Kar; Guan-Ming Su,,,cveu2025.txt
+4,2025,paper,Semantic-Aware Local Image Editing with a Single Mask Operation,Dongchao Wen; Zijian Chen; Weihong Deng; Yujiang Tian; Hongzhi Shi; Yingjie Zhang; Xingchen Cui; Jian Zhao; Lingyan Liang; Mei Wang,,,cveu2025.txt
+4,2025,paper,OnlyFlow: Optical Flow based Motion Conditioning for Video Diffusion Models,Mathis Koroglu; Hugo Caselles-Dupré; Guillaume Jeanneret; Matthieu Cord,,,cveu2025.txt
+4,2025,paper,Training-free Color-Style Disentanglement for Constrained Text-to-Image Synthesis,Aishwarya Agarwal; Srikrishna Karanam; Balaji Vasan Srinivasan,,,cveu2025.txt
+4,2025,paper,CLIPDraw++: Text-to-Sketch Synthesis with Simple Primitives,Nityanand Mathur; Shyam Marjit; Abhra Chaudhuri; Anjan Dutta,,,cveu2025.txt
+4,2025,paper,Z-SASLM: Zero-Shot Style-Aligned SLI Blending Latent Manipulation,Alessio Borgi; Luca Maiano; Irene Amerini,,,cveu2025.txt
+4,2025,paper,Generative AI for Film Creation: A Survey of Recent Advances,Ruihan Zhang; Borou Yu; Jiajian Min; Yetong Xin; Zheng Wei; Juncheng Nemo Shi; Mingzhen Huang; Xianghao Kong; Nix Liu Xin; Shanshan Jiang; Praagya Bahuguna; Mark Chan; Khushi Hora; Lijian Yang; Yongqi Liang; Runhe Bian; Yunlei Liu; Isabela Campillo Valencia; Patricia Morales Tredinick; Ilia Kozlov; Sijia Jiang; Peiwen Huang; Na Chen; Xuanxuan Liu; Anyi Rao,,,cveu2025.txt
+4,2025,paper,Defurnishing with X-Ray Vision: Joint Removal of Furniture from Panoramas and Mesh,Alan Dolhasz; Chen Ma; Dave Gausebeck; Kevin Chen; Gregor Miller; Lucas Hayne; Gunnar Hovden; Azwad Sabik; Olaf Brandt; Mira Slavcheva,,,cveu2025.txt
+4,2025,paper,PartStickers: Generating Parts of Objects for Rapid Prototyping,Mo Zhou; Josh Myers-Dean; Danna Gurari,,,cveu2025.txt
+4,2025,paper,LAPIS: A novel dataset for personalized image aesthetic assessment,Anne-Sofie Maerten; Li-Wei Chen; Stefanie De Winter; Christophe Bossens; Johan Wagemans,,,cveu2025.txt
+4,2025,paper,WaveDIF: Wavelet sub-band based Deepfake Identification in Frequency Domain,Anurag Dutta; Arnab Kumar Das; Ruchira Naskar; Rajat Subhra Chakraborty,,,cveu2025.txt
+4,2025,paper,Progressive Autoregressive Video Diffusion Models,Desai Xie; Zhan Xu; Yicong Hong; Hao Tan; Difan Liu; Feng Liu; Arie E. Kaufman; Yang Zhou,,,cveu2025.txt
+4,2025,paper,STAM: Zero-Shot Style Transfer using Diffusion Model via Attention Modulation,Masud An Nur Islam Fahim; Nazmus Saqib; Jani Boutellier,,,cveu2025.txt
+4,2025,paper,HopNet: Harmonizing Object Placement Network for Realistic Image Generation via Object Composition,Matthew Poska; Sharon X. Huang; Bin Hwang,,,cveu2025.txt
+5,2026,paper,Mem-UniVST: Recurrent Gram Memory for Training-Free Temporally Consistent Video Stylization,Nimay Ballal; Shylaja S S,,,cveu2026.txt
+5,2026,paper,FOCUS: Optimal Control for Multi-Entity World Modeling in Text-to-Image Generation,Eric Tillmann Bill; Enis Simsar; Thomas Hofmann,,,cveu2026.txt
+5,2026,paper,LumiCtrl: Learning Illuminant Prompts for Lighting Control in Personalized Text-to-Image Models,Muhammad Atif Butt; Kai Wang; Javier Vazquez-Corral; Joost Van De Weijer,,,cveu2026.txt
+5,2026,paper,Generating Fit Check Videos with a Handheld Camera,Bowei Chen; Brian Curless; Ira Kemelmacher-Shlizerman; Steven M. Seitz,,,cveu2026.txt
+5,2026,paper,Learning Temporal Relations for Evaluating Instruction-Guided Image Editing in Vision-Language Models,Pia Donabauer; Alexander Tack; Udo Kruschwitz,,,cveu2026.txt
+5,2026,paper,Diamonds in the Sky: Pareidolic Animals in Clouds,Miriam Horovicz; Yacov Hel-Or; Yael Moses,,,cveu2026.txt
+5,2026,paper,Visual Composition Generation of Multi-Source Heterogeneous Concepts--A Practical Study Based on the AIGC Short Film: The Meeting,Shiqin Hou; Jiayan Chen; Tony Zhang; Baoyang Chen; Anyi Rao,,,cveu2026.txt
+5,2026,paper,DRA-MTransfer: Physically Realistic Video Motion Transfer with Dual-Grained Re-Adaptation,Guoli Jia; Zhiyuan Ma; Junyao Hu; Xinwei Long; Kai Tian; Kaikai Zhao; Zhaoxiang Liu; Kai Wang; Shiguang Lian; Bowen Zhou,,,cveu2026.txt
+5,2026,paper,Temporal Environment-Aware Image Generation via Latent Diffusion,Nasrin Kalanat; Yiqun Xie; Yanhua Li; Xiaowei Jia,,,cveu2026.txt
+5,2026,paper,ProFashion: Prototype-guided Fashion Video Generation with Multiple Reference Images,Xianghao Kong; Qiaosong Qi; Yuanbin Wang; Biaolong Chen; Aixi Zhang; Anyi Rao,,,cveu2026.txt
+5,2026,paper,PLATO++: Pose-Conditioned Part-Aware Object Generation via Residual Structure Learning,Varghese P Kuruvilla; Harishwar Rao J.; Ravi Kiran Sarvadevabhatla,,,cveu2026.txt
+5,2026,paper,"Hi-Light: A Path to High-fidelity, High-resolution Video Relighting With A Refined Evaluation Paradigm",Xiangrui Liu; Haoxiang Li; Yezhou Yang,,,cveu2026.txt
+5,2026,paper,LaDe: Unified Multi-Layered Graphic Media Generation and Decomposition,Vlad-Constantin Lungu-Stan; Ionuț Mironică; Mariana-Iuliana Georgescu,,,cveu2026.txt
+5,2026,paper,Towards Design Compositing,Abhinav Mahajan; Abhikhya Tripathy; Sudeeksha Reddy Pala; Vaibhav Methi; K J Joseph; Balaji Vasan Srinivasan,,,cveu2026.txt
+5,2026,paper,Faces in the Wild: GAN-Driven Normalization for Robust Facial Recognition,Mohit Mohit; Atul Kumar; Akshay Agarwal,,,cveu2026.txt
+5,2026,paper,Pseudo-Unification: Entropy Probing Reveals Divergent Information Patterns in Unified Multimodal Models,Songlin Yang; Xianghao Kong; Anyi Rao,,,cveu2026.txt
+5,2026,paper,X-Aligner: Composed Visual Retrieval without the Bells and Whistles,Yuqian Zheng; Mariana-Iuliana Georgescu,,,cveu2026.txt

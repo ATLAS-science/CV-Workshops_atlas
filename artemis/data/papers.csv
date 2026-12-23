@@ -1,20 +1,32 @@
 edition,year,kind,title,people,session,track,programme
-1,2012,paper,A Method for Online Analysis of Structured Processes Using Bayesian Filters and Echo State Networks,Dimitrios I. Kosmopoulos; Fillia Makedon,,,artemis2012.txt
-1,2012,paper,Monocular Camera Fall Detection System Exploiting 3D Measures: A Semi-supervised Learning Approach,Konstantinos Makantasis; Eftychios Protopapadakis; Anastasios D. Doulamis; Lazaros Grammatikopoulos; Christos Stentoumis,,,artemis2012.txt
-1,2012,paper,Person Identification Using Full-Body Motion and Anthropometric Biometrics from Kinect Videos,Brent C. Munsell; Andrew Temlyakov; Chengzheng Qu; Song Wang,,,artemis2012.txt
-1,2012,paper,Spatio-temporal Video Representation with Locality-Constrained Linear Coding,Manal Al Ghamdi; Nouf Al Harbi; Yoshihiko Gotoh,,,artemis2012.txt
-1,2012,paper,Real Time Detection of Social Interactions in Surveillance Video,Paolo Rota; Nicola Conci; Nicu Sebe,,,artemis2012.txt
-1,2012,paper,Towards Space-Time Semantics in Two Frames,Karla Brkic; Axel Pinz; Zoran Kalafatic; Sinisa Segvic,,,artemis2012.txt
-1,2012,paper,SuperFloxels: A Mid-level Representation for Video Sequences,Avinash Ravichandran; Chaohui Wang; Michalis Raptis; Stefano Soatto,,,artemis2012.txt
-1,2012,paper,Relative Camera Localisation in Non-overlapping Camera Networks Using Multiple Trajectories,Vijay John; Gwenn Englebienne; Ben J. A. Kröse,,,artemis2012.txt
-1,2012,paper,Detecting Interesting Events Using Unsupervised Density Ratio Estimation,Yuichi Ito; Kris M. Kitani; James A. Bagnell; Martial Hebert,,,artemis2012.txt
-1,2012,paper,Destination Flow for Crowd Simulation,Stefano Pellegrini; Jürgen Gall; Leonid Sigal; Luc Van Gool,,,artemis2012.txt
-1,2012,paper,3D Rotation Invariant Decomposition of Motion Signals,Quentin Barthélemy; Anthony Larue; Jérôme I. Mars,,,artemis2012.txt
-1,2012,paper,Learn to Move: Activity Specific Motion Models for Tracking by Detection,Thomas Mauthner; Peter M. Roth; Horst Bischof,,,artemis2012.txt
-1,2012,paper,Flow Counting Using Realboosted Multi-sized Window Detectors,Håkan Ardö; Mikael G. Nilsson; Rikard Berthilsson,,,artemis2012.txt
-1,2012,paper,Dynamic Markov Random Field Model for Visual Tracking,Daehwan Kim; Ki-Hong Kim; Gil-Haeng Lee; Daijin Kim,,,artemis2012.txt
-1,2012,paper,Mode Seeking with an Adaptive Distance Measure,Guodong Pan; Lifeng Shang; Dirk Schnieders; Kwan-Yee Kenneth Wong,,,artemis2012.txt
-1,2012,paper,Constrained Clustering with Local Constraint Propagation,Ping He; Xiao-hua Xu; Ling Chen,,,artemis2012.txt
-1,2012,paper,Occlusion Handling in Video Segmentation via Predictive Feedback,Jeremie Papon; Alexey Abramov; Florentin Wörgötter,,,artemis2012.txt
-1,2012,session,Organizers,,,,artemis2012.txt
-1,2012,talk,Organizing committee,Anastasios D. Doulamis (organizer); Nikolaos D. Doulamis (organizer); Jordi Gonzàlez (organizer); Thomas B. Moeslund (organizer); Marco Bertini (organizer),Organizers,,artemis2012.txt
+1,2011,paper,On improving the robustness of differential optical flow,Hatem A. Rashwan; Domenec Puig; Miguel Ángel García,,,artemis2011.txt
+1,2011,paper,"High-level situation recognition using Fuzzy Metric Temporal Logic, case studies in surveillance and smart environments",David Münch; Joris IJsselmuiden; Michael Arens; Rainer Stiefelhagen,,,artemis2011.txt
+1,2011,paper,Automatic analysis of composite activities in video sequences using Key Action Discovery and hierarchical graphical models,Ioannis Kaloskampis; Yulia Hicks; A. David Marshall,,,artemis2011.txt
+1,2011,paper,Automatic crowd density and motion analysis in airborne image sequences based on a probabilistic framework,Beril Sirmaçek; Peter Reinartz,,,artemis2011.txt
+1,2011,paper,On the effect of temporal information on monocular 3d human pose estimation,Jürgen Brauer; Wenjuan Gong; Jordi Gonzàlez; Michael Arens,,,artemis2011.txt
+1,2011,paper,Reading the signs: A video based sign dictionary,Helen Cooper; Nicolas Pugeault; Richard Bowden,,,artemis2011.txt
+1,2011,paper,People appearance tracing in video by spectral graph transduction,Dalia Coppi; Simone Calderara; Rita Cucchiara,,,artemis2011.txt
+1,2011,paper,Spatiotemporally localized new event detection in crowds,Alexia Briassouli; Ioannis Kompatsiaris,,,artemis2011.txt
+1,2011,paper,Detecting individual in crowd with moving feature's structure consistency,Yuanhao Yu; Zhen Lei; Dong Yi; Stan Z. Li,,,artemis2011.txt
+1,2011,paper,Video scene classification based on natural language description,Lei Zhang; Muhammad Usman Ghani Khan; Yoshihiko Gotoh,,,artemis2011.txt
+1,2011,paper,Video summarization guiding evaluative rectification for industrial activity recognition,Athanasios Voulodimos; Anastasios D. Doulamis; Dimitrios I. Kosmopoulos; Theodora A. Varvarigou,,,artemis2011.txt
+1,2011,paper,Learning temporal signatures for Lip Reading,Eng-Jon Ong; Richard Bowden,,,artemis2011.txt
+2,2012,paper,A Method for Online Analysis of Structured Processes Using Bayesian Filters and Echo State Networks,Dimitrios I. Kosmopoulos; Fillia Makedon,,,artemis2012.txt
+2,2012,paper,Monocular Camera Fall Detection System Exploiting 3D Measures: A Semi-supervised Learning Approach,Konstantinos Makantasis; Eftychios Protopapadakis; Anastasios D. Doulamis; Lazaros Grammatikopoulos; Christos Stentoumis,,,artemis2012.txt
+2,2012,paper,Person Identification Using Full-Body Motion and Anthropometric Biometrics from Kinect Videos,Brent C. Munsell; Andrew Temlyakov; Chengzheng Qu; Song Wang,,,artemis2012.txt
+2,2012,paper,Spatio-temporal Video Representation with Locality-Constrained Linear Coding,Manal Al Ghamdi; Nouf Al Harbi; Yoshihiko Gotoh,,,artemis2012.txt
+2,2012,paper,Real Time Detection of Social Interactions in Surveillance Video,Paolo Rota; Nicola Conci; Nicu Sebe,,,artemis2012.txt
+2,2012,paper,Towards Space-Time Semantics in Two Frames,Karla Brkic; Axel Pinz; Zoran Kalafatic; Sinisa Segvic,,,artemis2012.txt
+2,2012,paper,SuperFloxels: A Mid-level Representation for Video Sequences,Avinash Ravichandran; Chaohui Wang; Michalis Raptis; Stefano Soatto,,,artemis2012.txt
+2,2012,paper,Relative Camera Localisation in Non-overlapping Camera Networks Using Multiple Trajectories,Vijay John; Gwenn Englebienne; Ben J. A. Kröse,,,artemis2012.txt
+2,2012,paper,Detecting Interesting Events Using Unsupervised Density Ratio Estimation,Yuichi Ito; Kris M. Kitani; James A. Bagnell; Martial Hebert,,,artemis2012.txt
+2,2012,paper,Destination Flow for Crowd Simulation,Stefano Pellegrini; Jürgen Gall; Leonid Sigal; Luc Van Gool,,,artemis2012.txt
+2,2012,paper,3D Rotation Invariant Decomposition of Motion Signals,Quentin Barthélemy; Anthony Larue; Jérôme I. Mars,,,artemis2012.txt
+2,2012,paper,Learn to Move: Activity Specific Motion Models for Tracking by Detection,Thomas Mauthner; Peter M. Roth; Horst Bischof,,,artemis2012.txt
+2,2012,paper,Flow Counting Using Realboosted Multi-sized Window Detectors,Håkan Ardö; Mikael G. Nilsson; Rikard Berthilsson,,,artemis2012.txt
+2,2012,paper,Dynamic Markov Random Field Model for Visual Tracking,Daehwan Kim; Ki-Hong Kim; Gil-Haeng Lee; Daijin Kim,,,artemis2012.txt
+2,2012,paper,Mode Seeking with an Adaptive Distance Measure,Guodong Pan; Lifeng Shang; Dirk Schnieders; Kwan-Yee Kenneth Wong,,,artemis2012.txt
+2,2012,paper,Constrained Clustering with Local Constraint Propagation,Ping He; Xiao-hua Xu; Ling Chen,,,artemis2012.txt
+2,2012,paper,Occlusion Handling in Video Segmentation via Predictive Feedback,Jeremie Papon; Alexey Abramov; Florentin Wörgötter,,,artemis2012.txt
+2,2012,session,Organizers,,,,artemis2012.txt
+2,2012,talk,Organizing committee,Anastasios D. Doulamis (organizer); Nikolaos D. Doulamis (organizer); Jordi Gonzàlez (organizer); Thomas B. Moeslund (organizer); Marco Bertini (organizer),Organizers,,artemis2012.txt

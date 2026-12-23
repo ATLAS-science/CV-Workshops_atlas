@@ -21,5 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Chang Liu (2024) / Chang Liu (2024)
-- Ning Xu (2024) / Ning Xu (2018)
+- Chang Liu (2024, 2025) / Chang Liu (2024)
+- Ning Xu (2024) / Ning Xu (2018, 2019, 2025)

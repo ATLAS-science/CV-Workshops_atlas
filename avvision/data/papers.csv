@@ -1,17 +1,45 @@
 edition,year,kind,title,people,session,track,programme
-1,2022,paper,4D-StOP: Panoptic Segmentation of 4D LiDAR Using Spatio-Temporal Object Proposal Generation and Aggregation,Lars Kreuzberg; Idil Esen Zulfikar; Sabarinath Mahadevan; Francis Engelmann; Bastian Leibe,,,avvision2022.txt
-1,2022,paper,BlindSpotNet: Seeing Where We Cannot See,Taichi Fukuda; Kotaro Hasegawa; Shinya Ishizaki; Shohei Nobuhara; Ko Nishino,,,avvision2022.txt
-1,2022,paper,Gesture Recognition with Keypoint and Radar Stream Fusion for Automated Vehicles,Adrian Holzbock; Nicolai Kern; Christian Waldschmidt; Klaus Dietmayer; Vasileios Belagiannis,,,avvision2022.txt
-1,2022,paper,An Improved Lightweight Network Based on YOLOv5s for Object Detection in Autonomous Driving,Guofa Li; Yingjie Zhang; Delin Ouyang; Xingda Qu,,,avvision2022.txt
-1,2022,paper,Plausibility Verification for 3D Object Detectors Using Energy-Based Optimization,Abhishek Vivekanandan; Niels Maier; J. Marius Zöllner,,,avvision2022.txt
-1,2022,paper,Lane Change Classification and Prediction with Action Recognition Networks,Kai Liang; Jun Wang; Abhir Bhalerao,,,avvision2022.txt
-1,2022,paper,Joint Prediction of Amodal and Visible Semantic Segmentation for Automated Driving,Jasmin Breitenstein; Jonas Löhdefink; Tim Fingscheidt,,,avvision2022.txt
-1,2022,paper,Human-Vehicle Cooperative Visual Perception for Autonomous Driving Under Complex Traffic Environments,Yiyue Zhao; Cailin Lei; Yu Shen; Yuchuan Du; Qijun Chen,,,avvision2022.txt
-1,2022,paper,MCIP: Multi-Stream Network for Pedestrian Crossing Intention Prediction,Je-Seok Ham; Kangmin Bae; Jinyoung Moon,,,avvision2022.txt
-1,2022,paper,SimpleTrack: Understanding and Rethinking 3D Multi-object Tracking,Ziqi Pang; Zhichao Li; Naiyan Wang,,,avvision2022.txt
-1,2022,paper,Ego-Motion Compensation of Range-Beam-Doppler Radar Data for Object Detection,Michael Meyer; Marc Unzueta; Georg Kuschk; Sven Tomforde,,,avvision2022.txt
-1,2022,paper,RPR-Net: A Point Cloud-Based Rotation-Aware Large Scale Place Recognition Network,Zhaoxin Fan; Zhenbo Song; Wenping Zhang; Hongyan Liu; Jun He; Xiaoyong Du,,,avvision2022.txt
-1,2022,paper,Learning 3D Semantics From Pose-Noisy 2D Images with Hierarchical Full Attention Network,Yuhang He; Lin Chen; Junkun Xie; Long Chen,,,avvision2022.txt
-1,2022,paper,SIM2E: Benchmarking the Group Equivariant Capability of Correspondence Matching Algorithms,Shuai Su; Zhongkai Zhao; Yixin Fei; Shuda Li; Qijun Chen; Rui Fan,,,avvision2022.txt
-1,2022,session,Organizers,,,,avvision2022.txt
-1,2022,talk,Organizing committee,Rui Fan (organizer); Nemanja Djuric (organizer); Wenshuo Wang (organizer); Peter Ondruska (organizer); Jie Li (organizer),Organizers,,avvision2022.txt
+1,2021,paper,Monocular 3D Localization of Vehicles in Road Scenes,Haotian Zhang; Haorui Ji; Aotian Zheng; Jenq-Neng Hwang; Ren-Hung Hwang,,,avvision2021.txt
+1,2021,paper,DriPE: A Dataset for Human Pose Estimation in Real-World Driving Settings,Romain Guesdon; Carlos Fernando Crispim Junior; Laure Tougne,,,avvision2021.txt
+1,2021,paper,On the Road to Large-Scale 3D Monocular Scene Reconstruction using Deep Implicit Functions,Thomas Roddick; Benjamin Biggs; Daniel Olmeda Reino; Roberto Cipolla,,,avvision2021.txt
+1,2021,paper,Weakly Supervised Approach for Joint Object and Lane Marking Detection,Pranjay Shyam; Kuk-Jin Yoon; Kyung-Soo Kim,,,avvision2021.txt
+1,2021,paper,Speak2Label: Using Domain Knowledge for Creating a Large Scale Driver Gaze Zone Estimation Dataset,Shreya Ghosh; Abhinav Dhall; Garima Sharma; Sarthak Gupta; Nicu Sebe,,,avvision2021.txt
+1,2021,paper,Multi-weather city: Adverse weather stacking for autonomous driving,Valentina Musat; Ivan Fursa; Paul Newman; Fabio Cuzzolin; Andrew Bradley,,,avvision2021.txt
+1,2021,paper,YOLinO: Generic Single Shot Polyline Detection in Real Time,Annika Meyer; Philipp Skudlik; Jan-Hendrik Pauls; Christoph Stiller,,,avvision2021.txt
+1,2021,paper,Frustum-PointPillars: A Multi-Stage Approach for 3D Object Detection using RGB Camera and LiDAR,Anshul Paigwar; David Sierra González; Özgür Erkent; Christian Laugier,,,avvision2021.txt
+1,2021,paper,Occupancy Grid Mapping with Cognitive Plausibility for Autonomous Driving Applications,Alice Plebe; Julian F. P. Kooij; Gastone Pietro Rosati Papini; Mauro Da Lio,,,avvision2021.txt
+1,2021,paper,A Computer Vision-Based Attention Generator using DQN,Jordan B. Chipka; Shuqing Zeng; Thanura R. Elvitigala; Priyantha Mudalige,,,avvision2021.txt
+1,2021,paper,RaidaR: A Rich Annotated Image Dataset of Rainy Street Scenes,Jiongchao Jin; Arezou Fatemi; Wallace M. P. Lira; Fenggen Yu; Biao Leng; Rui Ma; Ali Mahdavi-Amiri; Hao (Richard) Zhang,,,avvision2021.txt
+1,2021,paper,CDAda: A Curriculum Domain Adaptation for Nighttime Semantic Segmentation,Qi Xu; Yinan Ma; Jing Wu; Chengnian Long; Xiaolin Huang,,,avvision2021.txt
+1,2021,paper,Causal BERT: Improving object detection by searching for challenging groups,Cinjon Resnick; Or Litany; Amlan Kar; Karsten Kreis; James Lucas; Kyunghyun Cho; Sanja Fidler,,,avvision2021.txt
+1,2021,paper,CenterPoly: real-time instance segmentation using bounding polygons,Hughes Perreault; Guillaume-Alexandre Bilodeau; Nicolas Saunier; Maguelonne Héritier,,,avvision2021.txt
+1,2021,paper,It's All Around You: Range-Guided Cylindrical Network for 3D Object Detection,Meytal Rapoport-Lavie; Dan Raviv,,,avvision2021.txt
+1,2021,paper,SCARF: A Semantic Constrained Attention Refinement Network for Semantic Segmentation,Xiaofeng Ding; Chaomin Shen; Zhengping Che; Tieyong Zeng; Yaxin Peng,,,avvision2021.txt
+1,2021,paper,DVTracker: Real-Time Multi-Sensor Association and Tracking for Self-Driving Vehicles,Shivam Gautam; Gregory P. Meyer; Carlos Vallespi-Gonzalez; Brian C. Becker,,,avvision2021.txt
+1,2021,paper,SA-Det3D: Self-Attention Based Context-Aware 3D Object Detection,Prarthana Bhattacharyya; Chengjie Huang; Krzysztof Czarnecki,,,avvision2021.txt
+1,2021,paper,Semantics-aware Multi-modal Domain Translation: From LiDAR Point Clouds to Panoramic Color Images,Tiago Cortinhal; Fatih Kurnaz; Eren Erdal Aksoy,,,avvision2021.txt
+1,2021,paper,SS-SFDA : Self-Supervised Source-Free Domain Adaptation for Road Segmentation in Hazardous Environments,Divya Kothandaraman; Rohan Chandra; Dinesh Manocha,,,avvision2021.txt
+1,2021,paper,Graph Convolutional Networks for 3D Object Detection on Radar Data,Michael Meyer; Georg Kuschk; Sven Tomforde,,,avvision2021.txt
+1,2021,paper,Few-Shot Batch Incremental Road Object Detection via Detector Fusion,Anuj Tambwekar; Kshitij Agrawal; Anay Majee; Anbumani Subramanian,,,avvision2021.txt
+1,2021,paper,Synthetic Data Generation using Imitation Training,Aman Kishore; Tae Eun Choe; Junghyun Kwon; Minwoo Park; Pengfei Hao; Akshita Mittel,,,avvision2021.txt
+1,2021,paper,Efficient Uncertainty Estimation in Semantic Segmentation via Distillation,Christopher J. Holder; Muhammad Shafique,,,avvision2021.txt
+1,2021,paper,Autonomous Vehicle Vision 2021: ICCV Workshop Summary,Rui Fan; Nemanja Djuric; Fisher Yu; Rowan McAllister; Ioannis Pitas,,,avvision2021.txt
+1,2021,paper,Visual Reasoning using Graph Convolutional Networks for Predicting Pedestrian Crossing Intention,Tina Chen; Renran Tian; Zhengming Ding,,,avvision2021.txt
+1,2021,paper,Cross-modal Matching CNN for Autonomous Driving Sensor Data Monitoring,Yiqiang Chen; Feng Liu; Ke Pei,,,avvision2021.txt
+1,2021,paper,Multi-Stage Fusion for Multi-Class 3D Lidar Detection,Zejie Wang; Zhen Zhao; Zhao Jin; Zhengping Che; Jian Tang; Chaomin Shen; Yaxin Peng,,,avvision2021.txt
+2,2022,paper,4D-StOP: Panoptic Segmentation of 4D LiDAR Using Spatio-Temporal Object Proposal Generation and Aggregation,Lars Kreuzberg; Idil Esen Zulfikar; Sabarinath Mahadevan; Francis Engelmann; Bastian Leibe,,,avvision2022.txt
+2,2022,paper,BlindSpotNet: Seeing Where We Cannot See,Taichi Fukuda; Kotaro Hasegawa; Shinya Ishizaki; Shohei Nobuhara; Ko Nishino,,,avvision2022.txt
+2,2022,paper,Gesture Recognition with Keypoint and Radar Stream Fusion for Automated Vehicles,Adrian Holzbock; Nicolai Kern; Christian Waldschmidt; Klaus Dietmayer; Vasileios Belagiannis,,,avvision2022.txt
+2,2022,paper,An Improved Lightweight Network Based on YOLOv5s for Object Detection in Autonomous Driving,Guofa Li; Yingjie Zhang; Delin Ouyang; Xingda Qu,,,avvision2022.txt
+2,2022,paper,Plausibility Verification for 3D Object Detectors Using Energy-Based Optimization,Abhishek Vivekanandan; Niels Maier; J. Marius Zöllner,,,avvision2022.txt
+2,2022,paper,Lane Change Classification and Prediction with Action Recognition Networks,Kai Liang; Jun Wang; Abhir Bhalerao,,,avvision2022.txt
+2,2022,paper,Joint Prediction of Amodal and Visible Semantic Segmentation for Automated Driving,Jasmin Breitenstein; Jonas Löhdefink; Tim Fingscheidt,,,avvision2022.txt
+2,2022,paper,Human-Vehicle Cooperative Visual Perception for Autonomous Driving Under Complex Traffic Environments,Yiyue Zhao; Cailin Lei; Yu Shen; Yuchuan Du; Qijun Chen,,,avvision2022.txt
+2,2022,paper,MCIP: Multi-Stream Network for Pedestrian Crossing Intention Prediction,Je-Seok Ham; Kangmin Bae; Jinyoung Moon,,,avvision2022.txt
+2,2022,paper,SimpleTrack: Understanding and Rethinking 3D Multi-object Tracking,Ziqi Pang; Zhichao Li; Naiyan Wang,,,avvision2022.txt
+2,2022,paper,Ego-Motion Compensation of Range-Beam-Doppler Radar Data for Object Detection,Michael Meyer; Marc Unzueta; Georg Kuschk; Sven Tomforde,,,avvision2022.txt
+2,2022,paper,RPR-Net: A Point Cloud-Based Rotation-Aware Large Scale Place Recognition Network,Zhaoxin Fan; Zhenbo Song; Wenping Zhang; Hongyan Liu; Jun He; Xiaoyong Du,,,avvision2022.txt
+2,2022,paper,Learning 3D Semantics From Pose-Noisy 2D Images with Hierarchical Full Attention Network,Yuhang He; Lin Chen; Junkun Xie; Long Chen,,,avvision2022.txt
+2,2022,paper,SIM2E: Benchmarking the Group Equivariant Capability of Correspondence Matching Algorithms,Shuai Su; Zhongkai Zhao; Yixin Fei; Shuda Li; Qijun Chen; Rui Fan,,,avvision2022.txt
+2,2022,session,Organizers,,,,avvision2022.txt
+2,2022,talk,Organizing committee,Rui Fan (organizer); Nemanja Djuric (organizer); Wenshuo Wang (organizer); Peter Ondruska (organizer); Jie Li (organizer),Organizers,,avvision2022.txt

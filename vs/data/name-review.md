@@ -21,4 +21,7 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Zhang Zhang (2014) / Zhaoxiang Zhang (2007)
+- Chu-Song Chen (2009) / Chung-Hao Chen (2011)
+- Geoffrey Taylor (2009, 2011) / Geoffrey R. Taylor (2007)
+- Shiquan Wang (2011) / Shizheng Wang (2011)
+- Zhang Zhang (2011, 2014) / Zhaoxiang Zhang (2007, 2009)

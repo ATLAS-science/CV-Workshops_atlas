@@ -24,6 +24,7 @@ Different people most likely, listed so that a slip of spelling is easy to spot.
 - Zhenwei He (2020) / Zhenyu He (2020)
 - Ming Liu (2019, 2020) / Mingyu Liu (2020)
 - Yi Wang (2020) / Yi Wang (2020)
+- Yong Wang (2017) / Yong Wang (2020)
 - Yong Xu (2020) / Yongchao Xu (2020)
 - Wenbin Yu (2020) / Wentao Yu (2020)
 - Zhiyuan Zhao (2020) / Zhijian Zhao (2020)

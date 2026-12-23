@@ -1,22 +1,49 @@
 edition,year,kind,title,people,session,track,programme
-1,2020,paper,Reinforcement Learning for Improving Object Detection,Siddharth Nayak; Balaraman Ravindran,,,rlq2020.txt
-1,2020,paper,Collaborative Learning with Pseudo Labels for Robust Classification in the Presence of Noisy Labels,Chanjong Park; Jae-Il Jung; Dongha Bahn; Jonghee Hong; Junik Jang; Jiman Kim; Intaik Park,,,rlq2020.txt
-1,2020,paper,Addressing Neural Network Robustness with Mixup and Targeted Labeling Adversarial Training,Alfred Laugros; Alice Caplier; Matthieu Ospici,,,rlq2020.txt
-1,2020,paper,What Does CNN Shift Invariance Look Like? A Visualization Study,Jake Lee; Junfeng Yang; Zhangyang Wang,,,rlq2020.txt
-1,2020,paper,Challenges from Fast Camera Motion and Image Blur: Dataset and Evaluation,Zunjie Zhu; Feng Xu; Mingzhu Li; Zheng Wang; Chenggang Yan,,,rlq2020.txt
-1,2020,paper,Self-supervised Attribute-Aware Refinement Network for Low-Quality Text Recognition,Younkwan Lee; Heongjun Yoo; Yechan Kim; Jihun Jeong; Moongu Jeon,,,rlq2020.txt
-1,2020,paper,Two-Stage Training for Improved Classification of Poorly Localized Object Images,Sravanthi Bondugula; Gang Qian; Allison Beach,,,rlq2020.txt
-1,2020,paper,Face Mask Invariant End-to-End Face Recognition,I. Putu Agi Karasugi; Williem,,,rlq2020.txt
-1,2020,paper,Visible Feature Guidance for Crowd Pedestrian Detection,Zhida Huang; Kaiyu Yue; Jiangfan Deng; Feng Zhou,,,rlq2020.txt
-1,2020,paper,The Impact of Real Rain in a Vision Task,Iago Breno Araujo; Eric K. Tokuda; Roberto Marcondes Cesar Junior,,,rlq2020.txt
-1,2020,paper,Hard Occlusions in Visual Object Tracking,Thijs P. Kuipers; Devanshu Arya; Deepak K. Gupta,,,rlq2020.txt
-1,2020,paper,The 1st Tiny Object Detection Challenge: Methods and Results,Xuehui Yu; Zhenjun Han; Yuqi Gong; Nan Jan; Jian Zhao; Qixiang Ye; Jie Chen; Yuan Feng; Bin Zhang; Xiaodi Wang; Ying Xin; Jingwei Liu; Mingyuan Mao; Sheng Xu; Baochang Zhang; Shumin Han; Cheng Gao; Wei Tang; Lizuo Jin; Mingbo Hong; Yuchao Yang; Shuiwang Li; Huan Luo; Qijun Zhao; Humphrey Shi,,,rlq2020.txt
-1,2020,paper,Effective Feature Enhancement and Model Ensemble Strategies in Tiny Object Detection,Yuan Feng; Xiaodi Wang; Ying Xin; Bin Zhang; Jingwei Liu; Mingyuan Mao; Sheng Xu; Baochang Zhang; Shumin Han,,,rlq2020.txt
-1,2020,paper,Exploring Effective Methods to Improve the Performance of Tiny Object Detection,Cheng Gao; Wei Tang; Lizuo Jin; Yan Jun,,,rlq2020.txt
-1,2020,paper,UDC 2020 Challenge on Image Restoration of Under-Display Camera: Methods and Results,Yuqian Zhou; Michael Kwan; Kyle Tolentino; Neil Emerton; Sehoon Lim; Timothy A. Large; Lijiang Fu; Zhihong Pan; Baopu Li; Qirui Yang; Yihao Liu; Jigang Tang; Tao Ku; Shibin Ma; Bingnan Hu; Jiarong Wang; Densen Puthussery; Hrishikesh P. S; Melvin Kuriakose; Jiji Charangatt Victor; Varun Sundar; Sumanth Hegde; Divya Kothandaraman; Kaushik Mitra; Akashdeep Jassal; Nisarg A. Shah; Sabari Nathan; Nagat Abdalla Esiad Rahel; Dafan Chen; Shichao Nie; Shuting Yin; Chengconghui Ma; Haoran Wang; Tongtong Zhao; Shanshan Zhao; Joshua Rego; Huaijin G. Chen; Shuai Li; Zhenhua Hu; Kin Wai Lau; Lai-Man Po; Dahai Yu; Yasar Abbas Ur Rehman; Yiqun Li; Lianping Xing,,,rlq2020.txt
-1,2020,paper,A Dual Residual Network with Channel Attention for Image Restoration,Shichao Nie; Chengconghui Ma; Dafan Chen; Shuting Yin; Haoran Wang; Licheng Jiao; Fang Liu,,,rlq2020.txt
-1,2020,paper,Transform Domain Pyramidal Dilated Convolution Networks for Restoration of Under Display Camera Images,Hrishikesh Panikkasseril Sethumadhavan; Densen Puthussery; Melvin Kuriakose; Jiji Charangatt Victor,,,rlq2020.txt
-1,2020,paper,Deep Atrous Guided Filter for Image Restoration in Under Display Cameras,Varun Sundar; Sumanth Hegde; Divya Kothandaraman; Kaushik Mitra,,,rlq2020.txt
-1,2020,paper,Residual and Dense UNet for Under-Display Camera Restoration,Qirui Yang; Yihao Liu; Jigang Tang; Tao Ku,,,rlq2020.txt
-1,2020,session,Organizers,,,,rlq2020.txt
-1,2020,talk,Organizing committee,Yuqian Zhou (organizer); Zhenjun Han (organizer); Yifan Jiang (organizer); Yunchao Wei (organizer); Jian Zhao (organizer); Zhangyang Wang (organizer); Qixiang Ye (organizer); Jiaying Liu (organizer); Xuehui Yu (organizer); Ding Liu (organizer); Jie Chen (organizer); Humphrey Shi (organizer),Organizers,,rlq2020.txt
+1,2019,paper,Extreme Low Resolution Action Recognition with Spatial-Temporal Multi-Head Self-Attention and Knowledge Distillation,Didik Purwanto; Rizard Renanda Adhi Pramono; Yie-Tarng Chen; Wen-Hsien Fang,,,rlq2019.txt
+1,2019,paper,Online Multi-Task Clustering for Human Motion Segmentation,Gan Sun; Yang Cong; Lichen Wang; Zhengming Ding; Yun Fu,,,rlq2019.txt
+1,2019,paper,Image Deconvolution with Deep Image and Kernel Priors,Zhunxuan Wang; Zipei Wang; Qiqi Li; Hakan Bilen,,,rlq2019.txt
+1,2019,paper,Feature Aggregation Network for Video Face Recognition,Zhaoxiang Liu; Huan Hu; Jinqiang Bai; Shaohua Li; Shiguo Lian,,,rlq2019.txt
+1,2019,paper,Recognizing Compressed Videos: Challenges and Promises,Reza Pourreza; Amir Ghodrati; AmirHossein Habibian,,,rlq2019.txt
+1,2019,paper,Evidence Based Feature Selection and Collaborative Representation Towards Learning Based PSF Estimation for Motion Deblurring,Rohan Raju Dhanakshirur; Ramesh Ashok Tabib; Ujwala Patil; Uma Mudenagudi,,,rlq2019.txt
+1,2019,paper,SNIDER: Single Noisy Image Denoising and Rectification for Improving License Plate Recognition,Younkwan Lee; Juhyun Lee; Hoyeon Ahn; Moongu Jeon,,,rlq2019.txt
+1,2019,paper,Low Quality Video Face Recognition: Multi-Mode Aggregation Recurrent Network (MARN),Sixue Gong; Yichun Shi; Anil K. Jain,,,rlq2019.txt
+1,2019,paper,Non-Discriminative Data or Weak Model? On the Relative Importance of Data and Model Resolution,Mark Sandler; Jonathan Baccash; Andrey Zhmoginov; Andrew Howard,,,rlq2019.txt
+1,2019,paper,Are Adversarial Robustness and Common Perturbation Robustness Independent Attributes ?,Alfred Laugros; Alice Caplier; Matthieu Ospici,,,rlq2019.txt
+1,2019,paper,Generatively Inferential Co-Training for Unsupervised Domain Adaptation,Can Qin; Lichen Wang; Yulun Zhang; Yun Fu,,,rlq2019.txt
+1,2019,paper,Unsupervised Deep Feature Transfer for Low Resolution Image Classification,Yuanwei Wu; Ziming Zhang; Guanghui Wang,,,rlq2019.txt
+1,2019,paper,Indoor Depth Completion with Boundary Consistency and Self-Attention,Yu-Kai Huang; Tsung-Han Wu; Yueh-Cheng Liu; Winston H. Hsu,,,rlq2019.txt
+1,2019,paper,Intra-Camera Supervised Person Re-Identification: A New Benchmark,Xiangping Zhu; Xiatian Zhu; Minxian Li; Vittorio Murino; Shaogang Gong,,,rlq2019.txt
+1,2019,paper,Unsupervised Outlier Detection in Appearance-Based Gaze Estimation,Zhaokang Chen; Didan Deng; Jimin Pi; Bertram E. Shi,,,rlq2019.txt
+1,2019,paper,GSR-MAR: Global Super-Resolution for Person Multi-Attribute Recognition,Thomhert Suprapto Siadari; Mikyong Han; Hyunjin Yoon,,,rlq2019.txt
+1,2019,paper,State-of-the-Art in Action: Unconstrained Text Detection,Diep Thi Ngoc Nguyen,,,rlq2019.txt
+1,2019,paper,Real-Time Age-Invariant Face Recognition in Videos Using the ScatterNet Inception Hybrid Network (SIHN),Saurabh Bodhe; Prathamesh Kapse; Amarjot Singh,,,rlq2019.txt
+1,2019,paper,Recognizing Tiny Faces,Siva Chaitanya Mynepalli; Peiyun Hu; Deva Ramanan,,,rlq2019.txt
+1,2019,session,Organizers,,,,rlq2019.txt
+1,2019,talk,Organizing committee,Yuqian Zhou (organizer); Yunchao Wei (organizer); Zhangyang Wang (organizer); Jiaying Liu (organizer); Ding Liu (organizer); Shaogang Gong (organizer); Jeffrey Cohn (organizer); Nicu Sebe (organizer); Humphrey Shi (organizer); Thomas S. Huang (organizer),Organizers,,rlq2019.txt
+2,2020,paper,Reinforcement Learning for Improving Object Detection,Siddharth Nayak; Balaraman Ravindran,,,rlq2020.txt
+2,2020,paper,Collaborative Learning with Pseudo Labels for Robust Classification in the Presence of Noisy Labels,Chanjong Park; Jae-Il Jung; Dongha Bahn; Jonghee Hong; Junik Jang; Jiman Kim; Intaik Park,,,rlq2020.txt
+2,2020,paper,Addressing Neural Network Robustness with Mixup and Targeted Labeling Adversarial Training,Alfred Laugros; Alice Caplier; Matthieu Ospici,,,rlq2020.txt
+2,2020,paper,What Does CNN Shift Invariance Look Like? A Visualization Study,Jake Lee; Junfeng Yang; Zhangyang Wang,,,rlq2020.txt
+2,2020,paper,Challenges from Fast Camera Motion and Image Blur: Dataset and Evaluation,Zunjie Zhu; Feng Xu; Mingzhu Li; Zheng Wang; Chenggang Yan,,,rlq2020.txt
+2,2020,paper,Self-supervised Attribute-Aware Refinement Network for Low-Quality Text Recognition,Younkwan Lee; Heongjun Yoo; Yechan Kim; Jihun Jeong; Moongu Jeon,,,rlq2020.txt
+2,2020,paper,Two-Stage Training for Improved Classification of Poorly Localized Object Images,Sravanthi Bondugula; Gang Qian; Allison Beach,,,rlq2020.txt
+2,2020,paper,Face Mask Invariant End-to-End Face Recognition,I. Putu Agi Karasugi; Williem,,,rlq2020.txt
+2,2020,paper,Visible Feature Guidance for Crowd Pedestrian Detection,Zhida Huang; Kaiyu Yue; Jiangfan Deng; Feng Zhou,,,rlq2020.txt
+2,2020,paper,The Impact of Real Rain in a Vision Task,Iago Breno Araujo; Eric K. Tokuda; Roberto Marcondes Cesar Junior,,,rlq2020.txt
+2,2020,paper,Hard Occlusions in Visual Object Tracking,Thijs P. Kuipers; Devanshu Arya; Deepak K. Gupta,,,rlq2020.txt
+2,2020,paper,The 1st Tiny Object Detection Challenge: Methods and Results,Xuehui Yu; Zhenjun Han; Yuqi Gong; Nan Jan; Jian Zhao; Qixiang Ye; Jie Chen; Yuan Feng; Bin Zhang; Xiaodi Wang; Ying Xin; Jingwei Liu; Mingyuan Mao; Sheng Xu; Baochang Zhang; Shumin Han; Cheng Gao; Wei Tang; Lizuo Jin; Mingbo Hong; Yuchao Yang; Shuiwang Li; Huan Luo; Qijun Zhao; Humphrey Shi,,,rlq2020.txt
+2,2020,paper,Effective Feature Enhancement and Model Ensemble Strategies in Tiny Object Detection,Yuan Feng; Xiaodi Wang; Ying Xin; Bin Zhang; Jingwei Liu; Mingyuan Mao; Sheng Xu; Baochang Zhang; Shumin Han,,,rlq2020.txt
+2,2020,paper,Exploring Effective Methods to Improve the Performance of Tiny Object Detection,Cheng Gao; Wei Tang; Lizuo Jin; Yan Jun,,,rlq2020.txt
+2,2020,paper,UDC 2020 Challenge on Image Restoration of Under-Display Camera: Methods and Results,Yuqian Zhou; Michael Kwan; Kyle Tolentino; Neil Emerton; Sehoon Lim; Timothy A. Large; Lijiang Fu; Zhihong Pan; Baopu Li; Qirui Yang; Yihao Liu; Jigang Tang; Tao Ku; Shibin Ma; Bingnan Hu; Jiarong Wang; Densen Puthussery; Hrishikesh P. S; Melvin Kuriakose; Jiji Charangatt Victor; Varun Sundar; Sumanth Hegde; Divya Kothandaraman; Kaushik Mitra; Akashdeep Jassal; Nisarg A. Shah; Sabari Nathan; Nagat Abdalla Esiad Rahel; Dafan Chen; Shichao Nie; Shuting Yin; Chengconghui Ma; Haoran Wang; Tongtong Zhao; Shanshan Zhao; Joshua Rego; Huaijin G. Chen; Shuai Li; Zhenhua Hu; Kin Wai Lau; Lai-Man Po; Dahai Yu; Yasar Abbas Ur Rehman; Yiqun Li; Lianping Xing,,,rlq2020.txt
+2,2020,paper,A Dual Residual Network with Channel Attention for Image Restoration,Shichao Nie; Chengconghui Ma; Dafan Chen; Shuting Yin; Haoran Wang; Licheng Jiao; Fang Liu,,,rlq2020.txt
+2,2020,paper,Transform Domain Pyramidal Dilated Convolution Networks for Restoration of Under Display Camera Images,Hrishikesh Panikkasseril Sethumadhavan; Densen Puthussery; Melvin Kuriakose; Jiji Charangatt Victor,,,rlq2020.txt
+2,2020,paper,Deep Atrous Guided Filter for Image Restoration in Under Display Cameras,Varun Sundar; Sumanth Hegde; Divya Kothandaraman; Kaushik Mitra,,,rlq2020.txt
+2,2020,paper,Residual and Dense UNet for Under-Display Camera Restoration,Qirui Yang; Yihao Liu; Jigang Tang; Tao Ku,,,rlq2020.txt
+2,2020,session,Organizers,,,,rlq2020.txt
+2,2020,talk,Organizing committee,Yuqian Zhou (organizer); Zhenjun Han (organizer); Yifan Jiang (organizer); Yunchao Wei (organizer); Jian Zhao (organizer); Zhangyang Wang (organizer); Qixiang Ye (organizer); Jiaying Liu (organizer); Xuehui Yu (organizer); Ding Liu (organizer); Jie Chen (organizer); Humphrey Shi (organizer),Organizers,,rlq2020.txt
+3,2021,paper,Temporal Kernel Consistency for Blind Video Super-Resolution,Lichuan Xiang; Royson Lee; Mohamed S. Abdelfattah; Nicholas D. Lane; Hongkai Wen,,,rlq2021.txt
+3,2021,paper,UAC: An Uncertainty-Aware Face Clustering Algorithm,Biplob Debnath; Giuseppe Coviello; Yi Yang; Srimat Chakradhar,,,rlq2021.txt
+3,2021,paper,LLVIP: A Visible-infrared Paired Dataset for Low-light Vision,Xinyu Jia; Chuang Zhu; Minzhen Li; Wenqi Tang; Wenli Zhou,,,rlq2021.txt
+3,2021,paper,Blocks World Revisited: The Effect of Self-Occlusion on Classification by Convolutional Neural Networks,Markus D. Solbach; John K. Tsotsos,,,rlq2021.txt
+3,2021,paper,Multiple GAN Inversion for Exemplar-based Image-to-Image Translation,Taewon Kang,,,rlq2021.txt
+3,2021,paper,Single-stage Face Detection under Extremely Low-light Conditions,Jun Yu; Xinlong Hao; Peng He,,,rlq2021.txt

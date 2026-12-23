@@ -30,6 +30,15 @@
   },
   {
    "n": 3,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/ILR+G",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 4,
    "year": 2026,
    "dates": "September 8-12, 2026",
    "place": "Malmö, Sweden",
@@ -45,6 +54,18 @@
    "aliases": [],
    "dblp": [
     "176/0964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-geiger-dblpeaxficfyb",
+   "name": "Andreas Geiger",
+   "aliases": [],
+   "dblp": [
+    "40/5825-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -76,11 +97,59 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:christoph-reich-dblpfixge",
+   "name": "Christoph Reich",
+   "aliases": [],
+   "dblp": [
+    "58/64"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-zhang-dblpcbxiac",
+   "name": "Dan Zhang",
+   "aliases": [],
+   "dblp": [
+    "21/802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:francisco-eiras-dblpcbixfied",
    "name": "Francisco Eiras",
    "aliases": [],
    "dblp": [
     "218/5843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haiwen-huang-dblpccaxdjii",
+   "name": "Haiwen Huang",
+   "aliases": [],
+   "dblp": [
+    "220/3988"
    ],
    "orcid": "",
    "affiliations": [],
@@ -105,6 +174,30 @@
    "aliases": [],
    "dblp": [
     "202/7522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishnakant-singh-dblpcedxdbhd",
+   "name": "Krishnakant Singh",
+   "aliases": [],
+   "dblp": [
+    "243/3173"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-hahn-dblpgdxeeefyb",
+   "name": "Oliver Hahn",
+   "aliases": [],
+   "dblp": [
+    "63/4445-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -160,6 +253,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:simone-schaub-meyer-dblpbgjxejdf",
+   "name": "Simone Schaub-Meyer",
+   "aliases": [],
+   "dblp": [
+    "169/4935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-roth-dblpcexdefc",
+   "name": "Stefan Roth",
+   "aliases": [],
+   "dblp": [
+    "24/3452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:stefan-stojanov-dblpcdjxfafi",
    "name": "Stefan Stojanov",
    "aliases": [],
@@ -172,11 +289,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:volodymyr-havrylov-dblpeafxfaaj",
+   "name": "Volodymyr Havrylov",
+   "aliases": [],
+   "dblp": [
+    "405/5009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:wenqi-jia-dblpcfexicbg",
    "name": "Wenqi Jia",
    "aliases": [],
    "dblp": [
     "254/8216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinrui-gong-dblpdcixccbi",
+   "name": "Xinrui Gong",
+   "aliases": [],
+   "dblp": [
+    "328/2218"
    ],
    "orcid": "",
    "affiliations": [],
@@ -201,18 +342,6 @@
    "aliases": [],
    "dblp": [
     "130/7624"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:bohyung-han-dblphdxeiia",
-   "name": "Bohyung Han",
-   "aliases": [],
-   "dblp": [
-    "73/4880"
    ],
    "orcid": "",
    "affiliations": [],
@@ -266,11 +395,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:cam-askew-dblpcjjxjchj",
-   "name": "Cam Askew",
+   "id": "name:bohyung-han-dblphdxeiia",
+   "name": "Bohyung Han",
    "aliases": [],
    "dblp": [
-    "299/9279"
+    "73/4880"
    ],
    "orcid": "",
    "affiliations": [],
@@ -294,18 +423,6 @@
    "name": "Hao Yang",
    "aliases": [],
    "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:jack-sim-dblphbxjacj",
-   "name": "Jack Sim",
-   "aliases": [],
-   "dblp": [
-    "71/9029"
-   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -341,6 +458,30 @@
    "aliases": [],
    "dblp": [
     "206/6670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cam-askew-dblpcjjxjchj",
+   "name": "Cam Askew",
+   "aliases": [],
+   "dblp": [
+    "299/9279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jack-sim-dblphbxjacj",
+   "name": "Jack Sim",
+   "aliases": [],
+   "dblp": [
+    "71/9029"
    ],
    "orcid": "",
    "affiliations": [],
@@ -590,8 +731,146 @@
    ]
   },
   {
-   "id": "ilr2026:000",
+   "id": "ilr2025:000",
    "edition": 3,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Benchmarking Feature Upsampling Methods for Vision Foundation Models Using Interactive Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:volodymyr-havrylov-dblpeafxfaaj",
+     "as_printed": "Volodymyr Havrylov"
+    },
+    {
+     "id": "name:haiwen-huang-dblpccaxdjii",
+     "as_printed": "Haiwen Huang"
+    },
+    {
+     "id": "name:dan-zhang-dblpcbxiac",
+     "as_printed": "Dan Zhang"
+    },
+    {
+     "id": "name:andreas-geiger-dblpeaxficfyb",
+     "as_printed": "Andreas Geiger"
+    }
+   ]
+  },
+  {
+   "id": "ilr2025:001",
+   "edition": 3,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Motion-Refined DINOSAUR for Unsupervised Multi-Object Discovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xinrui-gong-dblpdcixccbi",
+     "as_printed": "Xinrui Gong"
+    },
+    {
+     "id": "name:oliver-hahn-dblpgdxeeefyb",
+     "as_printed": "Oliver Hahn"
+    },
+    {
+     "id": "name:christoph-reich-dblpfixge",
+     "as_printed": "Christoph Reich"
+    },
+    {
+     "id": "name:krishnakant-singh-dblpcedxdbhd",
+     "as_printed": "Krishnakant Singh"
+    },
+    {
+     "id": "name:simone-schaub-meyer-dblpbgjxejdf",
+     "as_printed": "Simone Schaub-Meyer"
+    },
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    },
+    {
+     "id": "name:stefan-roth-dblpcexdefc",
+     "as_printed": "Stefan Roth"
+    }
+   ]
+  },
+  {
+   "id": "ilr2025:002",
+   "edition": 3,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ilr2025:003",
+   "edition": 3,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:andre-araujo-dblpbhhxbfghyb",
+     "as_printed": "Andre Araujo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bingyi-cao-dblpbdaxhgce",
+     "as_printed": "Bingyi Cao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kaifeng-chen-dblpbigxheae",
+     "as_printed": "Kaifeng Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ondrej-chum-dblpjgxgd",
+     "as_printed": "Ondrej Chum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:noa-garcia-dblpcagxggha",
+     "as_printed": "Noa Garcia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guangxing-han-dblpcaixeije",
+     "as_printed": "Guangxing Han",
+     "role": "organizer"
+    },
+    {
+     "id": "name:giorgos-kordopatis-zilos-dblpbdixaigc",
+     "as_printed": "Giorgos Kordopatis-Zilos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:giorgos-tolias-dblpajxegfc",
+     "as_printed": "Giorgos Tolias",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hao-yang",
+     "as_printed": "Hao Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikolaos-antonios-ypsilantis-dblpdbdxbefc",
+     "as_printed": "Nikolaos-Antonios Ypsilantis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xu-zhang",
+     "as_printed": "Xu Zhang",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ilr2026:000",
+   "edition": 4,
    "year": 2026,
    "kind": "session",
    "title": "Organizers",
@@ -600,7 +879,7 @@
   },
   {
    "id": "ilr2026:001",
-   "edition": 3,
+   "edition": 4,
    "year": 2026,
    "kind": "talk",
    "title": "Organizing committee",

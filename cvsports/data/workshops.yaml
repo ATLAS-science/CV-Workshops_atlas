@@ -11,13 +11,14 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W19", program: "cvsports2013.txt", checked: true, host: cvpr}
-- {n: 2, year: 2017, dates: "July 21-26, 2017", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W2", program: "cvsports2017.txt", checked: true, host: cvpr}
-- {n: 3, year: 2018, dates: "June 18-22, 2018", place: "Salt Lake City, UT, USA", web: "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W34", program: "cvsports2018.txt", checked: true, host: cvpr}
-- {n: 4, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_CVSports", program: "cvsports2019.txt", checked: true, host: cvpr}
-- {n: 5, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w53", program: "cvsports2020.txt", checked: true, host: cvpr}
-- {n: 6, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/CVSports", program: "cvsports2021.txt", checked: true, host: cvpr}
-- {n: 7, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/CVSports", program: "cvsports2022.txt", checked: true, host: cvpr}
-- {n: 8, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/CVSports", program: "cvsports2023.txt", checked: true, host: cvpr}
-- {n: 9, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/CVsports", program: "cvsports2024.txt", checked: true, host: cvpr}
-- {n: 10, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/CVSPORTS", program: "cvsports2025.txt", checked: true, host: cvpr}
-- {n: 11, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/CVsports", program: "cvsports2026.txt", checked: true, host: cvpr}
+- {n: 2, year: 2015, dates: "December 7-13, 2015", place: "Santiago, Chile", web: "https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W21", program: "cvsports2015.txt", checked: true, host: iccv}
+- {n: 3, year: 2017, dates: "July 21-26, 2017", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W2", program: "cvsports2017.txt", checked: true, host: cvpr}
+- {n: 4, year: 2018, dates: "June 18-22, 2018", place: "Salt Lake City, UT, USA", web: "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W34", program: "cvsports2018.txt", checked: true, host: cvpr}
+- {n: 5, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_CVSports", program: "cvsports2019.txt", checked: true, host: cvpr}
+- {n: 6, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w53", program: "cvsports2020.txt", checked: true, host: cvpr}
+- {n: 7, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/CVSports", program: "cvsports2021.txt", checked: true, host: cvpr}
+- {n: 8, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/CVSports", program: "cvsports2022.txt", checked: true, host: cvpr}
+- {n: 9, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/CVSports", program: "cvsports2023.txt", checked: true, host: cvpr}
+- {n: 10, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/CVsports", program: "cvsports2024.txt", checked: true, host: cvpr}
+- {n: 11, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/CVSPORTS", program: "cvsports2025.txt", checked: true, host: cvpr}
+- {n: 12, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/CVsports", program: "cvsports2026.txt", checked: true, host: cvpr}

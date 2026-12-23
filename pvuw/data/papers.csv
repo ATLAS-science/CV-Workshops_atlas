@@ -1,24 +1,27 @@
 edition,year,kind,title,people,session,track,programme
-1,2023,paper,Motion-state Alignment for Video Semantic Segmentation,Jinming Su; Ruihong Yin; Shuaibin Zhang; Junfeng Luo,,,pvuw2023.txt
-1,2023,paper,"Perceive, Excavate and Purify: A Novel Object Mining Framework for Instance Segmentation",Jinming Su; Ruihong Yin; Xingyue Chen; Junfeng Luo,,,pvuw2023.txt
-1,2023,paper,PanopticRoad: Integrated Panoptic Road Segmentation Under Adversarial Conditions,Hidetomo Sakaino,,,pvuw2023.txt
-2,2024,paper,ChatVTG: Video Temporal Grounding via Chat with Video Dialogue Large Language Models,Mengxue Qu; Xiaodong Chen; Wu Liu; Alicia Li; Yao Zhao,,,pvuw2024.txt
-2,2024,paper,SAM-PM: Enhancing Video Camouflaged Object Detection using Spatio-Temporal Attention,Muhammad Nawfal Meeran; Gokul Adethya T; Bhanu Pratyush Mantha,,,pvuw2024.txt
-3,2025,paper,REEF: Relevance-Aware and Efficient LLM Adapter for Video Understanding,Sakib Reza; Xiyun Song; Heather Yu; Zongfang Lin; Mohsen Moghaddam; Octavia I. Camps,,,pvuw2025.txt
-3,2025,paper,M-Adaptor: Text-driven Whole-body Human Motion Generation,Alicia Li; Xiaodong Chen; Bohao Liang; Qian Bao; Wu Liu,,,pvuw2025.txt
-3,2025,paper,Adversarially Domain-adaptive Latent Diffusion for Unsupervised Semantic Segmentation,Jongmin Yu; Zhongtian Sun; Chen Bene Chi; Jinhong Yang; Shan Luo,,,pvuw2025.txt
-3,2025,paper,OpenTAD: A Unified Framework and Comprehensive Study of Temporal Action Detection,Shuming Liu; Chen Zhao; Fatimah Zohra; Mattia Soldan; Alejandro Pardo; Mengmeng Xu; Lama Alssum; Merey Ramazanova; Juan León Alcázar; Anthony Cioppa; Silvio Giancola; Carlos Hinojosa; Bernard Ghanem,,,pvuw2025.txt
-3,2025,paper,Studying Image Diffusion Features for Zero-Shot Video Object Segmentation,Thanos Delatolas; Vicky Kalogeiton; Dim P. Papadopoulos,,,pvuw2025.txt
-3,2025,paper,MTA-VPS: A Large-scale Benchmark for Video-Based Person Search,Ding Qi; Shuguang Dou; Jian Liu; Huaixuan Cao; Hao Zhang; Dongsheng Jiang; Cairong Zhao,,,pvuw2025.txt
-3,2025,paper,Efficient VideoMAE via Temporal Progressive Training,Xianhang Li; Peng Wang; Xinyu Li; Heng Wang; Hongru Zhu; Cihang Xie,,,pvuw2025.txt
-3,2025,paper,PVUW 2025 Challenge Report: Advances in Pixel-level Understanding of Complex Videos in the Wild,Henghui Ding; Chang Liu; Nikhila Ravi; Shuting He; Yunchao Wei; Song Bai; Philip Torr,,,pvuw2025.txt
-4,2026,paper,De-Supervision in Camouflaged Videos,Luca Alessandrini; Antonino Maria Rizzo; Luca Magri; Giacomo Boracchi; Federica Arrigoni,,,pvuw2026.txt
-4,2026,paper,VISTA: A Benchmark for Spatio-Temporal Interaction Understanding in Videos,Alejandro Aparcedo; Akash Kumar; Aaryan Garg; Dalton Pham; Wen-Kai Chen; Anirudh Bharadwaj; Aman Chadha; Yogesh Rawat,,,pvuw2026.txt
-4,2026,paper,Geometry-Guided Camera Motion Understanding in VideoLLMs,Haoan Feng; Sri Harsha Musunuri; Guan-Ming Su,,,pvuw2026.txt
-4,2026,paper,A Paradigm Shift: Fully End-to-End Training for Temporal Sentence Grounding in Videos,Allen He; Qi Liu; Kun Liu; Xinchen Liu; Wu Liu,,,pvuw2026.txt
-4,2026,paper,Pixel-level Scene Understanding in One Token: Visual States Need What-is-Where Composition,Seokmin Lee; Yunghee Lee; Byeonghyun Pak; Byeongju Woo,,,pvuw2026.txt
-4,2026,paper,Report of the 5th PVUW Challenge: Towards More Diverse Modalities in Pixel-Level Understanding,Chang Liu; Henghui Ding; Nikhila Ravi; Yunchao Wei; Shuting He; Song Bai; Philip Torr; Leilei Cao; Jinrong Zhang; Deshui Miao; Xusheng He; Dengxian Gong; Zhiyu Wang; Mingqi Gao; Jihwan Hong,,,pvuw2026.txt
-4,2026,paper,VVitCutLER:Towards Unsupervised Object Detection and Segmentation in Videos,Zhijing Lu; Khurram Azeem Hashmi; Didier Stricker; Muhammad Zeshan Afzal,,,pvuw2026.txt
-4,2026,paper,A Hyperbolic Perspective on Hierarchical Structure in Object-Centric Scene Representations,Neelu Madan; Alex Pujol Vidal; Andreas Mogelmose; Sergio Escalera; Kamal Nasrollahi; Graham W. Taylor; Thomas B. Moeslund,,,pvuw2026.txt
-4,2026,paper,Phrase-Instance Alignment for Generalized Referring Segmentation,E-Ro Nguyen; Hieu Le; Dimitris Samaras; Michael S. Ryoo,,,pvuw2026.txt
-4,2026,paper,Semantic Alignment in Hyperbolic Space for Open-Vocabulary Semantic Segmentation,Hoang M. Truong; Hai Nguyen-Truong; Dang Huynh,,,pvuw2026.txt
+1,2021,paper,Semantic Segmentation With Multi Scale Spatial Attention For Self Driving Cars,Abhinav Sagar; Rajkumar Soundrapandiyan,,,pvuw2021.txt
+1,2021,paper,LiteEdge: Lightweight Semantic Edge Detection Network,Hao Wang; Hasan Mohamed; Zuowen Wang; Bodo Rueckauer; Shih-Chii Liu,,,pvuw2021.txt
+1,2021,paper,A Unified Efficient Pyramid Transformer for Semantic Segmentation,Fangrui Zhu; Yi Zhu; Li Zhang; Chongruo Wu; Yanwei Fu; Mu Li,,,pvuw2021.txt
+2,2023,paper,Motion-state Alignment for Video Semantic Segmentation,Jinming Su; Ruihong Yin; Shuaibin Zhang; Junfeng Luo,,,pvuw2023.txt
+2,2023,paper,"Perceive, Excavate and Purify: A Novel Object Mining Framework for Instance Segmentation",Jinming Su; Ruihong Yin; Xingyue Chen; Junfeng Luo,,,pvuw2023.txt
+2,2023,paper,PanopticRoad: Integrated Panoptic Road Segmentation Under Adversarial Conditions,Hidetomo Sakaino,,,pvuw2023.txt
+3,2024,paper,ChatVTG: Video Temporal Grounding via Chat with Video Dialogue Large Language Models,Mengxue Qu; Xiaodong Chen; Wu Liu; Alicia Li; Yao Zhao,,,pvuw2024.txt
+3,2024,paper,SAM-PM: Enhancing Video Camouflaged Object Detection using Spatio-Temporal Attention,Muhammad Nawfal Meeran; Gokul Adethya T; Bhanu Pratyush Mantha,,,pvuw2024.txt
+4,2025,paper,REEF: Relevance-Aware and Efficient LLM Adapter for Video Understanding,Sakib Reza; Xiyun Song; Heather Yu; Zongfang Lin; Mohsen Moghaddam; Octavia I. Camps,,,pvuw2025.txt
+4,2025,paper,M-Adaptor: Text-driven Whole-body Human Motion Generation,Alicia Li; Xiaodong Chen; Bohao Liang; Qian Bao; Wu Liu,,,pvuw2025.txt
+4,2025,paper,Adversarially Domain-adaptive Latent Diffusion for Unsupervised Semantic Segmentation,Jongmin Yu; Zhongtian Sun; Chen Bene Chi; Jinhong Yang; Shan Luo,,,pvuw2025.txt
+4,2025,paper,OpenTAD: A Unified Framework and Comprehensive Study of Temporal Action Detection,Shuming Liu; Chen Zhao; Fatimah Zohra; Mattia Soldan; Alejandro Pardo; Mengmeng Xu; Lama Alssum; Merey Ramazanova; Juan León Alcázar; Anthony Cioppa; Silvio Giancola; Carlos Hinojosa; Bernard Ghanem,,,pvuw2025.txt
+4,2025,paper,Studying Image Diffusion Features for Zero-Shot Video Object Segmentation,Thanos Delatolas; Vicky Kalogeiton; Dim P. Papadopoulos,,,pvuw2025.txt
+4,2025,paper,MTA-VPS: A Large-scale Benchmark for Video-Based Person Search,Ding Qi; Shuguang Dou; Jian Liu; Huaixuan Cao; Hao Zhang; Dongsheng Jiang; Cairong Zhao,,,pvuw2025.txt
+4,2025,paper,Efficient VideoMAE via Temporal Progressive Training,Xianhang Li; Peng Wang; Xinyu Li; Heng Wang; Hongru Zhu; Cihang Xie,,,pvuw2025.txt
+4,2025,paper,PVUW 2025 Challenge Report: Advances in Pixel-level Understanding of Complex Videos in the Wild,Henghui Ding; Chang Liu; Nikhila Ravi; Shuting He; Yunchao Wei; Song Bai; Philip Torr,,,pvuw2025.txt
+5,2026,paper,De-Supervision in Camouflaged Videos,Luca Alessandrini; Antonino Maria Rizzo; Luca Magri; Giacomo Boracchi; Federica Arrigoni,,,pvuw2026.txt
+5,2026,paper,VISTA: A Benchmark for Spatio-Temporal Interaction Understanding in Videos,Alejandro Aparcedo; Akash Kumar; Aaryan Garg; Dalton Pham; Wen-Kai Chen; Anirudh Bharadwaj; Aman Chadha; Yogesh Rawat,,,pvuw2026.txt
+5,2026,paper,Geometry-Guided Camera Motion Understanding in VideoLLMs,Haoan Feng; Sri Harsha Musunuri; Guan-Ming Su,,,pvuw2026.txt
+5,2026,paper,A Paradigm Shift: Fully End-to-End Training for Temporal Sentence Grounding in Videos,Allen He; Qi Liu; Kun Liu; Xinchen Liu; Wu Liu,,,pvuw2026.txt
+5,2026,paper,Pixel-level Scene Understanding in One Token: Visual States Need What-is-Where Composition,Seokmin Lee; Yunghee Lee; Byeonghyun Pak; Byeongju Woo,,,pvuw2026.txt
+5,2026,paper,Report of the 5th PVUW Challenge: Towards More Diverse Modalities in Pixel-Level Understanding,Chang Liu; Henghui Ding; Nikhila Ravi; Yunchao Wei; Shuting He; Song Bai; Philip Torr; Leilei Cao; Jinrong Zhang; Deshui Miao; Xusheng He; Dengxian Gong; Zhiyu Wang; Mingqi Gao; Jihwan Hong,,,pvuw2026.txt
+5,2026,paper,VVitCutLER:Towards Unsupervised Object Detection and Segmentation in Videos,Zhijing Lu; Khurram Azeem Hashmi; Didier Stricker; Muhammad Zeshan Afzal,,,pvuw2026.txt
+5,2026,paper,A Hyperbolic Perspective on Hierarchical Structure in Object-Centric Scene Representations,Neelu Madan; Alex Pujol Vidal; Andreas Mogelmose; Sergio Escalera; Kamal Nasrollahi; Graham W. Taylor; Thomas B. Moeslund,,,pvuw2026.txt
+5,2026,paper,Phrase-Instance Alignment for Generalized Referring Segmentation,E-Ro Nguyen; Hieu Le; Dimitris Samaras; Michael S. Ryoo,,,pvuw2026.txt
+5,2026,paper,Semantic Alignment in Hyperbolic Space for Open-Vocabulary Semantic Segmentation,Hoang M. Truong; Hai Nguyen-Truong; Dang Huynh,,,pvuw2026.txt

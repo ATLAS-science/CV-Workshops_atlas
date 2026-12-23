@@ -21,4 +21,7 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Yandong Guo (2024) / Yanhui Guo (2025)
 - Kai Wang (2024) / Kai Wang (2024)
+- Lei Zhang (2024) / Lei Zhang (2025)
+- Renrui Zhang (2023) / Renyu Zhang (2025)

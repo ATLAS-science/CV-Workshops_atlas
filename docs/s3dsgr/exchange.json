@@ -21,6 +21,15 @@
   },
   {
    "n": 2,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/S3DSGR",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 3,
    "year": 2026,
    "dates": "September 8-12, 2026",
    "place": "Malmö, Sweden",
@@ -30,6 +39,18 @@
   }
  ],
  "people": [
+  {
+   "id": "name:akira-kohjin-dblpecixihci",
+   "name": "Akira Kohjin",
+   "aliases": [],
+   "dblp": [
+    "428/8728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:ang-li-dblpddxciafyg",
    "name": "Ang Li",
@@ -84,6 +105,66 @@
    "aliases": [],
    "dblp": [
     "268/5530"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-f-fouhey-dblpcjxigbd",
+   "name": "David F. Fouhey",
+   "aliases": [],
+   "dblp": [
+    "29/8613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dorian-kempf-dblpecixihjd",
+   "name": "Dorian Kempf",
+   "aliases": [],
+   "dblp": [
+    "428/8793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:el-mustapha-mouaddib-dblpahxcjde",
+   "name": "El Mustapha Mouaddib",
+   "aliases": [],
+   "dblp": [
+    "07/2934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fumio-kanehiro-dblpdaxeibe",
+   "name": "Fumio Kanehiro",
+   "aliases": [],
+   "dblp": [
+    "30/4814"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-caron-dblpffxhhdg",
+   "name": "Guillaume Caron",
+   "aliases": [],
+   "dblp": [
+    "55/7736"
    ],
    "orcid": "",
    "affiliations": [],
@@ -163,11 +244,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:masaaki-iiyama-dblpfbxecdf",
+   "name": "Masaaki Iiyama",
+   "aliases": [],
+   "dblp": [
+    "51/4235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:motoharu-sonogashira-dblpcaaxehjf",
+   "name": "Motoharu Sonogashira",
+   "aliases": [],
+   "dblp": [
+    "200/4795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:raja-kumar-dblpceixaggc",
    "name": "Raja Kumar",
    "aliases": [],
    "dblp": [
     "248/0662"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-e-l-higgins-dblpcijxbeba",
+   "name": "Richard E. L. Higgins",
+   "aliases": [],
+   "dblp": [
+    "289/1410"
    ],
    "orcid": "",
    "affiliations": [],
@@ -223,6 +340,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yasutomo-kawanishi-dblpjjxiagg",
+   "name": "Yasutomo Kawanishi",
+   "aliases": [],
+   "dblp": [
+    "99/8066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yuanbo-chen-dblpjbxbaiee",
    "name": "Yuanbo Chen",
    "aliases": [],
@@ -240,18 +369,6 @@
    "aliases": [],
    "dblp": [
     "66/8063-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:buyu-liu-dblpbehxchff",
-   "name": "Buyu Liu",
-   "aliases": [],
-   "dblp": [
-    "147/2755"
    ],
    "orcid": "",
    "affiliations": [],
@@ -300,6 +417,30 @@
    "aliases": [],
    "dblp": [
     "h/RIHartley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:buyu-liu-dblpbehxchff",
+   "name": "Buyu Liu",
+   "aliases": [],
+   "dblp": [
+    "147/2755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lingjie-liu-dblpcaexaafc",
+   "name": "Lingjie Liu",
+   "aliases": [],
+   "dblp": [
+    "204/0052"
    ],
    "orcid": "",
    "affiliations": [],
@@ -466,8 +607,127 @@
    ]
   },
   {
-   "id": "s3dsgr2026:000",
+   "id": "s3dsgr2025:000",
    "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Forgetting-Free Incremental Panoptic Lifting by Maximum-Visibility Viewpoint Selection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:akira-kohjin-dblpecixihci",
+     "as_printed": "Akira Kohjin"
+    },
+    {
+     "id": "name:motoharu-sonogashira-dblpcaaxehjf",
+     "as_printed": "Motoharu Sonogashira"
+    },
+    {
+     "id": "name:masaaki-iiyama-dblpfbxecdf",
+     "as_printed": "Masaaki Iiyama"
+    },
+    {
+     "id": "name:yasutomo-kawanishi-dblpjjxiagg",
+     "as_printed": "Yasutomo Kawanishi"
+    }
+   ]
+  },
+  {
+   "id": "s3dsgr2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "SELDOM: Scene Editing via Latent Diffusion with Object-Centric Modifications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:richard-e-l-higgins-dblpcijxbeba",
+     "as_printed": "Richard E. L. Higgins"
+    },
+    {
+     "id": "name:david-f-fouhey-dblpcjxigbd",
+     "as_printed": "David F. Fouhey"
+    }
+   ]
+  },
+  {
+   "id": "s3dsgr2025:002",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Globally Optimal Registration of Dense Terrestrial Laser Scans from Coarse Sampling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dorian-kempf-dblpecixihjd",
+     "as_printed": "Dorian Kempf"
+    },
+    {
+     "id": "name:guillaume-caron-dblpffxhhdg",
+     "as_printed": "Guillaume Caron"
+    },
+    {
+     "id": "name:el-mustapha-mouaddib-dblpahxcjde",
+     "as_printed": "El Mustapha Mouaddib"
+    },
+    {
+     "id": "name:fumio-kanehiro-dblpdaxeibe",
+     "as_printed": "Fumio Kanehiro"
+    }
+   ]
+  },
+  {
+   "id": "s3dsgr2025:003",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "s3dsgr2025:004",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:miaomiao-liu-dblpggxiagdyb",
+     "as_printed": "Miaomiao Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jose-m-alvarez-dblpfjxghad",
+     "as_printed": "Jose M. Alvarez",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mathieu-salzmann-dblpbixefdd",
+     "as_printed": "Mathieu Salzmann",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lingjie-liu-dblpcaexaafc",
+     "as_printed": "Lingjie Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hongdong-li-dblpfjxeifj",
+     "as_printed": "Hongdong Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:richard-hartley-dblphxrihartley",
+     "as_printed": "Richard Hartley",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "s3dsgr2026:000",
+   "edition": 3,
    "year": 2026,
    "kind": "session",
    "title": "Organizers",
@@ -476,7 +736,7 @@
   },
   {
    "id": "s3dsgr2026:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2026,
    "kind": "talk",
    "title": "Organizing committee",

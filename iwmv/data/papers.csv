@@ -8,30 +8,47 @@ edition,year,kind,title,people,session,track,programme
 1,2010,paper,Fast image stitching and editing for panorama painting on mobile phones,Yingen Xiong; Kari A. Pulli,,,iwmv2010.txt
 1,2010,paper,Removing pedestrians from Google street view images,Arturo Flores; Serge J. Belongie,,,iwmv2010.txt
 1,2010,paper,A step towards self-calibration in SLAM: Weakly calibrated on-line structure and motion estimation,Sebastian Haner; Anders Heyden,,,iwmv2010.txt
-2,2013,paper,Real-Time Mobile Food Recognition System,Yoshiyuki Kawano; Keiji Yanai,,,iwmv2013.txt
-2,2013,paper,Style Finder: Fine-Grained Clothing Style Detection and Retrieval,Wei Di; Catherine Wah; Anurag Bhardwaj; Robinson Piramuthu; Neel Sundaresan,,,iwmv2013.txt
-2,2013,paper,Stereo Camera Tracking for Mobile Devices,Simone Gasparini; Pascal Bertolino,,,iwmv2013.txt
-2,2013,paper,Towards Auto-calibration of Smart Phones Using Orientation Sensors,Philip Saponaro; Chandra Kambhamettu,,,iwmv2013.txt
-2,2013,paper,Detection of Moving Objects with Non-stationary Cameras in 5.8ms: Bringing Motion Detection to Your Mobile Device,Kwang Moo Yi; Kimin Yun; Soo Wan Kim; Hyung Jin Chang; Jin Young Choi,,,iwmv2013.txt
-2,2013,paper,Mobile Video Capture of Multi-page Documents,Jayant Kumar; Raja Bala; Hengzhou Ding; Phillip Emmett,,,iwmv2013.txt
-2,2013,paper,Collision Detection for Visually Impaired from a Body-Mounted Camera,Shrinivas J. Pundlik; Matteo Tomasi; Gang Luo,,,iwmv2013.txt
-2,2013,demo,Video Demo: An Egocentric Vision Based Assistive Co-robot,Jingzhe Zhang; Lishuo Zhuang; Yang Wang; Yameng Zhou; Yan Meng; Gang Hua,,,iwmv2013.txt
-2,2013,paper,Mobile Exergames - Burn Calories While Playing Games on a Smartphone,Pradeep Buddharaju; Naga Siva Chandra Prasad Pamidi,,,iwmv2013.txt
-2,2013,paper,A Mobile Vision System for Fast and Accurate Ellipse Detection,Michele Fornaciari; Rita Cucchiara; Andrea Prati,,,iwmv2013.txt
-2,2013,paper,Stabilization of Magnified Videos on a Mobile Device for Visually Impaired,Zewen Li; Shrinivas J. Pundlik; Gang Luo,,,iwmv2013.txt
-3,2014,paper,Fast Target Recognition on Mobile Devices: Revisiting Gaussian Elimination for the Estimation of Planar Homographies,Olexa Bilaniuk; Hamid Bazargani; Robert Laganière,,,iwmv2014.txt
-3,2014,paper,Cascade of Box (CABOX) Filters for Optimal Scale Space Approximation,Victor Fragoso; Gaurav Srivastava; Abhishek Nagar; Zhu Li; Kyungmo Park; Matthew Turk,,,iwmv2014.txt
-3,2014,paper,Real-Time Mobile Facial Expression Recognition System - A Case Study,Myunghoon Suk; Balakrishnan Prabhakaran,,,iwmv2014.txt
-3,2014,paper,Dense View Interpolation on Mobile Devices Using Focal Stacks,Parikshit Sakurikar; P. J. Narayanan,,,iwmv2014.txt
-3,2014,paper,Dynamic Image Stacks,David E. Jacobs; Orazio Gallo; Kari A. Pulli,,,iwmv2014.txt
-3,2014,paper,Robust Three-View Triangulation Done Fast,Johan Hedborg; Andreas Robinson; Michael Felsberg,,,iwmv2014.txt
-3,2014,paper,3D Hallway Modeling Using a Single Image,Greg Olmschenk; Zhigang Zhu,,,iwmv2014.txt
-3,2014,paper,Estimating Gaze Direction of Vehicle Drivers Using a Smartphone Camera,Meng-Che Chuang; Raja Bala; Edgar A. Bernal; Peter Paul; Aaron Burry,,,iwmv2014.txt
-3,2014,paper,GPS Refinement and Camera Orientation Estimation from a Single Image and a 2D Map,Hang Chu; Andrew C. Gallagher; Tsuhan Chen,,,iwmv2014.txt
-3,2014,paper,Fast and Robust Object Detection Using Visual Subcategories,Eshed Ohn-Bar; Mohan M. Trivedi,,,iwmv2014.txt
-3,2014,paper,"Vision on Wheels: Looking at Driver, Vehicle, and Surround for On-Road Maneuver Analysis",Eshed Ohn-Bar; Ashish Tawari; Sujitha Martin; Mohan M. Trivedi,,,iwmv2014.txt
-3,2014,paper,Space-Variant Image Deblurring on Smartphones Using Inertial Sensors,Ondrej Sindelar; Filip Sroubek; Peyman Milanfar,,,iwmv2014.txt
-3,2014,paper,Offline 1000-Class Classification on a Smartphone,Yoshiyuki Kawano; Keiji Yanai,,,iwmv2014.txt
-3,2014,paper,A Compact 3D Camera Suited for Mobile and Embedded Vision Applications,Stefano Mattoccia; Ilario Marchio; Marco Casadio,,,iwmv2014.txt
-3,2014,paper,Fast and Robust Perspective Rectification of Document Images on a Smartphone,Williem; Christian Simon; Sungdae Cho; In Kyu Park,,,iwmv2014.txt
-3,2014,paper,Correcting Photometric Distortion of Document Images on a Smartphone,Christian Simon; Williem; Jihwan Choe; Il Dong Yun; In Kyu Park,,,iwmv2014.txt
+2,2011,paper,Stabilizing cell phone video using inertial measurement sensors,Gustav Hanning; Nicklas Forslow; Per-Erik Forssén; Erik Ringaby; David Törnqvist; Jonas Callmer,,,iwmv2011.txt
+2,2011,paper,High-quality video denoising for motion-based exposure control,Travis Portz; Li Zhang; Hongrui Jiang,,,iwmv2011.txt
+2,2011,paper,Structure and motion estimation from rolling shutter video,Johan Hedborg; Erik Ringaby; Per-Erik Forssén; Michael Felsberg,,,iwmv2011.txt
+2,2011,paper,Augmented faces,Matthias Dantone; Lukas Bossard; Till Quack; Luc Van Gool,,,iwmv2011.txt
+2,2011,paper,Compressing Feature Sets with Digital Search Trees,Vijay Chandrasekhar; Yuriy A. Reznik; Gabriel Takacs; David M. Chen; Sam S. Tsai; Radek Grzeszczuk; Bernd Girod,,,iwmv2011.txt
+2,2011,paper,Face authentication using graph-based low-rank representation of facial local structures for mobile vision applications,Alaa E. Abdel-Hakim; Motaz El-Saban,,,iwmv2011.txt
+2,2011,paper,Automatic text detection for mobile augmented reality translation,Marc Petter; Victor Fragoso; Matthew Turk; Charles Baur,,,iwmv2011.txt
+2,2011,paper,Epipolar geometry estimation for wide-baseline omnidirectional street view images,Tomokazu Sato; Tomás Pajdla; Naokazu Yokoya,,,iwmv2011.txt
+2,2011,paper,Towards robust and efficient text sign reading from a mobile phone,Ana B. Cambra; A. C. Murillo,,,iwmv2011.txt
+2,2011,paper,Good features to track: A view geometric approach,Jinwei Jiang; Alper Yilmaz,,,iwmv2011.txt
+2,2011,paper,Visual localization for mobile surveillance,Valeria Garro; Maurizio Galassi; Andrea Fusiello,,,iwmv2011.txt
+2,2011,paper,FaceSimile: A mobile application for face image search based on interactive shape manipulation,Shengqi Zhu; Brandon M. Smith; Li Zhang,,,iwmv2011.txt
+2,2011,paper,A fast and accurate cascade subspace face/eye detector on mobile devices,Jianfeng Ren; Xudong Jiang; Junsong Yuan,,,iwmv2011.txt
+2,2011,paper,Wi-Fi and keygraphs for localization with cell phones,Henrique Morimitsu; Rodrigo B. Pimentel; Marcelo Hashimoto; Roberto M. Cesar; Roberto Hirata Jr.,,,iwmv2011.txt
+2,2011,paper,A mobile structured light system for food volume estimation,Junqing Shang; Michael Duong; Eric P. Pepin; Xing Zhang; Kishore Sundara-Rajan; Alexander V. Mamishev; Alan Kristal,,,iwmv2011.txt
+2,2011,paper,Visual localization by linear combination of image descriptors,Akihiko Torii; Josef Sivic; Tomás Pajdla,,,iwmv2011.txt
+2,2011,paper,"""Dancing icons"" detection",Lihi Zelnik-Manor; Itamar Friedman,,,iwmv2011.txt
+3,2013,paper,Real-Time Mobile Food Recognition System,Yoshiyuki Kawano; Keiji Yanai,,,iwmv2013.txt
+3,2013,paper,Style Finder: Fine-Grained Clothing Style Detection and Retrieval,Wei Di; Catherine Wah; Anurag Bhardwaj; Robinson Piramuthu; Neel Sundaresan,,,iwmv2013.txt
+3,2013,paper,Stereo Camera Tracking for Mobile Devices,Simone Gasparini; Pascal Bertolino,,,iwmv2013.txt
+3,2013,paper,Towards Auto-calibration of Smart Phones Using Orientation Sensors,Philip Saponaro; Chandra Kambhamettu,,,iwmv2013.txt
+3,2013,paper,Detection of Moving Objects with Non-stationary Cameras in 5.8ms: Bringing Motion Detection to Your Mobile Device,Kwang Moo Yi; Kimin Yun; Soo Wan Kim; Hyung Jin Chang; Jin Young Choi,,,iwmv2013.txt
+3,2013,paper,Mobile Video Capture of Multi-page Documents,Jayant Kumar; Raja Bala; Hengzhou Ding; Phillip Emmett,,,iwmv2013.txt
+3,2013,paper,Collision Detection for Visually Impaired from a Body-Mounted Camera,Shrinivas J. Pundlik; Matteo Tomasi; Gang Luo,,,iwmv2013.txt
+3,2013,demo,Video Demo: An Egocentric Vision Based Assistive Co-robot,Jingzhe Zhang; Lishuo Zhuang; Yang Wang; Yameng Zhou; Yan Meng; Gang Hua,,,iwmv2013.txt
+3,2013,paper,Mobile Exergames - Burn Calories While Playing Games on a Smartphone,Pradeep Buddharaju; Naga Siva Chandra Prasad Pamidi,,,iwmv2013.txt
+3,2013,paper,A Mobile Vision System for Fast and Accurate Ellipse Detection,Michele Fornaciari; Rita Cucchiara; Andrea Prati,,,iwmv2013.txt
+3,2013,paper,Stabilization of Magnified Videos on a Mobile Device for Visually Impaired,Zewen Li; Shrinivas J. Pundlik; Gang Luo,,,iwmv2013.txt
+4,2014,paper,Fast Target Recognition on Mobile Devices: Revisiting Gaussian Elimination for the Estimation of Planar Homographies,Olexa Bilaniuk; Hamid Bazargani; Robert Laganière,,,iwmv2014.txt
+4,2014,paper,Cascade of Box (CABOX) Filters for Optimal Scale Space Approximation,Victor Fragoso; Gaurav Srivastava; Abhishek Nagar; Zhu Li; Kyungmo Park; Matthew Turk,,,iwmv2014.txt
+4,2014,paper,Real-Time Mobile Facial Expression Recognition System - A Case Study,Myunghoon Suk; Balakrishnan Prabhakaran,,,iwmv2014.txt
+4,2014,paper,Dense View Interpolation on Mobile Devices Using Focal Stacks,Parikshit Sakurikar; P. J. Narayanan,,,iwmv2014.txt
+4,2014,paper,Dynamic Image Stacks,David E. Jacobs; Orazio Gallo; Kari A. Pulli,,,iwmv2014.txt
+4,2014,paper,Robust Three-View Triangulation Done Fast,Johan Hedborg; Andreas Robinson; Michael Felsberg,,,iwmv2014.txt
+4,2014,paper,3D Hallway Modeling Using a Single Image,Greg Olmschenk; Zhigang Zhu,,,iwmv2014.txt
+4,2014,paper,Estimating Gaze Direction of Vehicle Drivers Using a Smartphone Camera,Meng-Che Chuang; Raja Bala; Edgar A. Bernal; Peter Paul; Aaron Burry,,,iwmv2014.txt
+4,2014,paper,GPS Refinement and Camera Orientation Estimation from a Single Image and a 2D Map,Hang Chu; Andrew C. Gallagher; Tsuhan Chen,,,iwmv2014.txt
+4,2014,paper,Fast and Robust Object Detection Using Visual Subcategories,Eshed Ohn-Bar; Mohan M. Trivedi,,,iwmv2014.txt
+4,2014,paper,"Vision on Wheels: Looking at Driver, Vehicle, and Surround for On-Road Maneuver Analysis",Eshed Ohn-Bar; Ashish Tawari; Sujitha Martin; Mohan M. Trivedi,,,iwmv2014.txt
+4,2014,paper,Space-Variant Image Deblurring on Smartphones Using Inertial Sensors,Ondrej Sindelar; Filip Sroubek; Peyman Milanfar,,,iwmv2014.txt
+4,2014,paper,Offline 1000-Class Classification on a Smartphone,Yoshiyuki Kawano; Keiji Yanai,,,iwmv2014.txt
+4,2014,paper,A Compact 3D Camera Suited for Mobile and Embedded Vision Applications,Stefano Mattoccia; Ilario Marchio; Marco Casadio,,,iwmv2014.txt
+4,2014,paper,Fast and Robust Perspective Rectification of Document Images on a Smartphone,Williem; Christian Simon; Sungdae Cho; In Kyu Park,,,iwmv2014.txt
+4,2014,paper,Correcting Photometric Distortion of Document Images on a Smartphone,Christian Simon; Williem; Jihwan Choe; Il Dong Yun; In Kyu Park,,,iwmv2014.txt

@@ -1,8 +1,9 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:apostol-natsev-dblpbaxecgh,Apostol (Paul) Natsev,Apostol Natsev,1,0,0,0,0,1,0,2018,2018,2018,4,5,high,one spelling of the name
-name:george-toderici-dblpghxfce,George Toderici,,1,0,0,0,0,1,0,2018,2018,2018,4,5,high,one spelling of the name
-name:joonseok-lee-dblphhxbdbj,Joonseok Lee,,1,0,0,0,0,1,0,2018,2018,2018,4,5,high,one spelling of the name
-name:rahul-sukthankar-dblpfhxdhhf,Rahul Sukthankar,,1,0,0,0,0,1,0,2018,2018,2018,4,5,high,one spelling of the name
+name:apostol-natsev-dblpbaxecgh,Apostol Natsev,Apostol (Paul) Natsev,1,0,0,0,0,2,0,2018,2019,2018 2019,4,5,high,one spelling of the name
+name:george-toderici-dblpghxfce,George Toderici,,1,0,0,0,0,2,0,2018,2019,2018 2019,4,5,high,one spelling of the name
+name:joonseok-lee-dblphhxbdbj,Joonseok Lee,,1,0,0,0,0,2,0,2018,2019,2018 2019,4,5,high,one spelling of the name
+name:rahul-sukthankar-dblpfhxdhhf,Rahul Sukthankar,,1,0,0,0,0,2,0,2018,2019,2018 2019,4,5,high,one spelling of the name
+name:walter-reade-dblpcdexcchd,Walter Reade,,1,0,0,0,0,1,0,2018,2019,2018 2019,4,5,high,one spelling of the name
 name:alexandre-araujo-dblpccixgfjj,Alexandre Araujo,,1,0,0,0,0,0,0,2018,2018,2018,3,6,high,one spelling of the name
 name:benjamin-antin-dblpcchxcdce,Benjamin Antin,,1,0,0,0,0,0,0,2018,2018,2018,9,0,high,one spelling of the name
 name:benjamin-negrevergne-dblpbbxhidc,Benjamin Négrevergne,,1,0,0,0,0,0,0,2018,2018,2018,3,6,high,one spelling of the name
@@ -54,7 +55,6 @@ name:shivam-garg-dblpbgixihhfye,Shivam Garg,,1,0,0,0,0,0,0,2018,2018,2018,0,13,h
 name:shwan-ashrafi-dblpcbxjihj,Shwan Ashrafi,,1,0,0,0,0,0,0,2018,2018,2018,9,0,high,one spelling of the name
 name:tianqi-liu-dblpdhgxieeh,Tianqi Liu,,1,0,0,0,0,0,0,2018,2018,2018,1,11,high,one spelling of the name
 name:vladimir-aliev-dblpcahxcabc,Vladimir Aliev,,1,0,0,0,0,0,0,2018,2018,2018,6,2,high,one spelling of the name
-name:walter-reade-dblpcdexcchd,Walter Reade,,1,0,0,0,0,0,0,2018,2018,2018,4,5,high,one spelling of the name
 name:xiang-wu-dblpibxgahhye,Xiang Wu,,1,0,0,0,0,0,0,2018,2018,2018,3,7,high,one spelling of the name
 name:xing-zhang-dblpfcxfcgeybd,Xing Zhang,,1,0,0,0,0,0,0,2018,2018,2018,5,4,high,one spelling of the name
 name:yann-chevaleyre-dblpffxfgfi,Yann Chevaleyre,,1,0,0,0,0,0,0,2018,2018,2018,3,6,high,one spelling of the name
@@ -62,3 +62,16 @@ name:yongyi-tang-dblpbijxedfd,Yongyi Tang,,1,0,0,0,0,0,0,2018,2018,2018,5,4,high
 name:yu-gang-jiang-dblpcexfibi,Yu-Gang Jiang,,1,0,0,0,0,0,0,2018,2018,2018,5,4,high,one spelling of the name
 name:yu-jung-heo-dblpcbfxdgca,Yu-Jung Heo,,1,0,0,0,0,0,0,2018,2018,2018,6,1,high,one spelling of the name
 name:zehuan-yuan-dblpcchxdcji,Zehuan Yuan,,1,0,0,0,0,0,0,2018,2018,2018,2,8,high,one spelling of the name
+name:balakrishnan-varadarajan-dblpaixhech,Balakrishnan Varadarajan,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:cordelia-schmid-dblpsxcordeliaschmid,Cordelia Schmid,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:david-ross-dblpgixcbhb,David Ross,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:hanhan-li-dblpcbhxbiic,Hanhan Li,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:javier-snaider-dblpdexjija,Javier Snaider,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:joe-yue-hei-ng-dblpbgaxihic,Joe Yue-Hei Ng,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:julia-elliott-dblpcjgxecji,Julia Elliott,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ke-chen,Ke Chen,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:nisarg-kothari-dblpbbhxfcee,Nisarg Kothari,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:sobhan-naderi-parizi-dblpddxghgf,Sobhan Naderi Parizi,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:sudheendra-vijayanarasimhan-dblpaaxbjdj,Sudheendra Vijayanarasimhan,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:yexin-wang-dblpfbxcaeh,Yexin Wang,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:zheng-xu-dblpidxcfdfyc,Zheng Xu,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

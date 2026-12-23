@@ -10,43 +10,83 @@ edition,year,kind,title,people,session,track,programme
 1,2016,paper,Towards Categorization and Pose Estimation of Sets of Occluded Objects in Cluttered Scenes from Depth Data and Generic Object Models Using Joint Parsing,Hector Basevi; Ales Leonardis,,,r6d2016.txt
 1,2016,session,Organizers,,,,r6d2016.txt
 1,2016,talk,Organizing committee,Tae-Kyun Kim (organizer); Jiri Matas (organizer); Vincent Lepetit (organizer); Carsten Rother (organizer); Ales Leonardis (organizer); Krzysztof Wallas (organizer); Carsten Steger (organizer); Rigas Kouskouridas (organizer),Organizers,,r6d2016.txt
-2,2018,paper,A Summary of the 4th International Workshop on Recovering 6D Object Pose,Tomas Hodan; Rigas Kouskouridas; Tae-Kyun Kim; Federico Tombari; Kostas E. Bekris; Bertram Drost; Thibault Groueix; Krzysztof Walas; Vincent Lepetit; Ales Leonardis; Carsten Steger; Frank Michel; Caner Sahin; Carsten Rother; Jiri Matas,,,r6d2018.txt
-2,2018,paper,Image-to-Voxel Model Translation with Conditional Adversarial Networks,Vladimir A. Knyaz; Vladimir V. Kniaz; Fabio Remondino,,,r6d2018.txt
-2,2018,paper,3D Pose Estimation for Fine-Grained Object Categories,Yaming Wang; Xiao Tan; Yi Yang; Xiao Liu; Errui Ding; Feng Zhou; Larry S. Davis,,,r6d2018.txt
-2,2018,paper,Seamless Color Mapping for 3D Reconstruction with Consumer-Grade Scanning Devices,Bin Wang; Pan Pan; Qinjie Xiao; Likang Luo; Xiaofeng Ren; Rong Jin; Xiaogang Jin,,,r6d2018.txt
-2,2018,paper,Plane-Based Humanoid Robot Navigation and Object Model Construction for Grasping,Pavel Gritsenko; Igor Gritsenko; Askar Seidakhmet; Bogdan Kwolek,,,r6d2018.txt
-2,2018,paper,Category-Level 6D Object Pose Recovery in Depth Images,Caner Sahin; Tae-Kyun Kim,,,r6d2018.txt
-2,2018,paper,On Pre-trained Image Features and Synthetic Images for Deep Learning,Stefan Hinterstoisser; Vincent Lepetit; Paul Wohlhart; Kurt Konolige,,,r6d2018.txt
-2,2018,paper,Convolutional Networks for Object Category and 3D Pose Estimation from 2D Images,Siddharth Mahendran; Haider Ali; René Vidal,,,r6d2018.txt
-2,2018,paper,Occlusion Resistant Object Rotation Regression from Point Cloud Segments,Ge Gao; Mikko Lauri; Jianwei Zhang; Simone Frintrop,,,r6d2018.txt
-2,2018,paper,Camera Tracking for SLAM in Deformable Maps,Jose Lamarca; J. M. M. Montiel,,,r6d2018.txt
-2,2018,paper,RPNet: An End-to-End Network for Relative Camera Pose Estimation,Sovann En; Alexis Lechervy; Frédéric Jurie,,,r6d2018.txt
-2,2018,session,Organizers,,,,r6d2018.txt
-2,2018,talk,Organizing committee,Tomas Hodan (organizer); Rigas Kouskouridas (organizer); Krzysztof Walas (organizer); Tae-Kyun Kim (organizer); Jiri Matas (organizer); Carsten Rother (organizer); Frank Michel (organizer); Vincent Lepetit (organizer); Ales Leonardis (organizer); Carsten Steger (organizer); Caner Sahin (organizer),Organizers,,r6d2018.txt
-3,2020,paper,BOP Challenge 2020 on 6D Object Localization,Tomas Hodan; Martin Sundermeyer; Bertram Drost; Yann Labbé; Eric Brachmann; Frank Michel; Carsten Rother; Jiri Matas,,,r6d2020.txt
-3,2020,paper,StructureFromGAN: Single Image 3D Model Reconstruction and Photorealistic Texturing,Vladimir V. Kniaz; Vladimir A. Knyaz; Vladimir Mizginov; Mark Kozyrev; Petr Moshkantsev,,,r6d2020.txt
-3,2020,paper,6 DoF Pose Estimation of Textureless Objects from Multiple RGB Frames,Roman Kaskman; Ivan Shugurov; Sergey Zakharov; Slobodan Ilic,,,r6d2020.txt
-3,2020,paper,Semi-supervised Viewpoint Estimation with Geometry-Aware Conditional Generation,Octave Mariotti; Hakan Bilen,,,r6d2020.txt
-3,2020,paper,Physical Plausibility of 6D Pose Estimates in Scenes of Static Rigid Objects,Dominik Bauer; Timothy Patten; Markus Vincze,,,r6d2020.txt
-3,2020,paper,DronePose: Photorealistic UAV-Assistant Dataset Synthesis for 3D Pose Estimation via a Smooth Silhouette Loss,Georgios Albanis; Nikolaos Zioulis; Anastasios Dimou; Dimitrios Zarpalas; Petros Daras,,,r6d2020.txt
-3,2020,paper,How to Track Your Dragon: A Multi-attentional Framework for Real-Time RGB-D 6-DOF Object Pose Tracking,Isidoros Marougkas; Petros Koutras; Nikolaos Kardaris; Georgios Retsinas; Georgia Chalvatzaki; Petros Maragos,,,r6d2020.txt
-3,2020,paper,A Hybrid Approach for 6DoF Pose Estimation,Rebecca König; Bertram Drost,,,r6d2020.txt
-3,2020,paper,Leaping from 2D Detection to Efficient 6DoF Object Pose Estimation,Jinhui Liu; Zhikang Zou; Xiaoqing Ye; Xiao Tan; Errui Ding; Feng Xu; Xin Yu,,,r6d2020.txt
-3,2020,session,Organizers,,,,r6d2020.txt
-3,2020,talk,Organizing committee,Tomas Hodan (organizer); Martin Sundermeyer (organizer); Rigas Kouskouridas (organizer); Tae-Kyun Kim (organizer); Jiri Matas (organizer); Carsten Rother (organizer); Vincent Lepetit (organizer); Ales Leonardis (organizer); Krzysztof Walas (organizer); Carsten Steger (organizer); Eric Brachmann (organizer); Bertram Drost (organizer); Juil Sock (organizer),Organizers,,r6d2020.txt
-4,2022,paper,CenDerNet: Center and Curvature Representations for Render-and-Compare 6D Pose Estimation,Peter De Roovere; Rembert Daems; Jonathan Croenen; Taoufik Bourgana; Joris de Hoog; Francis Wyffels,,,r6d2022.txt
-4,2022,paper,Trans6D: Transformer-Based 6D Object Pose Estimation and Refinement,Zhongqun Zhang; Wei Chen; Linfang Zheng; Ales Leonardis; Hyung Jin Chang,,,r6d2022.txt
-4,2022,paper,Learning to Estimate Multi-view Pose from Object Silhouettes,Yoni Kasten; True Price; David Geraghty; Jan-Michael Frahm,,,r6d2022.txt
-4,2022,paper,TransNet: Category-Level Transparent Object Pose Estimation,Huijie Zhang; Anthony Opipari; Xiaotong Chen; Jiyue Zhu; Zeren Yu; Odest Chadwicke Jenkins,,,r6d2022.txt
-4,2022,session,Organizers,,,,r6d2022.txt
-4,2022,talk,Organizing committee,Martin Sundermeyer (organizer); Tomas Hodan (organizer); Yann Labbé (organizer); Gu Wang (organizer); Lingni Ma (organizer); Eric Brachmann (organizer); Bertram Drost (organizer); Sindi Shkodrani (organizer); Rigas Kouskouridas (organizer); Ales Leonardis (organizer); Carsten Steger (organizer); Vincent Lepetit (organizer); Jiri Matas (organizer),Organizers,,r6d2022.txt
-5,2024,paper,YCB-Ev 1.1: Event-Vision Dataset for 6DoF Object Pose Estimation,Pavel Rojtberg; Thomas Pöllabauer,,,r6d2024.txt
-5,2024,paper,PCR-99: A Practical Method for Point Cloud Registration with 99 Percent Outliers,Seong Hun Lee; Javier Civera; Patrick Vandewalle,,,r6d2024.txt
-5,2024,paper,Robust Single Rotation Averaging Revisited,Seong Hun Lee; Javier Civera,,,r6d2024.txt
-5,2024,paper,LanPose: Language-Instructed 6D Object Pose Estimation for Robotic Assembly,Bowen Fu; Sek Kun Leong; Yan Di; Gu Wang; Jiwen Tang; Federico Tombari; Xiangyang Ji,,,r6d2024.txt
-5,2024,paper,SABER-6D: Shape Representation Based Implicit Object Pose Estimation,Shishir Reddy Vutukur; Mengkejiergeli Ba; Benjamin Busam; Matthias Kayser; Gurprit Singh,,,r6d2024.txt
-5,2024,paper,FruitBin: A Tunable Large-Scale Dataset for Advancing 6D Pose Estimation in Fruit Bin-Picking Automation,Guillaume Duret; Mahmoud Ali; Nicolas Cazin; Danylo Mazurak; Anna Samsonenko; Alexandre Chapin; Florence Zara; Emmanuel Dellandréa; Liming Chen; Jan Peters,,,r6d2024.txt
-5,2024,session,Organizers,,,,r6d2024.txt
-5,2024,talk,Organizing committee,Tomas Hodan (organizer); Martin Sundermeyer (organizer); Van Nguyen Nguyen (organizer); Stephen Tyree (organizer); Andrew Guo (organizer); Médéric Fourmy (organizer); Jonathan Tremblay (organizer); Yann Labbé (organizer); Eric Brachmann (organizer); Bertram Drost (organizer); Sindi Shkodrani (organizer); Lukas Ranftl (organizer); Carsten Steger (organizer); Vincent Lepetit (organizer); Carsten Rother (organizer); Stan Birchfield (organizer); Jiri Matas (organizer),Organizers,,r6d2024.txt
-6,2026,session,Organizers,,,,r6d2026.txt
-6,2026,talk,Organizing committee,Tomas Hodan (organizer),Organizers,,r6d2026.txt
+2,2017,paper,Deep Learning of Convolutional Auto-Encoder for Image Matching and 3D Object Reconstruction in the Infrared Range,Vladimir A. Knyaz; Oleg Vygolov; Vladimir V. Kniaz; Yury Vizilter; Vladimir Gorbatsevich; Thomas Luhmann; Niklas Conen,,,r6d2017.txt
+2,2017,paper,Efficient and Accurate Registration of Point Clouds with Plane to Plane Correspondences,Wolfgang Förstner; Kourosh Khoshelham,,,r6d2017.txt
+2,2017,paper,3D Pose Regression Using Convolutional Neural Networks,Siddharth Mahendran; Haider Ali; René Vidal,,,r6d2017.txt
+2,2017,paper,Propagation of Orientation Uncertainty of 3D Rigid Object to Its Points,Marek Franaszek; Geraldine S. Cheok,,,r6d2017.txt
+2,2017,paper,Mutual Hypothesis Verification for 6D Pose Estimation of Natural Objects,Kiru Park; Johann Prankl; Markus Vincze,,,r6d2017.txt
+2,2017,paper,Introducing MVTec ITODD - A Dataset for 3D Object Recognition in Industry,Bertram Drost; Markus Ulrich; Paul Bergmann; Philipp Härtinger; Carsten Steger,,,r6d2017.txt
+2,2017,paper,Symmetry Aware Evaluation of 3D Object Detection and Pose Estimation in Scenes of Many Parts in Bulk,Romain Brégier; Frederic Devernay; Laetitia Leyrit; James L. Crowley,,,r6d2017.txt
+2,2017,paper,Combined Holistic and Local Patches for Recovering 6D Object Pose,Qixin Cao; Haoruo Zhang,,,r6d2017.txt
+2,2017,paper,Multi-view 6D Object Pose Estimation and Camera Motion Planning Using RGBD Images,Juil Sock; S. Hamidreza Kasaei; Luís Seabra Lopes; Tae-Kyun Kim,,,r6d2017.txt
+2,2017,session,Talks and panels,,,,r6d2017.txt
+2,2017,invited,Object Detection for Robotics,Stefan Hinterstoisser,Talks and panels,,r6d2017.txt
+2,2017,invited,Geometry and Learning in 3D Correspondence Problems,Alex Bronstein,Talks and panels,,r6d2017.txt
+2,2017,invited,"Tracking, Pose Estimation and Dancing Hot Dogs",Edward Rosten,Talks and panels,,r6d2017.txt
+2,2017,invited,Predicting Voxel-based Reconstructions of Objects,David Fouhey,Talks and panels,,r6d2017.txt
+2,2017,invited,Invited talk,Raquel Urtasun,Talks and panels,,r6d2017.txt
+2,2017,invited,Lifting Object Detection Datasets into 3D,Lourdes Agapito,Talks and panels,,r6d2017.txt
+2,2017,session,Organizers,,,,r6d2017.txt
+2,2017,talk,Organizing committee,Krzysztof Walas (organizer); Tomas Hodan (organizer); Tae-Kyun Kim (organizer); Jiri Matas (organizer); Carsten Rother (organizer); Frank Michel (organizer); Vincent Lepetit (organizer); Ales Leonardis (organizer); Carsten Steger (organizer); Caner Sahin (organizer); Rigas Kouskouridas (organizer),Organizers,,r6d2017.txt
+3,2018,paper,A Summary of the 4th International Workshop on Recovering 6D Object Pose,Tomas Hodan; Rigas Kouskouridas; Tae-Kyun Kim; Federico Tombari; Kostas E. Bekris; Bertram Drost; Thibault Groueix; Krzysztof Walas; Vincent Lepetit; Ales Leonardis; Carsten Steger; Frank Michel; Caner Sahin; Carsten Rother; Jiri Matas,,,r6d2018.txt
+3,2018,paper,Image-to-Voxel Model Translation with Conditional Adversarial Networks,Vladimir A. Knyaz; Vladimir V. Kniaz; Fabio Remondino,,,r6d2018.txt
+3,2018,paper,3D Pose Estimation for Fine-Grained Object Categories,Yaming Wang; Xiao Tan; Yi Yang; Xiao Liu; Errui Ding; Feng Zhou; Larry S. Davis,,,r6d2018.txt
+3,2018,paper,Seamless Color Mapping for 3D Reconstruction with Consumer-Grade Scanning Devices,Bin Wang; Pan Pan; Qinjie Xiao; Likang Luo; Xiaofeng Ren; Rong Jin; Xiaogang Jin,,,r6d2018.txt
+3,2018,paper,Plane-Based Humanoid Robot Navigation and Object Model Construction for Grasping,Pavel Gritsenko; Igor Gritsenko; Askar Seidakhmet; Bogdan Kwolek,,,r6d2018.txt
+3,2018,paper,Category-Level 6D Object Pose Recovery in Depth Images,Caner Sahin; Tae-Kyun Kim,,,r6d2018.txt
+3,2018,paper,On Pre-trained Image Features and Synthetic Images for Deep Learning,Stefan Hinterstoisser; Vincent Lepetit; Paul Wohlhart; Kurt Konolige,,,r6d2018.txt
+3,2018,paper,Convolutional Networks for Object Category and 3D Pose Estimation from 2D Images,Siddharth Mahendran; Haider Ali; René Vidal,,,r6d2018.txt
+3,2018,paper,Occlusion Resistant Object Rotation Regression from Point Cloud Segments,Ge Gao; Mikko Lauri; Jianwei Zhang; Simone Frintrop,,,r6d2018.txt
+3,2018,paper,Camera Tracking for SLAM in Deformable Maps,Jose Lamarca; J. M. M. Montiel,,,r6d2018.txt
+3,2018,paper,RPNet: An End-to-End Network for Relative Camera Pose Estimation,Sovann En; Alexis Lechervy; Frédéric Jurie,,,r6d2018.txt
+3,2018,session,Organizers,,,,r6d2018.txt
+3,2018,talk,Organizing committee,Tomas Hodan (organizer); Rigas Kouskouridas (organizer); Krzysztof Walas (organizer); Tae-Kyun Kim (organizer); Jiri Matas (organizer); Carsten Rother (organizer); Frank Michel (organizer); Vincent Lepetit (organizer); Ales Leonardis (organizer); Carsten Steger (organizer); Caner Sahin (organizer),Organizers,,r6d2018.txt
+4,2019,paper,CullNet: Calibrated and Pose Aware Confidence Scores for Object Pose Estimation,Kartik Gupta; Lars Petersson; Richard Hartley,,,r6d2019.txt
+4,2019,paper,HomebrewedDB: RGB-D Dataset for 6D Pose Estimation of 3D Objects,Roman Kaskman; Sergey Zakharov; Ivan Shugurov; Slobodan Ilic,,,r6d2019.txt
+4,2019,paper,Unsupervised Joint 3D Object Model Learning and 6D Pose Estimation for Depth-Based Instance Segmentation,Yuanwei Wu; Tim K. Marks; Anoop Cherian; Siheng Chen; Chen Feng; Guanghui Wang; Alan Sullivan,,,r6d2019.txt
+4,2019,paper,An Annotation Saved is an Annotation Earned: Using Fully Synthetic Training for Object Detection,Stefan Hinterstoisser; Olivier Pauly; Hauke Heibel; Martina Marek; Martin Bokeloh,,,r6d2019.txt
+4,2019,paper,A Refined 3D Pose Dataset for Fine-Grained Object Categories,Yaming Wang; Xiao Tan; Yi Yang; Ziyu Li; Xiao Liu; Feng Zhou; Larry S. Davis,,,r6d2019.txt
+4,2019,paper,CorNet: Generic 3D Corners for 6D Pose Estimation of New Objects without Retraining,Giorgia Pitteri; Slobodan Ilic; Vincent Lepetit,,,r6d2019.txt
+4,2019,paper,Satellite Pose Estimation with Deep Landmark Regression and Nonlinear Pose Refinement,Bo Chen; Jiewei Cao; Álvaro Parra Bustos; Tat-Jun Chin,,,r6d2019.txt
+4,2019,session,Organizers,,,,r6d2019.txt
+4,2019,talk,Organizing committee,Tomas Hodan (organizer); Rigas Kouskouridas (organizer); Tae-Kyun Kim (organizer); Jiri Matas (organizer); Carsten Rother (organizer); Vincent Lepetit (organizer); Ales Leonardis (organizer); Krzysztof Walas (organizer); Carsten Steger (organizer); Eric Brachmann (organizer); Bertram Drost (organizer); Juil Sock (organizer),Organizers,,r6d2019.txt
+5,2020,paper,BOP Challenge 2020 on 6D Object Localization,Tomas Hodan; Martin Sundermeyer; Bertram Drost; Yann Labbé; Eric Brachmann; Frank Michel; Carsten Rother; Jiri Matas,,,r6d2020.txt
+5,2020,paper,StructureFromGAN: Single Image 3D Model Reconstruction and Photorealistic Texturing,Vladimir V. Kniaz; Vladimir A. Knyaz; Vladimir Mizginov; Mark Kozyrev; Petr Moshkantsev,,,r6d2020.txt
+5,2020,paper,6 DoF Pose Estimation of Textureless Objects from Multiple RGB Frames,Roman Kaskman; Ivan Shugurov; Sergey Zakharov; Slobodan Ilic,,,r6d2020.txt
+5,2020,paper,Semi-supervised Viewpoint Estimation with Geometry-Aware Conditional Generation,Octave Mariotti; Hakan Bilen,,,r6d2020.txt
+5,2020,paper,Physical Plausibility of 6D Pose Estimates in Scenes of Static Rigid Objects,Dominik Bauer; Timothy Patten; Markus Vincze,,,r6d2020.txt
+5,2020,paper,DronePose: Photorealistic UAV-Assistant Dataset Synthesis for 3D Pose Estimation via a Smooth Silhouette Loss,Georgios Albanis; Nikolaos Zioulis; Anastasios Dimou; Dimitrios Zarpalas; Petros Daras,,,r6d2020.txt
+5,2020,paper,How to Track Your Dragon: A Multi-attentional Framework for Real-Time RGB-D 6-DOF Object Pose Tracking,Isidoros Marougkas; Petros Koutras; Nikolaos Kardaris; Georgios Retsinas; Georgia Chalvatzaki; Petros Maragos,,,r6d2020.txt
+5,2020,paper,A Hybrid Approach for 6DoF Pose Estimation,Rebecca König; Bertram Drost,,,r6d2020.txt
+5,2020,paper,Leaping from 2D Detection to Efficient 6DoF Object Pose Estimation,Jinhui Liu; Zhikang Zou; Xiaoqing Ye; Xiao Tan; Errui Ding; Feng Xu; Xin Yu,,,r6d2020.txt
+5,2020,session,Organizers,,,,r6d2020.txt
+5,2020,talk,Organizing committee,Tomas Hodan (organizer); Martin Sundermeyer (organizer); Rigas Kouskouridas (organizer); Tae-Kyun Kim (organizer); Jiri Matas (organizer); Carsten Rother (organizer); Vincent Lepetit (organizer); Ales Leonardis (organizer); Krzysztof Walas (organizer); Carsten Steger (organizer); Eric Brachmann (organizer); Bertram Drost (organizer); Juil Sock (organizer),Organizers,,r6d2020.txt
+6,2022,paper,CenDerNet: Center and Curvature Representations for Render-and-Compare 6D Pose Estimation,Peter De Roovere; Rembert Daems; Jonathan Croenen; Taoufik Bourgana; Joris de Hoog; Francis Wyffels,,,r6d2022.txt
+6,2022,paper,Trans6D: Transformer-Based 6D Object Pose Estimation and Refinement,Zhongqun Zhang; Wei Chen; Linfang Zheng; Ales Leonardis; Hyung Jin Chang,,,r6d2022.txt
+6,2022,paper,Learning to Estimate Multi-view Pose from Object Silhouettes,Yoni Kasten; True Price; David Geraghty; Jan-Michael Frahm,,,r6d2022.txt
+6,2022,paper,TransNet: Category-Level Transparent Object Pose Estimation,Huijie Zhang; Anthony Opipari; Xiaotong Chen; Jiyue Zhu; Zeren Yu; Odest Chadwicke Jenkins,,,r6d2022.txt
+6,2022,session,Organizers,,,,r6d2022.txt
+6,2022,talk,Organizing committee,Martin Sundermeyer (organizer); Tomas Hodan (organizer); Yann Labbé (organizer); Gu Wang (organizer); Lingni Ma (organizer); Eric Brachmann (organizer); Bertram Drost (organizer); Sindi Shkodrani (organizer); Rigas Kouskouridas (organizer); Ales Leonardis (organizer); Carsten Steger (organizer); Vincent Lepetit (organizer); Jiri Matas (organizer),Organizers,,r6d2022.txt
+7,2023,paper,SpyroPose: SE(3) Pyramids for Object Pose Distribution Estimation,Rasmus Laurvig Haugaard; Frederik Hagelskjær; Thorbjørn Mosekjær Iversen,,,r6d2023.txt
+7,2023,paper,Diff3DHPE: A Diffusion Model for 3D Human Pose Estimation,Jieming Zhou; Tong Zhang; Zeeshan Hayder; Lars Petersson; Mehrtash Harandi,,,r6d2023.txt
+7,2023,paper,Revisiting Fully Convolutional Geometric Features for Object 6D Pose Estimation,Jaime Corsetti; Davide Boscaini; Fabio Poiesi,,,r6d2023.txt
+7,2023,paper,Accidental Turntables: Learning 3D Pose by Watching Objects Turn,Zezhou Cheng; Matheus Gadelha; Subhransu Maji,,,r6d2023.txt
+7,2023,paper,NeRF-Pose: A First-Reconstruct-Then-Regress Approach for Weakly-supervised 6D Object Pose Estimation,Fu Li; Shishir Reddy Vutukur; Hao Yu; Ivan Shugurov; Benjamin Busam; Shaowu Yang; Slobodan Ilic,,,r6d2023.txt
+7,2023,paper,CNOS: A Strong Baseline for CAD-based Novel Object Segmentation,Van Nguyen Nguyen; Thibault Groueix; Georgy Ponimatkin; Vincent Lepetit; Tomas Hodan,,,r6d2023.txt
+7,2023,paper,Reconstruction of 3D Interaction Models from Images using Shape Prior,Mehrshad Mirmohammadi; Parham Saremi; Yen-Ling Kuo; Xi Wang,,,r6d2023.txt
+7,2023,paper,PoseMatcher: One-shot 6D Object Pose Estimation by Deep Feature Matching,Pedro Castro; Tae-Kyun Kim,,,r6d2023.txt
+8,2024,paper,YCB-Ev 1.1: Event-Vision Dataset for 6DoF Object Pose Estimation,Pavel Rojtberg; Thomas Pöllabauer,,,r6d2024.txt
+8,2024,paper,PCR-99: A Practical Method for Point Cloud Registration with 99 Percent Outliers,Seong Hun Lee; Javier Civera; Patrick Vandewalle,,,r6d2024.txt
+8,2024,paper,Robust Single Rotation Averaging Revisited,Seong Hun Lee; Javier Civera,,,r6d2024.txt
+8,2024,paper,LanPose: Language-Instructed 6D Object Pose Estimation for Robotic Assembly,Bowen Fu; Sek Kun Leong; Yan Di; Gu Wang; Jiwen Tang; Federico Tombari; Xiangyang Ji,,,r6d2024.txt
+8,2024,paper,SABER-6D: Shape Representation Based Implicit Object Pose Estimation,Shishir Reddy Vutukur; Mengkejiergeli Ba; Benjamin Busam; Matthias Kayser; Gurprit Singh,,,r6d2024.txt
+8,2024,paper,FruitBin: A Tunable Large-Scale Dataset for Advancing 6D Pose Estimation in Fruit Bin-Picking Automation,Guillaume Duret; Mahmoud Ali; Nicolas Cazin; Danylo Mazurak; Anna Samsonenko; Alexandre Chapin; Florence Zara; Emmanuel Dellandréa; Liming Chen; Jan Peters,,,r6d2024.txt
+8,2024,session,Organizers,,,,r6d2024.txt
+8,2024,talk,Organizing committee,Tomas Hodan (organizer); Martin Sundermeyer (organizer); Van Nguyen Nguyen (organizer); Stephen Tyree (organizer); Andrew Guo (organizer); Médéric Fourmy (organizer); Jonathan Tremblay (organizer); Yann Labbé (organizer); Eric Brachmann (organizer); Bertram Drost (organizer); Sindi Shkodrani (organizer); Lukas Ranftl (organizer); Carsten Steger (organizer); Vincent Lepetit (organizer); Carsten Rother (organizer); Stan Birchfield (organizer); Jiri Matas (organizer),Organizers,,r6d2024.txt
+9,2025,paper,Lessons and Winning Solutions in Industrial Object Detection and Pose Estimation from the 2025 Bin-Picking Perception Challenge,Ziqin Huang; Chengxi Li; Yingyue Li; Xingyu Liu; Chenyangguang Zhang; Ruida Zhang; Bowen Fu; Xinggang Hu; Yun Qu; Mengge Liu; Yixiu Mao; Wendong Huang; Gu Wang; Xiangyang Ji,,,r6d2025.txt
+9,2025,paper,Learning Point Cloud Representations with Pose Continuity for Depth-Based Category-Level 6D Object Pose Estimation,Zhujun Li; Shuo Zhang; Ioannis Stamos,,,r6d2025.txt
+9,2025,paper,MR6D: Benchmarking 6D Pose Estimation for Mobile Robots,Anas Gouda; Shrutarv Awasthi; Christian Blesing; Lokeshwaran Manohar; Frank Hoffmann; Alice Kirchheim,,,r6d2025.txt
+9,2025,session,Organizers,,,,r6d2025.txt
+9,2025,talk,Organizing committee,Martin Sundermeyer (organizer); Tomas Hodan (organizer); Médéric Fourmy (organizer); Van Nguyen Nguyen (organizer); Junwen Huang (organizer); Stephen Tyree (organizer); Jonathan Tremblay (organizer); Eric Brachmann (organizer); Sindi Shkodrani (organizer); Bertram Drost (organizer); Carsten Steger (organizer); Vincent Lepetit (organizer); Carsten Rother (organizer); Stan Birchfield (organizer); Jiri Matas (organizer),Organizers,,r6d2025.txt
+10,2026,session,Organizers,,,,r6d2026.txt
+10,2026,talk,Organizing committee,Tomas Hodan (organizer),Organizers,,r6d2026.txt

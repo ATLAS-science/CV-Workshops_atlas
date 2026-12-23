@@ -1,12 +1,19 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,SKULPT Yourself: A Data-Driven Facial Reconstruction Pipeline and Expert-Guided Evaluation Study,Maida Aizaz; Khadija Rajabova; Seon Gyeom Kim; Won Joon Lee; Joon Yeol Ryu; Hyobong Jang; Soojung Park; Kiwan Jeon; Hyoung Suk Park; Sung Ho Kang; Tak Yeon Lee,,,foundgenbio2026cvpr.txt
-1,2026,paper,Frontal Face Synthesis by Using Vision Transformers,Hakan Cevikalp; Hasan Saribas; Kaya Turgut,,,foundgenbio2026cvpr.txt
-1,2026,paper,AgeMoVLE: Age Estimation with Mixture of VL Experts,Yu-Hsuan Chiu; Aldo Acevedo Onieva; Gee-Sern Jison Hsu,,,foundgenbio2026cvpr.txt
-1,2026,paper,FPBench: A Comprehensive Benchmark of Multimodal Large Language Models for Fingerprint Analysis,Ekta Gavas; Sudipta Banerjee; Chinmay Hegde; Nasir Memon,,,foundgenbio2026cvpr.txt
-1,2026,paper,Intra-finger Variability of Diffusion-based Latent Fingerprint Generation,Noor Hussein; Anil K Jain; Karthik Nandakumar,,,foundgenbio2026cvpr.txt
-1,2026,paper,Demographic Fairness in Multimodal LLMs: A Benchmark of Gender and Ethnicity Bias in Face Verification,Unsal Ozturk; Hatef Otroshi Shahreza; Sébastien Marcel,,,foundgenbio2026cvpr.txt
-1,2026,paper,From Detector Evidence to Language: Explainable Deepfake Video Detection,Amirhossein Panahi; Virginia R. de Sa,,,foundgenbio2026cvpr.txt
-1,2026,paper,NPTFace: Native Pose-aligned Transformer for Face Recognition,Zimin Ran; Xuhan Zhu; Xiang An; Xingyu Ren; Kaicheng Yang; Feilong Tang; Zhichao Chen; Yumeng Wang; Ziyong Feng; Xianzhi Wang; Yin Xie; Linchao Zhu; Jiankang Deng,,,foundgenbio2026cvpr.txt
-1,2026,paper,PaCo-FR: Patch-Pixel Aligned End-to-End Codebook Learning for Facial Representation Pre-training,Yin Xie; Zhichao Chen; Zeyu Xiao; Yongle Zhao; Xiang An; Kaicheng Yang; Zimin Ran; Jia Guo; Ziyong Feng; Jiankang Deng,,,foundgenbio2026cvpr.txt
-2,2026,session,Organizers,,,,foundgenbio2026eccv.txt
-2,2026,talk,Organizing committee,Hatef Otroshi Shahreza (organizer),Organizers,,foundgenbio2026eccv.txt
+1,2025,paper,"Foundation Versus Domain-Specific Models: Performance Comparison, Fusion, and Explainability in Face Recognition",Redwan Sony; Parisa Farmanifard; Arun Ross; Anil K Jain,,,foundgenbio2025.txt
+1,2025,paper,GaitCrafter: Diffusion Model for Biometric Preserving Gait Synthesis,Sirshapan Mitra; Yogesh S. Rawat,,,foundgenbio2025.txt
+1,2025,paper,FaceLLM: A Multimodal Large Language Model for Face Understanding,Hatef Otroshi Shahreza; Sébastien Marcel,,,foundgenbio2025.txt
+1,2025,paper,A Multi-domain Image Translative Diffusion StyleGAN for Iris Presentation Attack Detection,Shivangi Yadav; Arun Ross,,,foundgenbio2025.txt
+1,2025,paper,FLUXSynID: A Framework for Identity-Controlled Synthetic Face Generation with Document and Live Images,Raul Ismayilov; Dzemila Sero; Luuk J. Spreeuwers,,,foundgenbio2025.txt
+1,2025,session,Organizers,,,,foundgenbio2025.txt
+1,2025,talk,Organizing committee,Hatef Otroshi Shahreza (organizer); Vitomir Štruc (organizer); Luisa Verdoliva (organizer); Zhen Lei (organizer); Arun Ross (organizer); Sébastien Marcel (organizer),Organizers,,foundgenbio2025.txt
+2,2026,paper,SKULPT Yourself: A Data-Driven Facial Reconstruction Pipeline and Expert-Guided Evaluation Study,Maida Aizaz; Khadija Rajabova; Seon Gyeom Kim; Won Joon Lee; Joon Yeol Ryu; Hyobong Jang; Soojung Park; Kiwan Jeon; Hyoung Suk Park; Sung Ho Kang; Tak Yeon Lee,,,foundgenbio2026cvpr.txt
+2,2026,paper,Frontal Face Synthesis by Using Vision Transformers,Hakan Cevikalp; Hasan Saribas; Kaya Turgut,,,foundgenbio2026cvpr.txt
+2,2026,paper,AgeMoVLE: Age Estimation with Mixture of VL Experts,Yu-Hsuan Chiu; Aldo Acevedo Onieva; Gee-Sern Jison Hsu,,,foundgenbio2026cvpr.txt
+2,2026,paper,FPBench: A Comprehensive Benchmark of Multimodal Large Language Models for Fingerprint Analysis,Ekta Gavas; Sudipta Banerjee; Chinmay Hegde; Nasir Memon,,,foundgenbio2026cvpr.txt
+2,2026,paper,Intra-finger Variability of Diffusion-based Latent Fingerprint Generation,Noor Hussein; Anil K Jain; Karthik Nandakumar,,,foundgenbio2026cvpr.txt
+2,2026,paper,Demographic Fairness in Multimodal LLMs: A Benchmark of Gender and Ethnicity Bias in Face Verification,Unsal Ozturk; Hatef Otroshi Shahreza; Sébastien Marcel,,,foundgenbio2026cvpr.txt
+2,2026,paper,From Detector Evidence to Language: Explainable Deepfake Video Detection,Amirhossein Panahi; Virginia R. de Sa,,,foundgenbio2026cvpr.txt
+2,2026,paper,NPTFace: Native Pose-aligned Transformer for Face Recognition,Zimin Ran; Xuhan Zhu; Xiang An; Xingyu Ren; Kaicheng Yang; Feilong Tang; Zhichao Chen; Yumeng Wang; Ziyong Feng; Xianzhi Wang; Yin Xie; Linchao Zhu; Jiankang Deng,,,foundgenbio2026cvpr.txt
+2,2026,paper,PaCo-FR: Patch-Pixel Aligned End-to-End Codebook Learning for Facial Representation Pre-training,Yin Xie; Zhichao Chen; Zeyu Xiao; Yongle Zhao; Xiang An; Kaicheng Yang; Zimin Ran; Jia Guo; Ziyong Feng; Jiankang Deng,,,foundgenbio2026cvpr.txt
+3,2026,session,Organizers,,,,foundgenbio2026eccv.txt
+3,2026,talk,Organizing committee,Hatef Otroshi Shahreza (organizer),Organizers,,foundgenbio2026eccv.txt

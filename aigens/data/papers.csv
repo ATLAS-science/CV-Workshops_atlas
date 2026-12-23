@@ -1,9 +1,16 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,Structural-Guided Multi-Expert Diffusion with Frequency Regularization for Archival Video Deblurring,Sutanu Bera; Gaun-Ming Su,,,aigens2026.txt
-1,2026,paper,Re-Anime600: A Curated Benchmark Dataset for Anime Video Quality Assessment and Super-Resolution Evaluation,Georgia Fargetta; Marcos V. Conde; Julian Tanke; Radu Timofte; Sebastiano Battiato,,,aigens2026.txt
-1,2026,paper,Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission,Dae Yeol Lee; Anshul Rai; Birendra Kathariya; Guan-Ming Su,,,aigens2026.txt
-1,2026,paper,CurveFlow: Curvature-Guided Flow Matching for Image Generation,Yan Luo; Drake Du; Hao Huang; Yi Fang; Mengyu Wang,,,aigens2026.txt
-1,2026,paper,PairFlow: Efficient Flow Matching for Paired Image-to-Image Translation with Perceptual and Structural Fidelity,Arpan Mahara; Naphtali Rishe,,,aigens2026.txt
-1,2026,paper,Visual-Textual Prompt Tuning for Unsupervised Multi-Domain Adaptation,Johayra Prithula; Andreas Savakis,,,aigens2026.txt
-1,2026,paper,Mix-QSAM3: Mixed-Precision Quantization for the Segment Anything with Concepts Model,Navin Ranjan; Andreas Savakis,,,aigens2026.txt
-1,2026,paper,On the Robustness of Diffusion-Based Image Compression to Bit-Flip Errors,Amit Vaisman; Gal Kesten-Pomeranz; Raz Lapid,,,aigens2026.txt
+1,2025,paper,VidMP3: Video Editing by Representing Motion with Pose and Position Priors,Sandeep Mishra; Oindrila Saha; Alan C. Bovik,,,aigens2025.txt
+1,2025,paper,LSSGen: Leveraging Latent Space Scaling in Flow and Diffusion for Efficient Text to Image Generation,Jyun-Ze Tang; Chih-Fan Hsu; Jeng-Lin Li; Ming-Ching Chang; Wei-Chao Chen,,,aigens2025.txt
+1,2025,paper,C2D-ISR: Optimizing Attention-Based Image Super-Resolution from Continuous to Discrete Scales,Yuxuan Jiang; Chengxi Zeng; Siyue Teng; Fan Zhang; Xiaoqing Zhu; Joel Sole; David Bull,,,aigens2025.txt
+1,2025,paper,Multi-Scale Contrastive-Adversarial Distillation for Super-Resolution,Donggeun Ko; Youngsang Kwak; San Kim; Jaehwa Kwak; Jaekwang Kim,,,aigens2025.txt
+1,2025,paper,High-Fidelity 4x Neural Reconstruction of Real-Time Path Traced Videos,Zhiqiang Lao; Zekai Chen; Jiali Cui; Marcos Conde Osorio; Heather Yu,,,aigens2025.txt
+1,2025,session,Organizers,,,,aigens2025.txt
+1,2025,talk,Organizing committee,Marcos V. Conde (organizer); Radu Timofte (organizer); Eduard Zamfir (organizer); Julian Tanke (organizer); Takashi Shibuya (organizer); Yuki Mitsufuji (organizer); Varun Jain (organizer); Fan Zhang (organizer); Heather Yu (organizer),Organizers,,aigens2025.txt
+2,2026,paper,Structural-Guided Multi-Expert Diffusion with Frequency Regularization for Archival Video Deblurring,Sutanu Bera; Gaun-Ming Su,,,aigens2026.txt
+2,2026,paper,Re-Anime600: A Curated Benchmark Dataset for Anime Video Quality Assessment and Super-Resolution Evaluation,Georgia Fargetta; Marcos V. Conde; Julian Tanke; Radu Timofte; Sebastiano Battiato,,,aigens2026.txt
+2,2026,paper,Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission,Dae Yeol Lee; Anshul Rai; Birendra Kathariya; Guan-Ming Su,,,aigens2026.txt
+2,2026,paper,CurveFlow: Curvature-Guided Flow Matching for Image Generation,Yan Luo; Drake Du; Hao Huang; Yi Fang; Mengyu Wang,,,aigens2026.txt
+2,2026,paper,PairFlow: Efficient Flow Matching for Paired Image-to-Image Translation with Perceptual and Structural Fidelity,Arpan Mahara; Naphtali Rishe,,,aigens2026.txt
+2,2026,paper,Visual-Textual Prompt Tuning for Unsupervised Multi-Domain Adaptation,Johayra Prithula; Andreas Savakis,,,aigens2026.txt
+2,2026,paper,Mix-QSAM3: Mixed-Precision Quantization for the Segment Anything with Concepts Model,Navin Ranjan; Andreas Savakis,,,aigens2026.txt
+2,2026,paper,On the Robustness of Diffusion-Based Image Compression to Bit-Flip Errors,Amit Vaisman; Gal Kesten-Pomeranz; Raz Lapid,,,aigens2026.txt

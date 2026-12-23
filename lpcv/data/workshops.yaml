@@ -10,5 +10,7 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_LowPower_Image_Recognition_Challenge", program: "lpcv2019.txt", checked: true, host: cvpr}
-- {n: 2, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w28", program: "lpcv2020.txt", checked: true, host: cvpr}
+- {n: 1, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_LowPower_Image_Recognition_Challenge", program: "lpcv2019cvpr.txt", checked: true, host: cvpr}
+- {n: 2, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_LPCV", program: "lpcv2019iccv.txt", checked: true, host: iccv}
+- {n: 3, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w28", program: "lpcv2020.txt", checked: true, host: cvpr}
+- {n: 4, year: 2021, dates: "October 10-17, 2021", place: "online (planned in Montreal, Canada)", web: "https://openaccess.thecvf.com/ICCV2021_workshops/LPCV", program: "lpcv2021.txt", checked: true, host: iccv}

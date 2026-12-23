@@ -36,6 +36,15 @@
    "web": "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_BMTT",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 4,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://iccv.thecvf.com/virtual/2025/events/workshop",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
@@ -712,6 +721,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:laura-leal-taixe-dblpehxieid",
+   "name": "Laura Leal-Taixé",
+   "aliases": [],
+   "dblp": [
+    "47/8483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aljosa-osep-dblpbcixhigj",
+   "name": "Aljosa Osep",
+   "aliases": [],
+   "dblp": [
+    "128/7869"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:anton-milan-dblpbdfxejbe",
    "name": "Anton Milan",
    "aliases": [],
@@ -748,6 +781,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:jindong-gu-dblpcdcxcbci",
+   "name": "Jindong Gu",
+   "aliases": [],
+   "dblp": [
+    "232/2128"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:konrad-schindler-dblphdxeii",
    "name": "Konrad Schindler",
    "aliases": [],
@@ -760,11 +805,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:laura-leal-taixe-dblpehxieid",
-   "name": "Laura Leal-Taixé",
+   "id": "name:mark-weber-dblpjgxgcf",
+   "name": "Mark Weber",
    "aliases": [],
    "dblp": [
-    "47/8483"
+    "96/625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rajat-koner-dblpbjjxfhfb",
+   "name": "Rajat Koner",
+   "aliases": [],
+   "dblp": [
+    "199/5751"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shuaicong-wu-dblpebjxhjag",
+   "name": "Shuaicong Wu",
+   "aliases": [],
+   "dblp": [
+    "419/7906"
    ],
    "orcid": "",
    "affiliations": [],
@@ -777,6 +846,42 @@
    "aliases": [],
    "dblp": [
     "24/3452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:suprosanna-shit-dblpbfexigbc",
+   "name": "Suprosanna Shit",
+   "aliases": [],
+   "dblp": [
+    "154/8612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tanveer-hannan-dblpcjdxjhfj",
+   "name": "Tanveer Hannan",
+   "aliases": [],
+   "dblp": [
+    "293/9759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-seidl-dblpsxthomasseidlb",
+   "name": "Thomas Seidl",
+   "aliases": [],
+   "dblp": [
+    "s/ThomasSeidl1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1221,6 +1326,70 @@
     {
      "id": "name:bodo-rosenhahn-dblpajxcjhd",
      "as_printed": "Bodo Rosenhahn"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2025:000",
+   "edition": 4,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bmtt2025:001",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tanveer-hannan-dblpcjdxjhfj",
+     "as_printed": "Tanveer Hannan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shuaicong-wu-dblpebjxhjag",
+     "as_printed": "Shuaicong Wu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-weber-dblpjgxgcf",
+     "as_printed": "Mark Weber",
+     "role": "organizer"
+    },
+    {
+     "id": "name:suprosanna-shit-dblpbfexigbc",
+     "as_printed": "Suprosanna Shit",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rajat-koner-dblpbjjxfhfb",
+     "as_printed": "Rajat Koner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jindong-gu-dblpcdcxcbci",
+     "as_printed": "Jindong Gu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aljosa-osep-dblpbcixhigj",
+     "as_printed": "Aljosa Osep",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-seidl-dblpsxthomasseidlb",
+     "as_printed": "Thomas Seidl",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laura-leal-taixe-dblpehxieid",
+     "as_printed": "Laura Leal-Taixé",
+     "role": "organizer"
     }
    ]
   }

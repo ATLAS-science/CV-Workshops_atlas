@@ -1,21 +1,43 @@
 edition,year,kind,title,people,session,track,programme
-1,2017,paper,Estimation of Affective Level in the Wild with Multiple Memory Networks,Jianshu Li; Yunpeng Chen; Shengtao Xiao; Jian Zhao; Sujoy Roy; Jiashi Feng; Shuicheng Yan; Terence Sim,,,menpo2017.txt
-1,2017,paper,Facial Affect Estimation in the Wild Using Deep Residual and Convolutional Networks,Behzad Hassani; Mohammad H. Mahoor,,,menpo2017.txt
-1,2017,paper,"FATAUVA-Net: An Integrated Deep Learning Framework for Facial Attribute Recognition, Action Unit Detection, and Valence-Arousal Estimation",Wei-Yi Chang; Shih-Huan Hsu; Jen-Hsien Chien,,,menpo2017.txt
-1,2017,paper,Recognition of Affect in the Wild Using Deep Neural Networks,Dimitrios Kollias; Mihalis A. Nicolaou; Irene Kotsia; Guoying Zhao; Stefanos Zafeiriou,,,menpo2017.txt
-1,2017,paper,Aff-Wild: Valence and Arousal 'In-the-Wild' Challenge,Stefanos Zafeiriou; Dimitrios Kollias; Mihalis A. Nicolaou; Athanasios Papaioannou; Guoying Zhao; Irene Kotsia,,,menpo2017.txt
-1,2017,paper,Deep Analysis of Facial Behavioral Dynamics,Lazaros Zafeiriou; Stefanos Zafeiriou; Maja Pantic,,,menpo2017.txt
-1,2017,paper,"AgeDB: The First Manually Collected, In-the-Wild Age Database",Stylianos Moschoglou; Athanasios Papaioannou; Christos Sagonas; Jiankang Deng; Irene Kotsia; Stefanos Zafeiriou,,,menpo2017.txt
-1,2017,paper,Marginal Loss for Deep Face Recognition,Jiankang Deng; Yuxiang Zhou; Stefanos Zafeiriou,,,menpo2017.txt
-1,2017,paper,Deep Face Deblurring,Grigorios G. Chrysos; Stefanos Zafeiriou,,,menpo2017.txt
-1,2017,paper,Stacked Hourglass Network for Robust Facial Landmark Localisation,Jing Yang; Qingshan Liu; Kaihua Zhang,,,menpo2017.txt
-1,2017,paper,Deep Alignment Network: A Convolutional Neural Network for Robust Face Alignment,Marek Kowalski; Jacek Naruniec; Tomasz Trzcinski,,,menpo2017.txt
-1,2017,paper,Robust FEC-CNN: A High Accuracy Facial Landmark Detection System,Zhenliang He; Jie Zhang; Meina Kan; Shiguang Shan; Xilin Chen,,,menpo2017.txt
-1,2017,paper,Convolutional Experts Constrained Local Model for Facial Landmark Detection,Amir Zadeh; Tadas Baltrusaitis; Louis-Philippe Morency,,,menpo2017.txt
-1,2017,paper,3D-Assisted Coarse-to-Fine Extreme-Pose Facial Landmark Detection,Shengtao Xiao; Jianshu Li; Yunpeng Chen; Zhecan Wang; Jiashi Feng; Shuicheng Yan; Ashraf A. Kassim,,,menpo2017.txt
-1,2017,paper,Unconstrained Face Alignment Without Face Detection,Xiaohu Shao; Junliang Xing; Jiang-Jing Lv; Chunlin Xiao; Pengcheng Liu; Youji Feng; Cheng Cheng,,,menpo2017.txt
-1,2017,paper,Multi-scale Fully Convolutional Network for Face Detection in the Wild,Yancheng Bai; Bernard Ghanem,,,menpo2017.txt
-1,2017,paper,Delving Deep Into Coarse-to-Fine Framework for Facial Landmark Localization,Xi Chen; Erjin Zhou; Yuchen Mo; Jiancheng Liu; Zhimin Cao,,,menpo2017.txt
-1,2017,paper,Leveraging Intra and Inter-Dataset Variations for Robust Face Alignment,Wenyan Wu; Shuo Yang,,,menpo2017.txt
-1,2017,paper,"Face Detection, Bounding Box Aggregation and Pose Estimation for Robust Facial Landmark Localisation in the Wild",Zhenhua Feng; Josef Kittler; Muhammad Awais; Patrik Huber; Xiaojun Wu,,,menpo2017.txt
-1,2017,paper,The Menpo Facial Landmark Localisation Challenge: A Step Towards the Solution,Stefanos Zafeiriou; George Trigeorgis; Grigorios G. Chrysos; Jiankang Deng; Jie Shen,,,menpo2017.txt
+1,2013,paper,Constrained Local Neural Fields for Robust Facial Landmark Detection in the Wild,Tadas Baltrusaitis; Peter Robinson; Louis-Philippe Morency,,,menpo2013.txt
+1,2013,paper,"Localizing Facial Keypoints with Global Descriptor Search, Neighbour Alignment and Locally Linear Models",Md. Kamrul Hasan; Christopher J. Pal; Sharon Moalem,,,menpo2013.txt
+1,2013,paper,Guided Unsupervised Learning of Mode Specific Models for Facial Point Detection in the Wild,Shashank Jaiswal; Timur R. Almaev; Michel F. Valstar,,,menpo2013.txt
+1,2013,paper,Multiview Active Shape Models with SIFT Descriptors for the 300-W Face Landmark Challenge,Stephen Milborrow; Tom E. Bishop; Fred Nicolls,,,menpo2013.txt
+1,2013,paper,Extensive Facial Landmark Localization with Coarse-to-Fine Convolutional Network Cascade,Erjin Zhou; Haoqiang Fan; Zhimin Cao; Yuning Jiang; Qi Yin,,,menpo2013.txt
+1,2013,paper,Learn to Combine Multiple Hypotheses for Accurate Face Alignment,Junjie Yan; Zhen Lei; Dong Yi; Stan Z. Li,,,menpo2013.txt
+1,2013,paper,300 Faces in-the-Wild Challenge: The First Facial Landmark Localization Challenge,Christos Sagonas; Georgios Tzimiropoulos; Stefanos Zafeiriou; Maja Pantic,,,menpo2013.txt
+2,2015,paper,Offline Deformable Face Tracking in Arbitrary Videos,Grigorios G. Chrysos; Epameinondas Antonakos; Stefanos Zafeiriou; Patrick Snape,,,menpo2015.txt
+2,2015,paper,Facial Landmark Tracking by Tree-Based Deformable Part Model Based Detector,Michal Uricár; Vojtech Franc; Václav Hlavác,,,menpo2015.txt
+2,2015,paper,Multi-view Constrained Local Models for Large Head Angle Facial Tracking,Georgia Rajamanoharan; Timothy F. Cootes,,,menpo2015.txt
+2,2015,paper,Shape Augmented Regression Method for Face Alignment,Yue Wu; Qiang Ji,,,menpo2015.txt
+2,2015,paper,Facial Landmark Detection via Progressive Initialization,Shengtao Xiao; Shuicheng Yan; Ashraf A. Kassim,,,menpo2015.txt
+2,2015,paper,Facial Shape Tracking via Spatio-Temporal Cascade Shape Regression,Jing Yang; Jiankang Deng; Kaihua Zhang; Qingshan Liu,,,menpo2015.txt
+2,2015,paper,The First Facial Landmark Tracking in-the-Wild Challenge: Benchmark and Results,Jie Shen; Stefanos Zafeiriou; Grigorios G. Chrysos; Jean Kossaifi; Georgios Tzimiropoulos; Maja Pantic,,,menpo2015.txt
+3,2017,paper,Estimation of Affective Level in the Wild with Multiple Memory Networks,Jianshu Li; Yunpeng Chen; Shengtao Xiao; Jian Zhao; Sujoy Roy; Jiashi Feng; Shuicheng Yan; Terence Sim,,,menpo2017cvpr.txt
+3,2017,paper,Facial Affect Estimation in the Wild Using Deep Residual and Convolutional Networks,Behzad Hassani; Mohammad H. Mahoor,,,menpo2017cvpr.txt
+3,2017,paper,"FATAUVA-Net: An Integrated Deep Learning Framework for Facial Attribute Recognition, Action Unit Detection, and Valence-Arousal Estimation",Wei-Yi Chang; Shih-Huan Hsu; Jen-Hsien Chien,,,menpo2017cvpr.txt
+3,2017,paper,Recognition of Affect in the Wild Using Deep Neural Networks,Dimitrios Kollias; Mihalis A. Nicolaou; Irene Kotsia; Guoying Zhao; Stefanos Zafeiriou,,,menpo2017cvpr.txt
+3,2017,paper,Aff-Wild: Valence and Arousal 'In-the-Wild' Challenge,Stefanos Zafeiriou; Dimitrios Kollias; Mihalis A. Nicolaou; Athanasios Papaioannou; Guoying Zhao; Irene Kotsia,,,menpo2017cvpr.txt
+3,2017,paper,Deep Analysis of Facial Behavioral Dynamics,Lazaros Zafeiriou; Stefanos Zafeiriou; Maja Pantic,,,menpo2017cvpr.txt
+3,2017,paper,"AgeDB: The First Manually Collected, In-the-Wild Age Database",Stylianos Moschoglou; Athanasios Papaioannou; Christos Sagonas; Jiankang Deng; Irene Kotsia; Stefanos Zafeiriou,,,menpo2017cvpr.txt
+3,2017,paper,Marginal Loss for Deep Face Recognition,Jiankang Deng; Yuxiang Zhou; Stefanos Zafeiriou,,,menpo2017cvpr.txt
+3,2017,paper,Deep Face Deblurring,Grigorios G. Chrysos; Stefanos Zafeiriou,,,menpo2017cvpr.txt
+3,2017,paper,Stacked Hourglass Network for Robust Facial Landmark Localisation,Jing Yang; Qingshan Liu; Kaihua Zhang,,,menpo2017cvpr.txt
+3,2017,paper,Deep Alignment Network: A Convolutional Neural Network for Robust Face Alignment,Marek Kowalski; Jacek Naruniec; Tomasz Trzcinski,,,menpo2017cvpr.txt
+3,2017,paper,Robust FEC-CNN: A High Accuracy Facial Landmark Detection System,Zhenliang He; Jie Zhang; Meina Kan; Shiguang Shan; Xilin Chen,,,menpo2017cvpr.txt
+3,2017,paper,Convolutional Experts Constrained Local Model for Facial Landmark Detection,Amir Zadeh; Tadas Baltrusaitis; Louis-Philippe Morency,,,menpo2017cvpr.txt
+3,2017,paper,3D-Assisted Coarse-to-Fine Extreme-Pose Facial Landmark Detection,Shengtao Xiao; Jianshu Li; Yunpeng Chen; Zhecan Wang; Jiashi Feng; Shuicheng Yan; Ashraf A. Kassim,,,menpo2017cvpr.txt
+3,2017,paper,Unconstrained Face Alignment Without Face Detection,Xiaohu Shao; Junliang Xing; Jiang-Jing Lv; Chunlin Xiao; Pengcheng Liu; Youji Feng; Cheng Cheng,,,menpo2017cvpr.txt
+3,2017,paper,Multi-scale Fully Convolutional Network for Face Detection in the Wild,Yancheng Bai; Bernard Ghanem,,,menpo2017cvpr.txt
+3,2017,paper,Delving Deep Into Coarse-to-Fine Framework for Facial Landmark Localization,Xi Chen; Erjin Zhou; Yuchen Mo; Jiancheng Liu; Zhimin Cao,,,menpo2017cvpr.txt
+3,2017,paper,Leveraging Intra and Inter-Dataset Variations for Robust Face Alignment,Wenyan Wu; Shuo Yang,,,menpo2017cvpr.txt
+3,2017,paper,"Face Detection, Bounding Box Aggregation and Pose Estimation for Robust Facial Landmark Localisation in the Wild",Zhenhua Feng; Josef Kittler; Muhammad Awais; Patrik Huber; Xiaojun Wu,,,menpo2017cvpr.txt
+3,2017,paper,The Menpo Facial Landmark Localisation Challenge: A Step Towards the Solution,Stefanos Zafeiriou; George Trigeorgis; Grigorios G. Chrysos; Jiankang Deng; Jie Shen,,,menpo2017cvpr.txt
+4,2017,paper,The 3D Menpo Facial Landmark Tracking Challenge,Stefanos Zafeiriou; Grigorios G. Chrysos; Anastasios Roussos; Evangelos Ververas; Jiankang Deng; George Trigeorgis,,,menpo2017iccv.txt
+4,2017,paper,Pix2Face: Direct 3D Face Model Estimation,Daniel E. Crispell; Maxim Bazik,,,menpo2017iccv.txt
+4,2017,paper,Convolutional Experts Constrained Local Model for 3D Facial Landmark Detection,Amir Zadeh; Yao Chong Lim; Tadas Baltrusaitis; Louis-Philippe Morency,,,menpo2017iccv.txt
+4,2017,paper,Combining Local and Global Features for 3D Face Tracking,Pengfei Xiong; Guoqing Li; Yuhang Sun,,,menpo2017iccv.txt
+4,2017,session,Talks and panels,,,,menpo2017iccv.txt
+4,2017,invited,What Does 2D Geometric Information Really Tell Us About 3D Face Shape?,Will Smith,Talks and panels,,menpo2017iccv.txt
+4,2017,session,Organizers,,,,menpo2017iccv.txt
+4,2017,talk,Organizing committee,Stefanos Zafeiriou (organizer); Anastasios Roussos (organizer); Epameinondas Antonakos (organizer); Grigorios G. Chrysos (organizer); George Trigeorgis (organizer); Jiakang Deng (organizer); Evangelos Ververas (organizer),Organizers,,menpo2017iccv.txt

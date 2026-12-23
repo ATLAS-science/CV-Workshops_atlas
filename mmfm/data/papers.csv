@@ -1,30 +1,59 @@
 edition,year,kind,title,people,session,track,programme
-1,2024,paper,Strategies to Leverage Foundational Model Knowledge in Object Affordance Grounding,Arushi Rai; Kyle Buettner; Adriana Kovashka,,,mmfm2024.txt
-1,2024,paper,Recognize Anything: A Strong Image Tagging Model,Youcai Zhang; Xinyu Huang; Jinyu Ma; Zhaoyang Li; Zhaochuan Luo; Yanchun Xie; Yuzhuo Qin; Tong Luo; Yaqian Li; Shilong Liu; Yandong Guo; Lei Zhang,,,mmfm2024.txt
-1,2024,paper,ICSVR: Investigating Compositional and Syntactic Understanding in Video Retrieval Models,Avinash Madasu; Vasudev Lal,,,mmfm2024.txt
-1,2024,paper,Continual Diffusion with STAMINA: STack-And-Mask INcremental Adapters,James Seale Smith; Yen-Chang Hsu; Zsolt Kira; Yilin Shen; Hongxia Jin,,,mmfm2024.txt
-1,2024,paper,Forget-Me-Not: Learning to Forget in Text-to-Image Diffusion Models,Gong Zhang; Kai Wang; Xingqian Xu; Zhangyang Wang; Humphrey Shi,,,mmfm2024.txt
-1,2024,paper,LLM-Seg: Bridging Image Segmentation and Large Language Model Reasoning,Junchi Wang; Lei Ke,,,mmfm2024.txt
-1,2024,paper,Matting Anything,Jiachen Li; Jitesh Jain; Humphrey Shi,,,mmfm2024.txt
-1,2024,paper,Robustness Analysis on Foundational Segmentation Models,Madeline Chantry Schiappa; Shehreen Azad; Sachidanand VS; Yunhao Ge; Ondrej Miksik; Yogesh S. Rawat; Vibhav Vineet,,,mmfm2024.txt
-1,2024,paper,Probing Conceptual Understanding of Large Visual-Language Models,Madeline Chantry Schiappa; Raiyaan Abdullah; Shehreen Azad; Jared Claypoole; Michael Cogswell; Ajay Divakaran; Yogesh S. Rawat,,,mmfm2024.txt
-1,2024,paper,"Show, Think, and Tell: Thought-Augmented Fine-Tuning of Large Language Models for Video Captioning",Byoungjip Kim; Dasol Hwang; Sungjun Cho; Youngsoo Jang; Honglak Lee; Moontae Lee,,,mmfm2024.txt
-1,2024,paper,Wiki-LLaVA: Hierarchical Retrieval-Augmented Generation for Multimodal LLMs,Davide Caffagni; Federico Cocchi; Nicholas Moratelli; Sara Sarto; Marcella Cornia; Lorenzo Baraldi; Rita Cucchiara,,,mmfm2024.txt
-1,2024,paper,Benchmarking Zero-Shot Recognition with Vision-Language Models: Challenges on Granularity and Specificity,Zhenlin Xu; Yi Zhu; Siqi Deng; Abhay Mittal; Yanbei Chen; Manchen Wang; Paolo Favaro; Joseph Tighe; Davide Modolo,,,mmfm2024.txt
-1,2024,paper,Towards Efficient Audio-Visual Learners via Empowering Pre-trained Vision Transformers with Cross-Modal Adaptation,Kai Wang; Yapeng Tian; Dimitrios Hatzinakos,,,mmfm2024.txt
-2,2025,paper,UniToken: Harmonizing Multimodal Understanding and Generation through Unified Visual Encoding,Yang Jiao; Haibo Qiu; Zequn Jie; Shaoxiang Chen; Jingjing Chen; Lin Ma; Yu-Gang Jiang,,,mmfm2025.txt
-2,2025,paper,Understanding Depth and Height Perception in Large Visual-Language Models,Shehreen Azad; Yash Jain; Rishit Garg; Vibhav Vineet; Yogesh S. Rawat,,,mmfm2025.txt
-2,2025,paper,Repurposing SAM for User-Defined Semantics Aware Segmentation,Rohit Kundu; Sudipta Paul; Arindam Dutta; Amit Roy-Chowdhury,,,mmfm2025.txt
-2,2025,paper,PLVM: A tuning-free approach for Personalized Large Vision-Language Model,Chau Pham; Hoang Phan; David S. Doermann; Yunjie Tian,,,mmfm2025.txt
-2,2025,paper,How Good is my Video-LMM? Complex Video Reasoning and Robustness Evaluation Suite for Video-LMMs,Muhammad Uzair Khattak; Muhammad Ferjad Naeem; Jameel Hassan; Muzammal Naseer; Federico Tombari; Fahad Shahbaz Khan; Salman Khan,,,mmfm2025.txt
-2,2025,paper,An Interactive Agent Foundation Model,Zane Durante; Ran Gong; Bidipta Sarkar; Naoki Wake; Rohan Taori; Paul Tang; Shrinidhi Kowshika Lakshmikanth; Kevin A. Schulman; Arnold Milstein; Hoi Vo; Ehsan Adeli; Demetri Terzopoulos; Li Fei-Fei; Jianfeng Gao,,,mmfm2025.txt
-2,2025,paper,Understanding the Effect of using Semantically Meaningful Tokens for Visual Representation Learning,Neha Mukund Kalibhat; Priyatham Kattakinda; Sumit Nawathe; Arman Zarei; Nikita Seleznev; Samuel Sharpe; Senthil Kumar; Soheil Feizi,,,mmfm2025.txt
-3,2026,paper,VAREX: A Benchmark for Multi-Modal Structured Extraction from Documents,Udi Barzelay; Ophir Azulai; Inbar Shapira; Idan Friedman; Foad Abo Dahood; Madison Lee; Abraham Daniels,,,mmfm2026.txt
-3,2026,paper,Counting to Four is still a Chore for VLMs,Duy Le Dinh Anh; Patrick Irawan; Tuan Van Vo,,,mmfm2026.txt
-3,2026,paper,"Do Multimodal Foundation Models Truly Generalize? Exposing Failure Modes Across Perception, Reasoning, and Action",Pranav Guruprasad; Sudipta Chowdhury; Harsh Sikka; Mridul Sharma; Hong Lu; Sean Rivera; Hangliang Ren; Aryan Khurana; Yangyue Wang,,,mmfm2026.txt
-3,2026,paper,VisTherapy: Text-to-Image Generation of Personalized Therapeutic Visual Stimuli,Abdul Muhsin Hameed; Taha Razzaq; Asim Iqbal,,,mmfm2026.txt
-3,2026,paper,TRACE: Training-Free Partial Audio Deepfake Detection via Embedding Trajectory Analysis of Speech Foundation Models,Awais Khan; Muhammad Umar Farooq; Kutub Uddin; Khalid Malik,,,mmfm2026.txt
-3,2026,paper,Hierarchical Pre-Training of Vision Encoders with Large Language Model,Eugene Lee; Ting-Yu Chang; Jui-Huang Tsai; Jiajie Diao; Chen-Yi Lee,,,mmfm2026.txt
-3,2026,paper,Balanced Thinking: Improving Chain of Thought Training in Vision Language Models,Shaked Perek; Ben wiesel; Avihu Dekel; Nimrod Shabtay; Eli Schwartz,,,mmfm2026.txt
-3,2026,paper,Visual Geometry Grounded Novel-View Acoustic Synthesis,Jay Polra; Dhwanil Chauhan; Wenjun Huang; Kyle Toth; Xianhui Wang; Yang Ni,,,mmfm2026.txt
-3,2026,paper,Fine-tuned Hyperbolic CLIP Models are Good Video Learners,Àlex Pujol Vidal; Sergio Escalera; Kamal Nasrollahi; Thomas B. Moeslund,,,mmfm2026.txt
+1,2023,paper,Enhancing CLIP with GPT-4: Harnessing Visual Descriptions as Prompts,Mayug Maniparambil; Chris Vorster; Derek Molloy; Noel Murphy; Kevin McGuinness; Noel E. O'Connor,,,mmfm2023.txt
+1,2023,paper,Retrieving-to-Answer: Zero-Shot Video Question Answering with Frozen Large Language Models,Junting Pan; Ziyi Lin; Yuying Ge; Xiatian Zhu; Renrui Zhang; Yi Wang; Yu Qiao; Hongsheng Li,,,mmfm2023.txt
+1,2023,paper,Interaction-Aware Prompting for Zero-Shot Spatio-Temporal Action Detection,Wei-Jhe Huang; Jheng-Hsien Yeh; Min-Hung Chen; Gueter Josmy Faure; Shang-Hong Lai,,,mmfm2023.txt
+1,2023,paper,ClipCrop: Conditioned Cropping Driven by Vision-Language Model,Zhihang Zhong; Mingxi Cheng; Zhirong Wu; Yuhui Yuan; Yinqiang Zheng; Ji Li; Han Hu; Stephen Lin; Yoichi Sato; Imari Sato,,,mmfm2023.txt
+1,2023,paper,Painter: Teaching Auto-regressive Language Models to Draw Sketches,Reza Pourreza; Apratim Bhattacharyya; Sunny Panchal; Mingu Lee; Pulkit Madan; Roland Memisevic,,,mmfm2023.txt
+1,2023,paper,Video Attribute Prototype Network: A New Perspective for Zero-Shot Video Classification,Bo Wang; Kaili Zhao; Hongyang Zhao; Shi Pu; Bo Xiao; Jun Guo,,,mmfm2023.txt
+1,2023,paper,Video-and-Language (VidL) models and their cognitive relevance,Anne Zonneveld; Albert Gatt; Iacer Calixto,,,mmfm2023.txt
+1,2023,paper,Towards an Exhaustive Evaluation of Vision-Language Foundation Models,Emmanuelle Salin; Stéphane Ayache; Benoît Favre,,,mmfm2023.txt
+1,2023,paper,Coarse to Fine Frame Selection for Online Open-ended Video Question Answering,Sai Vidyaranya Nuthalapati; Anirudh Tunga,,,mmfm2023.txt
+2,2024,paper,Strategies to Leverage Foundational Model Knowledge in Object Affordance Grounding,Arushi Rai; Kyle Buettner; Adriana Kovashka,,,mmfm2024.txt
+2,2024,paper,Recognize Anything: A Strong Image Tagging Model,Youcai Zhang; Xinyu Huang; Jinyu Ma; Zhaoyang Li; Zhaochuan Luo; Yanchun Xie; Yuzhuo Qin; Tong Luo; Yaqian Li; Shilong Liu; Yandong Guo; Lei Zhang,,,mmfm2024.txt
+2,2024,paper,ICSVR: Investigating Compositional and Syntactic Understanding in Video Retrieval Models,Avinash Madasu; Vasudev Lal,,,mmfm2024.txt
+2,2024,paper,Continual Diffusion with STAMINA: STack-And-Mask INcremental Adapters,James Seale Smith; Yen-Chang Hsu; Zsolt Kira; Yilin Shen; Hongxia Jin,,,mmfm2024.txt
+2,2024,paper,Forget-Me-Not: Learning to Forget in Text-to-Image Diffusion Models,Gong Zhang; Kai Wang; Xingqian Xu; Zhangyang Wang; Humphrey Shi,,,mmfm2024.txt
+2,2024,paper,LLM-Seg: Bridging Image Segmentation and Large Language Model Reasoning,Junchi Wang; Lei Ke,,,mmfm2024.txt
+2,2024,paper,Matting Anything,Jiachen Li; Jitesh Jain; Humphrey Shi,,,mmfm2024.txt
+2,2024,paper,Robustness Analysis on Foundational Segmentation Models,Madeline Chantry Schiappa; Shehreen Azad; Sachidanand VS; Yunhao Ge; Ondrej Miksik; Yogesh S. Rawat; Vibhav Vineet,,,mmfm2024.txt
+2,2024,paper,Probing Conceptual Understanding of Large Visual-Language Models,Madeline Chantry Schiappa; Raiyaan Abdullah; Shehreen Azad; Jared Claypoole; Michael Cogswell; Ajay Divakaran; Yogesh S. Rawat,,,mmfm2024.txt
+2,2024,paper,"Show, Think, and Tell: Thought-Augmented Fine-Tuning of Large Language Models for Video Captioning",Byoungjip Kim; Dasol Hwang; Sungjun Cho; Youngsoo Jang; Honglak Lee; Moontae Lee,,,mmfm2024.txt
+2,2024,paper,Wiki-LLaVA: Hierarchical Retrieval-Augmented Generation for Multimodal LLMs,Davide Caffagni; Federico Cocchi; Nicholas Moratelli; Sara Sarto; Marcella Cornia; Lorenzo Baraldi; Rita Cucchiara,,,mmfm2024.txt
+2,2024,paper,Benchmarking Zero-Shot Recognition with Vision-Language Models: Challenges on Granularity and Specificity,Zhenlin Xu; Yi Zhu; Siqi Deng; Abhay Mittal; Yanbei Chen; Manchen Wang; Paolo Favaro; Joseph Tighe; Davide Modolo,,,mmfm2024.txt
+2,2024,paper,Towards Efficient Audio-Visual Learners via Empowering Pre-trained Vision Transformers with Cross-Modal Adaptation,Kai Wang; Yapeng Tian; Dimitrios Hatzinakos,,,mmfm2024.txt
+3,2025,paper,UniToken: Harmonizing Multimodal Understanding and Generation through Unified Visual Encoding,Yang Jiao; Haibo Qiu; Zequn Jie; Shaoxiang Chen; Jingjing Chen; Lin Ma; Yu-Gang Jiang,,,mmfm2025cvpr.txt
+3,2025,paper,Understanding Depth and Height Perception in Large Visual-Language Models,Shehreen Azad; Yash Jain; Rishit Garg; Vibhav Vineet; Yogesh S. Rawat,,,mmfm2025cvpr.txt
+3,2025,paper,Repurposing SAM for User-Defined Semantics Aware Segmentation,Rohit Kundu; Sudipta Paul; Arindam Dutta; Amit Roy-Chowdhury,,,mmfm2025cvpr.txt
+3,2025,paper,PLVM: A tuning-free approach for Personalized Large Vision-Language Model,Chau Pham; Hoang Phan; David S. Doermann; Yunjie Tian,,,mmfm2025cvpr.txt
+3,2025,paper,How Good is my Video-LMM? Complex Video Reasoning and Robustness Evaluation Suite for Video-LMMs,Muhammad Uzair Khattak; Muhammad Ferjad Naeem; Jameel Hassan; Muzammal Naseer; Federico Tombari; Fahad Shahbaz Khan; Salman H. Khan,,,mmfm2025cvpr.txt
+3,2025,paper,An Interactive Agent Foundation Model,Zane Durante; Ran Gong; Bidipta Sarkar; Naoki Wake; Rohan Taori; Paul Tang; Shrinidhi Kowshika Lakshmikanth; Kevin A. Schulman; Arnold Milstein; Hoi Vo; Ehsan Adeli; Demetri Terzopoulos; Li Fei-Fei; Jianfeng Gao,,,mmfm2025cvpr.txt
+3,2025,paper,Understanding the Effect of using Semantically Meaningful Tokens for Visual Representation Learning,Neha Mukund Kalibhat; Priyatham Kattakinda; Sumit Nawathe; Arman Zarei; Nikita Seleznev; Samuel Sharpe; Senthil Kumar; Soheil Feizi,,,mmfm2025cvpr.txt
+4,2025,paper,Mitigating Language Confusion for Multimodal Foundation Models via Confusion-Aware Preference Optimization Pipeline,Seunghyun Hwang; Sungjun Lim; Soyeon Shin; Hyun-geun Kim; Jungwon Lim; Juncheol Kim; Byungseok Kang; Daewoo Myoung,,,mmfm2025iccv.txt
+4,2025,paper,Enhancing Circuit Diagram Understanding via Near Sight Correction Using VLMs,Shreyas Kulkarni; Vivek Kumar; Remish Leonard Minz; Munender Varshney; Thiruvengadam Samon; Abhishek Mitra; Nikhil Kulkarni; Nilanjan Chakravortty; Prateek Mital; Kingshuk Banerjee,,,mmfm2025iccv.txt
+4,2025,paper,Uncertainty-Aware ControlNet: Bridging Domain Gaps with Synthetic Image Generation,Joshua Niemeijer; Jan Ehrhardt; Heinz Handels; Hristina Uzunova,,,mmfm2025iccv.txt
+4,2025,paper,Evaluating Variance in Visual Question Answering Benchmarks,Nikitha SR,,,mmfm2025iccv.txt
+4,2025,paper,Low-Rank Prompt Adaptation for Open-Vocabulary Object Detection,Zekun Zhang; Vu Quang Truong; Minh Hoai,,,mmfm2025iccv.txt
+4,2025,paper,Vocabulary-Free Fine-Grained Visual Recognition via Enriched Contextually Grounded Vision-Language Model,Dmitry Demidov; Zaigham Zaheer; Omkar Thawakar; Salman H. Khan; Fahad Shahbaz Khan,,,mmfm2025iccv.txt
+4,2025,paper,Infusing Fine-Grained Visual Knowledge to Vision-Language Models,Nikolaos-Antonios Ypsilantis; Kaifeng Chen; André Araújo; Ondrej Chum,,,mmfm2025iccv.txt
+4,2025,paper,MORFI: Mutimodal Zero-Shot Reasoning for Financial Time-Series Inference,Tina Khezresmaeilzadeh; Parsa Razmara; Mohammad Erfan Sadeghi; Seyedarmin Azizi; Erfan Baghaei Potraghloo,,,mmfm2025iccv.txt
+4,2025,paper,Audio-Visual LLM for Video Understanding,Fangxun Shu; Lei Zhang; Hao Jiang; Cihang Xie,,,mmfm2025iccv.txt
+4,2025,paper,What Holds Back Open-Vocabulary Segmentation?,Josip Saric; Ivan Martinovic; Matej Kristan; Sinisa Segvic,,,mmfm2025iccv.txt
+4,2025,paper,TULIP: Contrastive Image-Text Learning with Richer Vision Understanding,Zineng Tang; Long Lian; Seun Eisape; Xudong Wang; Roei Herzig; Adam Yala; Alane Suhr; Trevor Darrell; David M. Chan,,,mmfm2025iccv.txt
+4,2025,paper,LLaVA-MORE: A Comparative Study of LLMs and Visual Backbones for Enhanced Visual Instruction Tuning,Federico Cocchi; Nicholas Moratelli; Davide Caffagni; Sara Sarto; Lorenzo Baraldi; Marcella Cornia; Rita Cucchiara,,,mmfm2025iccv.txt
+4,2025,paper,Strefer: Empowering Video LLMs with Space-Time Referring and Reasoning via Synthetic Instruction Data,Honglu Zhou; Xiangyu Peng; Shrikant Kendre; Michael S. Ryoo; Silvio Savarese; Caiming Xiong; Juan Carlos Niebles,,,mmfm2025iccv.txt
+4,2025,paper,CoT-Pose: Chain-of-Thought Reasoning for 3D Pose Generation from Abstract Prompts,Junuk Cha; Jihyeon Kim,,,mmfm2025iccv.txt
+4,2025,paper,GLAD: Generalizable Tuning for Vision-Language Models,Yuqi Peng; Pengfei Wang; Jianzhuang Liu; Shifeng Chen,,,mmfm2025iccv.txt
+4,2025,paper,A Plug-and-Play Approach for Robust Image Editing in Text-to-Image Diffusion Models,Hyunwook Jo; Jiseung Maeng; Jun Hyung Park; Namhyuk Ahn; In Kyu Park,,,mmfm2025iccv.txt
+4,2025,paper,CobraVPS: Code Template Optimization for Better Question Reasoning Accuracy with Visual Program Synthesis,Jiajing Chen; Xiu Zhang; Yang Li; Renyu Zhang; Yujie Dong; Senem Velipasalar; Jing Zhang,,,mmfm2025iccv.txt
+4,2025,paper,Learning by Taking Notes: Memory-Guided Continual Learning for Generative Multimodal Models,Yanhui Guo; Chenghuan Guo; Yan Gao; Yi Sun,,,mmfm2025iccv.txt
+4,2025,session,Organizers,,,,mmfm2025iccv.txt
+4,2025,talk,Organizing committee,Roei Herzig (organizer); Rogério Feris (organizer); David M. Chan (organizer); Leonid Karlinsky (organizer); Tsung-Han Patrick Wu (organizer); Jiaxin Ge (organizer); Dantong Niu (organizer); Eli Schwartz (organizer); Assaf Arbelle (organizer); Nimrod Shabtay (organizer); Bo Wu (organizer); Jehanzeb Mirza (organizer); Wei Lin (organizer),Organizers,,mmfm2025iccv.txt
+5,2026,paper,VAREX: A Benchmark for Multi-Modal Structured Extraction from Documents,Udi Barzelay; Ophir Azulai; Inbar Shapira; Idan Friedman; Foad Abo Dahood; Madison Lee; Abraham Daniels,,,mmfm2026.txt
+5,2026,paper,Counting to Four is still a Chore for VLMs,Duy Le Dinh Anh; Patrick Irawan; Tuan Van Vo,,,mmfm2026.txt
+5,2026,paper,"Do Multimodal Foundation Models Truly Generalize? Exposing Failure Modes Across Perception, Reasoning, and Action",Pranav Guruprasad; Sudipta Chowdhury; Harsh Sikka; Mridul Sharma; Hong Lu; Sean Rivera; Hangliang Ren; Aryan Khurana; Yangyue Wang,,,mmfm2026.txt
+5,2026,paper,VisTherapy: Text-to-Image Generation of Personalized Therapeutic Visual Stimuli,Abdul Muhsin Hameed; Taha Razzaq; Asim Iqbal,,,mmfm2026.txt
+5,2026,paper,TRACE: Training-Free Partial Audio Deepfake Detection via Embedding Trajectory Analysis of Speech Foundation Models,Awais Khan; Muhammad Umar Farooq; Kutub Uddin; Khalid Malik,,,mmfm2026.txt
+5,2026,paper,Hierarchical Pre-Training of Vision Encoders with Large Language Model,Eugene Lee; Ting-Yu Chang; Jui-Huang Tsai; Jiajie Diao; Chen-Yi Lee,,,mmfm2026.txt
+5,2026,paper,Balanced Thinking: Improving Chain of Thought Training in Vision Language Models,Shaked Perek; Ben wiesel; Avihu Dekel; Nimrod Shabtay; Eli Schwartz,,,mmfm2026.txt
+5,2026,paper,Visual Geometry Grounded Novel-View Acoustic Synthesis,Jay Polra; Dhwanil Chauhan; Wenjun Huang; Kyle Toth; Xianhui Wang; Yang Ni,,,mmfm2026.txt
+5,2026,paper,Fine-tuned Hyperbolic CLIP Models are Good Video Learners,Àlex Pujol Vidal; Sergio Escalera; Kamal Nasrollahi; Thomas B. Moeslund,,,mmfm2026.txt

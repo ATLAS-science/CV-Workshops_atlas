@@ -1,64 +1,112 @@
 edition,year,kind,title,people,session,track,programme
-1,2018,paper,Deep Learning for Automated Tagging of Fashion Images,Patricia Gutierrez; Pierre-Antoine Sondag; Petar Butkovic; Mauro Lacy; Jordi Berges; Felipe Bertrand; Arne Knudson,,,cvfad2018.txt
-1,2018,paper,Brand > Logo: Visual Analysis of Fashion Brands,M. Hadi Kiapour; Robinson Piramuthu,,,cvfad2018.txt
-1,2018,paper,Tiered Deep Similarity Search for Fashion,Dipu Manandhar; Muhammet Bastan; Kim-Hui Yap,,,cvfad2018.txt
-1,2018,paper,Deep Fashion Analysis with Feature Map Upsampling and Landmark-Driven Attention,Jingyuan Liu; Hong Lu,,,cvfad2018.txt
-1,2018,paper,DesIGN: Design Inspiration from Generative Networks,Othman Sbai; Mohamed Elhoseiny; Antoine Bordes; Yann LeCun; Camille Couprie,,,cvfad2018.txt
-1,2018,paper,FashionSearchNet: Fashion Search with Attribute Manipulation,Kenan E. Ak; Ashraf A. Kassim; Joo-Hwee Lim; Jo Yew Tham,,,cvfad2018.txt
-1,2018,paper,CRAFT: Complementary Recommendation by Adversarial Feature Transform,Cong Phuoc Huynh; Arridhana Ciptadi; Ambrish Tyagi; Amit Agrawal,,,cvfad2018.txt
-1,2018,paper,Full-Body High-Resolution Anime Generation with Progressive Structure-Conditional Generative Adversarial Networks,Koichi Hamada; Kentaro Tachibana; Tianqi Li; Hiroto Honda; Yusuke Uchida,,,cvfad2018.txt
-1,2018,paper,Convolutional Photomosaic Generation via Multi-scale Perceptual Losses,Matthew Tesfaldet; Nariman Saftarli; Marcus A. Brubaker; Konstantinos G. Derpanis,,,cvfad2018.txt
-1,2018,session,Organizers,,,,cvfad2018.txt
-1,2018,talk,Organizing committee,Hui Wu (organizer); Negar Rostamzadeh (organizer); Leonidas Lefakis (organizer); Joy Tang (organizer); Rogerio Feris (organizer); Tamara Berg (organizer); Luba Elliott (organizer); Aaron Courville (organizer); Chris Pal (organizer); Sanja Fidler (organizer); Xavier Snelgrove (organizer); David Vazquez (organizer); Julia Lasserre (organizer); Thomas Boquet (organizer); Nana Yamazaki (organizer),Organizers,,cvfad2018.txt
-2,2021,paper,Deep Graphics Encoder for Real-Time Video Makeup Synthesis From Example,Robin Kips; Ruowei Jiang; Sileye O. Ba; Edmund Phung; Parham Aarabi; Pietro Gori; Matthieu Perrot; Isabelle Bloch,,,cvfad2021.txt
-2,2021,paper,Modeling Fashion Compatibility With Explanation by Using Bidirectional LSTM,Kaicheng Pang; Xingxing Zou; Waikeung Wong,,,cvfad2021.txt
-2,2021,paper,Color Me Good: Branding in the Coloring Style of Movie Posters,Rishabh Agrawal; Sarath Sivaprasad; Niranjan Pedanekar,,,cvfad2021.txt
-2,2021,paper,Effectively Leveraging Attributes for Visual Similarity,Samarth Mishra; Zhongping Zhang; Yuan Shen; Ranjitha Kumar; Venkatesh Saligrama; Bryan A. Plummer,,,cvfad2021.txt
-2,2021,paper,Localized Triplet Loss for Fine-Grained Fashion Image Retrieval,Antonio D'Innocente; Nikhil Garg; Yuan Zhang; Loris Bazzani; Michael Donoser,,,cvfad2021.txt
-2,2021,paper,Explainable Noisy Label Flipping for Multi-Label Fashion Image Classification,Beatriz Quintino Ferreira; João Paulo Costeira; João Pedro Gomes,,,cvfad2021.txt
-2,2021,paper,Differentiable Rendering-Based Pose-Conditioned Human Image Generation,Yusuke Horiuchi; Edgar Simo-Serra; Satoshi Iizuka; Hiroshi Ishikawa,,,cvfad2021.txt
-2,2021,paper,Surprising Image Compositions,Othman Sbai; Camille Couprie; Mathieu Aubry,,,cvfad2021.txt
-2,2021,paper,Scalable and Explainable Outfit Generation,Alexander Lorbert; David Neiman; Arik Poznanski; Eduard Oks; Larry Davis,,,cvfad2021.txt
-2,2021,paper,IndoFashion: Apparel Classification for Indian Ethnic Clothes,Pranjal Singh Rajput; Shivangi Aneja,,,cvfad2021.txt
-2,2021,paper,"Dressing in Order: Recurrent Person Image Generation for Pose Transfer, Virtual Try-On and Outfit Editing",Aiyu Cui; Daniel McKee; Svetlana Lazebnik,,,cvfad2021.txt
-2,2021,paper,Line Art Colorization With Concatenated Spatial Attention,Mingcheng Yuan; Edgar Simo-Serra,,,cvfad2021.txt
-2,2021,paper,Where Are My Clothes? A Multi-Level Approach for Evaluating Deep Instance Segmentation Architectures on Fashion Images,Warren Jouanneau; Aurélie Bugeau; Marc Palyart; Nicolas Papadakis; Laurent Vézard,,,cvfad2021.txt
-2,2021,paper,CLIP-Art: Contrastive Pre-Training for Fine-Grained Art Classification,Marcos V. Conde; Kerem Turgutlu,,,cvfad2021.txt
-2,2021,paper,A Study on the Relative Importance of Convolutional Neural Networks in Visually-Aware Recommender Systems,Yashar Deldjoo; Tommaso Di Noia; Daniele Malitesta; Felice Antonio Merra,,,cvfad2021.txt
-2,2021,paper,AFRIFASHION1600: A Contemporary African Fashion Dataset for Computer Vision,Wuraola Fisayo Oyewusi; Olubayo Adekanmbi; Sharon Ibejih; Opeyemi Osakuade; Ifeoma Okoh; Mary Idera Salami,,,cvfad2021.txt
-2,2021,paper,Fine-Grained Visual Attribute Extraction From Fashion Wear,Viral Parekh; Karimulla Shaik; Soma Biswas; Muthusamy Chelliah,,,cvfad2021.txt
-2,2021,paper,Leveraging Style and Content Features for Text Conditioned Image Retrieval,Pranit Chawla; Surgan Jandial; Pinkesh Badjatiya; Ayush Chopra; Mausoom Sarkar; Balaji Krishnamurthy,,,cvfad2021.txt
-3,2022,paper,UIGR: Unified Interactive Garment Retrieval,Xiao Han; Sen He; Li Zhang; Yi-Zhe Song; Tao Xiang,,,cvfad2022.txt
-3,2022,paper,Neural Image Recolorization for Creative Domains,Boyi Li; Serge J. Belongie; Ser-Nam Lim; Abe Davis,,,cvfad2022.txt
-3,2022,paper,Dress Code: High-Resolution Multi-Category Virtual Try-On,Davide Morelli; Matteo Fincato; Marcella Cornia; Federico Landi; Fabio Cesari; Rita Cucchiara,,,cvfad2022.txt
-3,2022,paper,Towards Detailed Characteristic-Preserving Virtual Try-On,Sangho Lee; Seoyoung Lee; Joonseok Lee,,,cvfad2022.txt
-3,2022,paper,The multi-modal universe of fast-fashion: the Visuelle 2.0 benchmark,Geri Skenderi; Christian Joppi; Matteo Denitto; Berniero Scarpa; Marco Cristani,,,cvfad2022.txt
-3,2022,paper,Dual-Branch Collaborative Transformer for Virtual Try-On,Emanuele Fenocchi; Davide Morelli; Marcella Cornia; Lorenzo Baraldi; Fabio Cesari; Rita Cucchiara,,,cvfad2022.txt
-3,2022,paper,CoRe: Color Regression for Multicolor Fashion Garments,Alexandre Ramé; Arthur Douillard; Charles Ollion,,,cvfad2022.txt
-3,2022,paper,Artistic Style Novel View Synthesis Based on A Single Image,Kuan-Wei Tseng; Yao-Chih Lee; Chu-Song Chen,,,cvfad2022.txt
-3,2022,paper,OutfitTransformer: Outfit Representations for Fashion Recommendation,Rohan Sarkar; Navaneeth Bodla; Mariya I. Vasileva; Yen-Liang Lin; Anurag Beniwal; Alan Lu; Gérard G. Medioni,,,cvfad2022.txt
-3,2022,paper,GP22: A Car Styling Dataset for Automotive Designers,Gyunpyo Lee; Taesu Kim; Hyeon-Jeong Suk,,,cvfad2022.txt
-3,2022,paper,OutfitGAN: Learning Compatible Items for Generative Fashion Outfits,Maryam Moosaei; Yusan Lin; Ablaikhan Akhazhanov; Huiyuan Chen; Fei Wang; Hao Yang,,,cvfad2022.txt
-3,2022,paper,Wearable ImageNet: Synthesizing Tileable Textures via Dataset Distillation,George Cazenavette; Tongzhou Wang; Antonio Torralba; Alexei A. Efros; Jun-Yan Zhu,,,cvfad2022.txt
-3,2022,paper,DAtRNet: Disentangling Fashion Attribute Embedding for Substitute Item Retrieval,Gaurab Bhattacharya; Nikhil Kilari; Jayavardhana Gubbi; Bagya Lakshmi V; Arpan Pal; Balamuralidhar P,,,cvfad2022.txt
-3,2022,paper,PaintInStyle: One-Shot Discovery of Interpretable Directions by Painting,Berkay Doner; Elif Sema Balcioglu; Merve Rabia Barin; Umut Kocasari; Mert Tiftikci; Pinar Yanardag,,,cvfad2022.txt
-3,2022,paper,Rank in Style: A Ranking-based Approach to Find Interpretable Directions,Umut Kocasari; Kerem Zaman; Mert Tiftikci; Enis Simsar; Pinar Yanardag,,,cvfad2022.txt
-4,2023,paper,Diffusart: Enhancing Line Art Colorization with Conditional Diffusion Models,Hernan Carrillo; Michaël Clément; Aurélie Bugeau; Edgar Simo-Serra,,,cvfad2023.txt
-4,2023,paper,FreqHPT: Frequency-aware attention and flow fusion for Human Pose Transfer,Liyuan Ma; Tingwei Gao; Haibin Shen; Kejie Huang,,,cvfad2023.txt
-4,2023,paper,Fashion-Specific Ambiguous Expression Interpretation with Partial Visual-Semantic Embedding,Ryotaro Shimizu; Takuma Nakamura; Masayuki Goto,,,cvfad2023.txt
-4,2023,paper,SkiLL: Skipping Color and Label Landscape: Self Supervised Design Representations for Products in E-commerce,Vinay Kumar Verma; Dween Rabius Sanny; Shreyas Sunil Kulkarni; Prateek Sircar; Abhishek Singh; Deepak Gupta,,,cvfad2023.txt
-4,2023,paper,SHIFT15M: Fashion-specific dataset for set-to-set matching with several distribution shifts,Masanari Kimura; Takuma Nakamura; Yuki Saito,,,cvfad2023.txt
-4,2023,paper,FashionVQA: A Domain-Specific Visual Question Answering System,Mingyu Wang; Ata Mahjoubfar; Anupama Joshi,,,cvfad2023.txt
-4,2023,paper,Shape of You: Precise 3D shape estimations for diverse body types,Rohan Sarkar; Achal Dave; Gérard G. Medioni; Benjamin Biggs,,,cvfad2023.txt
-4,2023,paper,Image Reference-guided Fashion Design with Structure-aware Transfer by Diffusion Models,Shidong Cao; Wenhao Chai; Shengyu Hao; Gaoang Wang,,,cvfad2023.txt
-4,2023,paper,Name your style: text-guided artistic style transfer,Zhi-Song Liu; Li-Wen Wang; Wan-Chi Siu; Vicky Kalogeiton,,,cvfad2023.txt
-4,2023,paper,DETR-based Layered Clothing Segmentation and Fine-Grained Attribute Recognition,Hao Tian; Yu Cao; P. Y. Mok,,,cvfad2023.txt
-4,2023,paper,KBody: Balanced monocular whole-body estimation,Nikolaos Zioulis; James F. O'Brien,,,cvfad2023.txt
-4,2023,paper,Gatha: Relational Loss for enhancing text-based style transfer,Surgan Jandial; Shripad V. Deshmukh; Abhinav Java; Simra Shahid; Balaji Krishnamurthy,,,cvfad2023.txt
-5,2024,paper,Boosting Fine-grained Fashion Retrieval with Relational Knowledge Distillation,Ling Xiao; Toshihiko Yamasaki,,,cvfad2024.txt
-5,2024,paper,Street TryOn: Learning In-the-Wild Virtual Try-On from Unpaired Person Images,Aiyu Cui; Jay Mahajan; Viraj Shah; Preeti Gomathinayagam; Chang Liu; Svetlana Lazebnik,,,cvfad2024.txt
-5,2024,paper,Artifact Does Matter! Low-artifact High-resolution Virtual Try-On via Diffusion-based Warp-and-Fuse Consistent Texture,Chiang Tseng; Chieh-Yun Chen; Hong-Han Shuai,,,cvfad2024.txt
-5,2024,paper,A Simple Strategy for Body Estimation from Partial-View Images,Yafei Mao; Xuelu Li; Brandon Smith; Jinjin Li; Raja Bala,,,cvfad2024.txt
-5,2024,paper,Creating an Immersive Virtual Orchestra Conducting Experience,Mert Mermerci; Hedvig Kjellström,,,cvfad2024.txt
-5,2024,paper,A Fashion Item Recommendation Model in Hyperbolic Space,Ryotaro Shimizu; Yu Wang; Masanari Kimura; Yuki Hirakawa; Takashi Wada; Yuki Saito; Julian McAuley,,,cvfad2024.txt
-5,2024,paper,Cross-modal Feature Alignment and Fusion for Composed Image Retrieval,Yongquan Wan; Wenhai Wang; Guobing Zou; Bofeng Zhang,,,cvfad2024.txt
+1,2017,paper,Multi-modal Embedding for Main Product Detection in Fashion,LongLong Yu; Edgar Simo-Serra; Francesc Moreno-Noguer; Antonio Rubio,,,cvfad2017.txt
+1,2017,paper,Learning Unified Embedding for Apparel Recognition,Yang Song; Yuan Li; Bo Wu; Chao-Yeh Chen; Xiao Zhang; Hartwig Adam,,,cvfad2017.txt
+1,2017,paper,What Makes a Style: Experimental Analysis of Fashion Prediction,Moeko Takagi; Edgar Simo-Serra; Satoshi Iizuka; Hiroshi Ishikawa,,,cvfad2017.txt
+1,2017,paper,3D Garment Digitisation for Virtual Wardrobe Using a Commodity Depth Sensor,Yu Chen; Dongjoe Shin,,,cvfad2017.txt
+1,2017,paper,Multi-label Fashion Image Classification with Minimal Human Supervision,Naoto Inoue; Edgar Simo-Serra; Toshihiko Yamasaki; Hiroshi Ishikawa,,,cvfad2017.txt
+1,2017,paper,Leveraging Weakly Annotated Data for Fashion Image Retrieval and Label Prediction,Charles Corbière; Hédi Ben-Younes; Alexandre Ramé; Charles Ollion,,,cvfad2017.txt
+1,2017,paper,Recommending Outfits from Personal Closet,Pongsate Tangseng; Kota Yamaguchi; Takayuki Okatani,,,cvfad2017.txt
+1,2017,paper,An Accurate System for Fashion Hand-Drawn Sketches Vectorization,Luca Donati; Simone Cesano; Andrea Prati,,,cvfad2017.txt
+1,2017,paper,The Conditional Analogy GAN: Swapping Fashion Articles on People Images,Nikolay Jetchev; Urs Bergmann,,,cvfad2017.txt
+1,2017,paper,Dress Like a Star: Retrieving Fashion Products from Videos,Noa Garcia; George Vogiatzis,,,cvfad2017.txt
+1,2017,paper,Point Cloud Completion of Foot Shape from a Single Depth Map for Fit Matching Using Deep Learning View Synthesis,John S. Zelek; Nolan Lunscher,,,cvfad2017.txt
+1,2017,paper,Hierarchical Category Detector for Clothing Recognition from Visual Data,Suren Kumar; Rui Zheng,,,cvfad2017.txt
+1,2017,session,Talks and panels,,,,cvfad2017.txt
+1,2017,invited,Invited talk,Kota Yamaguchi,Talks and panels,,cvfad2017.txt
+1,2017,invited,Invited talk,Robinson Piramuthu,Talks and panels,,cvfad2017.txt
+1,2017,invited,Invited talk,Edgar Simo-Serra,Talks and panels,,cvfad2017.txt
+1,2017,session,Organizers,,,,cvfad2017.txt
+1,2017,talk,Organizing committee,Leonidas Lefakis (organizer); Julia Lasserre (organizer); Joy Tang (organizer); Tamara Berg (organizer),Organizers,,cvfad2017.txt
+2,2018,paper,Deep Learning for Automated Tagging of Fashion Images,Patricia Gutierrez; Pierre-Antoine Sondag; Petar Butkovic; Mauro Lacy; Jordi Berges; Felipe Bertrand; Arne Knudson,,,cvfad2018.txt
+2,2018,paper,Brand > Logo: Visual Analysis of Fashion Brands,M. Hadi Kiapour; Robinson Piramuthu,,,cvfad2018.txt
+2,2018,paper,Tiered Deep Similarity Search for Fashion,Dipu Manandhar; Muhammet Bastan; Kim-Hui Yap,,,cvfad2018.txt
+2,2018,paper,Deep Fashion Analysis with Feature Map Upsampling and Landmark-Driven Attention,Jingyuan Liu; Hong Lu,,,cvfad2018.txt
+2,2018,paper,DesIGN: Design Inspiration from Generative Networks,Othman Sbai; Mohamed Elhoseiny; Antoine Bordes; Yann LeCun; Camille Couprie,,,cvfad2018.txt
+2,2018,paper,FashionSearchNet: Fashion Search with Attribute Manipulation,Kenan Emir Ak; Ashraf A. Kassim; Joo Hwee Lim; Jo Yew Tham,,,cvfad2018.txt
+2,2018,paper,CRAFT: Complementary Recommendation by Adversarial Feature Transform,Cong Phuoc Huynh; Arridhana Ciptadi; Ambrish Tyagi; Amit Agrawal,,,cvfad2018.txt
+2,2018,paper,Full-Body High-Resolution Anime Generation with Progressive Structure-Conditional Generative Adversarial Networks,Koichi Hamada; Kentaro Tachibana; Tianqi Li; Hiroto Honda; Yusuke Uchida,,,cvfad2018.txt
+2,2018,paper,Convolutional Photomosaic Generation via Multi-scale Perceptual Losses,Matthew Tesfaldet; Nariman Saftarli; Marcus A. Brubaker; Konstantinos G. Derpanis,,,cvfad2018.txt
+2,2018,session,Organizers,,,,cvfad2018.txt
+2,2018,talk,Organizing committee,Hui Wu (organizer); Negar Rostamzadeh (organizer); Leonidas Lefakis (organizer); Joy Tang (organizer); Rogerio Feris (organizer); Tamara Berg (organizer); Luba Elliott (organizer); Aaron Courville (organizer); Chris Pal (organizer); Sanja Fidler (organizer); Xavier Snelgrove (organizer); David Vazquez (organizer); Julia Lasserre (organizer); Thomas Boquet (organizer); Nana Yamazaki (organizer),Organizers,,cvfad2018.txt
+3,2019,paper,Improving Fashion Landmark Detection by Dual Attention Feature Enhancement,Ming Chen; Yingjie Qin; Lizhe Qi; Yunquan Sun,,,cvfad2019.txt
+3,2019,paper,UVTON: UV Mapping to Consider the 3D Structure of a Human in Image-Based Virtual Try-On Network,Shizuma Kubo; Yusuke Iwasawa; Masahiro Suzuki; Yutaka Matsuo,,,cvfad2019.txt
+3,2019,paper,Fashion Image Retrieval with Capsule Networks,Furkan Kinli; Baris Özcan; Furkan Kiraç,,,cvfad2019.txt
+3,2019,paper,The iMaterialist Fashion Attribute Dataset,Sheng Guo; Weilin Huang; Xiao Zhang; Prasanna Srikhanta; Yin Cui; Yuan Li; Hartwig Adam; Matthew R. Scott; Serge J. Belongie,,,cvfad2019.txt
+3,2019,paper,Translating Visual Art Into Music,Maximilian Müller-Eberstein; Nanne van Noord,,,cvfad2019.txt
+3,2019,paper,Semantically Consistent Hierarchical Text to Fashion Image Synthesis with an Enhanced-Attentional Generative Adversarial Network,Kenan Emir Ak; Joo Hwee Lim; Jo Yew Tham; Ashraf A. Kassim,,,cvfad2019.txt
+3,2019,paper,Pose Guided Attention for Multi-Label Fashion Image Classification,Beatriz Quintino Ferreira; João Paulo Costeira; Ricardo Gamelas Sousa; Liang-Yan Gui; João Pedro Gomes,,,cvfad2019.txt
+3,2019,paper,LA-VITON: A Network for Looking-Attractive Virtual Try-On,Hyug Jae Lee; Rokkyu Lee; Minseok Kang; Myounghoon Cho; Gunhan Park,,,cvfad2019.txt
+3,2019,paper,Semantic Segmentation of Fashion Images Using Feature Pyramid Networks,John Martinsson; Olof Mogren,,,cvfad2019.txt
+3,2019,paper,Dropout Induced Noise for Co-Creative GAN Systems,Sabine Wieluch; Friedhelm Schwenker,,,cvfad2019.txt
+3,2019,paper,Deep Garment Image Matting for a Virtual Try-on System,Dongjoe Shin; Yu Chen,,,cvfad2019.txt
+3,2019,paper,Clothing Recognition in the Wild using the Amazon Catalog,Fabian Caba Heilbron; Bojan Pepik; Zohar Barzelay; Michael Donoser,,,cvfad2019.txt
+3,2019,paper,Regularized Adversarial Training for Single-Shot Virtual Try-On,Kotaro Kikuchi; Kota Yamaguchi; Edgar Simo-Serra; Tetsunori Kobayashi,,,cvfad2019.txt
+3,2019,paper,A Global-Local Embedding Module for Fashion Landmark Detection,Sumin Lee; Sungchan Oh; Chanho Jung; Changick Kim,,,cvfad2019.txt
+3,2019,paper,Artist-Guided Semiautomatic Animation Colorization,Harrish Thasarathan; Mehran Ebrahimi,,,cvfad2019.txt
+3,2019,paper,Generating High-Resolution Fashion Model Images Wearing Custom Outfits,Gökhan Yildirim; Nikolay Jetchev; Roland Vollgraf; Urs Bergmann,,,cvfad2019.txt
+3,2019,paper,Deep Metric Learning for Cross-Domain Fashion Instance Retrieval,Sarah Ibrahimi; Nanne van Noord; Zeno J. M. H. Geradts; Marcel Worring,,,cvfad2019.txt
+3,2019,paper,Generative Modelling of Semantic Segmentation Data in the Fashion Domain,Marie Korneliusson; John Martinsson; Olof Mogren,,,cvfad2019.txt
+3,2019,paper,Fourier-CPPNs for Image Synthesis,Mattie Tesfaldet; Xavier Snelgrove; David Vazquez,,,cvfad2019.txt
+3,2019,paper,A Weakly Supervised Adaptive Triplet Loss for Deep Metric Learning,Xiaonan Zhao; Huan Qi; Rui Luo; Larry Davis,,,cvfad2019.txt
+3,2019,paper,Unsupervised Image-to-Video Clothing Transfer,Albert Pumarola; Vedanuj Goswami; Francisco Vicente; Fernando De la Torre; Francesc Moreno-Noguer,,,cvfad2019.txt
+3,2019,paper,Walking Through Shanshui: Generating Chinese Shanshui Paintings via Real-Time Tracking of Human Position,Aven Le Zhou,,,cvfad2019.txt
+3,2019,paper,Class-Based Styling: Real-Time Localized Style Transfer with Semantic Segmentation,Lironne Kurzman; David Vazquez; Issam H. Laradji,,,cvfad2019.txt
+3,2019,paper,Powering Virtual Try-On via Auxiliary Human Segmentation Learning,Kumar Ayush; Surgan Jandial; Ayush Chopra; Balaji Krishnamurthy,,,cvfad2019.txt
+3,2019,paper,Leveraging Class Hierarchy in Fashion Classification,Hyunsoo Cho; Chaemin Ahn; Kang Min Yoo; Jinseok Seol; Sang-goo Lee,,,cvfad2019.txt
+3,2019,paper,DeepMark: One-Shot Clothing Detection,Alexey Sidnev; Alexey Trushkov; Maxim Kazakov; Ivan Korolev; Vladislav Sorokin,,,cvfad2019.txt
+3,2019,session,Organizers,,,,cvfad2019.txt
+3,2019,talk,Organizing committee,Negar Rostamzadeh (organizer); Hui Wu (organizer); Ping Luo (organizer); Julia Lasserre (organizer); Xavier Snelgrove (organizer); David Vazquez (organizer); Thomas Boquet (organizer); Yuying Ge (organizer); Wayne Zhang (organizer); Leonidas Lefakis (organizer); Ruimao Zhang (organizer); Wei Zhang (organizer); Reza Shirvany (organizer); Luba Elliott (organizer); Chris Pal (organizer); Tao Mei (organizer); Rogerio Feris (organizer); Kristen Grauman (organizer),Organizers,,cvfad2019.txt
+4,2021,paper,Deep Graphics Encoder for Real-Time Video Makeup Synthesis From Example,Robin Kips; Ruowei Jiang; Sileye O. Ba; Edmund Phung; Parham Aarabi; Pietro Gori; Matthieu Perrot; Isabelle Bloch,,,cvfad2021.txt
+4,2021,paper,Modeling Fashion Compatibility With Explanation by Using Bidirectional LSTM,Kaicheng Pang; Xingxing Zou; Waikeung Wong,,,cvfad2021.txt
+4,2021,paper,Color Me Good: Branding in the Coloring Style of Movie Posters,Rishabh Agrawal; Sarath Sivaprasad; Niranjan Pedanekar,,,cvfad2021.txt
+4,2021,paper,Effectively Leveraging Attributes for Visual Similarity,Samarth Mishra; Zhongping Zhang; Yuan Shen; Ranjitha Kumar; Venkatesh Saligrama; Bryan A. Plummer,,,cvfad2021.txt
+4,2021,paper,Localized Triplet Loss for Fine-Grained Fashion Image Retrieval,Antonio D'Innocente; Nikhil Garg; Yuan Zhang; Loris Bazzani; Michael Donoser,,,cvfad2021.txt
+4,2021,paper,Explainable Noisy Label Flipping for Multi-Label Fashion Image Classification,Beatriz Quintino Ferreira; João Paulo Costeira; João Pedro Gomes,,,cvfad2021.txt
+4,2021,paper,Differentiable Rendering-Based Pose-Conditioned Human Image Generation,Yusuke Horiuchi; Edgar Simo-Serra; Satoshi Iizuka; Hiroshi Ishikawa,,,cvfad2021.txt
+4,2021,paper,Surprising Image Compositions,Othman Sbai; Camille Couprie; Mathieu Aubry,,,cvfad2021.txt
+4,2021,paper,Scalable and Explainable Outfit Generation,Alexander Lorbert; David Neiman; Arik Poznanski; Eduard Oks; Larry Davis,,,cvfad2021.txt
+4,2021,paper,IndoFashion: Apparel Classification for Indian Ethnic Clothes,Pranjal Singh Rajput; Shivangi Aneja,,,cvfad2021.txt
+4,2021,paper,"Dressing in Order: Recurrent Person Image Generation for Pose Transfer, Virtual Try-On and Outfit Editing",Aiyu Cui; Daniel McKee; Svetlana Lazebnik,,,cvfad2021.txt
+4,2021,paper,Line Art Colorization With Concatenated Spatial Attention,Mingcheng Yuan; Edgar Simo-Serra,,,cvfad2021.txt
+4,2021,paper,Where Are My Clothes? A Multi-Level Approach for Evaluating Deep Instance Segmentation Architectures on Fashion Images,Warren Jouanneau; Aurélie Bugeau; Marc Palyart; Nicolas Papadakis; Laurent Vézard,,,cvfad2021.txt
+4,2021,paper,CLIP-Art: Contrastive Pre-Training for Fine-Grained Art Classification,Marcos V. Conde; Kerem Turgutlu,,,cvfad2021.txt
+4,2021,paper,A Study on the Relative Importance of Convolutional Neural Networks in Visually-Aware Recommender Systems,Yashar Deldjoo; Tommaso Di Noia; Daniele Malitesta; Felice Antonio Merra,,,cvfad2021.txt
+4,2021,paper,AFRIFASHION1600: A Contemporary African Fashion Dataset for Computer Vision,Wuraola Fisayo Oyewusi; Olubayo Adekanmbi; Sharon Ibejih; Opeyemi Osakuade; Ifeoma Okoh; Mary Idera Salami,,,cvfad2021.txt
+4,2021,paper,Fine-Grained Visual Attribute Extraction From Fashion Wear,Viral Parekh; Karimulla Shaik; Soma Biswas; Muthusamy Chelliah,,,cvfad2021.txt
+4,2021,paper,Leveraging Style and Content Features for Text Conditioned Image Retrieval,Pranit Chawla; Surgan Jandial; Pinkesh Badjatiya; Ayush Chopra; Mausoom Sarkar; Balaji Krishnamurthy,,,cvfad2021.txt
+5,2022,paper,UIGR: Unified Interactive Garment Retrieval,Xiao Han; Sen He; Li Zhang; Yi-Zhe Song; Tao Xiang,,,cvfad2022.txt
+5,2022,paper,Neural Image Recolorization for Creative Domains,Boyi Li; Serge J. Belongie; Ser-Nam Lim; Abe Davis,,,cvfad2022.txt
+5,2022,paper,Dress Code: High-Resolution Multi-Category Virtual Try-On,Davide Morelli; Matteo Fincato; Marcella Cornia; Federico Landi; Fabio Cesari; Rita Cucchiara,,,cvfad2022.txt
+5,2022,paper,Towards Detailed Characteristic-Preserving Virtual Try-On,Sangho Lee; Seoyoung Lee; Joonseok Lee,,,cvfad2022.txt
+5,2022,paper,The multi-modal universe of fast-fashion: the Visuelle 2.0 benchmark,Geri Skenderi; Christian Joppi; Matteo Denitto; Berniero Scarpa; Marco Cristani,,,cvfad2022.txt
+5,2022,paper,Dual-Branch Collaborative Transformer for Virtual Try-On,Emanuele Fenocchi; Davide Morelli; Marcella Cornia; Lorenzo Baraldi; Fabio Cesari; Rita Cucchiara,,,cvfad2022.txt
+5,2022,paper,CoRe: Color Regression for Multicolor Fashion Garments,Alexandre Ramé; Arthur Douillard; Charles Ollion,,,cvfad2022.txt
+5,2022,paper,Artistic Style Novel View Synthesis Based on A Single Image,Kuan-Wei Tseng; Yao-Chih Lee; Chu-Song Chen,,,cvfad2022.txt
+5,2022,paper,OutfitTransformer: Outfit Representations for Fashion Recommendation,Rohan Sarkar; Navaneeth Bodla; Mariya I. Vasileva; Yen-Liang Lin; Anurag Beniwal; Alan Lu; Gérard G. Medioni,,,cvfad2022.txt
+5,2022,paper,GP22: A Car Styling Dataset for Automotive Designers,Gyunpyo Lee; Taesu Kim; Hyeon-Jeong Suk,,,cvfad2022.txt
+5,2022,paper,OutfitGAN: Learning Compatible Items for Generative Fashion Outfits,Maryam Moosaei; Yusan Lin; Ablaikhan Akhazhanov; Huiyuan Chen; Fei Wang; Hao Yang,,,cvfad2022.txt
+5,2022,paper,Wearable ImageNet: Synthesizing Tileable Textures via Dataset Distillation,George Cazenavette; Tongzhou Wang; Antonio Torralba; Alexei A. Efros; Jun-Yan Zhu,,,cvfad2022.txt
+5,2022,paper,DAtRNet: Disentangling Fashion Attribute Embedding for Substitute Item Retrieval,Gaurab Bhattacharya; Nikhil Kilari; Jayavardhana Gubbi; Bagya Lakshmi V; Arpan Pal; Balamuralidhar P,,,cvfad2022.txt
+5,2022,paper,PaintInStyle: One-Shot Discovery of Interpretable Directions by Painting,Berkay Doner; Elif Sema Balcioglu; Merve Rabia Barin; Umut Kocasari; Mert Tiftikci; Pinar Yanardag,,,cvfad2022.txt
+5,2022,paper,Rank in Style: A Ranking-based Approach to Find Interpretable Directions,Umut Kocasari; Kerem Zaman; Mert Tiftikci; Enis Simsar; Pinar Yanardag,,,cvfad2022.txt
+6,2023,paper,Diffusart: Enhancing Line Art Colorization with Conditional Diffusion Models,Hernan Carrillo; Michaël Clément; Aurélie Bugeau; Edgar Simo-Serra,,,cvfad2023.txt
+6,2023,paper,FreqHPT: Frequency-aware attention and flow fusion for Human Pose Transfer,Liyuan Ma; Tingwei Gao; Haibin Shen; Kejie Huang,,,cvfad2023.txt
+6,2023,paper,Fashion-Specific Ambiguous Expression Interpretation with Partial Visual-Semantic Embedding,Ryotaro Shimizu; Takuma Nakamura; Masayuki Goto,,,cvfad2023.txt
+6,2023,paper,SkiLL: Skipping Color and Label Landscape: Self Supervised Design Representations for Products in E-commerce,Vinay Kumar Verma; Dween Rabius Sanny; Shreyas Sunil Kulkarni; Prateek Sircar; Abhishek Singh; Deepak Gupta,,,cvfad2023.txt
+6,2023,paper,SHIFT15M: Fashion-specific dataset for set-to-set matching with several distribution shifts,Masanari Kimura; Takuma Nakamura; Yuki Saito,,,cvfad2023.txt
+6,2023,paper,FashionVQA: A Domain-Specific Visual Question Answering System,Mingyu Wang; Ata Mahjoubfar; Anupama Joshi,,,cvfad2023.txt
+6,2023,paper,Shape of You: Precise 3D shape estimations for diverse body types,Rohan Sarkar; Achal Dave; Gérard G. Medioni; Benjamin Biggs,,,cvfad2023.txt
+6,2023,paper,Image Reference-guided Fashion Design with Structure-aware Transfer by Diffusion Models,Shidong Cao; Wenhao Chai; Shengyu Hao; Gaoang Wang,,,cvfad2023.txt
+6,2023,paper,Name your style: text-guided artistic style transfer,Zhi-Song Liu; Li-Wen Wang; Wan-Chi Siu; Vicky Kalogeiton,,,cvfad2023.txt
+6,2023,paper,DETR-based Layered Clothing Segmentation and Fine-Grained Attribute Recognition,Hao Tian; Yu Cao; P. Y. Mok,,,cvfad2023.txt
+6,2023,paper,KBody: Balanced monocular whole-body estimation,Nikolaos Zioulis; James F. O'Brien,,,cvfad2023.txt
+6,2023,paper,Gatha: Relational Loss for enhancing text-based style transfer,Surgan Jandial; Shripad V. Deshmukh; Abhinav Java; Simra Shahid; Balaji Krishnamurthy,,,cvfad2023.txt
+7,2024,paper,Boosting Fine-grained Fashion Retrieval with Relational Knowledge Distillation,Ling Xiao; Toshihiko Yamasaki,,,cvfad2024.txt
+7,2024,paper,Street TryOn: Learning In-the-Wild Virtual Try-On from Unpaired Person Images,Aiyu Cui; Jay Mahajan; Viraj Shah; Preeti Gomathinayagam; Chang Liu; Svetlana Lazebnik,,,cvfad2024.txt
+7,2024,paper,Artifact Does Matter! Low-artifact High-resolution Virtual Try-On via Diffusion-based Warp-and-Fuse Consistent Texture,Chiang Tseng; Chieh-Yun Chen; Hong-Han Shuai,,,cvfad2024.txt
+7,2024,paper,A Simple Strategy for Body Estimation from Partial-View Images,Yafei Mao; Xuelu Li; Brandon Smith; Jinjin Li; Raja Bala,,,cvfad2024.txt
+7,2024,paper,Creating an Immersive Virtual Orchestra Conducting Experience,Mert Mermerci; Hedvig Kjellström,,,cvfad2024.txt
+7,2024,paper,A Fashion Item Recommendation Model in Hyperbolic Space,Ryotaro Shimizu; Yu Wang; Masanari Kimura; Yuki Hirakawa; Takashi Wada; Yuki Saito; Julian McAuley,,,cvfad2024.txt
+7,2024,paper,Cross-modal Feature Alignment and Fusion for Composed Image Retrieval,Yongquan Wan; Wenhai Wang; Guobing Zou; Bofeng Zhang,,,cvfad2024.txt
+8,2025,session,Organizers,,,,cvfad2025.txt
+8,2025,talk,Organizing committee,Leonidas Lefakis (organizer); Ziad Al-Halah (organizer); Negar Rostamzadeh (organizer); Thomas Boquet (organizer); Julia Lasserre (organizer); Loris Bazzani (organizer); Ibtihel Amara (organizer); Sahar Mbarek (organizer); Reza Shirvany (organizer),Organizers,,cvfad2025.txt

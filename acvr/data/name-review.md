@@ -22,6 +22,7 @@ None open.
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
 - Jin Young Choi (2016) / Jinsoo Choi (2016)
+- Wenmin Wang (2017) / Wenzhe Wang (2023)
 - Yao Wang (2022) / Yaohui Wang (2018)
-- Kailun Yang (2022) / Kaiqin Yang (2024)
-- Jiaming Zhang (2022) / Jianting Zhang (2014)
+- Kailun Yang (2021, 2022, 2023) / Kaiqin Yang (2024)
+- Jiaming Zhang (2021, 2022, 2023) / Jianting Zhang (2014)

@@ -76,46 +76,58 @@ edition,year,kind,title,people,session,track,programme
 7,2022,paper,RV-GAN: Recurrent GAN for Unconditional Video Generation,Sonam Gupta; Arti Keshari; Sukhendu Das,,,wicv2022.txt
 7,2022,paper,Material Swapping for 3D Scenes using a Learnt Material Similarity Measure,Maxine Perroni-Scharf; Kalyan Sunkavalli; Jonathan Eisenmann; Yannick Hold-Geoffroy,,,wicv2022.txt
 7,2022,paper,Detecting Objects in Less Response Time for Processing Multimedia Events in Smart Cities,Asra Aslam,,,wicv2022.txt
-8,2023,paper,Sign Language Translation from Instructional Videos,Laia Tarrés; Gerard I. Gállego; Amanda Cardoso Duarte; Jordi Torres; Xavier Giró-i-Nieto,,,wicv2023.txt
-8,2023,paper,Underwater Moving Object Detection using an End-to-End Encoder-Decoder Architecture and GraphSage with Aggregator and Refactoring,Meghna Kapoor; Suvam Patra; Badri Narayan Subudhi; Vinit Jakhetiya; Ankur Bansal,,,wicv2023.txt
-8,2023,paper,Dense Multitask Learning to Reconfigure Comics,Deblina Bhattacharjee; Sabine Süsstrunk; Mathieu Salzmann,,,wicv2023.txt
-8,2023,paper,Perception Over Time: Temporal Dynamics for Robust Image Understanding,Maryam Daniali; Edward Kim,,,wicv2023.txt
-8,2023,paper,Nonverbal Communication Cue Recognition: A Pathway to More Accessible Communication,Zoya Shafique; Haiyan Wang; Yingli Tian,,,wicv2023.txt
-8,2023,paper,A Light-Weight Human Eye Fixation Solution for Smartphone Applications,Sudha Velusamy; Rakesh Radarapu; Anandavardhan Hegde; Narayan Kothari,,,wicv2023.txt
-9,2024,paper,PARASOL: Parametric Style Control for Diffusion Image Synthesis,Gemma Canet Tarrés; Dan Ruta; Tu Bui; John P. Collomosse,,,wicv2024cvpr.txt
-9,2024,paper,Extending global-local view alignment for self-supervised learning with remote sensing imagery,Xinye Wanyan; Sachith Seneviratne; Shuchang Shen; Michael Kirley,,,wicv2024cvpr.txt
-9,2024,paper,RetinaLiteNet: A Lightweight Transformer based CNN for Retinal Feature Segmentation,Mehwish Mehmood; Majed Alsharari; Shahzaib Iqbal; Ivor T. A. Spence; Muhammad Fahim,,,wicv2024cvpr.txt
-9,2024,paper,ABC-CapsNet: Attention based Cascaded Capsule Network for Audio Deepfake Detection,Taiba Majid Wani; Reeva Gulzar; Irene Amerini,,,wicv2024cvpr.txt
-9,2024,paper,GestFormer: Multiscale Wavelet Pooling Transformer Network for Dynamic Hand Gesture Recognition,Mallika Garg; Debashis Ghosh; Pyari Mohan Pradhan,,,wicv2024cvpr.txt
-9,2024,paper,Unsupervised Domain Adaptation for Weed Segmentation Using Greedy Pseudo-labelling,Yingchao Huang; Abdul Bais,,,wicv2024cvpr.txt
-10,2024,paper,Landmark-Based Screening: Femoral Head Coverage and Graf Classification in Infant Developmental Dysplasia of the Hip,Allison Clement; Abhinav Singh; Irina Voiculescu,,,wicv2024eccv.txt
-10,2024,paper,MVTN: A Multiscale Video Transformer Network for Hand Gesture Recognition,Mallika Garg; Debashis Ghosh; Pyari Mohan Pradhan,,,wicv2024eccv.txt
-10,2024,paper,One-Shot Image Restoration,Deborah Pereg,,,wicv2024eccv.txt
-10,2024,paper,Medical Image Segmentation with SAM-Generated Annotations,Iira Häkkinen; Iaroslav Melekhov; Erik Englesson; Hossein Azizpour; Juho Kannala,,,wicv2024eccv.txt
-10,2024,session,Organizers,,,,wicv2024eccv.txt
-10,2024,talk,Organizing committee,Mamatha Thota (organizer); Nirat Saini (organizer); Naina Dhingra (organizer); Evin Pınar Örnek (organizer); Patsorn Sangkloy (organizer); Elena Izzo (organizer); Xi Wang (organizer); Yujiao Shi (organizer),Organizers,,wicv2024eccv.txt
-11,2025,paper,Enhanced Multi-View Pedestrian Detection Using Probabilistic Occupancy Volume,Reef Alturki; Adrian Hilton; Jean-Yves Guillemaut,,,wicv2025.txt
-11,2025,paper,Document Image Rectification using Stable Diffusion Transformer,Pooja Kumari; Sukhendu Das,,,wicv2025.txt
-11,2025,paper,Uncertainty-guided Style-aware Perceptual Quality Assessment for AI-Generated Images,Tushar Shinde; Shivaanee Eswaran,,,wicv2025.txt
-11,2025,paper,LLaVA-SCo: Teach Vision Language Models to Self-Correct,Zixuan Liu; Guangkai Jiang; Siavash H. Khajavi,,,wicv2025.txt
-11,2025,paper,Exploiting Adversarial Learning and Topology Augmentation for Open-Set Visual Recognition,Rosa Zuccarà; Georgia Fargetta; Alessandro Ortis; Sebastiano Battiato,,,wicv2025.txt
-11,2025,paper,Improved Out-of-Distribution Detection with Additive Angular Margin Loss,Deepak Ravikumar; Efstathia Soufleri; Kaushik Roy,,,wicv2025.txt
-11,2025,paper,Domain Adaptation for Skin Lesion: Evaluating Real-World Generalisation,Nurjahan Sultana; Wenqi Lu; Xinqi Fan; Moi Hoon Yap,,,wicv2025.txt
-11,2025,paper,"Low-Resource Video Super-Resolution using Memory, Wavelets, and Deformable Convolutions",Kavitha Viswanathan; Amit Sethi; Shashwat Pathak; Piyush Bharambe; Harsh Choudhary,,,wicv2025.txt
-11,2025,paper,IdolDanceNet: Indian Heritage idol Dance Pose Classification,Kanimozhi Soundararajan; Sabari Nathan; A. Sasithradevi,,,wicv2025.txt
-11,2025,paper,Leveraging Intermediate Features of Vision Transformer for Face Anti-Spoofing,Mika Feng; Koichi Ito; Takafumi Aoki; Tetsushi Ohki; Masakatsu Nishigaki,,,wicv2025.txt
-11,2025,paper,Knowledge Distillation Approach for SOS Fusion Staging: Towards Fully Automated Skeletal Maturity Assessment,Omid Halimi Milani; Amanda Nikho; Marouane Tliba; Lauren Mills; Ahmet Enis Çetin; Mohammed H. Elnagar,,,wicv2025.txt
-11,2025,paper,Dust to Detail: Restoring Sand-dust Images with Frequency-Guided Attention and Multi-Scale Features,Romala Mishra; Sobhan Kanti Dhara,,,wicv2025.txt
-11,2025,paper,Leveraging Fixed and Dynamic Pseudo-Labels in Cross-Supervision Framework for Semi-Supervised Medical Image Segmentation,Suruchi Kumari; Pravendra Singh,,,wicv2025.txt
-11,2025,paper,Training Data Reconstruction: Privacy due to Uncertainty?,Christina Runkel; Kanchana Vaishnavi Gandikota; Jonas Geiping; Carola-Bibiane Schönlieb; Michael Moeller,,,wicv2025.txt
-12,2026,paper,AdaMSCoL: Adaptive Multi-Scale Structural Consistency for Unsupervised Underwater Image Enhancement,Aparna Aparna; Hitika Tiwari; Dong-Lin Li,,,wicv2026cvpr.txt
-12,2026,paper,Beyond Gradients: Curvature-Aware Part-Level Explanations for Vision Models,Maisha Maliha; Dean F. Hougen,,,wicv2026cvpr.txt
-12,2026,paper,Structured Multivariate Time-Series Modeling for Diffusion-Based EEG-to-Image Reconstruction,Jyoti Nigam; Asmita Ankush Kamble; Arnav Bhavsar,,,wicv2026cvpr.txt
-12,2026,paper,SAM3Count for Zero-Shot Open Vocabulary Counting in Images and Videos,Joana Konadu Owusu; Shivanand Venkanna Sheshappanavar,,,wicv2026cvpr.txt
-12,2026,paper,A Survey of Spatial Memory Representations for Efficient Robot Navigation,Ma. Madecheen S. Pangaliman; Steven S. Sison; Erwin P. Quilloy; Rowel Atienza,,,wicv2026cvpr.txt
-12,2026,paper,VIPER: Video-Informed PDE Extraction and Recovery,Farhat Shaikh; Ayan Banerjee; Sandeep Gupta,,,wicv2026cvpr.txt
-12,2026,paper,Contrast-Enhanced Gating in GRUs for Robust Low-Data Sequence Learning,Barathi Subramanian; Rathinaraja Jeyaraj; Anand Paul,,,wicv2026cvpr.txt
-12,2026,paper,Agentic Causal Disentanglement (ACD) Framework: Reversing the Generalization-Tail Trade-Off via Clinical Knowledge Integration in Medical AI,Midhat Urooj; Ayan Banerjee; Sandeep Gupta,,,wicv2026cvpr.txt
-12,2026,paper,Hardware-Aware Low Light Image Enhancement on Edge,Sowmya Vajrala; Sravanth Kodavanti; Srinivas Soumitri Miriyala,,,wicv2026cvpr.txt
-13,2026,session,Organizers,,,,wicv2026eccv.txt
-13,2026,talk,Organizing committee,Supatta Viriyavisuthisakul (organizer),Organizers,,wicv2026eccv.txt
+8,2023,paper,Sign Language Translation from Instructional Videos,Laia Tarrés; Gerard I. Gállego; Amanda Cardoso Duarte; Jordi Torres; Xavier Giró-i-Nieto,,,wicv2023cvpr.txt
+8,2023,paper,Underwater Moving Object Detection using an End-to-End Encoder-Decoder Architecture and GraphSage with Aggregator and Refactoring,Meghna Kapoor; Suvam Patra; Badri Narayan Subudhi; Vinit Jakhetiya; Ankur Bansal,,,wicv2023cvpr.txt
+8,2023,paper,Dense Multitask Learning to Reconfigure Comics,Deblina Bhattacharjee; Sabine Süsstrunk; Mathieu Salzmann,,,wicv2023cvpr.txt
+8,2023,paper,Perception Over Time: Temporal Dynamics for Robust Image Understanding,Maryam Daniali; Edward Kim,,,wicv2023cvpr.txt
+8,2023,paper,Nonverbal Communication Cue Recognition: A Pathway to More Accessible Communication,Zoya Shafique; Haiyan Wang; Yingli Tian,,,wicv2023cvpr.txt
+8,2023,paper,A Light-Weight Human Eye Fixation Solution for Smartphone Applications,Sudha Velusamy; Rakesh Radarapu; Anandavardhan Hegde; Narayan Kothari,,,wicv2023cvpr.txt
+9,2023,paper,SynDrone - Multi-modal UAV Dataset for Urban Scenarios,Giulia Rizzoli; Francesco Barbato; Matteo Caligiuri; Pietro Zanuttigh,,,wicv2023iccv.txt
+9,2023,paper,Do Planar Constraints Improve Camera Pose Estimation in Monocular SLAM?,Charlotte Arndt; Reza Sabzevari; Javier Civera,,,wicv2023iccv.txt
+9,2023,paper,LightNet: Generative Model for Enhancement of Low-Light Images,Chaitra Desai; Nikhil Akalwadi; Amogh Joshi; Sampada Malagi; Chinmayee Mandi; Ramesh Ashok Tabib; Ujwala Patil; Uma Mudenagudi,,,wicv2023iccv.txt
+9,2023,paper,Domain Adversarial Learning Towards Underwater Image Enhancement,Meghna Kapoor; Rohan Baghel; Badri Narayan Subudhi; Vinit Jakhetiya; Ankur Bansal,,,wicv2023iccv.txt
+9,2023,paper,Embedded Deformation-based Compression for Human 3D Dynamic Meshes with Changing Topology,Huong Hoang; Kunyao Chen; Truong Nguyen; Pamela C. Cosman,,,wicv2023iccv.txt
+9,2023,paper,Window-based Model Averaging Improves Generalization in Heterogeneous Federated Learning,Debora Caldarola; Barbara Caputo; Marco Ciccone,,,wicv2023iccv.txt
+9,2023,paper,TP-NoDe: Topology-aware Progressive Noising and Denoising of Point Clouds towards Upsampling,Akash Kumbar; Tejas Anvekar; Tulasi Amitha Vikrama; Ramesh Ashok Tabib; Uma Mudenagudi,,,wicv2023iccv.txt
+10,2024,paper,PARASOL: Parametric Style Control for Diffusion Image Synthesis,Gemma Canet Tarrés; Dan Ruta; Tu Bui; John P. Collomosse,,,wicv2024cvpr.txt
+10,2024,paper,Extending global-local view alignment for self-supervised learning with remote sensing imagery,Xinye Wanyan; Sachith Seneviratne; Shuchang Shen; Michael Kirley,,,wicv2024cvpr.txt
+10,2024,paper,RetinaLiteNet: A Lightweight Transformer based CNN for Retinal Feature Segmentation,Mehwish Mehmood; Majed Alsharari; Shahzaib Iqbal; Ivor T. A. Spence; Muhammad Fahim,,,wicv2024cvpr.txt
+10,2024,paper,ABC-CapsNet: Attention based Cascaded Capsule Network for Audio Deepfake Detection,Taiba Majid Wani; Reeva Gulzar; Irene Amerini,,,wicv2024cvpr.txt
+10,2024,paper,GestFormer: Multiscale Wavelet Pooling Transformer Network for Dynamic Hand Gesture Recognition,Mallika Garg; Debashis Ghosh; Pyari Mohan Pradhan,,,wicv2024cvpr.txt
+10,2024,paper,Unsupervised Domain Adaptation for Weed Segmentation Using Greedy Pseudo-labelling,Yingchao Huang; Abdul Bais,,,wicv2024cvpr.txt
+11,2024,paper,Landmark-Based Screening: Femoral Head Coverage and Graf Classification in Infant Developmental Dysplasia of the Hip,Allison Clement; Abhinav Singh; Irina Voiculescu,,,wicv2024eccv.txt
+11,2024,paper,MVTN: A Multiscale Video Transformer Network for Hand Gesture Recognition,Mallika Garg; Debashis Ghosh; Pyari Mohan Pradhan,,,wicv2024eccv.txt
+11,2024,paper,One-Shot Image Restoration,Deborah Pereg,,,wicv2024eccv.txt
+11,2024,paper,Medical Image Segmentation with SAM-Generated Annotations,Iira Häkkinen; Iaroslav Melekhov; Erik Englesson; Hossein Azizpour; Juho Kannala,,,wicv2024eccv.txt
+11,2024,session,Organizers,,,,wicv2024eccv.txt
+11,2024,talk,Organizing committee,Mamatha Thota (organizer); Nirat Saini (organizer); Naina Dhingra (organizer); Evin Pınar Örnek (organizer); Patsorn Sangkloy (organizer); Elena Izzo (organizer); Xi Wang (organizer); Yujiao Shi (organizer),Organizers,,wicv2024eccv.txt
+12,2025,paper,Enhanced Multi-View Pedestrian Detection Using Probabilistic Occupancy Volume,Reef Alturki; Adrian Hilton; Jean-Yves Guillemaut,,,wicv2025cvpr.txt
+12,2025,paper,Document Image Rectification using Stable Diffusion Transformer,Pooja Kumari; Sukhendu Das,,,wicv2025cvpr.txt
+12,2025,paper,Uncertainty-guided Style-aware Perceptual Quality Assessment for AI-Generated Images,Tushar Shinde; Shivaanee Eswaran,,,wicv2025cvpr.txt
+12,2025,paper,LLaVA-SCo: Teach Vision Language Models to Self-Correct,Zixuan Liu; Guangkai Jiang; Siavash H. Khajavi,,,wicv2025cvpr.txt
+12,2025,paper,Exploiting Adversarial Learning and Topology Augmentation for Open-Set Visual Recognition,Rosa Zuccarà; Georgia Fargetta; Alessandro Ortis; Sebastiano Battiato,,,wicv2025cvpr.txt
+12,2025,paper,Improved Out-of-Distribution Detection with Additive Angular Margin Loss,Deepak Ravikumar; Efstathia Soufleri; Kaushik Roy,,,wicv2025cvpr.txt
+12,2025,paper,Domain Adaptation for Skin Lesion: Evaluating Real-World Generalisation,Nurjahan Sultana; Wenqi Lu; Xinqi Fan; Moi Hoon Yap,,,wicv2025cvpr.txt
+12,2025,paper,"Low-Resource Video Super-Resolution using Memory, Wavelets, and Deformable Convolutions",Kavitha Viswanathan; Amit Sethi; Shashwat Pathak; Piyush Bharambe; Harsh Choudhary,,,wicv2025cvpr.txt
+12,2025,paper,IdolDanceNet: Indian Heritage idol Dance Pose Classification,Kanimozhi Soundararajan; Sabari Nathan; A. Sasithradevi,,,wicv2025cvpr.txt
+12,2025,paper,Leveraging Intermediate Features of Vision Transformer for Face Anti-Spoofing,Mika Feng; Koichi Ito; Takafumi Aoki; Tetsushi Ohki; Masakatsu Nishigaki,,,wicv2025cvpr.txt
+12,2025,paper,Knowledge Distillation Approach for SOS Fusion Staging: Towards Fully Automated Skeletal Maturity Assessment,Omid Halimi Milani; Amanda Nikho; Marouane Tliba; Lauren Mills; Ahmet Enis Çetin; Mohammed H. Elnagar,,,wicv2025cvpr.txt
+12,2025,paper,Dust to Detail: Restoring Sand-dust Images with Frequency-Guided Attention and Multi-Scale Features,Romala Mishra; Sobhan Kanti Dhara,,,wicv2025cvpr.txt
+12,2025,paper,Leveraging Fixed and Dynamic Pseudo-Labels in Cross-Supervision Framework for Semi-Supervised Medical Image Segmentation,Suruchi Kumari; Pravendra Singh,,,wicv2025cvpr.txt
+12,2025,paper,Training Data Reconstruction: Privacy due to Uncertainty?,Christina Runkel; Kanchana Vaishnavi Gandikota; Jonas Geiping; Carola-Bibiane Schönlieb; Michael Moeller,,,wicv2025cvpr.txt
+13,2025,paper,Self-Supervised Representation Learning with Diffusion-Based Refinement for Image Rectification,Pooja Kumari; Sukhendu Das,,,wicv2025iccv.txt
+13,2025,paper,Efficient Additive Attention for Transformer-Based Semi-Supervised Document Layout Analysis,Tahira Shehzadi; Ifza; Didier Stricker; Muhammad Zeshan Afzal,,,wicv2025iccv.txt
+13,2025,paper,Pose to Protect: Federated Skeleton-Based Anomaly Detection for Privacy-Conscious Video Surveillance,Dina Famouri; Md. Zarif Hossain; Ahmed Imteaj,,,wicv2025iccv.txt
+13,2025,session,Organizers,,,,wicv2025iccv.txt
+13,2025,talk,Organizing committee,Aishwarya Jadhav (organizer); Supatta Viriyavisuthisakul (organizer); Elena Govi (organizer); Chaitra Desai (organizer); Ariana Bermudez Venegas (organizer); Uma Mudenagudi (organizer); Anuhya Thota (organizer),Organizers,,wicv2025iccv.txt
+14,2026,paper,AdaMSCoL: Adaptive Multi-Scale Structural Consistency for Unsupervised Underwater Image Enhancement,Aparna Aparna; Hitika Tiwari; Dong-Lin Li,,,wicv2026cvpr.txt
+14,2026,paper,Beyond Gradients: Curvature-Aware Part-Level Explanations for Vision Models,Maisha Maliha; Dean F. Hougen,,,wicv2026cvpr.txt
+14,2026,paper,Structured Multivariate Time-Series Modeling for Diffusion-Based EEG-to-Image Reconstruction,Jyoti Nigam; Asmita Ankush Kamble; Arnav Bhavsar,,,wicv2026cvpr.txt
+14,2026,paper,SAM3Count for Zero-Shot Open Vocabulary Counting in Images and Videos,Joana Konadu Owusu; Shivanand Venkanna Sheshappanavar,,,wicv2026cvpr.txt
+14,2026,paper,A Survey of Spatial Memory Representations for Efficient Robot Navigation,Ma. Madecheen S. Pangaliman; Steven S. Sison; Erwin P. Quilloy; Rowel Atienza,,,wicv2026cvpr.txt
+14,2026,paper,VIPER: Video-Informed PDE Extraction and Recovery,Farhat Shaikh; Ayan Banerjee; Sandeep Gupta,,,wicv2026cvpr.txt
+14,2026,paper,Contrast-Enhanced Gating in GRUs for Robust Low-Data Sequence Learning,Barathi Subramanian; Rathinaraja Jeyaraj; Anand Paul,,,wicv2026cvpr.txt
+14,2026,paper,Agentic Causal Disentanglement (ACD) Framework: Reversing the Generalization-Tail Trade-Off via Clinical Knowledge Integration in Medical AI,Midhat Urooj; Ayan Banerjee; Sandeep Gupta,,,wicv2026cvpr.txt
+14,2026,paper,Hardware-Aware Low Light Image Enhancement on Edge,Sowmya Vajrala; Sravanth Kodavanti; Srinivas Soumitri Miriyala,,,wicv2026cvpr.txt
+15,2026,session,Organizers,,,,wicv2026eccv.txt
+15,2026,talk,Organizing committee,Supatta Viriyavisuthisakul (organizer),Organizers,,wicv2026eccv.txt

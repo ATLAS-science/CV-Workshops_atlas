@@ -1,44 +1,66 @@
 edition,year,kind,title,people,session,track,programme
-1,2012,paper,"Pixels, Stixels, and Objects",David Pfeiffer; Friedrich Erbs; Uwe Franke,,,cvvt2012.txt
-1,2012,paper,Fast Stixel Computation for Fast Pedestrian Detection,Rodrigo Benenson; Markus Mathias; Radu Timofte; Luc Van Gool,,,cvvt2012.txt
-1,2012,paper,Monocular Rear-View Obstacle Detection Using Residual Flow,Jose Molineros; Shinko Y. Cheng; Yuri Owechko; Dan Levi; Wende Zhang,,,cvvt2012.txt
-1,2012,paper,Subtraction-Based Forward Obstacle Detection Using Illumination Insensitive Feature for Driving-Support,Haruya Kyutoku; Daisuke Deguchi; Tomokazu Takahashi; Yoshito Mekada; Ichiro Ide; Hiroshi Murase,,,cvvt2012.txt
-1,2012,paper,Adaptive Visual Obstacle Detection for Mobile Robots Using Monocular Camera and Ultrasonic Sensor,Ibrahim K. Iyidir; Faik Boray Tek; Dogan Kircali,,,cvvt2012.txt
-1,2012,paper,Data-Driven Vehicle Identification by Image Matching,José A. Rodríguez-Serrano; Harsimrat Sandhawalia; Raja Bala; Florent Perronnin; Craig Saunders,,,cvvt2012.txt
-1,2012,paper,A Vision-Based Navigation Facility for Planetary Entry Descent Landing,Piergiorgio Lanza; Nicoletta Noceti; Corrado Maddaleno; Antonio Toma; Luca Zini; Francesca Odone,,,cvvt2012.txt
-1,2012,paper,CYKLS: Detect Pedestrian's Dart Focusing on an Appearance Change,Masahiro Ogawa; Hideo Fukamachi; Ryuji Funayama; Toshiki Kindo,,,cvvt2012.txt
-1,2012,paper,Pose-Invariant Face Recognition in Videos for Human-Machine Interaction,Bogdan Raducanu; Fadi Dornaika,,,cvvt2012.txt
-1,2012,paper,Hierarchical Properties of Multi-resolution Optical Flow Computation,Yusuke Kameda; Atsushi Imiya; Tomoya Sakai,,,cvvt2012.txt
-1,2012,paper,Semantic Road Segmentation via Multi-scale Ensembles of Learned Features,José M. Álvarez; Yann LeCun; Theo Gevers; Antonio M. López,,,cvvt2012.txt
-1,2012,paper,Monocular Visual Odometry and Dense 3D Reconstruction for On-Road Vehicles,Menglong Zhu; Srikumar Ramalingam; Yuichi Taguchi; Tyler W. Garaas,,,cvvt2012.txt
-1,2012,session,Organizers,,,,cvvt2012.txt
-1,2012,talk,Organizing committee,Atsushi Imiya (organizer); Antonio M. López (organizer),Organizers,,cvvt2012.txt
-2,2014,paper,Vision-Based Vehicle Localization Using a Visual Street Map with Embedded SURF Scale,David Wong; Daisuke Deguchi; Ichiro Ide; Hiroshi Murase,,,cvvt2014.txt
-2,2014,paper,Approximated Relative Pose Solvers for Efficient Camera Motion Estimation,Jonathan Ventura; Clemens Arth; Vincent Lepetit,,,cvvt2014.txt
-2,2014,paper,Augmenting Vehicle Localization Accuracy with Cameras and 3D Road Infrastructure Database,Lijun Wei; Bahman Soheilian; Valérie Gouet-Brunet,,,cvvt2014.txt
-2,2014,paper,Autonomous Approach and Landing for a Low-Cost Quadrotor Using Monocular Cameras,Sergiu Dotenco; Florian Gallwitz; Elli Angelopoulou,,,cvvt2014.txt
-2,2014,paper,A Low-Level Active Vision Framework for Collaborative Unmanned Aircraft Systems,Martin Danelljan; Fahad Shahbaz Khan; Michael Felsberg; Karl Granström; Fredrik Heintz; Piotr Rudol; Mariusz Wzorek; Jonas Kvarnström; Patrick Doherty,,,cvvt2014.txt
-2,2014,paper,Online 3D Reconstruction and 6-DoF Pose Estimation for RGB-D Sensors,Hyon Lim; Jongwoo Lim; H. Jin Kim,,,cvvt2014.txt
-2,2014,paper,Nature Conservation Drones for Automatic Localization and Counting of Animals,Jan C. van Gemert; Camiel R. Verschoor; Pascal Mettes; Kitso Epema; Lian Pin Koh; Serge A. Wich,,,cvvt2014.txt
-2,2014,paper,Real-Time Accurate Geo-Localization of a MAV with Omnidirectional Visual Odometry and GPS,Johannes Schneider; Wolfgang Förstner,,,cvvt2014.txt
-2,2014,session,Organizers,,,,cvvt2014.txt
-2,2014,talk,Organizing committee,David Geronimo (organizer); Friedrich Fraundorfer (organizer); Davide Scaramuzza (organizer),Organizers,,cvvt2014.txt
-3,2015,paper,Seamless change detection and mosaicing for aerial imagery,Nimisha T. M; A. N. Rajagopalan; Rangarajan Aravind,,,cvvt2015.txt
-3,2015,paper,Absolute geo-localization thanks to Hidden Markov Model and exemplar-based metric learning,Cédric Le Barz; Nicolas Thome; Matthieu Cord; Stéphane Herbin; Martial Sanfourche,,,cvvt2015.txt
-3,2015,paper,Sequence searching with deep-learnt depth for condition- and viewpoint-invariant route-based place recognition,Michael Milford; Stephanie M. Lowry; Niko Sünderhauf; Sareh Shirazi; Edward Pepperell; Ben Upcroft; Chunhua Shen; Guosheng Lin; Fayao Liu; Cesar Cadena; Ian D. Reid,,,cvvt2015.txt
-3,2015,paper,Robust and fast detection of moving vehicles in aerial videos using sliding windows,Michael Teutsch; Wolfgang Krüger,,,cvvt2015.txt
-3,2015,paper,Driver cell phone usage detection on Strategic Highway Research Program (SHRP2) face view videos,Keshav Seshadri; Felix Juefei-Xu; Dipan K. Pal; Marios Savvides; Craig P. Thor,,,cvvt2015.txt
-4,2016,paper,UAV-Based Autonomous Image Acquisition with Multi-view Stereo Quality Assurance by Confidence Prediction,Christian Mostegel; Markus Rumpler; Friedrich Fraundorfer; Horst Bischof,,,cvvt2016.txt
-4,2016,paper,Mobile Device Based Outdoor Navigation with On-Line Learning Neural Network: A Comparison with Convolutional Neural Network,Zejia Zheng; Juyang Weng,,,cvvt2016.txt
-4,2016,paper,The HCI Benchmark Suite: Stereo and Flow Ground Truth with Uncertainties for Urban Autonomous Driving,Daniel Kondermann; Rahul Nair; Katrin Honauer; Karsten Krispin; Jonas Andrulis; Alexander Brock; Burkhard Güssefeld; Mohsen Rahimimoghaddam; Sabine Hofmann; Claus Brenner; Bernd Jähne,,,cvvt2016.txt
-4,2016,paper,Monocular Long-Term Target Following on UAVs,Rui Li; Minjian Pang; Cong Zhao; Guyue Zhou; Lu Fang,,,cvvt2016.txt
-4,2016,paper,DeepLanes: End-To-End Lane Position Estimation Using Deep Neural Networks,Alexandru Gurghian; Tejaswi Koduri; Smita V. Bailur; Kyle J. Carey; Vidya N. Murali,,,cvvt2016.txt
-4,2016,paper,Multiple Scale Faster-RCNN Approach to Driver's Cell-Phone Usage and Hands on Steering Wheel Detection,T. Hoang Ngan Le; Yutong Zheng; Chenchen Zhu; Khoa Luu; Marios Savvides,,,cvvt2016.txt
-4,2016,paper,DR(eye)VE: A Dataset for Attention-Based Tasks with Applications to Autonomous and Assisted Driving,Stefano Alletto; Andrea Palazzi; Francesco Solera; Simone Calderara; Rita Cucchiara,,,cvvt2016.txt
-4,2016,paper,A Low-Cost Mirror-Based Active Perception System for Effective Collision Free Underwater Robotic Navigation,Noel Cortés-Pérez; Luz Abril Torres-Méndez,,,cvvt2016.txt
-5,2017,paper,DriveAHead - A Large-Scale Driver Head Pose Dataset,Anke Schwarz; Monica-Laura Haurilet; Manuel Martínez; Rainer Stiefelhagen,,,cvvt2017.txt
-5,2017,paper,The One Hundred Layers Tiramisu: Fully Convolutional DenseNets for Semantic Segmentation,Simon Jégou; Michal Drozdzal; David Vázquez; Adriana Romero; Yoshua Bengio,,,cvvt2017.txt
-5,2017,paper,Rear-Stitched View Panorama: A Low-Power Embedded Implementation for Smart Rear-View Mirrors on Vehicles,Janice Pan; Vikram V. Appia; Jesse Villarreal; Lucas Weaver; Do-Kyoung Kwon,,,cvvt2017.txt
-5,2017,paper,End-To-End Ego Lane Estimation Based on Sequential Transfer Learning for Self-Driving Cars,Jiman Kim; Chanjong Park,,,cvvt2017.txt
-5,2017,paper,Robust Hand Detection and Classification in Vehicles and in the Wild,T. Hoang Ngan Le; Kha Gia Quach; Chenchen Zhu; Chi Nhan Duong; Khoa Luu; Marios Savvides,,,cvvt2017.txt
-5,2017,paper,Motion Language of Stereo Image Sequence,Tomoya Kato; Hayato Itoh; Atsushi Imiya,,,cvvt2017.txt
+1,2011,paper,A real-time multi-cue framework for determining optical flow confidence,Stefan K. Gehrig; Timo Scharwächter,,,cvvt2011.txt
+1,2011,paper,Automatic real-time FACS-coder to anonymise drivers in eye tracker videos,Selpi; Torsten Wilhelm; Marcus Jansson; Li Hagstrom; Niklas Brandin; Magnus Andersson; John-Fredrik Grönvall,,,cvvt2011.txt
+1,2011,paper,SPARTAN system: Towards a low-cost and high-performance vision architecture for space exploratory rovers,Ioannis Kostavelis; Evangelos Boukas; Lazaros Nalpantidis; Antonios Gasteratos; Marcos Avilés Rodrigálvarez,,,cvvt2011.txt
+1,2011,paper,Constrained UAV mission planning: A comparison of approaches,Stephen Leary; Markus Deittert; John Bookless,,,cvvt2011.txt
+1,2011,paper,Stixels estimation without depth map computation,Rodrigo Benenson; Radu Timofte; Luc Van Gool,,,cvvt2011.txt
+1,2011,paper,Monocular Camera Trajectory Optimization using LiDAR data,Christoph Bodensteiner; Wolfgang Hübner; Kai Jüngling; Peter Solbrig; Michael Arens,,,cvvt2011.txt
+1,2011,paper,Stereo estimation of depth along virtual cut planes,Michel Antunes; João Pedro Barreto,,,cvvt2011.txt
+1,2011,paper,A framework for global vehicle localization using stereo images and satellite and road maps,Turgay Senlet; Ahmed M. Elgammal,,,cvvt2011.txt
+1,2011,paper,A confidence measure for assessing optical flow accuracy in the absence of ground truth,Patricia Márquez-Valle; Debora Gil; Aura Hernández-Sabaté,,,cvvt2011.txt
+1,2011,paper,Direct Iterative Closest Point for real-time visual odometry,Tommi Tykkala; Cédric Audras; Andrew I. Comport,,,cvvt2011.txt
+1,2011,paper,Contrast restoration of road images taken in foggy weather,Houssam Halmaoui; Aurélien Cord; Nicolas Hautière,,,cvvt2011.txt
+1,2011,paper,Showing vehicles at blind corners from mixed-dimensional multi-view geometry,Keigo Noba; Fumihiko Sakaue; Jun Sato,,,cvvt2011.txt
+1,2011,paper,Learning multi-lane trajectories using vehicle-based vision,Sayanan Sivaraman; Brendan Morris; Mohan M. Trivedi,,,cvvt2011.txt
+1,2011,paper,Unsupervised sub-categorization for object detection: Finding cars from a driving vehicle,Rob G. J. Wijnhoven; Peter H. N. de With,,,cvvt2011.txt
+1,2011,paper,Illumination-free gaze estimation method for first-person vision wearable device,Akihiro Tsukada; Motoki Shino; Michael Devyver; Takeo Kanade,,,cvvt2011.txt
+2,2012,paper,"Pixels, Stixels, and Objects",David Pfeiffer; Friedrich Erbs; Uwe Franke,,,cvvt2012.txt
+2,2012,paper,Fast Stixel Computation for Fast Pedestrian Detection,Rodrigo Benenson; Markus Mathias; Radu Timofte; Luc Van Gool,,,cvvt2012.txt
+2,2012,paper,Monocular Rear-View Obstacle Detection Using Residual Flow,Jose Molineros; Shinko Y. Cheng; Yuri Owechko; Dan Levi; Wende Zhang,,,cvvt2012.txt
+2,2012,paper,Subtraction-Based Forward Obstacle Detection Using Illumination Insensitive Feature for Driving-Support,Haruya Kyutoku; Daisuke Deguchi; Tomokazu Takahashi; Yoshito Mekada; Ichiro Ide; Hiroshi Murase,,,cvvt2012.txt
+2,2012,paper,Adaptive Visual Obstacle Detection for Mobile Robots Using Monocular Camera and Ultrasonic Sensor,Ibrahim K. Iyidir; Faik Boray Tek; Dogan Kircali,,,cvvt2012.txt
+2,2012,paper,Data-Driven Vehicle Identification by Image Matching,José A. Rodríguez-Serrano; Harsimrat Sandhawalia; Raja Bala; Florent Perronnin; Craig Saunders,,,cvvt2012.txt
+2,2012,paper,A Vision-Based Navigation Facility for Planetary Entry Descent Landing,Piergiorgio Lanza; Nicoletta Noceti; Corrado Maddaleno; Antonio Toma; Luca Zini; Francesca Odone,,,cvvt2012.txt
+2,2012,paper,CYKLS: Detect Pedestrian's Dart Focusing on an Appearance Change,Masahiro Ogawa; Hideo Fukamachi; Ryuji Funayama; Toshiki Kindo,,,cvvt2012.txt
+2,2012,paper,Pose-Invariant Face Recognition in Videos for Human-Machine Interaction,Bogdan Raducanu; Fadi Dornaika,,,cvvt2012.txt
+2,2012,paper,Hierarchical Properties of Multi-resolution Optical Flow Computation,Yusuke Kameda; Atsushi Imiya; Tomoya Sakai,,,cvvt2012.txt
+2,2012,paper,Semantic Road Segmentation via Multi-scale Ensembles of Learned Features,José M. Álvarez; Yann LeCun; Theo Gevers; Antonio M. López,,,cvvt2012.txt
+2,2012,paper,Monocular Visual Odometry and Dense 3D Reconstruction for On-Road Vehicles,Menglong Zhu; Srikumar Ramalingam; Yuichi Taguchi; Tyler W. Garaas,,,cvvt2012.txt
+2,2012,session,Organizers,,,,cvvt2012.txt
+2,2012,talk,Organizing committee,Atsushi Imiya (organizer); Antonio M. López (organizer),Organizers,,cvvt2012.txt
+3,2013,paper,Enhanced Target Tracking in UAV Imagery with P-N Learning and Structural Constraints,Mennatullah Siam; Mohamed ElHelw,,,cvvt2013.txt
+3,2013,paper,Evaluating Color Representations for On-Line Road Detection,José M. Álvarez; Theo Gevers; Antonio M. López,,,cvvt2013.txt
+3,2013,paper,Direct Generation of Regular-Grid Ground Surface Map from In-Vehicle Stereo Image Sequences,Shigeki Sugimoto; Kouma Motooka; Masatoshi Okutomi,,,cvvt2013.txt
+3,2013,paper,From Video Matching to Video Grounding,Georgios D. Evangelidis; Ferran Diego; Radu Horaud,,,cvvt2013.txt
+3,2013,paper,Various Approaches for Driver and Driving Behavior Monitoring: A Review,Hang-Bong Kang,,,cvvt2013.txt
+3,2013,paper,Evaluation of the Capabilities of Confidence Measures for Assessing Optical Flow Quality,Patricia Márquez-Valle; Debora Gil; Aura Hernández-Sabaté,,,cvvt2013.txt
+3,2013,paper,Exploiting Sparsity for Real Time Video Labelling,Lachlan Horne; Jose M. Alvarez; Nick Barnes,,,cvvt2013.txt
+4,2014,paper,Vision-Based Vehicle Localization Using a Visual Street Map with Embedded SURF Scale,David Wong; Daisuke Deguchi; Ichiro Ide; Hiroshi Murase,,,cvvt2014.txt
+4,2014,paper,Approximated Relative Pose Solvers for Efficient Camera Motion Estimation,Jonathan Ventura; Clemens Arth; Vincent Lepetit,,,cvvt2014.txt
+4,2014,paper,Augmenting Vehicle Localization Accuracy with Cameras and 3D Road Infrastructure Database,Lijun Wei; Bahman Soheilian; Valérie Gouet-Brunet,,,cvvt2014.txt
+4,2014,paper,Autonomous Approach and Landing for a Low-Cost Quadrotor Using Monocular Cameras,Sergiu Dotenco; Florian Gallwitz; Elli Angelopoulou,,,cvvt2014.txt
+4,2014,paper,A Low-Level Active Vision Framework for Collaborative Unmanned Aircraft Systems,Martin Danelljan; Fahad Shahbaz Khan; Michael Felsberg; Karl Granström; Fredrik Heintz; Piotr Rudol; Mariusz Wzorek; Jonas Kvarnström; Patrick Doherty,,,cvvt2014.txt
+4,2014,paper,Online 3D Reconstruction and 6-DoF Pose Estimation for RGB-D Sensors,Hyon Lim; Jongwoo Lim; H. Jin Kim,,,cvvt2014.txt
+4,2014,paper,Nature Conservation Drones for Automatic Localization and Counting of Animals,Jan C. van Gemert; Camiel R. Verschoor; Pascal Mettes; Kitso Epema; Lian Pin Koh; Serge A. Wich,,,cvvt2014.txt
+4,2014,paper,Real-Time Accurate Geo-Localization of a MAV with Omnidirectional Visual Odometry and GPS,Johannes Schneider; Wolfgang Förstner,,,cvvt2014.txt
+4,2014,session,Organizers,,,,cvvt2014.txt
+4,2014,talk,Organizing committee,David Geronimo (organizer); Friedrich Fraundorfer (organizer); Davide Scaramuzza (organizer),Organizers,,cvvt2014.txt
+5,2015,paper,Seamless change detection and mosaicing for aerial imagery,Nimisha T. M; A. N. Rajagopalan; Rangarajan Aravind,,,cvvt2015.txt
+5,2015,paper,Absolute geo-localization thanks to Hidden Markov Model and exemplar-based metric learning,Cédric Le Barz; Nicolas Thome; Matthieu Cord; Stéphane Herbin; Martial Sanfourche,,,cvvt2015.txt
+5,2015,paper,Sequence searching with deep-learnt depth for condition- and viewpoint-invariant route-based place recognition,Michael Milford; Stephanie M. Lowry; Niko Sünderhauf; Sareh Shirazi; Edward Pepperell; Ben Upcroft; Chunhua Shen; Guosheng Lin; Fayao Liu; Cesar Cadena; Ian D. Reid,,,cvvt2015.txt
+5,2015,paper,Robust and fast detection of moving vehicles in aerial videos using sliding windows,Michael Teutsch; Wolfgang Krüger,,,cvvt2015.txt
+5,2015,paper,Driver cell phone usage detection on Strategic Highway Research Program (SHRP2) face view videos,Keshav Seshadri; Felix Juefei-Xu; Dipan K. Pal; Marios Savvides; Craig P. Thor,,,cvvt2015.txt
+6,2016,paper,UAV-Based Autonomous Image Acquisition with Multi-view Stereo Quality Assurance by Confidence Prediction,Christian Mostegel; Markus Rumpler; Friedrich Fraundorfer; Horst Bischof,,,cvvt2016.txt
+6,2016,paper,Mobile Device Based Outdoor Navigation with On-Line Learning Neural Network: A Comparison with Convolutional Neural Network,Zejia Zheng; Juyang Weng,,,cvvt2016.txt
+6,2016,paper,The HCI Benchmark Suite: Stereo and Flow Ground Truth with Uncertainties for Urban Autonomous Driving,Daniel Kondermann; Rahul Nair; Katrin Honauer; Karsten Krispin; Jonas Andrulis; Alexander Brock; Burkhard Güssefeld; Mohsen Rahimimoghaddam; Sabine Hofmann; Claus Brenner; Bernd Jähne,,,cvvt2016.txt
+6,2016,paper,Monocular Long-Term Target Following on UAVs,Rui Li; Minjian Pang; Cong Zhao; Guyue Zhou; Lu Fang,,,cvvt2016.txt
+6,2016,paper,DeepLanes: End-To-End Lane Position Estimation Using Deep Neural Networks,Alexandru Gurghian; Tejaswi Koduri; Smita V. Bailur; Kyle J. Carey; Vidya N. Murali,,,cvvt2016.txt
+6,2016,paper,Multiple Scale Faster-RCNN Approach to Driver's Cell-Phone Usage and Hands on Steering Wheel Detection,T. Hoang Ngan Le; Yutong Zheng; Chenchen Zhu; Khoa Luu; Marios Savvides,,,cvvt2016.txt
+6,2016,paper,DR(eye)VE: A Dataset for Attention-Based Tasks with Applications to Autonomous and Assisted Driving,Stefano Alletto; Andrea Palazzi; Francesco Solera; Simone Calderara; Rita Cucchiara,,,cvvt2016.txt
+6,2016,paper,A Low-Cost Mirror-Based Active Perception System for Effective Collision Free Underwater Robotic Navigation,Noel Cortés-Pérez; Luz Abril Torres-Méndez,,,cvvt2016.txt
+7,2017,paper,DriveAHead - A Large-Scale Driver Head Pose Dataset,Anke Schwarz; Monica-Laura Haurilet; Manuel Martínez; Rainer Stiefelhagen,,,cvvt2017.txt
+7,2017,paper,The One Hundred Layers Tiramisu: Fully Convolutional DenseNets for Semantic Segmentation,Simon Jégou; Michal Drozdzal; David Vázquez; Adriana Romero; Yoshua Bengio,,,cvvt2017.txt
+7,2017,paper,Rear-Stitched View Panorama: A Low-Power Embedded Implementation for Smart Rear-View Mirrors on Vehicles,Janice Pan; Vikram V. Appia; Jesse Villarreal; Lucas Weaver; Do-Kyoung Kwon,,,cvvt2017.txt
+7,2017,paper,End-To-End Ego Lane Estimation Based on Sequential Transfer Learning for Self-Driving Cars,Jiman Kim; Chanjong Park,,,cvvt2017.txt
+7,2017,paper,Robust Hand Detection and Classification in Vehicles and in the Wild,T. Hoang Ngan Le; Kha Gia Quach; Chenchen Zhu; Chi Nhan Duong; Khoa Luu; Marios Savvides,,,cvvt2017.txt
+7,2017,paper,Motion Language of Stereo Image Sequence,Tomoya Kato; Hayato Itoh; Atsushi Imiya,,,cvvt2017.txt

@@ -17,9 +17,11 @@
 - {n: 5, year: 2020, dates: "August 23-28, 2020", place: "online (planned in Glasgow, UK)", web: "https://link.springer.com/book/10.1007/978-3-030-66415-2", program: "wicv2020eccv.txt", checked: true, host: eccv}
 - {n: 6, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/WiCV", program: "wicv2021.txt", checked: true, host: cvpr}
 - {n: 7, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/WiCV", program: "wicv2022.txt", checked: true, host: cvpr}
-- {n: 8, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/WiCV", program: "wicv2023.txt", checked: true, host: cvpr}
-- {n: 9, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/WiCV", program: "wicv2024cvpr.txt", checked: true, host: cvpr}
-- {n: 10, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-92089-9", program: "wicv2024eccv.txt", checked: true, host: eccv}
-- {n: 11, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/WiCV", program: "wicv2025.txt", checked: true, host: cvpr}
-- {n: 12, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/WiCV", program: "wicv2026cvpr.txt", checked: true, host: cvpr}
-- {n: 13, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3110", program: "wicv2026eccv.txt", checked: true, host: eccv}
+- {n: 8, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/WiCV", program: "wicv2023cvpr.txt", checked: true, host: cvpr}
+- {n: 9, year: 2023, dates: "October 1-6, 2023", place: "Paris, France", web: "https://openaccess.thecvf.com/ICCV2023_workshops/WiCV", program: "wicv2023iccv.txt", checked: true, host: iccv}
+- {n: 10, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/WiCV", program: "wicv2024cvpr.txt", checked: true, host: cvpr}
+- {n: 11, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-92089-9", program: "wicv2024eccv.txt", checked: true, host: eccv}
+- {n: 12, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/WiCV", program: "wicv2025cvpr.txt", checked: true, host: cvpr}
+- {n: 13, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025_workshops/WiCV", program: "wicv2025iccv.txt", checked: true, host: iccv}
+- {n: 14, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/WiCV", program: "wicv2026cvpr.txt", checked: true, host: cvpr}
+- {n: 15, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3110", program: "wicv2026eccv.txt", checked: true, host: eccv}

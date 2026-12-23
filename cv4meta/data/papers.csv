@@ -14,26 +14,40 @@ edition,year,kind,title,people,session,track,programme
 1,2022,paper,One-Shot Learning for Human Affordance Detection,Abel Pacheco-Ortega; Walterio W. Mayol-Cuevas,,,cv4meta2022.txt
 1,2022,session,Organizers,,,,cv4meta2022.txt
 1,2022,talk,Organizing committee,Bichen Wu (organizer); Peizhao Zhang (organizer); Xiaoliang Dai (organizer); Tao Xu (organizer); Hang Zhang (organizer); Peter Vajda (organizer); Fernando de la Torre (organizer); Angela Dai (organizer); Bryan Catanzaro (organizer),Organizers,,cv4meta2022.txt
-2,2024,paper,I-Design: Personalized LLM Interior Designer,Ata Çelen; Guo Han; Konrad Schindler; Luc Van Gool; Iro Armeni; Anton Obukhov; Xi Wang,,,cv4meta2024.txt
-2,2024,paper,NimbleD: Enhancing Self-supervised Monocular Depth Estimation with Pseudo-labels and Large-Scale Video Pre-training,Albert Luginov; Muhammad Shahzad,,,cv4meta2024.txt
-2,2024,paper,GeoTransfer: Generalizable Few-Shot Multi-view Reconstruction via Transfer Learning,Shubhendu Jena; Franck Multon; Adnane Boukhayma,,,cv4meta2024.txt
-2,2024,paper,DiVR: Incorporating Context from Diverse VR Scenes for Human Trajectory Prediction,Franz Franco Gallo; Hui-Yin Wu; Lucile Sassatelli,,,cv4meta2024.txt
-2,2024,paper,Skeleton-Aware Motion Retargeting Using Masked Pose Modeling,Giulia Martinelli; Nicola Garau; Niccolò Bisagno; Nicola Conci,,,cv4meta2024.txt
-2,2024,paper,LucidDreaming: Controllable Object-Centric 3D Generation,Zhaoning Wang; Ming Li; Chen Chen,,,cv4meta2024.txt
-2,2024,session,Organizers,,,,cv4meta2024.txt
-2,2024,talk,Organizing committee,Giuseppe Serra (organizer); Ali Abdari (organizer); Alex Falcon (organizer); Beatrice Portelli (organizer); Maria Pegia (organizer); Barbara Rössle (organizer); Bichen Wu (organizer); Peter Vajda (organizer); Richard Zhang (organizer),Organizers,,cv4meta2024.txt
-3,2025,paper,Direction-Aware Hybrid Representation Learning for 3D Hand Pose and Shape Estimation,Shiyong Liu; Zhihao Li; Xiao Tang; Jianzhuang Liu,,,cv4meta2025.txt
-3,2025,paper,What Makes for a Good Stereoscopic Image?,Netanel Tamir; Shir Amir; Ranel Itzhaky; Noam Atia; Shobhita Sundaram; Stephanie Fu; Ron Sokolovsky; Phillip Isola; Tali Dekel; Richard Zhang; Miriam Farber,,,cv4meta2025.txt
-3,2025,paper,ARC-NeRF: Area Ray Casting for Broader Unseen View Coverage in Few-shot Object Rendering,Seunghyeon Seo; Yeonjin Chang; Jayeon Yoo; Seungwoo Lee; Hojun Lee; Nojun Kwak,,,cv4meta2025.txt
-3,2025,paper,OccludeNeRF: Geometry-aware 3D Scene Inpainting with Collaborative Score Distillation in NeRF,Jingyu Shi; Achleshwar Luthra; Jiazhi Li; Xiang Gao; Xiyun Song; Zongfang Lin; Xianfeng David Gu; Heather Yu,,,cv4meta2025.txt
-3,2025,paper,PanoDreamer: Consistent Text to 360-Degree Scene Generation,Zhexiao Xiong; Zhang Chen; Zhong Li; Yi Xu; Nathan Jacobs,,,cv4meta2025.txt
-3,2025,paper,SplatMesh: Interactive 3D Segmentation and Editing Using Mesh-Based Gaussian Splatting,Kaichen Zhou; Lanqing Hong; Xinhai Chang; Yingji Zhong; Enze Xie; Hao Dong; Zhihao Li; Yongxin Yang; Zhenguo Li; Wei Zhang,,,cv4meta2025.txt
-3,2025,paper,PluckeRF: A Line-based 3D Representation for Few-view Reconstruction,Sam Bahrami; Dylan Campbell,,,cv4meta2025.txt
-3,2025,paper,ePBR: Extended PBR Materials in Image Synthesis,Yu Guo; Zhiqiang Lao; Xiyun Song; Yubin Zhou; Zongfang Lin; Heather Yu,,,cv4meta2025.txt
-3,2025,paper,FaceGest: A Comprehensive Facial Gesture Dataset for Human-Computer Interaction,Yaseen; Sonain Jamil,,,cv4meta2025.txt
-3,2025,paper,HumMorph: Generalized Dynamic Human Neural Fields from Few Views,Jakub Zadrozny; Hakan Bilen,,,cv4meta2025.txt
-3,2025,paper,IL-NeRF: Incremental Learning for Neural Radiance Fields with Camera Pose Alignment,Letian Zhang; Ming Li; Chen Chen; Jie Xu,,,cv4meta2025.txt
-3,2025,paper,FreBIS: Frequency-Based Stratification for Neural Implicit Surface Representations,Naoko Sawada; Pedro Miraldo; Suhas Lohit; Tim K. Marks; Moitreya Chatterjee,,,cv4meta2025.txt
-3,2025,paper,DeclutterNeRF: Generative-Free 3D Scene Recovery for Occlusion Removal,Wanzhou Liu; Zhexiao Xiong; Xinyu Li; Nathan Jacobs,,,cv4meta2025.txt
-4,2026,session,Organizers,,,,cv4meta2026.txt
-4,2026,talk,Organizing committee,Gianluca Macrì (organizer),Organizers,,cv4meta2026.txt
+2,2023,paper,"UPGPT: Universal Diffusion Model for Person Image Generation, Editing and Pose Transfer",Soon Yau Cheong; Armin Mustafa; Andrew Gilbert,,,cv4meta2023.txt
+2,2023,paper,Generative Approach for Probabilistic Human Mesh Recovery using Diffusion Models,Hanbyel Cho; Junmo Kim,,,cv4meta2023.txt
+2,2023,paper,Personalized 3D Human Pose and Shape Refinement,Tom Wehrbein; Bodo Rosenhahn; Iain A. Matthews; Carsten Stoll,,,cv4meta2023.txt
+2,2023,paper,Extract-and-Adaptation Network for 3D Interacting Hand Mesh Recovery,JoonKyu Park; Daniel Sungho Jung; Gyeongsik Moon; Kyoung Mu Lee,,,cv4meta2023.txt
+2,2023,paper,Effective Whole-body Pose Estimation with Two-stages Distillation,Zhendong Yang; Ailing Zeng; Chun Yuan; Yu Li,,,cv4meta2023.txt
+2,2023,paper,BoDiffusion: Diffusing Sparse Observations for Full-Body Human Motion Synthesis,Angela Castillo; María Escobar; Guillaume Jeanneret; Albert Pumarola; Pablo Arbeláez; Ali K. Thabet; Artsiom Sanakoyeu,,,cv4meta2023.txt
+2,2023,paper,Intrinsic Appearance Decomposition Using Point Cloud Representation,Xiaoyan Xing; Konrad Groh; Sezer Karaoglu; Theo Gevers,,,cv4meta2023.txt
+2,2023,paper,"Noise-in, Bias-out: Balanced and Real-time MoCap Solving",Georgios Albanis; Nikolaos Zioulis; Spyridon Thermos; Anargyros Chatzitofis; Kostas Kolomvatsos,,,cv4meta2023.txt
+2,2023,paper,Temporally Consistent Semantic Segmentation using Spatially Aware Multi-view Semantic Fusion for Indoor RGB-D videos,Fengyuan Sun; Sezer Karaoglu; Theo Gevers,,,cv4meta2023.txt
+2,2023,paper,"Efficient 3D Reconstruction, Streaming and Visualization of Static and Dynamic Scene Parts for Multi-client Live-telepresence in Large-scale Environments",Leif Van Holland; Patrick Stotko; Stefan Krumpen; Reinhard Klein; Michael Weinmann,,,cv4meta2023.txt
+2,2023,paper,On-device Real-time Custom Hand Gesture Recognition,Esha Uboweja; David Tian; Qifei Wang; Yi-Chun Kuo; Joe Zou; Lu Wang; George Sung; Matthias Grundmann,,,cv4meta2023.txt
+2,2023,paper,MAMMOS: MApping Multiple human MOtion with Scene understanding and natural interactions,Donggeun Lim; Cheongi Jeong; Young Min Kim,,,cv4meta2023.txt
+2,2023,paper,NOVA: NOvel View Augmentation for Neural Composition of Dynamic Objects,Dakshit Agrawal; Jiajie Xu; Siva Karthik Mustikovela; Ioannis Gkioulekas; Ashish Shrivastava; Yuning Chai,,,cv4meta2023.txt
+2,2023,paper,FArMARe: a Furniture-Aware Multi-task methodology for Recommending Apartments based on the user interests,Ali Abdari; Alex Falcon; Giuseppe Serra,,,cv4meta2023.txt
+3,2024,paper,I-Design: Personalized LLM Interior Designer,Ata Çelen; Guo Han; Konrad Schindler; Luc Van Gool; Iro Armeni; Anton Obukhov; Xi Wang,,,cv4meta2024.txt
+3,2024,paper,NimbleD: Enhancing Self-supervised Monocular Depth Estimation with Pseudo-labels and Large-Scale Video Pre-training,Albert Luginov; Muhammad Shahzad,,,cv4meta2024.txt
+3,2024,paper,GeoTransfer: Generalizable Few-Shot Multi-view Reconstruction via Transfer Learning,Shubhendu Jena; Franck Multon; Adnane Boukhayma,,,cv4meta2024.txt
+3,2024,paper,DiVR: Incorporating Context from Diverse VR Scenes for Human Trajectory Prediction,Franz Franco Gallo; Hui-Yin Wu; Lucile Sassatelli,,,cv4meta2024.txt
+3,2024,paper,Skeleton-Aware Motion Retargeting Using Masked Pose Modeling,Giulia Martinelli; Nicola Garau; Niccolò Bisagno; Nicola Conci,,,cv4meta2024.txt
+3,2024,paper,LucidDreaming: Controllable Object-Centric 3D Generation,Zhaoning Wang; Ming Li; Chen Chen,,,cv4meta2024.txt
+3,2024,session,Organizers,,,,cv4meta2024.txt
+3,2024,talk,Organizing committee,Giuseppe Serra (organizer); Ali Abdari (organizer); Alex Falcon (organizer); Beatrice Portelli (organizer); Maria Pegia (organizer); Barbara Rössle (organizer); Bichen Wu (organizer); Peter Vajda (organizer); Richard Zhang (organizer),Organizers,,cv4meta2024.txt
+4,2025,paper,Direction-Aware Hybrid Representation Learning for 3D Hand Pose and Shape Estimation,Shiyong Liu; Zhihao Li; Xiao Tang; Jianzhuang Liu,,,cv4meta2025.txt
+4,2025,paper,What Makes for a Good Stereoscopic Image?,Netanel Tamir; Shir Amir; Ranel Itzhaky; Noam Atia; Shobhita Sundaram; Stephanie Fu; Ron Sokolovsky; Phillip Isola; Tali Dekel; Richard Zhang; Miriam Farber,,,cv4meta2025.txt
+4,2025,paper,ARC-NeRF: Area Ray Casting for Broader Unseen View Coverage in Few-shot Object Rendering,Seunghyeon Seo; Yeonjin Chang; Jayeon Yoo; Seungwoo Lee; Hojun Lee; Nojun Kwak,,,cv4meta2025.txt
+4,2025,paper,OccludeNeRF: Geometry-aware 3D Scene Inpainting with Collaborative Score Distillation in NeRF,Jingyu Shi; Achleshwar Luthra; Jiazhi Li; Xiang Gao; Xiyun Song; Zongfang Lin; Xianfeng David Gu; Heather Yu,,,cv4meta2025.txt
+4,2025,paper,PanoDreamer: Consistent Text to 360-Degree Scene Generation,Zhexiao Xiong; Zhang Chen; Zhong Li; Yi Xu; Nathan Jacobs,,,cv4meta2025.txt
+4,2025,paper,SplatMesh: Interactive 3D Segmentation and Editing Using Mesh-Based Gaussian Splatting,Kaichen Zhou; Lanqing Hong; Xinhai Chang; Yingji Zhong; Enze Xie; Hao Dong; Zhihao Li; Yongxin Yang; Zhenguo Li; Wei Zhang,,,cv4meta2025.txt
+4,2025,paper,PluckeRF: A Line-based 3D Representation for Few-view Reconstruction,Sam Bahrami; Dylan Campbell,,,cv4meta2025.txt
+4,2025,paper,ePBR: Extended PBR Materials in Image Synthesis,Yu Guo; Zhiqiang Lao; Xiyun Song; Yubin Zhou; Zongfang Lin; Heather Yu,,,cv4meta2025.txt
+4,2025,paper,FaceGest: A Comprehensive Facial Gesture Dataset for Human-Computer Interaction,Yaseen; Sonain Jamil,,,cv4meta2025.txt
+4,2025,paper,HumMorph: Generalized Dynamic Human Neural Fields from Few Views,Jakub Zadrozny; Hakan Bilen,,,cv4meta2025.txt
+4,2025,paper,IL-NeRF: Incremental Learning for Neural Radiance Fields with Camera Pose Alignment,Letian Zhang; Ming Li; Chen Chen; Jie Xu,,,cv4meta2025.txt
+4,2025,paper,FreBIS: Frequency-Based Stratification for Neural Implicit Surface Representations,Naoko Sawada; Pedro Miraldo; Suhas Lohit; Tim K. Marks; Moitreya Chatterjee,,,cv4meta2025.txt
+4,2025,paper,DeclutterNeRF: Generative-Free 3D Scene Recovery for Occlusion Removal,Wanzhou Liu; Zhexiao Xiong; Xinyu Li; Nathan Jacobs,,,cv4meta2025.txt
+5,2026,session,Organizers,,,,cv4meta2026.txt
+5,2026,talk,Organizing committee,Gianluca Macrì (organizer),Organizers,,cv4meta2026.txt

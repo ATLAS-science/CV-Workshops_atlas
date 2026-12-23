@@ -1,0 +1,980 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sig",
+  "short": "Stochastic Image Grammars",
+  "name": "IEEE Workshop on Stochastic Image Grammars",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/sig/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2009,
+   "dates": "June 20-25, 2009",
+   "place": "Miami, FL, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2011,
+   "dates": "November 6-13, 2011",
+   "place": "Barcelona, Spain",
+   "web": "https://dblp.org/db/conf/iccv/",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alan-l-yuille-dblpyxalanlyuille",
+   "name": "Alan L. Yuille",
+   "aliases": [],
+   "dblp": [
+    "y/AlanLYuille"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ales-leonardis-dblplxalesleonardis",
+   "name": "Ales Leonardis",
+   "aliases": [],
+   "dblp": [
+    "l/AlesLeonardis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-s-ryoo-dblprxmichaelsryoo",
+   "name": "Michael S. Ryoo",
+   "aliases": [],
+   "dblp": [
+    "r/MichaelSRyoo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:song-chun-zhu-dblpbaxbadbd",
+   "name": "Song-Chun Zhu",
+   "aliases": [],
+   "dblp": [
+    "10/10313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-fern-dblpejxghge",
+   "name": "Alan Fern",
+   "aliases": [],
+   "dblp": [
+    "49/6764"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-z-yao-dblpbdexhbgc",
+   "name": "Benjamin Z. Yao",
+   "aliases": [],
+   "dblp": [
+    "134/7162"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brandon-rothrock-dblpfaxija",
+   "name": "Brandon Rothrock",
+   "aliases": [],
+   "dblp": [
+    "50/890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-brown-dblpidxfaahyb",
+   "name": "Christopher Brown",
+   "aliases": [],
+   "dblp": [
+    "83/5007-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claus-bahlmann-dblpbhxbhei",
+   "name": "Claus Bahlmann",
+   "aliases": [],
+   "dblp": [
+    "17/1748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-mumford-dblphcxcah",
+   "name": "David Mumford",
+   "aliases": [],
+   "dblp": [
+    "72/207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edwin-r-hancock-dblphxedwinrhancock",
+   "name": "Edwin R. Hancock",
+   "aliases": [],
+   "dblp": [
+    "h/EdwinRHancock"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoifung-poon-dblphixegaj",
+   "name": "Hoifung Poon",
+   "aliases": [],
+   "dblp": [
+    "78/4609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iasonas-kokkinos-dblpcbxejcc",
+   "name": "Iasonas Kokkinos",
+   "aliases": [],
+   "dblp": [
+    "21/4922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ifeoma-nwogu-dblpjixdicc",
+   "name": "Ifeoma Nwogu",
+   "aliases": [],
+   "dblp": [
+    "98/3822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jake-k-aggarwal-dblpaxjakekaggarwal",
+   "name": "Jake K. Aggarwal",
+   "aliases": [],
+   "dblp": [
+    "a/JakeKAggarwal"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-selman-dblpabxjjii",
+   "name": "Joseph Selman",
+   "aliases": [],
+   "dblp": [
+    "01/9988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-zhang-dblpjhxihae",
+   "name": "Lei Zhang",
+   "aliases": [],
+   "dblp": [
+    "97/8704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lin-han-dblpbfxdeif",
+   "name": "Lin Han",
+   "aliases": [],
+   "dblp": [
+    "15/3485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:long-zhu-dblpzxlongzhu",
+   "name": "Long Zhu",
+   "aliases": [],
+   "dblp": [
+    "z/LongZhu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maneesh-singh-dblpcgdxjcafyb",
+   "name": "Maneesh Singh",
+   "aliases": [],
+   "dblp": [
+    "263/9205-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marko-boben-dblphbxgjbc",
+   "name": "Marko Boben",
+   "aliases": [],
+   "dblp": [
+    "71/6912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-r-amer-dblpihxbahhb",
+   "name": "Mohamed R. Amer",
+   "aliases": [],
+   "dblp": [
+    "87/10771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-usman-ghani-khan-dblpgcxbahib",
+   "name": "Muhammad Usman Ghani Khan",
+   "aliases": [],
+   "dblp": [
+    "62/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:narendra-ahuja-dblpdaxdfhc",
+   "name": "Narendra Ahuja",
+   "aliases": [],
+   "dblp": [
+    "30/3572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-d-goodman-dblpjgxbcbg",
+   "name": "Noah D. Goodman",
+   "aliases": [],
+   "dblp": [
+    "96/1216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pedro-f-felzenszwalb-dblphcxfcjb",
+   "name": "Pedro F. Felzenszwalb",
+   "aliases": [],
+   "dblp": [
+    "72/5291"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+   "name": "Pedro M. Domingos",
+   "aliases": [],
+   "dblp": [
+    "d/PedroDomingos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radim-sara-dblpfaxcchf",
+   "name": "Radim Sára",
+   "aliases": [],
+   "dblp": [
+    "50/2275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radim-tylecek-dblpcgxjcec",
+   "name": "Radim Tylecek",
+   "aliases": [],
+   "dblp": [
+    "26/9242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rama-chellappa-dblpcxramachellappa",
+   "name": "Rama Chellappa",
+   "aliases": [],
+   "dblp": [
+    "c/RamaChellappa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-c-wilson-dblphdxgdfd",
+   "name": "Richard C. Wilson",
+   "aliases": [],
+   "dblp": [
+    "73/6353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roxana-girju-dblphgxbagd",
+   "name": "Roxana Girju",
+   "aliases": [],
+   "dblp": [
+    "76/1063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sanja-fidler-dblpaixggah",
+   "name": "Sanja Fidler",
+   "aliases": [],
+   "dblp": [
+    "08/6607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sinisa-todorovic-dblpabxgijc",
+   "name": "Sinisa Todorovic",
+   "aliases": [],
+   "dblp": [
+    "01/6892"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stuart-geman-dblphhxgijf",
+   "name": "Stuart Geman",
+   "aliases": [],
+   "dblp": [
+    "77/6895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sven-j-dickinson-dblpdxsvenjdickinson",
+   "name": "Sven J. Dickinson",
+   "aliases": [],
+   "dblp": [
+    "d/SvenJDickinson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianfu-wu-dblpaixebeiyd",
+   "name": "Tianfu Wu",
+   "aliases": [],
+   "dblp": [
+    "08/4148-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vinay-d-shet-dblpehxeiaa",
+   "name": "Vinay D. Shet",
+   "aliases": [],
+   "dblp": [
+    "47/4800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:visvanathan-ramesh-dblpabxejag",
+   "name": "Visvanathan Ramesh",
+   "aliases": [],
+   "dblp": [
+    "01/4906"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiong-yang-dblpadxecfa",
+   "name": "Xiong Yang",
+   "aliases": [],
+   "dblp": [
+    "03/4250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yingbo-zhou-dblphcxigbeyc",
+   "name": "Yingbo Zhou",
+   "aliases": [],
+   "dblp": [
+    "72/8614-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+   "name": "Yoshihiko Gotoh",
+   "aliases": [],
+   "dblp": [
+    "52/6271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhangzhang-si-dblpibxgdgd",
+   "name": "Zhangzhang Si",
+   "aliases": [],
+   "dblp": [
+    "81/6363"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sig2009:000",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Generative hierarchical models for image analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stuart-geman-dblphhxgijf",
+     "as_printed": "Stuart Geman"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:001",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Learning a hierarchical compositional representation of multiple object classes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ales-leonardis-dblplxalesleonardis",
+     "as_printed": "Ales Leonardis"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:002",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A bottom-up and top-down optimization framework for learning a compositional hierarchy of object classes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sanja-fidler-dblpaixggah",
+     "as_printed": "Sanja Fidler"
+    },
+    {
+     "id": "name:marko-boben-dblphbxgjbc",
+     "as_printed": "Marko Boben"
+    },
+    {
+     "id": "name:ales-leonardis-dblplxalesleonardis",
+     "as_printed": "Ales Leonardis"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:003",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Is there a general structure for grammars?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-mumford-dblphcxcah",
+     "as_printed": "David Mumford"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:004",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Recursive compositional models: Representation, learning, and inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:long-zhu-dblpzxlongzhu",
+     "as_printed": "Long Zhu"
+    },
+    {
+     "id": "name:alan-l-yuille-dblpyxalanlyuille",
+     "as_printed": "Alan L. Yuille"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:005",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Inference and learning with hierarchical compositional models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:iasonas-kokkinos-dblpcbxejcc",
+     "as_printed": "Iasonas Kokkinos"
+    },
+    {
+     "id": "name:alan-l-yuille-dblpyxalanlyuille",
+     "as_printed": "Alan L. Yuille"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:006",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Predicate logic based image grammars for complex pattern recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vinay-d-shet-dblpehxeiaa",
+     "as_printed": "Vinay D. Shet"
+    },
+    {
+     "id": "name:maneesh-singh-dblpcgdxjcafyb",
+     "as_printed": "Maneesh Singh"
+    },
+    {
+     "id": "name:claus-bahlmann-dblpbhxbhei",
+     "as_printed": "Claus Bahlmann"
+    },
+    {
+     "id": "name:visvanathan-ramesh-dblpabxejag",
+     "as_printed": "Visvanathan Ramesh"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:007",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Image parsing with stochastic grammar: The Lotus Hill dataset and inference scheme",
+   "session": "",
+   "people": [
+    {
+     "id": "name:benjamin-z-yao-dblpbdexhbgc",
+     "as_printed": "Benjamin Z. Yao"
+    },
+    {
+     "id": "name:xiong-yang-dblpadxecfa",
+     "as_printed": "Xiong Yang"
+    },
+    {
+     "id": "name:tianfu-wu-dblpaixebeiyd",
+     "as_printed": "Tianfu Wu"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:008",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A syntax for image understanding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:narendra-ahuja-dblpdaxdfhc",
+     "as_printed": "Narendra Ahuja"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:009",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Stochastic representation and recognition of high-level group activities: Describing structural uncertainties in human activities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-s-ryoo-dblprxmichaelsryoo",
+     "as_printed": "Michael S. Ryoo"
+    },
+    {
+     "id": "name:jake-k-aggarwal-dblpaxjakekaggarwal",
+     "as_printed": "Jake K. Aggarwal"
+    }
+   ]
+  },
+  {
+   "id": "sig2009:010",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Beyond one-to-one feature correspondence: The need for many-to-many matching and image abstraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sven-j-dickinson-dblpdxsvenjdickinson",
+     "as_printed": "Sven J. Dickinson"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:000",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Modeling symmetries for stochastic structural recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:radim-tylecek-dblpcgxjcec",
+     "as_printed": "Radim Tylecek"
+    },
+    {
+     "id": "name:radim-sara-dblpfaxcchf",
+     "as_printed": "Radim Sára"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:001",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Human parsing using stochastic and-or grammars and rich appearances",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brandon-rothrock-dblpfaxija",
+     "as_printed": "Brandon Rothrock"
+    },
+    {
+     "id": "name:song-chun-zhu-dblpbaxbadbd",
+     "as_printed": "Song-Chun Zhu"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:002",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised learning of stochastic AND-OR templates for object modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhangzhang-si-dblpibxgdgd",
+     "as_printed": "Zhangzhang Si"
+    },
+    {
+     "id": "name:song-chun-zhu-dblpbaxbadbd",
+     "as_printed": "Song-Chun Zhu"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:003",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "An ontology for generating descriptions about natural outdoor scenes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ifeoma-nwogu-dblpjixdicc",
+     "as_printed": "Ifeoma Nwogu"
+    },
+    {
+     "id": "name:yingbo-zhou-dblphcxigbeyc",
+     "as_printed": "Yingbo Zhou"
+    },
+    {
+     "id": "name:christopher-brown-dblpidxfaahyb",
+     "as_printed": "Christopher Brown"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:004",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Towards coherent natural language description of video streams",
+   "session": "",
+   "people": [
+    {
+     "id": "name:muhammad-usman-ghani-khan-dblpgcxbahib",
+     "as_printed": "Muhammad Usman Ghani Khan"
+    },
+    {
+     "id": "name:lei-zhang-dblpjhxihae",
+     "as_printed": "Lei Zhang"
+    },
+    {
+     "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+     "as_printed": "Yoshihiko Gotoh"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:005",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Interactive learning of human activities using active video composition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-s-ryoo-dblprxmichaelsryoo",
+     "as_printed": "Michael S. Ryoo"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:006",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "PEL-CNF: Probabilistic event logic conjunctive normal form for video interpretation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joseph-selman-dblpabxjjii",
+     "as_printed": "Joseph Selman"
+    },
+    {
+     "id": "name:mohamed-r-amer-dblpihxbahhb",
+     "as_printed": "Mohamed R. Amer"
+    },
+    {
+     "id": "name:alan-fern-dblpejxghge",
+     "as_printed": "Alan Fern"
+    },
+    {
+     "id": "name:sinisa-todorovic-dblpabxgijc",
+     "as_printed": "Sinisa Todorovic"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:007",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "The evolution of stochastic grammars for representation and recognition of activities in videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rama-chellappa-dblpcxramachellappa",
+     "as_printed": "Rama Chellappa"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:008",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Sum-product networks: A new deep architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hoifung-poon-dblphixegaj",
+     "as_printed": "Hoifung Poon"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:009",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Object detection grammars",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pedro-f-felzenszwalb-dblphcxfcjb",
+     "as_printed": "Pedro F. Felzenszwalb"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:010",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Information theoretic methods for learning generative models for relational structures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:edwin-r-hancock-dblphxedwinrhancock",
+     "as_printed": "Edwin R. Hancock"
+    },
+    {
+     "id": "name:lin-han-dblpbfxdeif",
+     "as_printed": "Lin Han"
+    },
+    {
+     "id": "name:richard-c-wilson-dblphdxgdfd",
+     "as_printed": "Richard C. Wilson"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:011",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Learning and the language of thought",
+   "session": "",
+   "people": [
+    {
+     "id": "name:noah-d-goodman-dblpjgxbcbg",
+     "as_printed": "Noah D. Goodman"
+    }
+   ]
+  },
+  {
+   "id": "sig2011:012",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Stochastic models for semantic parsing, multi-faceted topic discovery, and causal event inference: Perspectives from natural language processing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roxana-girju-dblphgxbagd",
+     "as_printed": "Roxana Girju"
+    }
+   ]
+  }
+ ]
+}

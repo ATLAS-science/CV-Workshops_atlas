@@ -1,0 +1,26 @@
+# CVRSUAD 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
+Fusing Geometry and Appearance for Road Segmentation | Gong Cheng {Gong Cheng Dblpgjxbcbfyh}; Yiming Qian {Yiming Qian Dblpgfxhihj}; James H. Elder {James H. Elder Dblpcbxcjhh}
+Distantly Supervised Road Segmentation | Satoshi Tsutsui {Satoshi Tsutsui Dblpbjixagea}; Shunta Saito {Shunta Saito Dblpbhexhaeh}; Tommi Kerola {Tommi Kerola Dblpbdgxhihd}
+Detecting Nonexistent Pedestrians | Jui-Ting Chien {Jui-Ting Chien Dblpbcgxebbb}; Chia-Jung Chou {Chia-Jung Chou Dblpcadxjbbh}; Ding-Jie Chen {Ding-Jie Chen Dblpbcdxcjfj}; Hwann-Tzong Chen {Hwann-Tzong Chen Dblphexcdeb}
+Improving a Real-Time Object Detector with Compact Temporal Information | Martin Ahrnbom {Martin Ahrnbom Dblpbjbxjeae}; Morten Borno Jensen {Morten Borno Jensen Dblpbfexjagf}; Kalle Åström {Kalle Åström Dblpefxcajh}; Mikael G. Nilsson {Mikael G. Nilsson Dblpbhaxjaeb}; Håkan Ardö {Håkan Ardö Dblpjjxdidg}; Thomas B. Moeslund {Thomas B. Moeslund Dblpbcxghib}
+Real-Time Category-Based and General Obstacle Detection for Autonomous Driving | Noa Garnett {Noa Garnett Dblpbhjxgbhc}; Shai Silberstein {Shai Silberstein Dblpbdfxejcg}; Shaul Oron {Shaul Oron Dblpbbhxehgj}; Ethan Fetaya {Ethan Fetaya Dblpabxbaaeg}; Uri Verner {Uri Verner Dblpjhxjhah}; Ariel Ayash {Ariel Ayash Dblpcbdxebhh}; Vlad Goldner {Vlad Goldner Dblpcbdxdjhj}; Rafi Cohen {Rafi Cohen Dblpbcfxchci}; Kobi Horn {Kobi Horn Dblpcbdxebab}; Dan Levi {Dan Levi Dblpjjxdjdb}
+Are They Going to Cross? A Benchmark Dataset and Baseline for Pedestrian Crosswalk Behavior | Amir Rasouli {Amir Rasouli Dblpbefxhgeh}; Iuliia Kotseruba {Iuliia Kotseruba Dblpbigxibfj}; John K. Tsotsos {John K. Tsotsos Dblptxjohnktsotsos}
+Going Deeper: Autonomous Steering with Neural Memory Networks | Tharindu Fernando {Tharindu Fernando Dblpbjfxficd}; Simon Denman {Simon Denman Dblpggxchfi}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}; Clinton Fookes {Clinton Fookes Dblpadxffcj}
+Fast Vehicle Detector for Autonomous Driving | Che-Tsung Lin {Che-Tsung Lin Dblpbbjxdjfj}; Patrisia Sherryl Santoso {Patrisia Sherryl Santoso Dblpcbdxeajj}; Shu-Ping Chen {Shu-Ping Chen Dblpbdaxghga}; Hung-Jin Lin {Hung-Jin Lin Dblpcbdxdjge}; Shang-Hong Lai {Shang-Hong Lai Dblpchxghj}
+Large Scale Labelled Video Data Augmentation for Semantic Segmentation in Driving Scenarios | Ignas Budvytis {Ignas Budvytis Dblpaixijdj}; Patrick Sauer {Patrick Sauer Dblpijxijdi}; Thomas Roddick {Thomas Roddick Dblpcbdxebic}; Kesar Breen {Kesar Breen Dblpcbdxdjhc}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Ladder-Style DenseNets for Semantic Segmentation of Large Natural Images | Josip Krapac {Josip Krapac Dblphdxghea}; Ivan Kreso {Ivan Kreso Dblpbdgxfhbi}; Sinisa Segvic {Sinisa Segvic Dblpecxdchf}
+Risky Region Localization with Point Supervision | Kazuki Kozuka {Kazuki Kozuka Dblpdfxfagc}; Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh}
+HyKo: A Spectral Dataset for Scene Understanding | Christian Winkens {Christian Winkens Dblpfjxbaddg}; Florian Sattler {Florian Sattler Dblpcaaxacij}; Veronika Adams {Veronika Adams Dblpcbdxeach}; Dietrich Paulus {Dietrich Paulus Dblppxdietrichpaulus}
+Eliminating the Observer Effect: Shadow Removal in Orthomosaics of the Road Network | Supannee Tanathong {Supannee Tanathong Dblpbbhxhaic}; William A. P. Smith {William A. P. Smith Dblpiexbbcb}; Stephen Remde {Stephen Remde Dblphbxeifh}
+@session Talks and panels |
+@invited Direct Methods for 3D Reconstruction & Visual SLAM With Applications to Autonomous Systems | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+@invited Invited talk | Erik Rosen
+@invited Towards a Comprehensive Super-Pixel Representation of Traffic Scene Images | Uwe Franke {Uwe Franke Dblpfgxcaif}
+@invited Invited talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@invited Training Models for Road Scene Understanding With Automated Ground Truth | Dan Levi {Dan Levi Dblpjjxdjdb}
+@session Organizers |
+@talk Organizing committee | Fredrik Kahl {Fredrik Kahl Dblpabxhabd} [organizer]; Bart Nabbe {Bart Nabbe Dblpjbxccdg} [organizer]; Mathieu Salzmann {Mathieu Salzmann Dblpbixefdd} [organizer]; Lars Petersson {Lars Petersson Dblpbixfeif} [organizer]; José M. Álvarez {Jose Alvarez Dblpfjxghad} [organizer]

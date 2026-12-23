@@ -17,23 +17,65 @@ edition,year,kind,title,people,session,track,programme
 1,2016,paper,Monocular Surface Reconstruction Using 3D Deformable Part Models,Stefan Kinauer; Maxim Berman; Iasonas Kokkinos,,,gmdl2016.txt
 1,2016,session,Organizers,,,,gmdl2016.txt
 1,2016,talk,Organizing committee,Emanuele Rodolà (organizer); Jonathan Masci (organizer); Pierre Vandergheynst (organizer); Sanja Fidler (organizer); Xiaowei Zhou (organizer); Kostas Daniilidis (organizer),Organizers,,gmdl2016.txt
-2,2018,paper,Scene Coordinate Regression with Angle-Based Reprojection Loss for Camera Relocalization,Xiaotian Li; Juha Ylioinas; Jakob Verbeek; Juho Kannala,,,gmdl2018.txt
-2,2018,paper,Deep Normal Estimation for Automatic Shading of Hand-Drawn Characters,Matis Hudon; Mairéad Grogan; Rafael Pagés; Aljosa Smolic,,,gmdl2018.txt
-2,2018,paper,3D Surface Reconstruction by Pointillism,Olivia Wiles; Andrew Zisserman,,,gmdl2018.txt
-2,2018,paper,Detecting Parallel-Moving Objects in the Monocular Case Employing CNN Depth Maps,Nolang Fanani; Matthias Ochs; Rudolf Mester,,,gmdl2018.txt
-2,2018,paper,Object Pose Estimation from Monocular Image Using Multi-view Keypoint Correspondence,Jogendra Nath Kundu; M. V. Rahul; Aditya Ganeshan; R. Venkatesh Babu,,,gmdl2018.txt
-2,2018,paper,3DContextNet: K-d Tree Guided Hierarchical Learning of Point Clouds Using Local and Global Contextual Cues,Wei Zeng; Theo Gevers,,,gmdl2018.txt
-2,2018,paper,Evaluation of CNN-Based Single-Image Depth Estimation Methods,Tobias Koch; Lukas Liebel; Friedrich Fraundorfer; Marco Körner,,,gmdl2018.txt
-2,2018,paper,A Simple Approach to Intrinsic Correspondence Learning on Unstructured 3D Meshes,Isaak Lim; Alexander Dielen; Marcel Campen; Leif Kobbelt,,,gmdl2018.txt
-2,2018,paper,Learning Structure-from-Motion from Motion,Clément Pinard; Laure Chevalley; Antoine Manzanera; David Filliat,,,gmdl2018.txt
-2,2018,paper,Learning Spectral Transform Network on 3D Surface for Non-rigid Shape Analysis,Ruixuan Yu; Jian Sun; Huibin Li,,,gmdl2018.txt
-2,2018,paper,Know What Your Neighbors Do: 3D Semantic Segmentation of Point Clouds,Francis Engelmann; Theodora Kontogianni; Jonas Schult; Bastian Leibe,,,gmdl2018.txt
-2,2018,paper,Deep Learning for Multi-path Error Removal in ToF Sensors,Gianluca Agresti; Pietro Zanuttigh,,,gmdl2018.txt
-2,2018,paper,PosIX-GAN: Generating Multiple Poses Using GAN for Pose-Invariant Face Recognition,Avishek Bhattacharjee; Samik Banerjee; Sukhendu Das,,,gmdl2018.txt
-2,2018,paper,Semi-supervised Semantic Matching,Zakaria Laskar; Juho Kannala,,,gmdl2018.txt
-2,2018,paper,Multi-kernel Diffusion CNNs for Graph-Based Learning on Point Clouds,Lasse Hansen; Jasper Diesel; Mattias P. Heinrich,,,gmdl2018.txt
-2,2018,paper,Attaining Human-Level Performance with Atlas Location Autocontext for Anatomical Landmark Detection in 3D CT Data,Alison Q. O'Neil; Antanas Kascenas; Joseph Henry; Daniel Wyeth; Matthew Shepherd; Erin Beveridge; Lauren Clunie; Carrie Sansom; Evelina Seduikyte; Keith Muir; Ian Poole,,,gmdl2018.txt
-2,2018,paper,Deep Fundamental Matrix Estimation Without Correspondences,Omid Poursaeed; Guandao Yang; Aditya Prakash; Qiuren Fang; Hanqing Jiang; Bharath Hariharan; Serge J. Belongie,,,gmdl2018.txt
-2,2018,paper,High Quality Facial Surface and Texture Synthesis via Generative Adversarial Networks,Ron Slossberg; Gil Shamai; Ron Kimmel,,,gmdl2018.txt
-2,2018,session,Organizers,,,,gmdl2018.txt
-2,2018,talk,Organizing committee,Xiaowei Zhou (organizer); Emanuele Rodolà (organizer); Jonathan Masci (organizer); Konstantinos G. Derpanis (organizer),Organizers,,gmdl2018.txt
+2,2017,paper,Semantic Texture for Robust Dense Tracking,Jan Czarnowski; Stefan Leutenegger; Andrew J. Davison,,,gmdl2017.txt
+2,2017,paper,Graph-Based Classification of Omnidirectional Images,Pascal Frossard; Renata Khasanova,,,gmdl2017.txt
+2,2017,paper,Image-Based Localization Using Hourglass Networks,Iaroslav Melekhov; Juha Ylioinas; Juho Kannala; Esa Rahtu,,,gmdl2017.txt
+2,2017,paper,Cascade Residual Learning: A Two-Stage Convolutional Neural Network for Stereo Matching,Jiahao Pang; Wenxiu Sun; Jimmy S. J. Ren; Chengxi Yang; Qiong Yan,,,gmdl2017.txt
+2,2017,paper,RGB-D Object Recognition Using Deep Convolutional Neural Networks,Saman Zia; Buket Yüksel; Deniz Yuret; Yucel Yemez,,,gmdl2017.txt
+2,2017,paper,3D Morphable Models as Spatial Transformer Networks,Anil Bas; Patrik Huber; William A. P. Smith; Muhammad Awais; Josef Kittler,,,gmdl2017.txt
+2,2017,paper,Homography Estimation from Image Pairs with Hierarchical Convolutional Networks,Nathalie Japkowicz; Farzan Erlik Nowruzi; Robert Laganière,,,gmdl2017.txt
+2,2017,paper,3D Scene Mesh from CNN Depth Predictions and Sparse Monocular SLAM,Tomoyuki Mukasa; Jiu Xu; Björn Stenger,,,gmdl2017.txt
+2,2017,paper,Camera Relocalization by Computing Pairwise Relative Poses Using Convolutional Neural Network,Zakaria Laskar; Iaroslav Melekhov; Surya Kalia; Juho Kannala,,,gmdl2017.txt
+2,2017,paper,Scaling CNNs for High Resolution Volumetric Reconstruction from a Single Image,Adrian Johnston; Ravi Garg; Gustavo Carneiro; Ian D. Reid,,,gmdl2017.txt
+2,2017,paper,Vision-as-Inverse-Graphics: Obtaining a Rich 3D Explanation of a Scene from a Single Image,Lukasz Romaszko; Christopher K. I. Williams; Pol Moreno; Pushmeet Kohli,,,gmdl2017.txt
+2,2017,session,Talks and panels,,,,gmdl2017.txt
+2,2017,invited,Deep Learning for Robot Perception,Jana Kosecka,Talks and panels,,gmdl2017.txt
+2,2017,invited,Structured Visual Dynamics Models for Robot Manipulation,Dieter Fox; Arunkumar Byravan,Talks and panels,,gmdl2017.txt
+2,2017,invited,Generative Modeling With Optimal Transport,Marco Cuturi,Talks and panels,,gmdl2017.txt
+2,2017,invited,Invited talk,Thomas Brox,Talks and panels,,gmdl2017.txt
+2,2017,invited,Has End-To-End Deep Learning Killed Geometry or Can We Do Better?,Alex Kendall,Talks and panels,,gmdl2017.txt
+2,2017,invited,Multi-View Convolutional Networks for Shape Analysis and Synthesis,Vangelis Kalogerakis,Talks and panels,,gmdl2017.txt
+2,2017,invited,Learning to Generate 3D Shapes by Geometric Part Assembly,Hao Su,Talks and panels,,gmdl2017.txt
+2,2017,invited,Cross-Modal Analysis for Factorizing Shape and Appearance Variations,Niloy J. Mitra,Talks and panels,,gmdl2017.txt
+2,2017,invited,Joint 2D and 3D Human Pose Estimation From a Single Image,Lourdes Agapito,Talks and panels,,gmdl2017.txt
+2,2017,session,Organizers,,,,gmdl2017.txt
+2,2017,talk,Organizing committee,Xiaowei Zhou (organizer); Emanuele Rodolà (organizer); Jonathan Masci (organizer); Sanja Fidler (organizer); Michael Bronstein (organizer); Pierre Vandergheynst (organizer); Kostas Daniilidis (organizer),Organizers,,gmdl2017.txt
+3,2018,paper,Scene Coordinate Regression with Angle-Based Reprojection Loss for Camera Relocalization,Xiaotian Li; Juha Ylioinas; Jakob Verbeek; Juho Kannala,,,gmdl2018.txt
+3,2018,paper,Deep Normal Estimation for Automatic Shading of Hand-Drawn Characters,Matis Hudon; Mairéad Grogan; Rafael Pagés; Aljosa Smolic,,,gmdl2018.txt
+3,2018,paper,3D Surface Reconstruction by Pointillism,Olivia Wiles; Andrew Zisserman,,,gmdl2018.txt
+3,2018,paper,Detecting Parallel-Moving Objects in the Monocular Case Employing CNN Depth Maps,Nolang Fanani; Matthias Ochs; Rudolf Mester,,,gmdl2018.txt
+3,2018,paper,Object Pose Estimation from Monocular Image Using Multi-view Keypoint Correspondence,Jogendra Nath Kundu; M. V. Rahul; Aditya Ganeshan; R. Venkatesh Babu,,,gmdl2018.txt
+3,2018,paper,3DContextNet: K-d Tree Guided Hierarchical Learning of Point Clouds Using Local and Global Contextual Cues,Wei Zeng; Theo Gevers,,,gmdl2018.txt
+3,2018,paper,Evaluation of CNN-Based Single-Image Depth Estimation Methods,Tobias Koch; Lukas Liebel; Friedrich Fraundorfer; Marco Körner,,,gmdl2018.txt
+3,2018,paper,A Simple Approach to Intrinsic Correspondence Learning on Unstructured 3D Meshes,Isaak Lim; Alexander Dielen; Marcel Campen; Leif Kobbelt,,,gmdl2018.txt
+3,2018,paper,Learning Structure-from-Motion from Motion,Clément Pinard; Laure Chevalley; Antoine Manzanera; David Filliat,,,gmdl2018.txt
+3,2018,paper,Learning Spectral Transform Network on 3D Surface for Non-rigid Shape Analysis,Ruixuan Yu; Jian Sun; Huibin Li,,,gmdl2018.txt
+3,2018,paper,Know What Your Neighbors Do: 3D Semantic Segmentation of Point Clouds,Francis Engelmann; Theodora Kontogianni; Jonas Schult; Bastian Leibe,,,gmdl2018.txt
+3,2018,paper,Deep Learning for Multi-path Error Removal in ToF Sensors,Gianluca Agresti; Pietro Zanuttigh,,,gmdl2018.txt
+3,2018,paper,PosIX-GAN: Generating Multiple Poses Using GAN for Pose-Invariant Face Recognition,Avishek Bhattacharjee; Samik Banerjee; Sukhendu Das,,,gmdl2018.txt
+3,2018,paper,Semi-supervised Semantic Matching,Zakaria Laskar; Juho Kannala,,,gmdl2018.txt
+3,2018,paper,Multi-kernel Diffusion CNNs for Graph-Based Learning on Point Clouds,Lasse Hansen; Jasper Diesel; Mattias P. Heinrich,,,gmdl2018.txt
+3,2018,paper,Attaining Human-Level Performance with Atlas Location Autocontext for Anatomical Landmark Detection in 3D CT Data,Alison Q. O'Neil; Antanas Kascenas; Joseph Henry; Daniel Wyeth; Matthew Shepherd; Erin Beveridge; Lauren Clunie; Carrie Sansom; Evelina Seduikyte; Keith Muir; Ian Poole,,,gmdl2018.txt
+3,2018,paper,Deep Fundamental Matrix Estimation Without Correspondences,Omid Poursaeed; Guandao Yang; Aditya Prakash; Qiuren Fang; Hanqing Jiang; Bharath Hariharan; Serge J. Belongie,,,gmdl2018.txt
+3,2018,paper,High Quality Facial Surface and Texture Synthesis via Generative Adversarial Networks,Ron Slossberg; Gil Shamai; Ron Kimmel,,,gmdl2018.txt
+3,2018,session,Organizers,,,,gmdl2018.txt
+3,2018,talk,Organizing committee,Xiaowei Zhou (organizer); Emanuele Rodolà (organizer); Jonathan Masci (organizer); Konstantinos G. Derpanis (organizer),Organizers,,gmdl2018.txt
+4,2019,paper,A Decoder-Free Approach for Unsupervised Clustering and Manifold Learning with Random Triplet Mining,Oliver Nina; Jamison Moody; Clarissa Milligan,,,gmdl2019.txt
+4,2019,paper,Multi-View PointNet for 3D Scene Understanding,Maximilian Jaritz; Jiayuan Gu; Hao Su,,,gmdl2019.txt
+4,2019,paper,Parametric Human Shape Reconstruction via Bidirectional Silhouette Guidance,Shuang Sun; Chen Li; Zhenhua Guo; Yu-Wing Tai,,,gmdl2019.txt
+4,2019,paper,Auto-Encoding Meshes of any Topology with the Current-Splatting and Exponentiation Layers,Alexandre Bône; Olivier Colliot; Stanley Durrleman,,,gmdl2019.txt
+4,2019,paper,Generalizing Monocular 3D Human Pose Estimation in the Wild,Luyang Wang; Yan Chen; Zhenhua Guo; Keyuan Qian; Mude Lin; Hongsheng Li; Jimmy S. J. Ren,,,gmdl2019.txt
+4,2019,paper,Patch-Based Reconstruction of a Textureless Deformable 3D Surface from a Single RGB Image,Aggeliki Tsoli; Antonis A. Argyros,,,gmdl2019.txt
+4,2019,paper,Self-Supervised Learning of Depth and Motion Under Photometric Inconsistency,Tianwei Shen; Lei Zhou; Zixin Luo; Yao Yao; Shiwei Li; Jiahui Zhang; Tian Fang; Long Quan,,,gmdl2019.txt
+4,2019,paper,Lifting AutoEncoders: Unsupervised Learning of a Fully-Disentangled 3D Morphable Model Using Deep Non-Rigid Structure From Motion,Mihir Sahasrabudhe; Zhixin Shu; Edward Bartrum; Riza Alp Güler; Dimitris Samaras; Iasonas Kokkinos,,,gmdl2019.txt
+4,2019,paper,Floors are Flat: Leveraging Semantics for Real-Time Surface Normal Prediction,Steven Hickson; Karthik Raveendran; Alireza Fathi; Kevin Murphy; Irfan A. Essa,,,gmdl2019.txt
+4,2019,paper,Hyperparameter-Free Losses for Model-Based Monocular Reconstruction,Eduard Ramon; Guillermo Ruiz; Thomas Batard; Xavier Giró-i-Nieto,,,gmdl2019.txt
+4,2019,paper,Momen^et: Flavor the Moments in Learning to Classify Shapes,Mor Joseph-Rivlin; Alon Zvirin; Ron Kimmel,,,gmdl2019.txt
+4,2019,paper,A Geometric Approach to Obtain a Bird's Eye View From an Image,Syed Ammar Abbas; Andrew Zisserman,,,gmdl2019.txt
+4,2019,paper,Rethinking Task and Metrics of Instance Segmentation on 3D Point Clouds,Kosuke Arase; Yusuke Mukuta; Tatsuya Harada,,,gmdl2019.txt
+4,2019,paper,Render4Completion: Synthesizing Multi-View Depth Maps for 3D Shape Completion,Tao Hu; Zhizhong Han; Abhinav Shrivastava; Matthias Zwicker,,,gmdl2019.txt
+4,2019,paper,Residual Attention Graph Convolutional Network for Geometric 3D Scene Classification,Albert Mosella-Montoro; Javier Ruiz Hidalgo,,,gmdl2019.txt
+4,2019,paper,Learning to Reconstruct Symmetric Shapes using Planar Parameterization of 3D Surface,Hardik Jain; Manuel Wöllhaf; Olaf Hellwich,,,gmdl2019.txt
+4,2019,paper,SpiralNet++: A Fast and Highly Efficient Mesh Convolution Operator,Shunwang Gong; Lei Chen; Michael Bronstein; Stefanos Zafeiriou,,,gmdl2019.txt
+4,2019,session,Organizers,,,,gmdl2019.txt
+4,2019,talk,Organizing committee,Xiaowei Zhou (organizer); Konstantinos G. Derpanis (organizer); Emanuele Rodolà (organizer); Jonathan Masci (organizer); Michael Bronstein (organizer); Kostas Daniilidis (organizer),Organizers,,gmdl2019.txt

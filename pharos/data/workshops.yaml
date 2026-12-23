@@ -10,5 +10,7 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/DEF-AI-MIA", program: "pharos2024.txt", checked: true, host: cvpr}
-- {n: 2, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/PHAROS-AIF-MIH", program: "pharos2026.txt", checked: true, host: cvpr}
+- {n: 1, year: 2021, dates: "October 10-17, 2021", place: "online (planned in Montreal, Canada)", web: "https://openaccess.thecvf.com/ICCV2021_workshops/MIA-COV19D", program: "pharos2021.txt", checked: true, host: iccv}
+- {n: 2, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/DEF-AI-MIA", program: "pharos2024.txt", checked: true, host: cvpr}
+- {n: 3, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025_workshops/PHAROS-AFE-AIMI", program: "pharos2025.txt", checked: true, host: iccv}
+- {n: 4, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/PHAROS-AIF-MIH", program: "pharos2026.txt", checked: true, host: cvpr}

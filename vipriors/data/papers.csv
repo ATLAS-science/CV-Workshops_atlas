@@ -13,11 +13,38 @@ edition,year,kind,title,people,session,track,programme
 1,2020,paper,A Visual Inductive Priors Framework for Data-Efficient Image Classification,Pengfei Sun; Xuan Jin; Wei Su; Yuan He; Hui Xue; Quan Lu,,,vipriors2020.txt
 1,2020,session,Organizers,,,,vipriors2020.txt
 1,2020,talk,Organizing committee,Jan C. van Gemert (organizer); Robert-Jan Bruintjes (organizer); Attila Lengyel (organizer); Osman Semih Kayhan (organizer); Marcos Baptista Ríos (organizer); Anton van den Hengel (organizer),Organizers,,vipriors2020.txt
-2,2022,paper,SKDCGN: Source-free Knowledge Distillation of Counterfactual Generative Networks Using cGANs,Sameer Ambekar; Matteo Tafuro; Ankit Ankit; Diego van der Mast; Mark Alence; Christos Athanasiadis,,,vipriors2022.txt
-2,2022,paper,C-3PO: Towards Rotation Equivariant Feature Detection and Description,Piyush Bagad; Floor Eijkelboom; Mark Fokkema; Danilo de Goede; Paul Hilders; Miltiadis Kofinas,,,vipriors2022.txt
-2,2022,paper,Towards Flexible Inductive Bias via Progressive Reparameterization Scheduling,Yunsung Lee; Gyuseong Lee; Kwangrok Ryoo; Hyojun Go; Jihye Park; Seungryong Kim,,,vipriors2022.txt
-2,2022,paper,Zero-Shot Image Enhancement with Renovated Laplacian Pyramid,Shunsuke Takao,,,vipriors2022.txt
-2,2022,paper,Beyond a Video Frame Interpolator: A Space Decoupled Learning Approach to Continuous Image Transition,Tao Yang; Peiran Ren; Xuansong Xie; Xian-Sheng Hua; Lei Zhang,,,vipriors2022.txt
-2,2022,paper,Diversified Dynamic Routing for Vision Tasks,Botos Csaba; Adel Bibi; Yanwei Li; Philip H. S. Torr; Ser-Nam Lim,,,vipriors2022.txt
-2,2022,session,Organizers,,,,vipriors2022.txt
-2,2022,talk,Organizing committee,Jan C. van Gemert (organizer); Nergis Tömen (organizer); Ekin Dogus Cubuk (organizer); Robert-Jan Bruintjes (organizer); Attila Lengyel (organizer); Osman Semih Kayhan (organizer); Marcos Baptista Ríos (organizer); Lorenzo Brigato (organizer),Organizers,,vipriors2022.txt
+2,2021,paper,LSD-C: Linearly Separable Deep Clusters,Sylvestre-Alvise Rebuffi; Sébastien Ehrhardt; Kai Han; Andrea Vedaldi; Andrew Zisserman,,,vipriors2021.txt
+2,2021,paper,Multimodal Continuous Visual Attention Mechanisms,António Farinhas; André F. T. Martins; Pedro M. Q. Aguiar,,,vipriors2021.txt
+2,2021,paper,Self-supervised Visual Attribute Learning for Fashion Compatibility,Donghyun Kim; Kuniaki Saito; Samarth Mishra; Stan Sclaroff; Kate Saenko; Bryan A. Plummer,,,vipriors2021.txt
+2,2021,paper,Few-shot Learning with Online Self-Distillation,Sihan Liu; Yue Wang,,,vipriors2021.txt
+2,2021,paper,Tune It or Don't Use It: Benchmarking Data-Efficient Image Classification,Lorenzo Brigato; Björn Barz; Luca Iocchi; Joachim Denzler,,,vipriors2021.txt
+2,2021,paper,Relational Prior for Multi-Object Tracking,Artem Moskalev; Ivan Sosnovik; Arnold W. M. Smeulders,,,vipriors2021.txt
+2,2021,paper,Predictive Coding with Topographic Variational Autoencoders,T. Anderson Keller; Max Welling,,,vipriors2021.txt
+2,2021,paper,How to Transform Kernels for Scale-Convolutions,Ivan Sosnovik; Artem Moskalev; Arnold W. M. Smeulders,,,vipriors2021.txt
+2,2021,paper,ScatSimCLR: self-supervised contrastive learning with pretext task regularization for small-scale datasets,Vitaliy Kinakh; Olga Taran; Svyatoslav Voloshynovskiy,,,vipriors2021.txt
+2,2021,paper,Deep Manifold Prior,Matheus Gadelha; Rui Wang; Subhransu Maji,,,vipriors2021.txt
+3,2022,paper,SKDCGN: Source-free Knowledge Distillation of Counterfactual Generative Networks Using cGANs,Sameer Ambekar; Matteo Tafuro; Ankit Ankit; Diego van der Mast; Mark Alence; Christos Athanasiadis,,,vipriors2022.txt
+3,2022,paper,C-3PO: Towards Rotation Equivariant Feature Detection and Description,Piyush Bagad; Floor Eijkelboom; Mark Fokkema; Danilo de Goede; Paul Hilders; Miltiadis Kofinas,,,vipriors2022.txt
+3,2022,paper,Towards Flexible Inductive Bias via Progressive Reparameterization Scheduling,Yunsung Lee; Gyuseong Lee; Kwangrok Ryoo; Hyojun Go; Jihye Park; Seungryong Kim,,,vipriors2022.txt
+3,2022,paper,Zero-Shot Image Enhancement with Renovated Laplacian Pyramid,Shunsuke Takao,,,vipriors2022.txt
+3,2022,paper,Beyond a Video Frame Interpolator: A Space Decoupled Learning Approach to Continuous Image Transition,Tao Yang; Peiran Ren; Xuansong Xie; Xian-Sheng Hua; Lei Zhang,,,vipriors2022.txt
+3,2022,paper,Diversified Dynamic Routing for Vision Tasks,Botos Csaba; Adel Bibi; Yanwei Li; Philip H. S. Torr; Ser-Nam Lim,,,vipriors2022.txt
+3,2022,session,Organizers,,,,vipriors2022.txt
+3,2022,talk,Organizing committee,Jan C. van Gemert (organizer); Nergis Tömen (organizer); Ekin Dogus Cubuk (organizer); Robert-Jan Bruintjes (organizer); Attila Lengyel (organizer); Osman Semih Kayhan (organizer); Marcos Baptista Ríos (organizer); Lorenzo Brigato (organizer),Organizers,,vipriors2022.txt
+4,2023,paper,Padding Aware Neurons,Dario Garcia-Gasulla; Victor Gimenez-Abalos; Pablo Agustin Martin-Torres,,,vipriors2023.txt
+4,2023,paper,Geometric Superpixel Representations for Efficient Image Classification with Graph Neural Networks,Radu A. Cosma; Lukas Knobel; Putri A. van der Linden; David M. Knigge; Erik J. Bekkers,,,vipriors2023.txt
+4,2023,paper,Using and Abusing Equivariance,Tom Edixhoven; Attila Lengyel; Jan C. van Gemert,,,vipriors2023.txt
+4,2023,paper,DFM-X: Augmentation by Leveraging Prior Knowledge of Shortcut Learning,Shunxin Wang; Christoph Brune; Raymond N. J. Veldhuis; Nicola Strisciuglio,,,vipriors2023.txt
+4,2023,paper,No Data Augmentation? Alternative Regularizations for Effective Training on Small Datasets,Lorenzo Brigato; Stavroula G. Mougiakakou,,,vipriors2023.txt
+4,2023,paper,COSE: A Consistency-Sensitivity Metric for Saliency on Image Classification,Rangel Daroya; Aaron Sun; Subhransu Maji,,,vipriors2023.txt
+4,2023,paper,Video BagNet: short temporal receptive fields increase robustness in long-term action recognition,Ombretta Strafforello; Xin Liu; Klamer Schutte; Jan C. van Gemert,,,vipriors2023.txt
+4,2023,paper,PARTICLE: Part Discovery and Contrastive Learning for Fine-grained Recognition,Oindrila Saha; Subhransu Maji,,,vipriors2023.txt
+4,2023,paper,Self-supervised Learning of Contextualized Local Visual Embeddings,Thalles Silva; Hélio Pedrini; Adín Ramírez Rivera,,,vipriors2023.txt
+4,2023,paper,DeepVAT: A Self-Supervised Technique for Cluster Assessment in Image Datasets,Alokendu Mazumder; Tirthajit Baruah; Akash Kumar Singh; Pagadala Krishna Murthy; Vishwajeet Pattanaik; Punit Rathore,,,vipriors2023.txt
+4,2023,paper,RV-VAE: Integrating Random Variable Algebra into Variational Autoencoders,Vassilis C. Nicodemou; Iason Oikonomidis; Antonis A. Argyros,,,vipriors2023.txt
+4,2023,paper,Geometric Contrastive Learning,Yeskendir Koishekenov; Sharvaree P. Vadgama; Riccardo Valperga; Erik J. Bekkers,,,vipriors2023.txt
+4,2023,paper,Good Fences Make Good Neighbours,Imanol González Estepa; Jesús M. Rodríguez-de-Vera; Bhalaji Nagarajan; Petia Radeva,,,vipriors2023.txt
+4,2023,paper,Data Efficient Single Image Dehazing via Adversarial Auto-Augmentation and extended Atmospheric Scattering Model,Pranjay Shyam; Hyunjin Yoo,,,vipriors2023.txt
+4,2023,paper,Distilling Part-whole Hierarchical Knowledge from a Huge Pretrained Class Agnostic Segmentation Framework,Ahmed Radwan; Mohamed S. Shehata,,,vipriors2023.txt
+4,2023,paper,Logarithm-transform aided Gaussian Sampling for Few-Shot Learning,Vaibhav Ganatra,,,vipriors2023.txt
+4,2023,paper,InterAug: A Tuning-Free Augmentation Policy for Data-Efficient and Robust Object Detection,Kowshik Thopalli; Devi S; Jayaraman J. Thiagarajan,,,vipriors2023.txt

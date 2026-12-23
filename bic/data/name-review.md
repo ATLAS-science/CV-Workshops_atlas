@@ -22,3 +22,6 @@ None open.
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
 - Chang Chen (2020) / Chao Chen (2020)
+- Jianpin Chen (2024) / Jianxu Chen (2023)
+- Xiaofeng Liu (2018) / Xiaoyu Liu (2023)
+- David L. Richmond (2017) / David Richmond (2018)

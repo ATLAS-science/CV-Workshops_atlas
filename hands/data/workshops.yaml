@@ -12,6 +12,9 @@
 
 - {n: 1, year: 2015, dates: "June 7-12, 2015", place: "Boston, MA, USA", web: "https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W15", program: "hands2015.txt", checked: true, host: cvpr}
 - {n: 2, year: 2016, dates: "June 27-30, 2016", place: "Las Vegas, NV, USA", web: "https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W21", program: "hands2016.txt", checked: true, host: cvpr}
-- {n: 3, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11024-6", program: "hands2018.txt", checked: true, host: eccv}
-- {n: 4, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-91578-9", program: "hands2024.txt", checked: true, host: eccv}
-- {n: 5, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3054", program: "hands2026.txt", checked: true, host: eccv}
+- {n: 3, year: 2017, dates: "October 22-29, 2017", place: "Venice, Italy", web: "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W11", program: "hands2017.txt", checked: true, host: iccv}
+- {n: 4, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11024-6", program: "hands2018.txt", checked: true, host: eccv}
+- {n: 5, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_HANDS", program: "hands2019.txt", checked: true, host: iccv}
+- {n: 6, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-91578-9", program: "hands2024.txt", checked: true, host: eccv}
+- {n: 7, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025_workshops/HANDS", program: "hands2025.txt", checked: true, host: iccv}
+- {n: 8, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3054", program: "hands2026.txt", checked: true, host: eccv}

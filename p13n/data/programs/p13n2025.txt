@@ -1,0 +1,16 @@
+# P13N 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/P13N (which papers belong to the workshop; read 2026-12-23)
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+MINDiff: Mask-Integrated Negative Attention for Controlling Overfitting in Text-to-Image Personalization | Seulgi Jeong {Seulgi Jeong Dblpecdxgaie}; Jaeil Kim {Jaeil Kim Dblpbcxhgbi}
+Locally Controlled Face Aging with Latent Diffusion Models | Lais Isabelle Alves dos Santos {Lais Isabelle Alves dos Santos Dblpebdxhjha}; Julien Despois {Julien Despois Dblpbjaxidhg}; Thibaut Chauffier {Thibaut Chauffier Dblpebdxgjbb}; Sileye O. Ba {Sileye O. Ba Dblpadxcgja}; Giovanni Palma {Giovanni Palma Dblphdxhjia}
+Only-Style: Stylistic Consistency in Image Generation without Content Leakage | Tilemachos Aravanis {Tilemachos Aravanis Dblpebaxbgdh}; Panayiotis Paraskevas Filntisis {Panayiotis Paraskevas Filntisis Dblpcbaxbjch}; Petros Maragos {Petros Maragos Dblpccxeaad}; George Retsinas {George Retsinas Dblpbhbxfggj}
+Target Attribute Diffusion Models | William Loh {William Loh Dblphfxcdf}; Yanting Miao {Yanting Miao Dblpdidxidih}; Pascal Poupart {Pascal Poupart Dblpcgxcbcc}; Suraj Kothawade {Suraj Kothawade Dblpccaxdijg}
+Dual Orthogonal Guidance for Robust Diffusion-Based Handwritten Text Generation | Konstantina Nikolaidou {Konstantina Nikolaidou Dblpcjcxdggb}; George Retsinas {George Retsinas Dblpbhbxfggj}; Giorgos Sfikas {Giorgos Sfikas Dblpabxheh}; Silvia Cascianelli {Silvia Cascianelli Dblpbgexjdbj}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}; Marcus Liwicki {Marcus Liwicki Dblpcixbceh}
+UP-VTON: A Unified Virtual Try-On Framework Supporting Mask, Mask-Free, and Prompt-Driven Guidance | Youngjoo Jo {Youngjoo Jo Dblpbhhxdadi}; Minho Park {Minho Park Dblpdfxfibfyc}; Dong-oh Kang {Dong-oh Kang Dblpeaxgfbj}
+Tight Inversion: Image-Conditioned Inversion for Real Image Editing | Edo Kadosh {Edo Kadosh Dblpeaaxicja}; Nir Goren {Nir Goren Dblpbjfxjjcf}; Or Patashnik {Or Patashnik Dblpchbxicge}; Daniel Garibi {Daniel Garibi Dblpdecxjfag}; Daniel Cohen-Or {Daniel Cohen-Or Dblpcxdcohenor}
+MotionMatcher: Cinematic Motion Customization of Text-to-Video Diffusion Models via Motion Feature Matching | Yen-Siang Wu {Yen-Siang Wu Dblpeaaxehfi}; Chi-Pin Huang {Chi-Pin Huang Dblpdgcxcijj}; Fu-En Yang {Fu-En Yang Dblpcbixgcee}; Yu-Chiang Frank Wang {Yu-Chiang Frank Wang Dblpdaxbgja}
+Human Preference-Aligned Concept Customization Benchmark via Decomposed Evaluation | Reina Ishikawa {Reina Ishikawa Dblpcifxjehe}; Ryo Fujii {Ryo Fujii Dblpcexbbcdd}; Hideo Saito {Hideo Saito Dblpbcxgcbh}; Ryo Hachiuma {Ryo Hachiuma Dblpcaaxabhh}
+@session Organizers |
+@talk Organizing committee | Pinar Yanardag {Pinar Yanardag Dblpbdaxadee} [organizer]; Rinon Gal {Rinon Gal Dblpcebxjjbe} [organizer]; Daniel Cohen-Or {Daniel Cohen-Or Dblpcxdcohenor} [organizer]; Tuna Han Salih Meral {Tuna Han Salih Meral Dblpccdxbigj} [organizer]; Enis Simsar {Enis Simsar Dblpcehxihea} [organizer]; Nupur Kumari {Nupur Kumari Dblpcdaxdjhi} [organizer]; Aysegul Dundar {Aysegul Dundar Dblpbbjxeiff} [organizer]; Federico Tombari {Federico Tombari Dblpbgxdfdj} [organizer]

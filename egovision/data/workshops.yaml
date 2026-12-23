@@ -15,7 +15,10 @@
 - {n: 3, year: 2014, dates: "June 23-28, 2014", place: "Columbus, OH, USA", web: "https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W16", program: "egovision2014.txt", checked: true, host: cvpr}
 - {n: 4, year: 2016, dates: "June 27-30, 2016", place: "Las Vegas, NV, USA", web: "https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W13", program: "egovision2016cvpr.txt", checked: true, host: cvpr}
 - {n: 5, year: 2016, dates: "October 11-14, 2016", place: "Amsterdam, The Netherlands", web: "https://link.springer.com/book/10.1007/978-3-319-46604-0", program: "egovision2016eccv.txt", checked: true, host: eccv}
-- {n: 6, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11021-5", program: "egovision2018.txt", checked: true, host: eccv}
-- {n: 7, year: 2020, dates: "August 23-28, 2020", place: "online (planned in Glasgow, UK)", web: "https://link.springer.com/book/10.1007/978-3-030-66415-2", program: "egovision2020.txt", checked: true, host: eccv}
-- {n: 8, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/Ego4D-EPIC", program: "egovision2022.txt", checked: true, host: cvpr}
-- {n: 9, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/EgoVis", program: "egovision2026.txt", checked: true, host: cvpr}
+- {n: 6, year: 2017, dates: "October 22-29, 2017", place: "Venice, Italy", web: "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W34", program: "egovision2017.txt", checked: true, host: iccv}
+- {n: 7, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11021-5", program: "egovision2018.txt", checked: true, host: eccv}
+- {n: 8, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_EPIC", program: "egovision2019.txt", checked: true, host: iccv}
+- {n: 9, year: 2020, dates: "August 23-28, 2020", place: "online (planned in Glasgow, UK)", web: "https://link.springer.com/book/10.1007/978-3-030-66415-2", program: "egovision2020.txt", checked: true, host: eccv}
+- {n: 10, year: 2021, dates: "October 10-17, 2021", place: "online (planned in Montreal, Canada)", web: "https://openaccess.thecvf.com/ICCV2021_workshops/EPIC", program: "egovision2021.txt", checked: true, host: iccv}
+- {n: 11, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/Ego4D-EPIC", program: "egovision2022.txt", checked: true, host: cvpr}
+- {n: 12, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/EgoVis", program: "egovision2026.txt", checked: true, host: cvpr}

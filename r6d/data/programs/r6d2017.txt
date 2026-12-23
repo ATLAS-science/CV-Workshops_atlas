@@ -1,0 +1,23 @@
+# R6D 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W31 (which papers belong to the workshop; read 2026-12-23)
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
+Deep Learning of Convolutional Auto-Encoder for Image Matching and 3D Object Reconstruction in the Infrared Range | Vladimir A. Knyaz {Vladimir A. Knyaz Dblpbibxieja}; Oleg Vygolov {Oleg Vygolov Dblpbebxicgf}; Vladimir V. Kniaz {Vladimir V. Kniaz Dblpbibxjgih}; Yury Vizilter {Yury Vizilter Dblpbebxibab}; Vladimir Gorbatsevich {Vladimir Gorbatsevich Dblpbjbxjdib}; Thomas Luhmann {Thomas Luhmann Dblpjjxgdfd}; Niklas Conen {Niklas Conen Dblpcbdxecae}
+Efficient and Accurate Registration of Point Clouds with Plane to Plane Correspondences | Wolfgang Förstner {Wolfgang Förstner Dblpajxbcdi}; Kourosh Khoshelham {Kourosh Khoshelham Dblpihxhbdc}
+3D Pose Regression Using Convolutional Neural Networks | Siddharth Mahendran {Siddharth Mahendran Dblpaaxbacge}; Haider Ali {Haider Ali Dblpahxefieyc}; René Vidal {René Vidal Dblpvxrenevidal}
+Propagation of Orientation Uncertainty of 3D Rigid Object to Its Points | Marek Franaszek {Marek Franaszek Dblpfcxbbbf}; Geraldine S. Cheok {Geraldine S. Cheok Dblpdjxcgbj}
+Mutual Hypothesis Verification for 6D Pose Estimation of Natural Objects | Kiru Park {Kiru Park Dblpbcbxefdj}; Johann Prankl {Johann Prankl Dblpjfxheeg}; Markus Vincze {Markus Vincze Dblpcdxgafg}
+Introducing MVTec ITODD - A Dataset for 3D Object Recognition in Industry | Bertram Drost {Bertram Drost Dblpihxigfd}; Markus Ulrich {Markus Ulrich Dblpagxejh}; Paul Bergmann {Paul Bergmann Dblpcahxhgif}; Philipp Härtinger {Philipp Härtinger Dblpcbdxeahh}; Carsten Steger {Carsten Steger Dblpgdxgejc}
+Symmetry Aware Evaluation of 3D Object Detection and Pose Estimation in Scenes of Many Parts in Bulk | Romain Brégier {Romain Brégier Dblpbjcxcada}; Frederic Devernay {Frederic Devernay Dblpbaxcicc}; Laetitia Leyrit {Laetitia Leyrit Dblpbjxfhaf}; James L. Crowley {James L. Crowley Dblpfaxdcij}
+Combined Holistic and Local Patches for Recovering 6D Object Pose | Qixin Cao {Qixin Cao Dblphdxfedc}; Haoruo Zhang {Haoruo Zhang Dblpbijxhfjc}
+Multi-view 6D Object Pose Estimation and Camera Motion Planning Using RGBD Images | Juil Sock {Juil Sock Dblpbibxeadc}; S. Hamidreza Kasaei {S. Hamidreza Kasaei Dblpbfdxacga}; Luís Seabra Lopes {Luís Seabra Lopes Dblpajxfabd}; Tae-Kyun Kim {Tae-Kyun Kim Dblpcixhihyb}
+@session Talks and panels |
+@invited Object Detection for Robotics | Stefan Hinterstoißer {Stefan Hinterstoisser Dblpfhxcgb}
+@invited Geometry and Learning in 3D Correspondence Problems | Alex Bronstein {Alex Bronstein Dblphhxdbji}
+@invited Tracking, Pose Estimation and Dancing Hot Dogs | Edward Rosten {Edward Rosten Dblpbexdgda}
+@invited Predicting Voxel-based Reconstructions of Objects | David Fouhey {David Fouhey Dblpcjxigbd}
+@invited Invited talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@invited Lifting Object Detection Datasets into 3D | Lourdes Agapito {Lourdes Agapito Dblphaxdgjh}
+@session Organizers |
+@talk Organizing committee | Krzysztof Walas {Krzysztof Walas Dblpafxjifi} [organizer]; Tomáš Hodaň {Tomas Hodan Dblpbhcxefij} [organizer]; Tae-Kyun Kim {Tae-Kyun Kim Dblpcixhihyb} [organizer]; Jiří Matas {Jiri Matas Dblpmxjirimatas} [organizer]; Carsten Rother {Carsten Rother Dblprxcarstenrother} [organizer]; Frank Michel {Frank Michel Dblpfgxecihyc} [organizer]; Vincent Lepetit {Vincent Lepetit Dblpiaxfffg} [organizer]; Ales Leonardis {Ales Leonardis Dblplxalesleonardis} [organizer]; Carsten Steger {Carsten Steger Dblpgdxgejc} [organizer]; Caner Sahin {Caner Sahin Dblpbhhxijbh} [organizer]; Rigas Kouskouridas {Rigas Kouskouridas Dblphixhgcg} [organizer]

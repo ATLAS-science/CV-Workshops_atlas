@@ -2,7 +2,7 @@
 
 **Open the list: https://atlas-science.github.io/CV-Workshops_atlas/**
 
-Maps of the people of 190 workshops on computer vision that were held together with several conferences: CVPR, ICCV,
+Maps of the people of 197 workshops on computer vision that were held together with several conferences: CVPR, ICCV,
 ECCV and others. Each workshop has its own organizers and programme committee, so each has a map of its own.
 
 - Every circle is a person who wrote a paper at the workshop, gave a talk or organized it.
@@ -14,27 +14,31 @@ the atlas of that conference: [CVPR_atlas](https://github.com/ATLAS-science/CVPR
 
 ## What is inside
 
-The papers of the workshops held with CVPR from 2003 to 2026, and with ECCV from 2004 to 2024. The organizers of the
-workshops held with ECCV. HVU and MAR were also held with NeurIPS (2024, 2025): these editions are here with their
-papers, talks and organizers. The workshops held with ICCV are being added.
+The papers of the workshops held with CVPR from 2003 to 2026, with ICCV from 2001 to 2025, and with ECCV from 2004 to 2024.
+The organizers of the workshops held with ECCV, and of those held with ICCV in 2017, 2019 and 2025; the invited talks of
+ICCV 2017. HVU, MAR, AI+HADR and the Pre-registration Workshop were also held with NeurIPS (2019-2025): these editions are
+here with their papers, talks and organizers.
 
 ## Where the data come from
 
 - [dblp](https://dblp.org/db/conf/cvpr/), the computer science bibliography (licence CC0). It gives every author an id of
   their own, so two people with the same name stay two circles.
 - The [open archive of the Computer Vision Foundation](https://openaccess.thecvf.com/): which paper belongs to which
-  workshop (2013-2026), and the workshop papers of 2026. The books of 2003-2012 do not name the workshop of a paper:
+  workshop (2013-2026), and the workshop papers of 2026. The books of CVPR 2003-2012 and ICCV 2009-2011 do not name the workshop of a paper:
   there the papers are told apart by their order, pages and topics.
 - The books of the ECCV workshops at [Springer](https://link.springer.com/conference/eccv): the contents tell which paper
   belongs to which workshop, and the first pages name the organizers. The books of 2024 do not name the workshop of a
   paper: there the papers are told apart by their order and topics. The book of WDV holds the papers of 2005 and 2006
   together.
 - [eccv.ecva.net](https://eccv.ecva.net/virtual/2026/events/workshop): the workshops of ECCV 2026. The page often names only one organizer.
-- The pages of the workshops on [neurips.cc](https://neurips.cc/) (HVU 2025, MAR 2024 and 2025).
+- The printed guides of ICCV [2017](https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf) and
+  [2019](https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf) and the
+  [workshops of ICCV 2025](https://iccv.thecvf.com/virtual/2025/events/workshop): organizers and invited talks.
+- The pages of the workshops on [neurips.cc](https://neurips.cc/) (HVU, MAR, AI+HADR, Pre-registration).
 
 ## What is missing
 
-- The workshops held with ICCV and with other conferences; the papers of the ECCV workshops of 2026 (the books are not out yet).
+- The workshops held with other conferences (ACCV, WACV, BMVC ...); the papers of the ECCV workshops of 2026 (the books are not out yet).
 - The programmes: sessions, session chairs and most invited talks.
 - Some author names of 2024-2026 fit no single person in dblp and are written as printed.
 

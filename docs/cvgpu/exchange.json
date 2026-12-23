@@ -27,9 +27,30 @@
    "web": "https://link.springer.com/book/10.1007/978-3-642-35740-4",
    "programme": true,
    "host": "eccv"
+  },
+  {
+   "n": 3,
+   "year": 2011,
+   "dates": "November 6-13, 2011",
+   "place": "Barcelona, Spain",
+   "web": "https://dblp.org/db/conf/iccv/",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
+  {
+   "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+   "name": "P. J. Narayanan",
+   "aliases": [],
+   "dblp": [
+    "n/PJNarayanan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:jan-michael-frahm-dblpbjxgabb",
    "name": "Jan-Michael Frahm",
@@ -67,11 +88,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:p-j-narayanan-dblpnxpjnarayanan",
-   "name": "P. J. Narayanan",
+   "id": "name:horst-bischof-dblpgjxdhjd",
+   "name": "Horst Bischof",
    "aliases": [],
    "dblp": [
-    "n/PJNarayanan"
+    "69/3793"
    ],
    "orcid": "",
    "affiliations": [],
@@ -79,11 +100,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:horst-bischof-dblpgjxdhjd",
-   "name": "Horst Bischof",
+   "id": "name:alan-l-yuille-dblpyxalanlyuille",
+   "name": "Alan L. Yuille",
    "aliases": [],
    "dblp": [
-    "69/3793"
+    "y/AlanLYuille"
    ],
    "orcid": "",
    "affiliations": [],
@@ -163,11 +184,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:carles-fernandez-dblpdbxcfc",
+   "name": "Carles Fernández",
+   "aliases": [],
+   "dblp": [
+    "31/252"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:cees-g-m-snoek-dblpsxceessnoek",
    "name": "Cees G. M. Snoek",
    "aliases": [],
    "dblp": [
     "s/CeesSnoek"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-banz-dblpecxihef",
+   "name": "Christian Banz",
+   "aliases": [],
+   "dblp": [
+    "42/8745"
    ],
    "orcid": "",
    "affiliations": [],
@@ -187,11 +232,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:csaba-kazo-dblpfixfebc",
+   "name": "Csaba Kazó",
+   "aliases": [],
+   "dblp": [
+    "58/5412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:david-gallup-dblpcixffib",
    "name": "David Gallup",
    "aliases": [],
    "dblp": [
     "28/5581"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-oro-dblpjcxbahib",
+   "name": "David Oro",
+   "aliases": [],
+   "dblp": [
+    "92/10781"
    ],
    "orcid": "",
    "affiliations": [],
@@ -223,11 +292,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:gonen-raveh-dblpbixbahib",
+   "name": "Gonen Raveh",
+   "aliases": [],
+   "dblp": [
+    "18/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haitao-wang-dblphbxdigdyg",
+   "name": "Haitao Wang",
+   "aliases": [],
+   "dblp": [
+    "71/3863-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:henning-zimmer-dblpfixegbg",
    "name": "Henning Zimmer",
    "aliases": [],
    "dblp": [
     "58/4616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:holger-blume-dblphbxfaih",
+   "name": "Holger Blume",
+   "aliases": [],
+   "dblp": [
+    "71/5087"
    ],
    "orcid": "",
    "affiliations": [],
@@ -283,6 +388,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:javier-hernando-dblpejxfdja",
+   "name": "Javier Hernando",
+   "aliases": [],
+   "dblp": [
+    "49/5390"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-rodriguez-saeta-dblpdixbgea",
+   "name": "Javier Rodríguez Saeta",
+   "aliases": [],
+   "dblp": [
+    "38/1640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jintao-li-dblplxjintaoliyb",
    "name": "Jintao Li",
    "aliases": [],
@@ -312,6 +441,18 @@
    "aliases": [],
    "dblp": [
     "124/7126"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-wasif-mohiuddin-dblpbbxbahib",
+   "name": "K. Wasif Mohiuddin",
+   "aliases": [],
+   "dblp": [
+    "11/10781"
    ],
    "orcid": "",
    "affiliations": [],
@@ -415,11 +556,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kurt-keutzer-dblpkxkurtkeutzer",
+   "name": "Kurt Keutzer",
+   "aliases": [],
+   "dblp": [
+    "k/KurtKeutzer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:kwang-ting-cheng-dblpcxkwangtingcheng",
    "name": "Kwang-Ting (Tim) Cheng",
    "aliases": [],
    "dblp": [
     "c/KwangTingCheng"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:levente-hajder-dblpjexejij",
+   "name": "Levente Hajder",
+   "aliases": [],
+   "dblp": [
+    "94/4989"
    ],
    "orcid": "",
    "affiliations": [],
@@ -511,6 +676,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mingcai-zhou-dblpgfxbfdd",
+   "name": "Mingcai Zhou",
+   "aliases": [],
+   "dblp": [
+    "65/1533"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:narayanan-sundaram-dblpdaxdgdi",
+   "name": "Narayanan Sundaram",
+   "aliases": [],
+   "dblp": [
+    "30/3638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nassir-navab-dblpnxnassirnavab",
    "name": "Nassir Navab",
    "aliases": [],
@@ -595,6 +784,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:peter-pirsch-dblppxpeterpirsch",
+   "name": "Peter Pirsch",
+   "aliases": [],
+   "dblp": [
+    "p/PeterPirsch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:pierre-fite-georgel-dblpjixgibc",
    "name": "Pierre Fite Georgel",
    "aliases": [],
@@ -655,6 +856,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:rami-ben-ari-dblpahxbgce",
+   "name": "Rami Ben-Ari",
+   "aliases": [],
+   "dblp": [
+    "07/1624"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:rune-mollegaard-friborg-dblpgaxedbe",
    "name": "Rune Møllegaard Friborg",
    "aliases": [],
@@ -672,6 +885,18 @@
    "aliases": [],
    "dblp": [
     "77/3062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaohui-jiao-dblpaaxhfff",
+   "name": "Shaohui Jiao",
+   "aliases": [],
+   "dblp": [
+    "00/7555"
    ],
    "orcid": "",
    "affiliations": [],
@@ -715,6 +940,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:stefan-sommer-dblphjxidjg",
+   "name": "Stefan Sommer",
+   "aliases": [],
+   "dblp": [
+    "79/8396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:stefano-soatto-dblpaixbcgc",
    "name": "Stefano Soatto",
    "aliases": [],
@@ -744,6 +981,30 @@
    "aliases": [],
    "dblp": [
     "39/7226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takashi-machida-dblpihxcege",
+   "name": "Takashi Machida",
+   "aliases": [],
+   "dblp": [
+    "87/2464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takashi-naito-dblpehxgcfc",
+   "name": "Takashi Naito",
+   "aliases": [],
+   "dblp": [
+    "47/6252"
    ],
    "orcid": "",
    "affiliations": [],
@@ -823,6 +1084,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:xavier-martorell-dblpaexdabg",
+   "name": "Xavier Martorell",
+   "aliases": [],
+   "dblp": [
+    "04/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:xenophon-zabulis-dblphfxeied",
    "name": "Xenophon Zabulis",
    "aliases": [],
@@ -840,6 +1113,54 @@
    "aliases": [],
    "dblp": [
     "31/5456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaopeng-zhang-dblpefxfbjdyb",
+   "name": "Xiaopeng Zhang",
+   "aliases": [],
+   "dblp": [
+    "45/5193-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xing-mei-dblpcjxdcda",
+   "name": "Xing Mei",
+   "aliases": [],
+   "dblp": [
+    "29/3230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xingyao-ye-dblpagxgcii",
+   "name": "Xingyao Ye",
+   "aliases": [],
+   "dblp": [
+    "06/6288"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xun-sun-dblpfaxiaig",
+   "name": "Xun Sun",
+   "aliases": [],
+   "dblp": [
+    "50/8086"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1535,6 +1856,214 @@
      "id": "name:horst-bischof-dblpgjxdhjd",
      "as_printed": "Horst Bischof",
      "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:000",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "On building an accurate stereo matching system on graphics hardware",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xing-mei-dblpcjxdcda",
+     "as_printed": "Xing Mei"
+    },
+    {
+     "id": "name:xun-sun-dblpfaxiaig",
+     "as_printed": "Xun Sun"
+    },
+    {
+     "id": "name:mingcai-zhou-dblpgfxbfdd",
+     "as_printed": "Mingcai Zhou"
+    },
+    {
+     "id": "name:shaohui-jiao-dblpaaxhfff",
+     "as_printed": "Shaohui Jiao"
+    },
+    {
+     "id": "name:haitao-wang-dblphbxdigdyg",
+     "as_printed": "Haitao Wang"
+    },
+    {
+     "id": "name:xiaopeng-zhang-dblpefxfbjdyb",
+     "as_printed": "Xiaopeng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:001",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Long term video segmentation through pixel level spectral clustering on GPUs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:narayanan-sundaram-dblpdaxdgdi",
+     "as_printed": "Narayanan Sundaram"
+    },
+    {
+     "id": "name:kurt-keutzer-dblpkxkurtkeutzer",
+     "as_printed": "Kurt Keutzer"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:002",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Learning a dictionary of deformable patches using GPUs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xingyao-ye-dblpagxgcii",
+     "as_printed": "Xingyao Ye"
+    },
+    {
+     "id": "name:alan-l-yuille-dblpyxalanlyuille",
+     "as_printed": "Alan L. Yuille"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:003",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Rapid weak-perspective Structure from Motion with missing data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:csaba-kazo-dblpfixfebc",
+     "as_printed": "Csaba Kazó"
+    },
+    {
+     "id": "name:levente-hajder-dblpjexejij",
+     "as_printed": "Levente Hajder"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:004",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Accelerating multi-scale flows for LDDKBM diffeomorphic registration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-sommer-dblphjxidjg",
+     "as_printed": "Stefan Sommer"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:005",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "GPU & CPU cooperative accelerated pedestrian and vehicle detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:takashi-machida-dblpihxcege",
+     "as_printed": "Takashi Machida"
+    },
+    {
+     "id": "name:takashi-naito-dblpehxgcfc",
+     "as_printed": "Takashi Naito"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:006",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Real-time semi-global matching disparity estimation on the GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-banz-dblpecxihef",
+     "as_printed": "Christian Banz"
+    },
+    {
+     "id": "name:holger-blume-dblphbxfaih",
+     "as_printed": "Holger Blume"
+    },
+    {
+     "id": "name:peter-pirsch-dblppxpeterpirsch",
+     "as_printed": "Peter Pirsch"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:007",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Variational Depth from Defocus in real-time",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rami-ben-ari-dblpahxbgce",
+     "as_printed": "Rami Ben-Ari"
+    },
+    {
+     "id": "name:gonen-raveh-dblpbixbahib",
+     "as_printed": "Gonen Raveh"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:008",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Real-time GPU-based face detection in HD video sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-oro-dblpjcxbahib",
+     "as_printed": "David Oro"
+    },
+    {
+     "id": "name:carles-fernandez-dblpdbxcfc",
+     "as_printed": "Carles Fernández"
+    },
+    {
+     "id": "name:javier-rodriguez-saeta-dblpdixbgea",
+     "as_printed": "Javier Rodríguez Saeta"
+    },
+    {
+     "id": "name:xavier-martorell-dblpaexdabg",
+     "as_printed": "Xavier Martorell"
+    },
+    {
+     "id": "name:javier-hernando-dblpejxfdja",
+     "as_printed": "Javier Hernando"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2011:009",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A GPU-assisted personal video organizing system",
+   "session": "",
+   "people": [
+    {
+     "id": "name:k-wasif-mohiuddin-dblpbbxbahib",
+     "as_printed": "K. Wasif Mohiuddin"
+    },
+    {
+     "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+     "as_printed": "P. J. Narayanan"
     }
    ]
   }

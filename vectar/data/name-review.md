@@ -23,3 +23,5 @@ Different people most likely, listed so that a slip of spelling is easy to spot.
 
 - Yun Raymond Fu (2014) / Yun Raymond Fu (2014)
 - Jianguo Zhang (2012, 2014) / Jian Zhang (2014)
+- Jianguo Zhang (2012, 2014) / Jiangen Zhang (2011)
+- Jian Zhang (2014) / Jiangen Zhang (2011)

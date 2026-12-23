@@ -15,65 +15,137 @@ edition,year,kind,title,people,session,track,programme
 1,2014,paper,"3D Plant Modeling: Localization, Mapping and Segmentation for Plant Phenotyping Using a Single Hand-held Camera",Thiago Teixeira Santos; Luciano Vieira Koenigkan; Jayme Garcia Arnal Barbedo; Gustavo Costa Rodrigues,,,cvpp2014.txt
 1,2014,session,Organizers,,,,cvpp2014.txt
 1,2014,talk,Organizing committee,Hanno Scharr (organizer); Sotirios A. Tsaftaris (organizer),Organizers,,cvpp2014.txt
-2,2019,paper,Data Augmentation From RGB to Chlorophyll Fluorescence Imaging Application to Leaf Segmentation of Arabidopsis thaliana From Top View Images,Natalia Sapoukhina; Salma Samiei; Pejman Rasti; David Rousseau,,,cvpp2019.txt
-2,2019,paper,Detection of Single Grapevine Berries in Images Using Fully Convolutional Neural Networks,Laura Zabawa; Anna Kicherer; Lasse Klingbeil; Andres Milioto; Reinhard Töpfer; Heiner Kuhlmann; Ribana Roscher,,,cvpp2019.txt
-2,2019,paper,Data Augmentation for Leaf Segmentation and Counting Tasks in Rosette Plants,Dmitry Kuznichov; Alon Zvirin; Yaron Honen; Ron Kimmel,,,cvpp2019.txt
-2,2019,paper,Leaf Counting Without Annotations Using Adversarial Unsupervised Domain Adaptation,Mario Valerio Giuffrida; Andrei Dobrescu; Peter Doerner; Sotirios A. Tsaftaris,,,cvpp2019.txt
-2,2019,paper,Understanding Deep Neural Networks for Regression in Leaf Counting,Andrei Dobrescu; Mario Valerio Giuffrida; Sotirios A. Tsaftaris,,,cvpp2019.txt
-2,2019,paper,Length Phenotyping With Interest Point Detection,Adar Vit; Guy Shani; Aharon Bar-Hillel,,,cvpp2019.txt
-2,2019,paper,Adversarial Large-Scale Root Gap Inpainting,Hao Chen; Mario Valerio Giuffrida; Peter Doerner; Sotirios A. Tsaftaris,,,cvpp2019.txt
-2,2019,paper,ProTractor: A Lightweight Ground Imaging and Analysis System for Early-Season Field Phenotyping,Nico Higgs; Blanche Leyeza; Jordan R. Ubbens; Josh Kocur; William van der Kamp; Theron Cory; Christina Eynck; Sally Vail; Mark G. Eramian; Ian Stavness,,,cvpp2019.txt
-2,2019,paper,A Guided Multi-Scale Categorization of Plant Species in Natural Images,Jonas Krause; Kyungim Baek; Lipyeow Lim,,,cvpp2019.txt
-2,2019,paper,ROLS : Robust Object-Level SLAM for Grape Counting,Anjana K. Nellithimaru; George A. Kantor,,,cvpp2019.txt
-2,2019,paper,Crop Lodging Prediction From UAV-Acquired Images of Wheat and Canola Using a DCNN Augmented With Handcrafted Texture Features,Sara Mardanisamani; Farhad Maleki; Sara Hosseinzadeh Kassani; Sajith Rajapaksa; Hema Sudhakar Duddu; Menglu Wang; Steve Shirtliffe; Seungbum Ryu; Anique Josuttes; Ti Zhang; Sally Vail; Curtis Pozniak; Isobel Parkin; Ian Stavness; Mark G. Eramian,,,cvpp2019.txt
-2,2019,paper,Bean Split Ratio for Dry Bean Canning Quality and Variety Analysis,Yunfei Long; Amber Bassett; Karen Cichy; Addie M. Thompson; Daniel Morris,,,cvpp2019.txt
-2,2019,paper,VisND: A Visualization Tool for Multidimensional Model of Canopy,Ali Shafiekhani; Felix B. Fritschi; Guilherme N. DeSouza,,,cvpp2019.txt
-2,2019,paper,The GrassClover Image Dataset for Semantic and Hierarchical Species Understanding in Agriculture,Søren Skovsen; Mads Dyrmann; Anders Krogh Mortensen; Morten Stigaard Laursen; René Gislum; Jørgen Eriksen; Sadaf Farkhani; Henrik Karstoft; Rasmus N. Jørgensen,,,cvpp2019.txt
-2,2019,paper,Leaf Segmentation by Functional Modeling,Yuhao Chen; Sriram Baireddy; Enyu Cai; Changye Yang; Edward J. Delp,,,cvpp2019.txt
-2,2019,paper,Prediction of Sorghum Biomass Using Uav Time Series Data and Recurrent Neural Networks,Ali Masjedi; Neal R. Carpenter; Melba M. Crawford; Mitchell R. Tuinstra,,,cvpp2019.txt
-2,2019,paper,The Oil Radish Growth Dataset for Semantic Segmentation and Yield Estimation,Anders Krogh Mortensen; Søren Skovsen; Henrik Karstoft; René Gislum,,,cvpp2019.txt
-3,2020,paper,Patch-Based CNN Evaluation for Bark Classification,Debaleena Misra; Carlos Fernando Crispim Junior; Laure Tougne,,,cvpp2020.txt
-3,2020,paper,Improving Pixel Embedding Learning Through Intermediate Distance Regression Supervision for Instance Segmentation,Yuli Wu; Long Chen; Dorit Merhof,,,cvpp2020.txt
-3,2020,paper,Time Series Modeling for Phenotypic Prediction and Phenotype-Genotype Mapping Using Neural Networks,Sruti Das Choudhury,,,cvpp2020.txt
-3,2020,paper,3D Plant Phenotyping: All You Need is Labelled Point Cloud Data,Ayan Chaudhury; Frédéric Boudon; Christophe Godin,,,cvpp2020.txt
-3,2020,paper,Phenotyping Problems of Parts-per-Object Count,Faina Khoroshevsky; Stanislav Khoroshevsky; Oshry Markovich; Orit Granitz; Aharon Bar-Hillel,,,cvpp2020.txt
-3,2020,paper,Abiotic Stress Prediction from RGB-T Images of Banana Plantlets,Sagi Levanon; Oshry Markovich; Itamar Gozlan; Ortal Bakhshian; Alon Zvirin; Yaron Honen; Ron Kimmel,,,cvpp2020.txt
-3,2020,paper,Sorghum Segmentation by Skeleton Extraction,Mathieu Gaillard; Chenyong Miao; James C. Schnable; Bedrich Benes,,,cvpp2020.txt
-3,2020,paper,Towards Confirmable Automated Plant Cover Determination,Matthias Körschens; Paul Bodesheim; Christine Römermann; Solveig Franziska Bucher; Josephine Ulrich; Joachim Denzler,,,cvpp2020.txt
-3,2020,paper,Unsupervised Domain Adaptation for Plant Organ Counting,Tewodros W. Ayalew; Jordan R. Ubbens; Ian Stavness,,,cvpp2020.txt
-3,2020,paper,Automatic Differentiation of Damaged and Unharmed Grapes Using RGB Images and Convolutional Neural Networks,Jonas Bömer; Laura Zabawa; Philipp Sieren; Anna Kicherer; Lasse Klingbeil; Uwe Rascher; Onno Muller; Heiner Kuhlmann; Ribana Roscher,,,cvpp2020.txt
-3,2020,paper,"Germination Detection of Seedlings in Soil: A System, Dataset and Challenge",Hanno Scharr; Benjamin Bruns; Andreas Fischbach; Johanna Roussel; Lukas Scholtes; Jonas vom Stein,,,cvpp2020.txt
-3,2020,paper,Detection in Agricultural Contexts: Are We Close to Human Level?,Omer Wosner; Guy Farjon; Faina Khoroshevsky; Lena Karol; Oshry Markovich; Daniel A. Koster; Aharon Bar-Hillel,,,cvpp2020.txt
-3,2020,paper,AutoCount: Unsupervised Segmentation and Counting of Organs in Field Images,Jordan R. Ubbens; Tewodros W. Ayalew; Steve Shirtliffe; Anique Josuttes; Curtis Pozniak; Ian Stavness,,,cvpp2020.txt
-3,2020,paper,CorNet: Unsupervised Deep Homography Estimation for Agricultural Aerial Imagery,Dewi Endah Kharismawati; Hadi Ali Akbarpour; Rumana Aktar; Filiz Bunyak; Kannappan Palaniappan; Toni Kazic,,,cvpp2020.txt
-3,2020,paper,Expanding CNN-Based Plant Phenotyping Systems to Larger Environments,Jonas Krause; Kyungim Baek; Lipyeow Lim,,,cvpp2020.txt
-3,2020,paper,Weakly Supervised Minirhizotron Image Segmentation with MIL-CAM,Guohao Yu; Alina Zare; Weihuang Xu; Roser Matamala; Joel Reyes-Cabrera; Felix B. Fritschi; Thomas E. Juenger,,,cvpp2020.txt
-3,2020,paper,BTWD: Bag of Tricks for Wheat Detection,Yifan Wu; Ya-Han Hu; Lei Li,,,cvpp2020.txt
-3,2020,session,Organizers,,,,cvpp2020.txt
-3,2020,talk,Organizing committee,Hanno Scharr (organizer); Tony P. Pridmore (organizer); Sotirios A. Tsaftaris (organizer),Organizers,,cvpp2020.txt
-4,2024,paper,Wild Berry Image Dataset Collected in Finnish Forests and Peatlands Using Drones,Luigi Riz; Sergio Povoli; Andrea Caraffa; Davide Boscaini; Mohamed Lamine Mekhalfi; Paul Chippendale; Marjut Turtiainen; Birgitta Partanen; Laura Smith Ballester; Juan Fco. Blanes Noguera; Alessio Franchi; Elisa Castelli; Giacomo Piccinini; Luca Marchesotti; Micael Santos Couceiro; Fabio Poiesi,,,cvpp2024.txt
-4,2024,paper,Soybean Pod and Seed Counting in Both Outdoor Fields and Indoor Laboratories Using Unions of Deep Neural Networks,Tianyou Jiang; Mingshun Shao; Tianyi Zhang; Xiaoyu Liu; Qun Yu,,,cvpp2024.txt
-4,2024,paper,A Framework for Enhanced Decision Support in Digital Agriculture Using Explainable Machine Learning,Ahmed Emam; Mohamed M. Farag; Jana Kierdorf; Lasse Klingbeil; Uwe Rascher; Ribana Roscher,,,cvpp2024.txt
-4,2024,paper,Lincoln's Annotated Spatio-Temporal Strawberry Dataset (LAST-Straw),Katherine Margaret Frances James; Karoline Heiwolt; Daniel James Sargent; Grzegorz Cielniak,,,cvpp2024.txt
-4,2024,paper,3D Phenotyping of Canopy Occupation Volume as a Major Predictor for Canopy Photosynthesis in Rice (Oryza sativa L.),Jiaren Zhou; Man Zhang; Mengqi Zhang; Minjuan Wang,,,cvpp2024.txt
-4,2024,paper,Retrieval of Sun-Induced Plant Fluorescence in the O2-A Absorption Band from DESIS Imagery,Jim Buffat; Miguel Pato; Kevin Alonso; Stefan Auer; Emiliano Carmona; Stefan W. Maier; Rupert Müller; Patrick Rademske; Uwe Rascher; Hanno Scharr,,,cvpp2024.txt
-4,2024,paper,Unsupervised Tomato Split Anomaly Detection Using Hyperspectral Imaging and Variational Autoencoders,Mahmoud Abdulsalam; Usman A. Zahidi; Bradley Hurst; Simon Pearson; Grzegorz Cielniak; James Brown,,,cvpp2024.txt
-4,2024,paper,KAN You See It? KANs and Sentinel for Effective and Explainable Crop Field Segmentation,Daniele Rege Cambrin; Eleonora Poeta; Eliana Pastor; Tania Cerquitelli; Elena Baralis; Paolo Garza,,,cvpp2024.txt
-4,2024,paper,RoWeeder: Unsupervised Weed Mapping Through Crop-Row Detection,Pasquale De Marinis; Gennaro Vessio; Giovanna Castellano,,,cvpp2024.txt
-4,2024,paper,Consolidation of Symbolic Instances Using Sensor Data via Tracklet Merging for Long-Term Monitoring of Crops,Mark Niemeyer; Joachim Hertzberg; Grzegorz Cielniak,,,cvpp2024.txt
-4,2024,paper,"Automated Generation of Accurate, Compact and Focused Crop and Weed Segmentation Models",Soma Dasgupta; Swarnava Dey,,,cvpp2024.txt
-4,2024,paper,"Comparative Analysis of YOLOv9, YOLOv10 and RT-DETR for Real-Time Weed Detection",Ahmet Oguz Saltik; Alicia Allmendinger; Anthony Stein,,,cvpp2024.txt
-4,2024,paper,Towards Auto-generated Ground Truth for Evaluation of Perception Systems in Agriculture,Jan Christoph Krause; Mark Niemeyer; Janosch Bajorath; Naeem Iqbal; Joachim Hertzberg,,,cvpp2024.txt
-4,2024,paper,AgriBench: A Hierarchical Agriculture Benchmark for Multimodal Large Language Models,Yutong Zhou; Masahiro Ryo,,,cvpp2024.txt
-4,2024,paper,Deep Learning Based Growth Modeling of Plant Phenotypes,Renke Hohl; Moritz Schauer; Seyed Eghbal Ghobadi,,,cvpp2024.txt
-4,2024,paper,A Simple Approach to Pavement Cell Segmentation,Rostislav Shepel; Andrew Romanowski; Mario Valerio Giuffrida,,,cvpp2024.txt
-4,2024,paper,Enhancing Weed Detection Performance by Means of GenAI-Based Image Augmentation,Sourav Modak; Anthony Stein,,,cvpp2024.txt
-4,2024,paper,SynthSet: Generative Diffusion Model for Semantic Segmentation in Precision Agriculture,Andrew Heschl; Mauricio Murillo; Keyhan Najafian; Farhad Maleki,,,cvpp2024.txt
-4,2024,paper,Robust UDA for Crop and Weed Segmentation: Multi-scale Attention and Style-Adaptive Techniques,Numair Nadeem; Muhammad Hamza Asad; Abdul Bais,,,cvpp2024.txt
-4,2024,paper,Ordinal-Meta Learning for Fine-Grained Fruit Quality Prediction,Aayush Mishra; Manasi Patwardhan; Parijat Deshpande; Beena Rai,,,cvpp2024.txt
-4,2024,paper,"Beyond Annotations: Efficient Wheat Head Segmentation Using L-Systems, Game Engines, and Student-Teacher Models",Hosein Beheshtifard; Elijah Mickelson; Keyhan Najafian; Farhad Maleki,,,cvpp2024.txt
-4,2024,paper,Exploiting Boundary Loss for the Hierarchical Panoptic Segmentation of Plants and Leaves,Madeleine Darbyshire; Elizabeth Sklar; Simon Parsons,,,cvpp2024.txt
-4,2024,session,Organizers,,,,cvpp2024.txt
-4,2024,talk,Organizing committee,Mario Valerio Giuffrida (organizer); Ribana Roscher (organizer); Feng Chen (organizer); Michael P. Pound (organizer); Ian Stavness (organizer); Monica Herrero-Huerta (organizer); Andrew French (organizer); Sotirios A. Tsaftaris (organizer); Hanno Scharr (organizer); David Rousseau (organizer),Organizers,,cvpp2024.txt
-5,2026,session,Organizers,,,,cvpp2026.txt
-5,2026,talk,Organizing committee,Ronja Güldenring (organizer),Organizers,,cvpp2026.txt
+2,2017,paper,"Computer Vision Problems in Plant Phenotyping, CVPPP 2017: Introduction to the CVPPP 2017 Workshop Papers",Hanno Scharr; Tony P. Pridmore; Sotirios A. Tsaftaris,,,cvpp2017.txt
+2,2017,paper,Automated Stem Angle Determination for Temporal Plant Phenotyping Analysis,Sruti Das Choudhury; Saptarsi Goswami; Srinidhi Bashyam; Tala Awada; Ashok Samal,,,cvpp2017.txt
+2,2017,paper,Locating Crop Plant Centers from UAV-Based RGB Imagery,Yuhao Chen; Javier Ribera; Christopher Boomsma; Edward J. Delp,,,cvpp2017.txt
+2,2017,paper,An Easy-to-Setup 3D Phenotyping Platform for KOMATSUNA Dataset,Hideaki Uchiyama; Shunsuke Sakurai; Masashi Mishima; Daisaku Arita; Takashi Okayasu; Atsushi Shimada; Rin-Ichiro Taniguchi,,,cvpp2017.txt
+2,2017,paper,Drought Stress Classification Using 3D Plant Models,Siddharth Srivastava; Swati Bhugra; Brejesh Lall; Santanu Chaudhury,,,cvpp2017.txt
+2,2017,paper,Deep Learning for Multi-task Plant Phenotyping,Michael P. Pound; Jonathan A. Atkinson; Darren M. Wells; Tony P. Pridmore; Andrew P. French,,,cvpp2017.txt
+2,2017,paper,ARIGAN: Synthetic Arabidopsis Plants Using Generative Adversarial Network,Mario Valerio Giuffrida; Hanno Scharr; Sotirios A. Tsaftaris,,,cvpp2017.txt
+2,2017,paper,Leveraging Multiple Datasets for Deep Leaf Counting,Andrei Dobrescu; Mario Valerio Giuffrida; Sotirios A. Tsaftaris,,,cvpp2017.txt
+2,2017,paper,Leaf Counting with Deep Convolutional and Deconvolutional Networks,Shubhra Aich; Ian Stavness,,,cvpp2017.txt
+2,2017,session,Talks and panels,,,,cvpp2017.txt
+2,2017,invited,Invited talk,Jiri Matas,Talks and panels,,cvpp2017.txt
+2,2017,invited,Learning to Segment and Count Leaves (and Other Objects) Sequentially,Bernardino Romera-Paredes,Talks and panels,,cvpp2017.txt
+2,2017,invited,Scalable and Reproducible Scientific Image Informatics,B.S. Manjunath,Talks and panels,,cvpp2017.txt
+2,2017,session,Organizers,,,,cvpp2017.txt
+2,2017,talk,Organizing committee,Sotirios A. Tsaftaris (organizer); Hanno Scharr (organizer); Tony P. Pridmore (organizer),Organizers,,cvpp2017.txt
+3,2019,paper,Data Augmentation From RGB to Chlorophyll Fluorescence Imaging Application to Leaf Segmentation of Arabidopsis thaliana From Top View Images,Natalia Sapoukhina; Salma Samiei; Pejman Rasti; David Rousseau,,,cvpp2019.txt
+3,2019,paper,Detection of Single Grapevine Berries in Images Using Fully Convolutional Neural Networks,Laura Zabawa; Anna Kicherer; Lasse Klingbeil; Andres Milioto; Reinhard Töpfer; Heiner Kuhlmann; Ribana Roscher,,,cvpp2019.txt
+3,2019,paper,Data Augmentation for Leaf Segmentation and Counting Tasks in Rosette Plants,Dmitry Kuznichov; Alon Zvirin; Yaron Honen; Ron Kimmel,,,cvpp2019.txt
+3,2019,paper,Leaf Counting Without Annotations Using Adversarial Unsupervised Domain Adaptation,Mario Valerio Giuffrida; Andrei Dobrescu; Peter Doerner; Sotirios A. Tsaftaris,,,cvpp2019.txt
+3,2019,paper,Understanding Deep Neural Networks for Regression in Leaf Counting,Andrei Dobrescu; Mario Valerio Giuffrida; Sotirios A. Tsaftaris,,,cvpp2019.txt
+3,2019,paper,Length Phenotyping With Interest Point Detection,Adar Vit; Guy Shani; Aharon Bar-Hillel,,,cvpp2019.txt
+3,2019,paper,Adversarial Large-Scale Root Gap Inpainting,Hao Chen; Mario Valerio Giuffrida; Peter Doerner; Sotirios A. Tsaftaris,,,cvpp2019.txt
+3,2019,paper,ProTractor: A Lightweight Ground Imaging and Analysis System for Early-Season Field Phenotyping,Nico Higgs; Blanche Leyeza; Jordan R. Ubbens; Josh Kocur; William van der Kamp; Theron Cory; Christina Eynck; Sally Vail; Mark G. Eramian; Ian Stavness,,,cvpp2019.txt
+3,2019,paper,A Guided Multi-Scale Categorization of Plant Species in Natural Images,Jonas Krause; Kyungim Baek; Lipyeow Lim,,,cvpp2019.txt
+3,2019,paper,ROLS : Robust Object-Level SLAM for Grape Counting,Anjana K. Nellithimaru; George A. Kantor,,,cvpp2019.txt
+3,2019,paper,Crop Lodging Prediction From UAV-Acquired Images of Wheat and Canola Using a DCNN Augmented With Handcrafted Texture Features,Sara Mardanisamani; Farhad Maleki; Sara Hosseinzadeh Kassani; Sajith Rajapaksa; Hema Sudhakar Duddu; Menglu Wang; Steve Shirtliffe; Seungbum Ryu; Anique Josuttes; Ti Zhang; Sally Vail; Curtis Pozniak; Isobel Parkin; Ian Stavness; Mark G. Eramian,,,cvpp2019.txt
+3,2019,paper,Bean Split Ratio for Dry Bean Canning Quality and Variety Analysis,Yunfei Long; Amber Bassett; Karen Cichy; Addie M. Thompson; Daniel Morris,,,cvpp2019.txt
+3,2019,paper,VisND: A Visualization Tool for Multidimensional Model of Canopy,Ali Shafiekhani; Felix B. Fritschi; Guilherme N. DeSouza,,,cvpp2019.txt
+3,2019,paper,The GrassClover Image Dataset for Semantic and Hierarchical Species Understanding in Agriculture,Søren Skovsen; Mads Dyrmann; Anders Krogh Mortensen; Morten Stigaard Laursen; René Gislum; Jørgen Eriksen; Sadaf Farkhani; Henrik Karstoft; Rasmus N. Jørgensen,,,cvpp2019.txt
+3,2019,paper,Leaf Segmentation by Functional Modeling,Yuhao Chen; Sriram Baireddy; Enyu Cai; Changye Yang; Edward J. Delp,,,cvpp2019.txt
+3,2019,paper,Prediction of Sorghum Biomass Using Uav Time Series Data and Recurrent Neural Networks,Ali Masjedi; Neal R. Carpenter; Melba M. Crawford; Mitchell R. Tuinstra,,,cvpp2019.txt
+3,2019,paper,The Oil Radish Growth Dataset for Semantic Segmentation and Yield Estimation,Anders Krogh Mortensen; Søren Skovsen; Henrik Karstoft; René Gislum,,,cvpp2019.txt
+4,2020,paper,Patch-Based CNN Evaluation for Bark Classification,Debaleena Misra; Carlos Fernando Crispim Junior; Laure Tougne Rodet,,,cvpp2020.txt
+4,2020,paper,Improving Pixel Embedding Learning Through Intermediate Distance Regression Supervision for Instance Segmentation,Yuli Wu; Long Chen; Dorit Merhof,,,cvpp2020.txt
+4,2020,paper,Time Series Modeling for Phenotypic Prediction and Phenotype-Genotype Mapping Using Neural Networks,Sruti Das Choudhury,,,cvpp2020.txt
+4,2020,paper,3D Plant Phenotyping: All You Need is Labelled Point Cloud Data,Ayan Chaudhury; Frédéric Boudon; Christophe Godin,,,cvpp2020.txt
+4,2020,paper,Phenotyping Problems of Parts-per-Object Count,Faina Khoroshevsky; Stanislav Khoroshevsky; Oshry Markovich; Orit Granitz; Aharon Bar-Hillel,,,cvpp2020.txt
+4,2020,paper,Abiotic Stress Prediction from RGB-T Images of Banana Plantlets,Sagi Levanon; Oshry Markovich; Itamar Gozlan; Ortal Bakhshian; Alon Zvirin; Yaron Honen; Ron Kimmel,,,cvpp2020.txt
+4,2020,paper,Sorghum Segmentation by Skeleton Extraction,Mathieu Gaillard; Chenyong Miao; James C. Schnable; Bedrich Benes,,,cvpp2020.txt
+4,2020,paper,Towards Confirmable Automated Plant Cover Determination,Matthias Körschens; Paul Bodesheim; Christine Römermann; Solveig Franziska Bucher; Josephine Ulrich; Joachim Denzler,,,cvpp2020.txt
+4,2020,paper,Unsupervised Domain Adaptation for Plant Organ Counting,Tewodros W. Ayalew; Jordan R. Ubbens; Ian Stavness,,,cvpp2020.txt
+4,2020,paper,Automatic Differentiation of Damaged and Unharmed Grapes Using RGB Images and Convolutional Neural Networks,Jonas Bömer; Laura Zabawa; Philipp Sieren; Anna Kicherer; Lasse Klingbeil; Uwe Rascher; Onno Muller; Heiner Kuhlmann; Ribana Roscher,,,cvpp2020.txt
+4,2020,paper,"Germination Detection of Seedlings in Soil: A System, Dataset and Challenge",Hanno Scharr; Benjamin Bruns; Andreas Fischbach; Johanna Roussel; Lukas Scholtes; Jonas vom Stein,,,cvpp2020.txt
+4,2020,paper,Detection in Agricultural Contexts: Are We Close to Human Level?,Omer Wosner; Guy Farjon; Faina Khoroshevsky; Lena Karol; Oshry Markovich; Daniel A. Koster; Aharon Bar-Hillel,,,cvpp2020.txt
+4,2020,paper,AutoCount: Unsupervised Segmentation and Counting of Organs in Field Images,Jordan R. Ubbens; Tewodros W. Ayalew; Steve Shirtliffe; Anique Josuttes; Curtis Pozniak; Ian Stavness,,,cvpp2020.txt
+4,2020,paper,CorNet: Unsupervised Deep Homography Estimation for Agricultural Aerial Imagery,Dewi Endah Kharismawati; Hadi Ali Akbarpour; Rumana Aktar; Filiz Bunyak; Kannappan Palaniappan; Toni Kazic,,,cvpp2020.txt
+4,2020,paper,Expanding CNN-Based Plant Phenotyping Systems to Larger Environments,Jonas Krause; Kyungim Baek; Lipyeow Lim,,,cvpp2020.txt
+4,2020,paper,Weakly Supervised Minirhizotron Image Segmentation with MIL-CAM,Guohao Yu; Alina Zare; Weihuang Xu; Roser Matamala; Joel Reyes-Cabrera; Felix B. Fritschi; Thomas E. Juenger,,,cvpp2020.txt
+4,2020,paper,BTWD: Bag of Tricks for Wheat Detection,Yifan Wu; Ya-Han Hu; Lei Li,,,cvpp2020.txt
+4,2020,session,Organizers,,,,cvpp2020.txt
+4,2020,talk,Organizing committee,Hanno Scharr (organizer); Tony P. Pridmore (organizer); Sotirios A. Tsaftaris (organizer),Organizers,,cvpp2020.txt
+5,2021,paper,LeafMask: Towards Greater Accuracy on Leaf Segmentation,Ruohao Guo; Liao Qu; Dantong Niu; Zhenbo Li; Jun Yue,,,cvpp2021.txt
+5,2021,paper,Tip-burn stress detection of lettuce canopy grown in Plant Factories,Riccardo Gozzovelli; Benjamin Franchetti; Malik Bekmurat; Fiora Pirri,,,cvpp2021.txt
+5,2021,paper,Enlisting 3D Crop Models and GANs for More Data Efficient and Generalizable Fruit Detection,Zhenghao Fei; Alex Olenskyj; Brian N. Bailey; Mason Earles,,,cvpp2021.txt
+5,2021,paper,Dynamic Color Transform for Wheat Head Detection,Chengxin Liu; Kewei Wang; Hao Lu; Zhiguo Cao,,,cvpp2021.txt
+5,2021,paper,Semi-supervised dry herbage mass estimation using automatic data and synthetic images,Paul Albert; Mohamed Saadeldin; Badri Narayanan; Brian Mac Namee; Deirdre Hennessy; Aisling O'Connor; Noel E. O'Connor; Kevin McGuinness,,,cvpp2021.txt
+5,2021,paper,Analysis of Arabidopsis Root Images - Studies on CNNs and Skeleton-Based Root Topology,Birgit Möller; Berit Schreck; Stefan Posch,,,cvpp2021.txt
+5,2021,paper,Machine learning meets distinctness in variety testing,Geoffroy Couasnet; Mouad Zine El Abidine; François Laurens; Helin Dutagaci; David Rousseau,,,cvpp2021.txt
+5,2021,paper,From RGB to NIR: Predicting of near infrared reflectance from visible spectrum aerial images of crops,Masoomeh Aslahishahri; Kevin G. Stanley; Hema Sudhakar Duddu; Steve Shirtliffe; Sally Vail; Kirstin E. Bett; Curtis Pozniak; Ian Stavness,,,cvpp2021.txt
+5,2021,paper,Identification and Measurement of Individual Roots in Minirhizotron Images of Dense Root Systems,Alexander Gillert; Bo Peters; Uwe Freiherr von Lukas; Jürgen Kreyling,,,cvpp2021.txt
+5,2021,paper,WheatNet-Lite: A Novel Light Weight Network for Wheat Head Detection,Sandesh Bhagat; Manesh Kokare; Vineet Haswani; Praful Hambarde; Ravi Kamble,,,cvpp2021.txt
+5,2021,paper,A Semi-self-supervised Learning Approach for Wheat Head Detection using Extremely Small Number of Labeled Samples,Keyhan Najafian; Alireza Ghanbari; Ian Stavness; Lingling Jin; Gholam Hassan Shirdel; Farhad Maleki,,,cvpp2021.txt
+5,2021,paper,Classification and Visualization of Genotype × Phenotype Interactions in Biomass Sorghum,Abby Stylianou; Robert Pless; Nadia Shakoor; Todd C. Mockler,,,cvpp2021.txt
+5,2021,paper,Visualizing Feature Maps for Model Selection in Convolutional Neural Networks,Sakib Mostafa; Debajyoti Mondal; Michael A. Beck; Christopher P. Bidinosti; Christopher J. Henry; Ian Stavness,,,cvpp2021.txt
+5,2021,paper,Predicting Protein Content in Grain Using Hyperspectral Deep Learning,Ole-Christian Galbo Engstrøm; Erik Schou Dreier; Kim Steenstrup Pedersen,,,cvpp2021.txt
+5,2021,paper,Leaf Area Estimation by Semantic Segmentation of Point Cloud of Tomato Plants,Takeshi Masuda,,,cvpp2021.txt
+5,2021,paper,Field-Based Plot Extraction Using UAV RGB Images,Changye Yang; Sriram Baireddy; Enyu Cai; Melba M. Crawford; Edward J. Delp,,,cvpp2021.txt
+5,2021,paper,Multi-Domain Few-Shot Learning and Dataset for Agricultural Applications,Sai Vidyaranya Nuthalapati; Anirudh Tunga,,,cvpp2021.txt
+5,2021,paper,"What Does TERRA-REF's High Resolution, Multi Sensor Plant Sensing Public Domain Data Offer the Computer Vision Community?",David S. LeBauer; Maxwell Burnette; Noah Fahlgren; Rob Kooper; Kenton McHenry; Abby Stylianou,,,cvpp2021.txt
+6,2023,paper,Improving Deep Learning on Hyperspectral Images of Grain by Incorporating Domain Knowledge from Chemometrics,Ole-Christian Galbo Engstrøm; Erik Schou Dreier; Birthe Møller Jespersen; Kim Steenstrup Pedersen,,,cvpp2023.txt
+6,2023,paper,An Interpretable Framework to Characterize Compound Treatments on Filamentous Fungi using Cell Painting and Deep Metric Learning,Laurent Lejeune; Morgane Roussin; Bruno Leggio; Aurélia Vernay,,,cvpp2023.txt
+6,2023,paper,Weed Mapping with Convolutional Neural Networks on High Resolution Whole-Field Images,Yuemin Wang; Thuan Ha; Kathryn Aldridge; Hema Sudhakar Duddu; Steve Shirtliffe; Ian Stavness,,,cvpp2023.txt
+6,2023,paper,Non-Destructive Infield Quality Estimation of Strawberries using Deep Architectures,Cees Jol; Junhan Wen; Jan van Gemert,,,cvpp2023.txt
+6,2023,paper,Estimation of Crop Production by Fusing Images and Crop Features,Ángela Casado-García; Jónathan Heras; Xabier Simon Martínez-Goñi; Jon Miranda-Apodaca; Usue Pérez-López,,,cvpp2023.txt
+6,2023,paper,Plant Root Occlusion Inpainting with Generative Adversarial Network,Hao Song; Karim Panjvani; Zhigang Liu; Huzaifa Amar; Leon Kochian; Shengjian Ye; Xuan Yang; J. Allan Feurtado; Krunal Chavda; Karina Angela Chimbo Huatatoca; Mark G. Eramian,,,cvpp2023.txt
+6,2023,paper,A new large dataset and a transfer learning methodology for plant phenotyping in Vertical Farms,Nico Samà; Etienne David; Simone Rossetti; Alessandro Antona; Benjamin Franchetti; Fiora Pirri,,,cvpp2023.txt
+6,2023,paper,Deep Learning for Apple Fruit Quality Inspection using X-Ray Imaging,Astrid Tempelaere; Leen Van Doorselaer; Jiaqi He; Pieter Verboven; Tinne Tuytelaars; Bart M. Nicolaï,,,cvpp2023.txt
+6,2023,paper,"Deep learning based 3d reconstruction for phenotyping of wheat seeds: a dataset, challenge, and baseline method",Vsevolod Cherepashkin; Erenus Yildiz; Andreas Fischbach; Leif Kobbelt; Hanno Scharr,,,cvpp2023.txt
+6,2023,paper,Analyzing the Behavior of Cauliflower Harvest-Readiness Models by Investigating Feature Relevances,Niklas Penzel; Jana Kierdorf; Ribana Roscher; Joachim Denzler,,,cvpp2023.txt
+6,2023,paper,Semantic Segmentation of Crops and Weeds with Probabilistic Modeling and Uncertainty Quantification,Ekin Celikkan; Mohammadmehdi Saberioon; Martin Herold; Nadja Klein,,,cvpp2023.txt
+6,2023,paper,Class-Incremental Learning of Plant and Disease Detection: Growing Branches with Knowledge Distillation,Mathieu Pagé Fortin,,,cvpp2023.txt
+6,2023,paper,Adapting Vision Foundation Models for Plant Phenotyping,Feng Chen; Mario Valerio Giuffrida; Sotirios A. Tsaftaris,,,cvpp2023.txt
+6,2023,paper,Group-Conditional Conformal Prediction via Quantile Regression Calibration for Crop and Weed Classification,Paul Melki; Lionel Bombrun; Boubacar Diallo; Jérôme Dias; Jean-Pierre Da Costa,,,cvpp2023.txt
+6,2023,paper,Vision-based Monitoring of the Short-term Dynamic Behaviour of Plants for Automated Phenotyping,Nikolaus Wagner; Grzegorz Cielniak,,,cvpp2023.txt
+6,2023,paper,Rapid tomato DUS trait analysis using an optimized mobile-based coarse-to-fine instance segmentation algorithm,Dan Jeric Arcega Rustia; Guido Alexander Jansen; Selwin Hageraats; Joseph Peller; Rick van de Zedde; Cécile Marchennay; Wim Sangster; Gosia Blokker,,,cvpp2023.txt
+6,2023,paper,Pollinators as Data Collectors: Estimating Floral Diversity with Bees and Computer Vision,Frederic Tausch; Jan Wagner; Simon Klaus,,,cvpp2023.txt
+6,2023,paper,Inductive Conformal Prediction for Harvest-Readiness Classification of Cauliflower Plants: A Comparative Study of Uncertainty Quantification Methods,Mohamed M. Farag; Jana Kierdorf; Ribana Roscher,,,cvpp2023.txt
+6,2023,paper,Detection of Fusarium Damaged Kernels in Wheat Using Deep Semi-Supervised Learning on a Novel WheatSeedBelt Dataset,Keyhan Najafian; Lingling Jin; H. Randy Kutcher; Mackenzie Hladun; Samuel Horovatin; Maria Alejandra Oviedo-Ludena; Sheila Maria Pereira De Andrade; Lipu Wang; Ian Stavness,,,cvpp2023.txt
+6,2023,paper,Embedded plant recognition: a benchmark for low footprint deep neural networks,Mohammed El Amine Sehaba; Carlos Fernando Crispim Junior; Laure Tougne Rodet,,,cvpp2023.txt
+6,2023,paper,Unlocking Comparative Plant Scoring with Siamese Neural Networks and Pairwise Pseudo Labelling,Zane K. J. Hartley; Rob J. Lind; Nicholas Smith; Bob Collison; Andrew P. French,,,cvpp2023.txt
+6,2023,paper,Unified Automatic Plant Cover and Phenology Prediction,Matthias Körschens; Solveig Franziska Bucher; Christine Römermann; Joachim Denzler,,,cvpp2023.txt
+6,2023,paper,Reinforcement learning with space carving for plant scanning,Antonio Pico Villalpando; Matthias Kubisch; David Colliaux; Peter Hanappe; Verena V. Hafner,,,cvpp2023.txt
+6,2023,paper,Towards Automated Regulation of Jacobaea Vulgaris in Grassland using Deep Neural Networks,Moritz Schauer; Renke Hohl; Dennis Vaupel; Diethelm Bienhaus; Seyed Eghbal Ghobadi,,,cvpp2023.txt
+6,2023,paper,Efficient Grapevine Structure Estimation in Vineyards Conditions,Theophile Gentilhomme; Michael Villamizar; Jerome Corre; Jean-Marc Odobez,,,cvpp2023.txt
+7,2024,paper,Wild Berry Image Dataset Collected in Finnish Forests and Peatlands Using Drones,Luigi Riz; Sergio Povoli; Andrea Caraffa; Davide Boscaini; Mohamed Lamine Mekhalfi; Paul Chippendale; Marjut Turtiainen; Birgitta Partanen; Laura Smith Ballester; Juan Fco. Blanes Noguera; Alessio Franchi; Elisa Castelli; Giacomo Piccinini; Luca Marchesotti; Micael Santos Couceiro; Fabio Poiesi,,,cvpp2024.txt
+7,2024,paper,Soybean Pod and Seed Counting in Both Outdoor Fields and Indoor Laboratories Using Unions of Deep Neural Networks,Tianyou Jiang; Mingshun Shao; Tianyi Zhang; Xiaoyu Liu; Qun Yu,,,cvpp2024.txt
+7,2024,paper,A Framework for Enhanced Decision Support in Digital Agriculture Using Explainable Machine Learning,Ahmed Emam; Mohamed M. Farag; Jana Kierdorf; Lasse Klingbeil; Uwe Rascher; Ribana Roscher,,,cvpp2024.txt
+7,2024,paper,Lincoln's Annotated Spatio-Temporal Strawberry Dataset (LAST-Straw),Katherine Margaret Frances James; Karoline Heiwolt; Daniel James Sargent; Grzegorz Cielniak,,,cvpp2024.txt
+7,2024,paper,3D Phenotyping of Canopy Occupation Volume as a Major Predictor for Canopy Photosynthesis in Rice (Oryza sativa L.),Jiaren Zhou; Man Zhang; Mengqi Zhang; Minjuan Wang,,,cvpp2024.txt
+7,2024,paper,Retrieval of Sun-Induced Plant Fluorescence in the O2-A Absorption Band from DESIS Imagery,Jim Buffat; Miguel Pato; Kevin Alonso; Stefan Auer; Emiliano Carmona; Stefan W. Maier; Rupert Müller; Patrick Rademske; Uwe Rascher; Hanno Scharr,,,cvpp2024.txt
+7,2024,paper,Unsupervised Tomato Split Anomaly Detection Using Hyperspectral Imaging and Variational Autoencoders,Mahmoud Abdulsalam; Usman A. Zahidi; Bradley Hurst; Simon Pearson; Grzegorz Cielniak; James Brown,,,cvpp2024.txt
+7,2024,paper,KAN You See It? KANs and Sentinel for Effective and Explainable Crop Field Segmentation,Daniele Rege Cambrin; Eleonora Poeta; Eliana Pastor; Tania Cerquitelli; Elena Baralis; Paolo Garza,,,cvpp2024.txt
+7,2024,paper,RoWeeder: Unsupervised Weed Mapping Through Crop-Row Detection,Pasquale De Marinis; Gennaro Vessio; Giovanna Castellano,,,cvpp2024.txt
+7,2024,paper,Consolidation of Symbolic Instances Using Sensor Data via Tracklet Merging for Long-Term Monitoring of Crops,Mark Niemeyer; Joachim Hertzberg; Grzegorz Cielniak,,,cvpp2024.txt
+7,2024,paper,"Automated Generation of Accurate, Compact and Focused Crop and Weed Segmentation Models",Soma Dasgupta; Swarnava Dey,,,cvpp2024.txt
+7,2024,paper,"Comparative Analysis of YOLOv9, YOLOv10 and RT-DETR for Real-Time Weed Detection",Ahmet Oguz Saltik; Alicia Allmendinger; Anthony Stein,,,cvpp2024.txt
+7,2024,paper,Towards Auto-generated Ground Truth for Evaluation of Perception Systems in Agriculture,Jan Christoph Krause; Mark Niemeyer; Janosch Bajorath; Naeem Iqbal; Joachim Hertzberg,,,cvpp2024.txt
+7,2024,paper,AgriBench: A Hierarchical Agriculture Benchmark for Multimodal Large Language Models,Yutong Zhou; Masahiro Ryo,,,cvpp2024.txt
+7,2024,paper,Deep Learning Based Growth Modeling of Plant Phenotypes,Renke Hohl; Moritz Schauer; Seyed Eghbal Ghobadi,,,cvpp2024.txt
+7,2024,paper,A Simple Approach to Pavement Cell Segmentation,Rostislav Shepel; Andrew Romanowski; Mario Valerio Giuffrida,,,cvpp2024.txt
+7,2024,paper,Enhancing Weed Detection Performance by Means of GenAI-Based Image Augmentation,Sourav Modak; Anthony Stein,,,cvpp2024.txt
+7,2024,paper,SynthSet: Generative Diffusion Model for Semantic Segmentation in Precision Agriculture,Andrew Heschl; Mauricio Murillo; Keyhan Najafian; Farhad Maleki,,,cvpp2024.txt
+7,2024,paper,Robust UDA for Crop and Weed Segmentation: Multi-scale Attention and Style-Adaptive Techniques,Numair Nadeem; Muhammad Hamza Asad; Abdul Bais,,,cvpp2024.txt
+7,2024,paper,Ordinal-Meta Learning for Fine-Grained Fruit Quality Prediction,Aayush Mishra; Manasi Patwardhan; Parijat Deshpande; Beena Rai,,,cvpp2024.txt
+7,2024,paper,"Beyond Annotations: Efficient Wheat Head Segmentation Using L-Systems, Game Engines, and Student-Teacher Models",Hosein Beheshtifard; Elijah Mickelson; Keyhan Najafian; Farhad Maleki,,,cvpp2024.txt
+7,2024,paper,Exploiting Boundary Loss for the Hierarchical Panoptic Segmentation of Plants and Leaves,Madeleine Darbyshire; Elizabeth Sklar; Simon Parsons,,,cvpp2024.txt
+7,2024,session,Organizers,,,,cvpp2024.txt
+7,2024,talk,Organizing committee,Mario Valerio Giuffrida (organizer); Ribana Roscher (organizer); Feng Chen (organizer); Michael P. Pound (organizer); Ian Stavness (organizer); Monica Herrero-Huerta (organizer); Andrew French (organizer); Sotirios A. Tsaftaris (organizer); Hanno Scharr (organizer); David Rousseau (organizer),Organizers,,cvpp2024.txt
+8,2025,paper,Decoder-Aware Self-Supervised Continual Pretraining and Uncertainty-Guided Pseudo-Labeling for Wheat Organ Segmentation,Tapotosh Ghosh; Md Jaber Al Nahian; Farnaz Sheikhi; Farhad Maleki,,,cvpp2025.txt
+8,2025,paper,PlantDreamer: Achieving Realistic 3D Plant Models with Diffusion-Guided Gaussian Splatting,Zane K. J. Hartley; Lewis A G. Stuart; Andrew P. French; Michael P. Pound,,,cvpp2025.txt
+8,2025,paper,AgMIC: Agricultural Masked Image Consistency for Cross-Domain Segmentation,Muhib Ullah; Nisar Ali; Numair Nadeem; Abdul Bais,,,cvpp2025.txt
+8,2025,paper,Dynamic Monitoring of Crop Canopies Using Time-Series Point Clouds: Insights into Phenotypic Variation and Leaf-Level Photosynthetic Performance,Jiaren Zhou; Mengqi Zhang; Shulin Sun; Man Zhang; Minjuan Wang,,,cvpp2025.txt
+8,2025,paper,First Place Solution to the MLCAS 2025 GWFSS Challenge: The Devil is in the Detail and Minority,Songliang Cao; Tianqi Hu; Hao Lu,,,cvpp2025.txt
+8,2025,paper,High-Throughput Estimation of Photosynthetic Phenotypic Parameters Using Hyperspectral Data,Mengqi Zhang; Jiaren Zhou; Man Zhang; Minjuan Wang,,,cvpp2025.txt
+8,2025,paper,Comparative Analysis of Image-Based Deep Learning and Genomic Models for Yield and Protein Content Prediction in Winter Wheat,Xiaoran Chen; Paraskevi Nousi; Mike Boss; Michele Volpi; Lukas Roth,,,cvpp2025.txt
+8,2025,paper,A Case for the Use of Chroma Cartesian Colour Representations for Image Classification on Plant-Based Domains,Alexis J. S. Payne; Gail Hopkins; Shreyank N. Gowda; Isaac Trigucro; Michael P. Pound,,,cvpp2025.txt
+8,2025,paper,Modeling Time-Lapse Trajectories to Characterize Cranberry Growth,John Ronan; Anis Chihoub; Ryan Meegan; Gina Sidelli; Jeffery Neyhart; Peter Oudemans; Kristin J. Dana,,,cvpp2025.txt
+8,2025,paper,Improving Lightweight Weed Detection via Knowledge Distillation,Ahmet Oguz Saltik; Max Voigt; Sourav Modak; Mike Beckworth; Anthony Stein,,,cvpp2025.txt
+8,2025,paper,Multimodal Fusion of X-Ray Transmission and Dark Field Imaging for Apple Internal Disorders Detection,Jiaqi He; Astrid Tempelaere; Janne Vignero; Pieter Verboven; Bart M. Nicolaï,,,cvpp2025.txt
+8,2025,paper,"WeedSense: Multi-Task Learning for Weed Segmentation, Height Estimation, and Growth Stage Classification",Toqi Tahamid Sarker; Khaled R. Ahmed; Taminul Islam; Cristiana Bernardi Rankrape; Karla Gage,,,cvpp2025.txt
+8,2025,session,Organizers,,,,cvpp2025.txt
+8,2025,talk,Organizing committee,Ian Stavness (organizer); Michael P. Pound (organizer); Feng Chen (organizer); Ronja Güldenring (organizer); Zane Hartley (organizer); Andrew French (organizer); Valerio Giuffrida (organizer),Organizers,,cvpp2025.txt
+9,2026,session,Organizers,,,,cvpp2026.txt
+9,2026,talk,Organizing committee,Ronja Güldenring (organizer),Organizers,,cvpp2026.txt

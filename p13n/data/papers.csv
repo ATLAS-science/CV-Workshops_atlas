@@ -1,8 +1,19 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,MakeupMirror: Improving Facial Attribute Preservation in Diffusion Models for Makeup Transfer,Nefeli Andreou; Angel Martínez-González; Sabine Sternig; Matthieu Guillaumin; Epameinondas Antonakos; Michael Opitz,,,p13n2026.txt
-1,2026,paper,Timestep-Constrained One-Shot Video Motion Customization,Vatsal Baherwani; Yixuan Ren; Abhinav Shrivastava,,,p13n2026.txt
-1,2026,paper,When Identities Collapse: A Stress-Test Benchmark for Multi-Subject Personalization,Zhihan Chen; Yuhuan Zhao; Yijie Zhu; Xinyu Yao,,,p13n2026.txt
-1,2026,paper,Advancing Subject Consistent and Textual Alignment Personalized Image Generation via Precise Attribute Learning,Zijian He; Zheng Liu; Huiguo He; Weizhi Zhong; Yejun Tang; Huan Yang; Di Zhang; Guanbin Li,,,p13n2026.txt
-1,2026,paper,Let Triggers Control: Frequency-Aware Dropout for Effective Token Control,Junyoung Koh; Hoyeon Moon; Dongha Kim; Seungmin Lee; Sanghyun Park; Min Song,,,p13n2026.txt
-1,2026,paper,PerFuSe: Personalized Full-Image Restoration via Modular Fusion,Nazish Naeem; Zeeshan Nadir; Hamid R. Sheikh; Seok-Jun Lee,,,p13n2026.txt
-1,2026,paper,Single Image Iterative Subject-driven Generation and Editing,Yair Shpitzer; Aviv Weidenfeld; Gal Chechik; Idan Schwartz,,,p13n2026.txt
+1,2025,paper,MINDiff: Mask-Integrated Negative Attention for Controlling Overfitting in Text-to-Image Personalization,Seulgi Jeong; Jaeil Kim,,,p13n2025.txt
+1,2025,paper,Locally Controlled Face Aging with Latent Diffusion Models,Lais Isabelle Alves dos Santos; Julien Despois; Thibaut Chauffier; Sileye O. Ba; Giovanni Palma,,,p13n2025.txt
+1,2025,paper,Only-Style: Stylistic Consistency in Image Generation without Content Leakage,Tilemachos Aravanis; Panayiotis Paraskevas Filntisis; Petros Maragos; George Retsinas,,,p13n2025.txt
+1,2025,paper,Target Attribute Diffusion Models,William Loh; Yanting Miao; Pascal Poupart; Suraj Kothawade,,,p13n2025.txt
+1,2025,paper,Dual Orthogonal Guidance for Robust Diffusion-Based Handwritten Text Generation,Konstantina Nikolaidou; George Retsinas; Giorgos Sfikas; Silvia Cascianelli; Rita Cucchiara; Marcus Liwicki,,,p13n2025.txt
+1,2025,paper,"UP-VTON: A Unified Virtual Try-On Framework Supporting Mask, Mask-Free, and Prompt-Driven Guidance",Youngjoo Jo; Minho Park; Dong-oh Kang,,,p13n2025.txt
+1,2025,paper,Tight Inversion: Image-Conditioned Inversion for Real Image Editing,Edo Kadosh; Nir Goren; Or Patashnik; Daniel Garibi; Daniel Cohen-Or,,,p13n2025.txt
+1,2025,paper,MotionMatcher: Cinematic Motion Customization of Text-to-Video Diffusion Models via Motion Feature Matching,Yen-Siang Wu; Chi-Pin Huang; Fu-En Yang; Yu-Chiang Frank Wang,,,p13n2025.txt
+1,2025,paper,Human Preference-Aligned Concept Customization Benchmark via Decomposed Evaluation,Reina Ishikawa; Ryo Fujii; Hideo Saito; Ryo Hachiuma,,,p13n2025.txt
+1,2025,session,Organizers,,,,p13n2025.txt
+1,2025,talk,Organizing committee,Pinar Yanardag (organizer); Rinon Gal (organizer); Daniel Cohen-Or (organizer); Tuna Han Salih Meral (organizer); Enis Simsar (organizer); Nupur Kumari (organizer); Aysegul Dundar (organizer); Federico Tombari (organizer),Organizers,,p13n2025.txt
+2,2026,paper,MakeupMirror: Improving Facial Attribute Preservation in Diffusion Models for Makeup Transfer,Nefeli Andreou; Angel Martínez-González; Sabine Sternig; Matthieu Guillaumin; Epameinondas Antonakos; Michael Opitz,,,p13n2026.txt
+2,2026,paper,Timestep-Constrained One-Shot Video Motion Customization,Vatsal Baherwani; Yixuan Ren; Abhinav Shrivastava,,,p13n2026.txt
+2,2026,paper,When Identities Collapse: A Stress-Test Benchmark for Multi-Subject Personalization,Zhihan Chen; Yuhuan Zhao; Yijie Zhu; Xinyu Yao,,,p13n2026.txt
+2,2026,paper,Advancing Subject Consistent and Textual Alignment Personalized Image Generation via Precise Attribute Learning,Zijian He; Zheng Liu; Huiguo He; Weizhi Zhong; Yejun Tang; Huan Yang; Di Zhang; Guanbin Li,,,p13n2026.txt
+2,2026,paper,Let Triggers Control: Frequency-Aware Dropout for Effective Token Control,Junyoung Koh; Hoyeon Moon; Dongha Kim; Seungmin Lee; Sanghyun Park; Min Song,,,p13n2026.txt
+2,2026,paper,PerFuSe: Personalized Full-Image Restoration via Modular Fusion,Nazish Naeem; Zeeshan Nadir; Hamid R. Sheikh; Seok-Jun Lee,,,p13n2026.txt
+2,2026,paper,Single Image Iterative Subject-driven Generation and Editing,Yair Shpitzer; Aviv Weidenfeld; Gal Chechik; Idan Schwartz,,,p13n2026.txt

@@ -21,3 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Mohamed Elhoseiny (2024) / Mohamed Elhoseiny (2025)
+- Faizan Khan (2024) / Faizan Khan (2025)

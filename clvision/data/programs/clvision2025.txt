@@ -1,0 +1,17 @@
+# CLVision 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/CLVision (which papers belong to the workshop; read 2026-12-23)
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+MONET: Multi-Modal Online Continual Learning with Novelty Estimation | Evelyn Chee {Evelyn Chee Dblpccixgife}; Wynne Hsu {Wynne Hsu Dblphxwynnehsu}; Mong-Li Lee {Mong-Li Lee Dblplxmonglilee}
+Adapting Curricula by Tracking the Gap between Validation and Training Loss | Raghavendra Singh {Raghavendra Singh Dblphhxfbha}
+Accuracy Improvement of Prompt-Based Continual Learning with Past Information | Ikki Kato {Ikki Kato Dblpecixiigh}; Kazuhiro Hotta {Kazuhiro Hotta Dblpfexhei}
+RICO: Two Realistic Benchmarks and an In-Depth Analysis for Incremental Learning in Object Detection | Matthias Neuwirth-Trapp {Matthias Neuwirth-Trapp Dblpebfxchdj}; Maarten Bieshaar {Maarten Bieshaar Dblpcbexdcef}; Danda Pani Paudel {Danda Pani Paudel Dblpbfbxiidg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Incremental Object Detection with Prompt-Based Methods | Matthias Neuwirth-Trapp {Matthias Neuwirth-Trapp Dblpebfxchdj}; Maarten Bieshaar {Maarten Bieshaar Dblpcbexdcef}; Danda Pani Paudel {Danda Pani Paudel Dblpbfbxiidg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Core Tokensets for Data-Efficient Sequential Training of Transformers | Subarnaduti Paul {Subarnaduti Paul Dblpdeixjice}; Manuel Brack {Manuel Brack Dblpdcgxicgf}; Patrick Schramowski {Patrick Schramowski Dblpcbhxbgfa}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}; Martin Mundt {Martin Mundt Dblpcaaxibeg}
+Does Prior Data Matter? Exploring Joint Training in the Context of Few-Shot Class-Incremental Learning | Shiwon Kim {Shiwon Kim Dblpeabxihhb}; Dongjun Hwang {Dongjun Hwang Dblpdbexhfae}; Sungwon Woo {Sungwon Woo Dblpdhixeigi}; Rita Singh {Rita Singh Dblpgdxegd}
+Evolving from Unknown to Known: Retentive Angular Representation Learning for Incremental Open Set Recognition | Runqing Yang {Runqing Yang Dblpadxhagf}; Yimin Fu {Yimin Fu Dblpddcxfjgb}; Changyuan Wu {Changyuan Wu Dblpbdfxjbfe}; Zhunga Liu {Zhunga Liu Dblpcixjhbc}
+B-Cos Networks as an Architectural Inductive Bias for Mitigating Catastrophic Forgetting | Amelia Sorrenti {Amelia Sorrenti Dblpdgexicdd}; Giovanni Bellitto {Giovanni Bellitto Dblpchgxaabi}; Salvatore Calcagno {Salvatore Calcagno Dblpafxcjahyc}; Rutger Hendrix {Rutger Hendrix Dblpdjcxfjba}; Concetto Spampinato {Concetto Spampinato Dblpdcxffed}; Simone Palazzo {Simone Palazzo Dblpegxbbedb}
+Can Synthetic Images Conquer Forgetting? Beyond Unexplored Doubts in Few-Shot Class-Incremental Learning | Junsu Kim {Junsu Kim Dblpcjxbcae}; Yunhoe Ku {Yunhoe Ku Dblpdejxaihh}; Seungryul Baek {Seungryul Baek Dblpbiixgcaf}
+@session Organizers |
+@talk Organizing committee | Jonghyun Choi {Jonghyun Choi Dblpcbxbbbad} [organizer]; Marc Masana {Marc Masana Dblpbdexjgdg} [organizer]; Gido van de Ven {Gido M. van de Ven Dblpcdjxgabi} [organizer]; Liyuan Wang {Liyuan Wang Dblpbcbxgaje} [organizer]; Andrew D. Bagdanov {Andrew D. Bagdanov Dblpgexdjdf} [organizer]; Evan Shelhamer {Evan Shelhamer Dblpbfaxgfeb} [organizer]; Dhireesha Kudithipudi {Dhireesha Kudithipudi Dblpcexhei} [organizer]

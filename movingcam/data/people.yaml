@@ -10,18 +10,36 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alberto-ruiz-garcia-dblprxalbertoruiz, dblp: "r/AlbertoRuiz"}
   - {id: name:anthony-vodacek-dblpdcxjc, dblp: "32/92"}
   - {id: name:burak-uzkent-dblphdxjdef, dblp: "73/9345"}
   - {id: name:chiu-c-tan-dblphbxdidg, dblp: "71/3836"}
+  - {id: name:chung-ching-lin-dblpdhxigbg, dblp: "37/8616"}
+  - {id: name:felix-j-garcia-clemente-dblpcxfelixjgarciaclemente, dblp: "c/FelixJGarciaClemente"}
+  - {id: name:george-vosselman-dblpjbxeghe, dblp: "91/4674"}
+  - {id: name:gregorio-martinez-perez-dblppxgregoriomartinezperez, dblp: "p/GregorioMartinezPerez"}
+  - {id: name:guisong-xia-dblpjhxfje, dblp: "97/594"}
   - {id: name:haibin-ling-dblpjdxdeii, dblp: "93/3488"}
   - {id: name:haitao-lang-dblpbbhxeidj, dblp: "117/4839"}
   - {id: name:jie-wu-dblpwxjiewub, dblp: "w/JieWu1"}
   - {id: name:keith-sullivan-dblpfaxgibi, dblp: "50/6818"}
   - {id: name:laura-m-hiatt-dblpgexcgcg, dblp: "64/2626"}
   - {id: name:liang-du-dblpeaxffei, dblp: "40/5548"}
+  - {id: name:lili-ju-dblpdixecc, dblp: "38/422"}
+  - {id: name:lisa-m-brown-dblpbxlisamgbrown, dblp: "b/LisaMGBrown"}
+  - {id: name:manuel-gil-perez-dblpdgxgejf, dblp: "36/6495"}
   - {id: name:matthew-j-hoffman-dblpbbfxjaic, dblp: "115/9082"}
   - {id: name:michael-grinberg-dblpbbjxiebj, dblp: "119/8419"}
   - {id: name:michael-teutsch-dblpijxbaddh, dblp: "89/10337"}
+  - {id: name:michael-ying-yang-dblpcexhghb, dblp: "24/7671"}
+  - {id: name:mubarak-shah-dblpsxmubarakshah, dblp: "s/MubarakShah"}
+  - {id: name:pedro-e-lopez-de-teruel-dblpdaxbegb, dblp: "30/1461"}
+  - {id: name:rogerio-feris-dblpfxrogerioschmidtferis, dblp: "f/RogerioSchmidtFeris"}
+  - {id: name:song-wang-dblpgcxdbfbyc, dblp: "62/3151-2"}
   - {id: name:steve-mann-dblpmxstevemann, dblp: "m/SteveMann"}
   - {id: name:wallace-e-lawson-dblpcjxcjbh, dblp: "29/2917"}
+  - {id: name:xinyi-wu-dblpjixhichyc, dblp: "98/7827-2"}
+  - {id: name:ye-lyu-dblpccixiffh, dblp: "228/8557"}
   - {id: name:ying-li-tian-dblpfexicfa, dblp: "54/8250"}
+  - {id: name:yujun-zhang-dblphgxfhadyc, dblp: "76/5703-2"}
+  - {id: name:zhenyao-wu-dblpcfjxfcej, dblp: "259/5249"}

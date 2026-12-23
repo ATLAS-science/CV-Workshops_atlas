@@ -21,5 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Jeffrey F. Cohn (2016) / Jeffrey Cohn (2016)
-- László A. Jeni (2016) / Laszlo Jeni (2016)
+- Jeffrey F. Cohn (2016, 2019) / Jeffrey Cohn (2016)
+- László Attila Jeni (2016, 2019) / Laszlo Jeni (2016)

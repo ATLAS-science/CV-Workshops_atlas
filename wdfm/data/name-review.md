@@ -21,5 +21,6 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Menghao Yang (2025) / Mengmeng Yang (2025)
+- Burhaneddin Yaman (2026) / Burhan Yaman (2025)
+- Mengmeng Yang (2025) / Menghao Yang (2025)
 - Lifeng Zhou (2025) / Lifeng Zhou (2026)

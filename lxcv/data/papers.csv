@@ -14,28 +14,35 @@ edition,year,kind,title,people,session,track,programme
 2,2022,paper,Self-supervised Learning for Sonar Image Classification,Alan Preciado-Grijalva; Bilal Wehbe; Miguel Bande Firvida; Matias Valdenegro-Toro,,,lxcv2022.txt
 2,2022,paper,A Deeper Look into Aleatoric and Epistemic Uncertainty Disentanglement,Matias Valdenegro-Toro; Daniel Saromo Mori,,,lxcv2022.txt
 2,2022,paper,Unpaired Faces to Cartoons: Improving XGAN,Stev H. Ramos; Joel Cabrera; Daniel Ibáñez; Alejandro B. Jiménez-Panta; César Beltrán Castañón; Edwin Villanueva,,,lxcv2022.txt
-3,2023,paper,Zero-shot Classification at Different Levels of Granularity,Matías Molina,,,lxcv2023.txt
-3,2023,paper,Difficulty Estimation with Action Scores for Computer Vision Tasks,Octavio Arriaga; Sebastian Palacio; Matias Valdenegro-Toro,,,lxcv2023.txt
-3,2023,paper,Detail-Preserving Self-Supervised Monocular Depth with Self-Supervised Structural Sharpening,Juan Luis Gonzalez Bello; Jaeho Moon; Munchurl Kim,,,lxcv2023.txt
-3,2023,paper,LD-GAN: Low-Dimensional Generative Adversarial Network for Spectral Image Generation with Variance Regularization,Emmanuel Martínez; Roman Jacome; Alejandra Hernandez-Rojas; Henry Arguello,,,lxcv2023.txt
-3,2023,paper,Isolated Sign Language Recognition based on Tree Structure Skeleton Images,David Laines; Miguel González-Mendoza; Gilberto Ochoa-Ruíz; Gissella Bejarano,,,lxcv2023.txt
-3,2023,paper,SUPRA: Superpixel Guided Loss for Improved Multi-modal Segmentation in Endoscopy,Rafael Martinez Garcia Peña; Mansoor Ali Teevno; Gilberto Ochoa-Ruíz; Sharib Ali,,,lxcv2023.txt
-3,2023,paper,Deep Prototypical-Parts Ease Morphological Kidney Stone Identification and are Competitively Robust to Photometric Perturbations,Daniel Flores-Araiza; Francisco Javier López-Tiro; Jonathan El Beze; Jacques Hubert; Miguel González-Mendoza; Gilberto Ochoa-Ruíz; Christian Daul,,,lxcv2023.txt
-3,2023,paper,Wildlife Image Generation from Scene Graphs,Yoshio Rubio; Marco A. Contreras-Cruz,,,lxcv2023.txt
-3,2023,paper,Towards Characterizing the Semantic Robustness of Face Recognition,Juan C. Pérez; Motasem Alfarra; Ali K. Thabet; Pablo Arbeláez; Bernard Ghanem,,,lxcv2023.txt
-3,2023,paper,High-level context representation for emotion recognition in images,Willams de Lima Costa; Estefania Talavera Martínez; Lucas Silva Figueiredo; Veronica Teichrieb,,,lxcv2023.txt
-4,2024,paper,An End-to-End Approach for Handwriting Recognition: From Handwritten Text Lines to Complete Pages,Dayvid Castro; Byron Leite Dantas Bezerra; Cleber Zanchettin,,,lxcv2024.txt
-4,2024,paper,Enhancing Image Classification Robustness through Adversarial Sampling with Delta Data Augmentation (DDA),Iván Reyes-Amezcua; Gilberto Ochoa-Ruíz; Andres Mendez-Vazquez,,,lxcv2024.txt
-4,2024,paper,High-Resolution Detection of Earth Structural Heterogeneities from Seismic Amplitudes using Convolutional Neural Networks with Attention layers,Luiz Schirmer; Guilherme G. Schardong; Vinícius da Silva; Rogério Santos; Hélio Lopes,,,lxcv2024.txt
-4,2024,paper,Beyond Appearances: Material Segmentation with Embedded Spectral Information from RGB-D imagery,Fabian Perez; Hoover Rueda-Chacón,,,lxcv2024.txt
-4,2024,paper,ST-Gait++: Leveraging spatio-temporal convolutions for gait-based emotion recognition on videos,Maria Luísa Lima; Willams de Lima Costa; Estefania Talavera Martínez; Veronica Teichrieb,,,lxcv2024.txt
-4,2024,paper,The Myth of the Pyramid,Ramon Izquierdo-Cordova; Walterio W. Mayol-Cuevas,,,lxcv2024.txt
-4,2024,paper,Neural Implicit Morphing of Faces,Guilherme Schardong; Tiago Novello; Hallison Paz; Iurii Medvedev; Vinícius da Silva; Luiz Velho; Nuno Gonçalves,,,lxcv2024.txt
-5,2025,paper,NExNet Seg: Neuron Expansion Network for Medical Image Segmentation,Abel A. Reyes Angulo; Sidike Paheding,,,lxcv2025.txt
-5,2025,paper,HeAL3D: Heuristical-enhanced Active Learning for 3D Object Detection,Esteban Rivera; Surya Prabhakaran; Markus Lienkamp,,,lxcv2025.txt
-5,2025,paper,Scaling laws in zero-shot gender classification using CLIP,Lucas M. Ceschini; Gabriel de Oliveira Ramos; Cláudio R. Jung,,,lxcv2025.txt
-5,2025,paper,Slot Attention-based Feature Filtering for Few-Shot Learning,Javier Ródenas Cumplido; Eduardo Aguilar; Petia Radeva,,,lxcv2025.txt
-5,2025,paper,Emotions in LatAm: A new dataset and benchmark for emotion recognition in Latin America,Pooja Kishore Kumar; Willams de Lima Costa; Renato Nogueira Ferraz e Oliveira; Veronica Teichrieb; Estefania Talavera Martínez,,,lxcv2025.txt
-5,2025,paper,Towards Faster and More Compact Foundation Models for Molecular Property Prediction,Yasir Ghunaim; Andrés Villa; Gergo Ignacz; Gyorgy Szekely; Motasem Alfarra; Bernard Ghanem,,,lxcv2025.txt
-5,2025,paper,Enhancing Vision Transformer Explainability Using Artificial Astrocytes,Nicolas Echevarrieta-Catalan; Ana Ribas-Rodriguez; Francisco Cedron; Odelia Schwartz; Vanessa Aguiar-Pulido,,,lxcv2025.txt
-5,2025,paper,PineSORT: A Simple Online Real-time Tracking Framework for Drone Videos in Agriculture,Danny Xie-Li; Fabian Fallas-Moya,,,lxcv2025.txt
+3,2023,paper,Zero-shot Classification at Different Levels of Granularity,Matías Molina,,,lxcv2023cvpr.txt
+3,2023,paper,Difficulty Estimation with Action Scores for Computer Vision Tasks,Octavio Arriaga; Sebastian Palacio; Matias Valdenegro-Toro,,,lxcv2023cvpr.txt
+3,2023,paper,Detail-Preserving Self-Supervised Monocular Depth with Self-Supervised Structural Sharpening,Juan Luis Gonzalez Bello; Jaeho Moon; Munchurl Kim,,,lxcv2023cvpr.txt
+3,2023,paper,LD-GAN: Low-Dimensional Generative Adversarial Network for Spectral Image Generation with Variance Regularization,Emmanuel Martínez; Roman Jacome; Alejandra Hernandez-Rojas; Henry Arguello,,,lxcv2023cvpr.txt
+3,2023,paper,Isolated Sign Language Recognition based on Tree Structure Skeleton Images,David Laines; Miguel González-Mendoza; Gilberto Ochoa-Ruíz; Gissella Bejarano,,,lxcv2023cvpr.txt
+3,2023,paper,SUPRA: Superpixel Guided Loss for Improved Multi-modal Segmentation in Endoscopy,Rafael Martinez Garcia Peña; Mansoor Ali Teevno; Gilberto Ochoa-Ruíz; Sharib Ali,,,lxcv2023cvpr.txt
+3,2023,paper,Deep Prototypical-Parts Ease Morphological Kidney Stone Identification and are Competitively Robust to Photometric Perturbations,Daniel Flores-Araiza; Francisco Javier López-Tiro; Jonathan El Beze; Jacques Hubert; Miguel González-Mendoza; Gilberto Ochoa-Ruíz; Christian Daul,,,lxcv2023cvpr.txt
+3,2023,paper,Wildlife Image Generation from Scene Graphs,Yoshio Rubio; Marco A. Contreras-Cruz,,,lxcv2023cvpr.txt
+3,2023,paper,Towards Characterizing the Semantic Robustness of Face Recognition,Juan C. Pérez; Motasem Alfarra; Ali K. Thabet; Pablo Arbeláez; Bernard Ghanem,,,lxcv2023cvpr.txt
+3,2023,paper,High-level context representation for emotion recognition in images,Willams de Lima Costa; Estefania Talavera Martínez; Lucas Silva Figueiredo; Veronica Teichrieb,,,lxcv2023cvpr.txt
+4,2023,paper,Gaussian Image Anomaly Detection with Greedy Eigencomponent Selection,Tetiana Gula; João P. C. Bertoldo,,,lxcv2023iccv.txt
+4,2023,paper,Sub-Ensembles for Fast Uncertainty Estimation in Neural Networks,Matias Valdenegro-Toro,,,lxcv2023iccv.txt
+4,2023,paper,A Simple and Robust Framework for Cross-Modality Medical Image Segmentation applied to Vision Transformers,Matteo Bastico; David Ryckelynck; Laurent Corté; Yannick Tillier; Etienne Decencière,,,lxcv2023iccv.txt
+4,2023,paper,An Experimental Protocol for Neural Architecture Search in Super-Resolution,Jesús Leopoldo Llano García; Raúl Monroy; Víctor Adrián Sosa-Hernández,,,lxcv2023iccv.txt
+4,2023,paper,Exploring Image Classification Robustness and Interpretability with Right for the Right Reasons Data Augmentation,Flávio Arthur Oliveira Santos; Cleber Zanchettin,,,lxcv2023iccv.txt
+4,2023,paper,Optical Solutions for Spectral Imaging Inverse Problems with a Shift-Variant System,Sergio Urrea; Roman Jacome; M. Salman Asif; Henry Arguello; Hans Garcia,,,lxcv2023iccv.txt
+4,2023,paper,Improving Automatic Endoscopic Stone Recognition Using a Multi-view Fusion Approach Enhanced with Two-Step Transfer Learning,Francisco Javier López-Tiro; Elias Villalvazo-Avila; Juan Pablo Betancur-Rengifo; Iván Reyes-Amezcua; Jacques Hubert; Gilberto Ochoa-Ruíz; Christian Daul,,,lxcv2023iccv.txt
+5,2024,paper,An End-to-End Approach for Handwriting Recognition: From Handwritten Text Lines to Complete Pages,Dayvid Castro; Byron Leite Dantas Bezerra; Cleber Zanchettin,,,lxcv2024.txt
+5,2024,paper,Enhancing Image Classification Robustness through Adversarial Sampling with Delta Data Augmentation (DDA),Iván Reyes-Amezcua; Gilberto Ochoa-Ruíz; Andres Mendez-Vazquez,,,lxcv2024.txt
+5,2024,paper,High-Resolution Detection of Earth Structural Heterogeneities from Seismic Amplitudes using Convolutional Neural Networks with Attention layers,Luiz Schirmer; Guilherme G. Schardong; Vinícius da Silva; Rogério Santos; Hélio Lopes,,,lxcv2024.txt
+5,2024,paper,Beyond Appearances: Material Segmentation with Embedded Spectral Information from RGB-D imagery,Fabian Perez; Hoover Rueda-Chacón,,,lxcv2024.txt
+5,2024,paper,ST-Gait++: Leveraging spatio-temporal convolutions for gait-based emotion recognition on videos,Maria Luísa Lima; Willams de Lima Costa; Estefania Talavera Martínez; Veronica Teichrieb,,,lxcv2024.txt
+5,2024,paper,The Myth of the Pyramid,Ramon Izquierdo-Cordova; Walterio W. Mayol-Cuevas,,,lxcv2024.txt
+5,2024,paper,Neural Implicit Morphing of Faces,Guilherme Schardong; Tiago Novello; Hallison Paz; Iurii Medvedev; Vinícius da Silva; Luiz Velho; Nuno Gonçalves,,,lxcv2024.txt
+6,2025,paper,NExNet Seg: Neuron Expansion Network for Medical Image Segmentation,Abel A. Reyes Angulo; Sidike Paheding,,,lxcv2025.txt
+6,2025,paper,HeAL3D: Heuristical-enhanced Active Learning for 3D Object Detection,Esteban Rivera; Surya Prabhakaran; Markus Lienkamp,,,lxcv2025.txt
+6,2025,paper,Scaling laws in zero-shot gender classification using CLIP,Lucas M. Ceschini; Gabriel de Oliveira Ramos; Cláudio R. Jung,,,lxcv2025.txt
+6,2025,paper,Slot Attention-based Feature Filtering for Few-Shot Learning,Javier Ródenas Cumplido; Eduardo Aguilar; Petia Radeva,,,lxcv2025.txt
+6,2025,paper,Emotions in LatAm: A new dataset and benchmark for emotion recognition in Latin America,Pooja Kishore Kumar; Willams de Lima Costa; Renato Nogueira Ferraz e Oliveira; Veronica Teichrieb; Estefania Talavera Martínez,,,lxcv2025.txt
+6,2025,paper,Towards Faster and More Compact Foundation Models for Molecular Property Prediction,Yasir Ghunaim; Andrés Villa; Gergo Ignacz; Gyorgy Szekely; Motasem Alfarra; Bernard Ghanem,,,lxcv2025.txt
+6,2025,paper,Enhancing Vision Transformer Explainability Using Artificial Astrocytes,Nicolas Echevarrieta-Catalan; Ana Ribas-Rodriguez; Francisco Cedron; Odelia Schwartz; Vanessa Aguiar-Pulido,,,lxcv2025.txt
+6,2025,paper,PineSORT: A Simple Online Real-time Tracking Framework for Drone Videos in Agriculture,Danny Xie-Li; Fabian Fallas-Moya,,,lxcv2025.txt

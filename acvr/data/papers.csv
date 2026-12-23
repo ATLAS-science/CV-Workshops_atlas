@@ -39,105 +39,214 @@ edition,year,kind,title,people,session,track,programme
 1,2014,paper,3D Layout Propagation to Improve Object Recognition in Egocentric Videos,Alejandro Rituerto; Ana Cristina Murillo; José Jesús Guerrero,,,acvr2014.txt
 1,2014,session,Organizers,,,,acvr2014.txt
 1,2014,talk,Organizing committee,Giovanni Maria Farinella (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2014.txt
-2,2016,paper,Visual and Human-Interpretable Feedback for Assisting Physical Activity,Michel Antunes; Renato Baptista; Girum G. Demisse; Djamila Aouada; Björn E. Ottersten,,,acvr2016.txt
-2,2016,paper,Mobile Mapping and Visualization of Indoor Structures to Simplify Scene Understanding and Location Awareness,Giovanni Pintore; Fabio Ganovelli; Enrico Gobbetti; Roberto Scopigno,,,acvr2016.txt
-2,2016,paper,Automatic Video Captioning via Multi-channel Sequential Encoding,Chenyang Zhang; Yingli Tian,,,acvr2016.txt
-2,2016,paper,Validation of Automated Mobility Assessment Using a Single 3D Sensor,Jiun-Yu Kao; Minh Nguyen; Luciano Nocera; Cyrus Shahabi; Antonio Ortega; Carolee J. Winstein; Ibrahim Sorkhoh; Yu-Chen Chung; Yi-An Chen; Helen Bacon,,,acvr2016.txt
-2,2016,paper,Deep Eye-CU (DECU): Summarization of Patient Motion in the ICU,Carlos Torres; Jeffrey C. Fried; Kenneth Rose; B. S. Manjunath,,,acvr2016.txt
-2,2016,paper,Fall Detection Based on Depth-Data in Practice,Christopher Pramerdorfer; Rainer Planinc; Mark Van Loock; David Fankhauser; Martin Kampel; Michael Brandstötter,,,acvr2016.txt
-2,2016,paper,A Real-Time Vehicular Vision System to Seamlessly See-Through Cars,François Rameau; Hyowon Ha; Kyungdon Joo; Jinsoo Choi; In-So Kweon,,,acvr2016.txt
-2,2016,paper,Solving Rendering Issues in Realistic 3D Immersion for Visual Rehabilitation,Tristan Carrier Baudouin; Claude Chapdelaine; Marc Lalonde; Philippe Quinn; Samuel Foucher,,,acvr2016.txt
-2,2016,paper,Human-Drone-Interaction: A Case Study to Investigate the Relation Between Autonomy and User Experience,Patrick Ferdinand Christ; Florian Lachner; Axel Hösl; Bjoern H. Menze; Klaus Diepold; Andreas Butz,,,acvr2016.txt
-2,2016,paper,Feasibility Analysis of Eye Typing with a Standard Webcam,Yi Liu; Bu-Sung Lee; Andrzej Sluzek; Deepu Rajan; Martin J. McKeown,,,acvr2016.txt
-2,2016,paper,A Technological Framework to Support Standardized Protocols for the Diagnosis and Assessment of ASD,Marco Leo; Marco Del Coco; Pierluigi Carcagnì; Pier Luigi Mazzeo; Paolo Spagnolo; Cosimo Distante,,,acvr2016.txt
-2,2016,paper,Combining Human Body Shape and Pose Estimation for Robust Upper Body Tracking Using a Depth Sensor,Thomas Probst; Andrea Fossati; Luc Van Gool,,,acvr2016.txt
-2,2016,paper,Multi-level Net: A Visual Saliency Prediction Model,Marcella Cornia; Lorenzo Baraldi; Giuseppe Serra; Rita Cucchiara,,,acvr2016.txt
-2,2016,paper,Learning and Detecting Objects with a Mobile Robot to Assist Older Adults in Their Homes,Markus Vincze; Markus Bajones; Markus Suchi; Daniel Wolf; Astrid Weiss; David Fischinger; Paloma de la Puente,,,acvr2016.txt
-2,2016,paper,An Interactive Multimedia System for Treating Autism Spectrum Disorder,Massimo Magrini; Ovidio Salvetti; Andrea Carboni; Olivia Curzio,,,acvr2016.txt
-2,2016,paper,Vision-Based SLAM Navigation for Vibro-Tactile Human-Centered Indoor Guidance,Thomas Gulde; Silke M. Kärcher; Cristóbal Curio,,,acvr2016.txt
-2,2016,paper,Perfect Accuracy with Human-in-the-Loop Object Detection,Rorry Brenner; Jay Priyadarshi; Laurent Itti,,,acvr2016.txt
-2,2016,paper,Using Computer Vision to See,Bogdan Cosmin Mocanu; Ruxandra Tapu; Titus Zaharia,,,acvr2016.txt
-2,2016,paper,Brazilian Sign Language Recognition Using Kinect,José Elías Yauri Vidalón; José Mario De Martino,,,acvr2016.txt
-2,2016,paper,Human Interaction Prediction Using Deep Temporal Features,Qiuhong Ke; Mohammed Bennamoun; Senjian An; Farid Boussaïd; Ferdous Ahmed Sohel,,,acvr2016.txt
-2,2016,paper,Human Joint Angle Estimation and Gesture Recognition for Assistive Robotic Vision,Riza Alp Güler; Nikolaos Kardaris; Siddhartha Chandra; Vassilis Pitsikalis; Christian Werner; Klaus Hauer; Costas S. Tzafestas; Petros Maragos; Iasonas Kokkinos,,,acvr2016.txt
-2,2016,paper,A 3D Human Posture Approach for Activity Recognition Based on Depth Camera,Alessandro Manzi; Filippo Cavallo; Paolo Dario,,,acvr2016.txt
-2,2016,paper,ISANA: Wearable Context-Aware Indoor Assistive Navigation with Obstacle Avoidance for the Blind,Bing Li; J. Pablo Muñoz; Xuejian Rong; Jizhong Xiao; Yingli Tian; Aries Arditi,,,acvr2016.txt
-2,2016,paper,An Integrated Framework for 24-hours Fire Detection,Jongwon Choi; Jin Young Choi,,,acvr2016.txt
-2,2016,paper,Smart Toothbrushes: Inertial Measurement Sensors Fusion with Visual Tracking,Marco Marcon; Augusto Sarti; Stefano Tubaro,,,acvr2016.txt
-2,2016,paper,Evaluation of Infants with Spinal Muscular Atrophy Type-I Using Convolutional Neural Networks,Bilge Soran; Linda Lowes; Katherine M. Steele,,,acvr2016.txt
-2,2016,session,Organizers,,,,acvr2016.txt
-2,2016,talk,Organizing committee,Giovanni Maria Farinella (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2016.txt
-3,2018,paper,Deep Learning for Assistive Computer Vision,Marco Leo; Antonino Furnari; Gerard G. Medioni; Mohan Trivedi; Giovanni Maria Farinella,,,acvr2018.txt
-3,2018,paper,Recovering 6D Object Pose: A Review and Multi-modal Analysis,Caner Sahin; Tae-Kyun Kim,,,acvr2018.txt
-3,2018,paper,Computer Vision for Medical Infant Motion Analysis: State of the Art and RGB-D Data Set,Nikolas Hesse; Christoph Bodensteiner; Michael Arens; Ulrich G. Hofmann; Raphael Weinberger; A. Sebastian Schroeder,,,acvr2018.txt
-3,2018,paper,Vision Augmented Robot Feeding,Alexandre Candeias; Travers Rhodes; Manuel Marques; João Paulo Costeira; Manuela Veloso,,,acvr2018.txt
-3,2018,paper,Human-Computer Interaction Approaches for the Assessment and the Practice of the Cognitive Capabilities of Elderly People,Manuela Chessa; Chiara Bassano; Elisa Gusai; Alice E. Martis; Fabio Solari,,,acvr2018.txt
-3,2018,paper,Analysis of the Effect of Sensors for End-to-End Machine Learning Odometry,Carlos Marquez Rodriguez-Peral; Dexmont Peña,,,acvr2018.txt
-3,2018,paper,RAMCIP Robot: A Personal Robotic Assistant; Demonstration of a Complete Framework,Ioannis Kostavelis; Dimitrios Giakoumis; Georgia Peleka; Andreas Kargakos; Evangelos Skartados; Manolis Vasileiadis; Dimitrios Tzovaras,,,acvr2018.txt
-3,2018,paper,An Empirical Study Towards Understanding How Deep Convolutional Nets Recognize Falls,Yan Zhang; Heiko Neumann,,,acvr2018.txt
-3,2018,paper,ASSIST: Personalized Indoor Navigation via Multimodal Sensors and High-Level Semantic Information,Vishnu Nair; Manjekar Budhai; Greg Olmschenk; William H. Seiple; Zhigang Zhu,,,acvr2018.txt
-3,2018,paper,Comparing Methods for Assessment of Facial Dynamics in Patients with Major Neurocognitive Disorders,Yaohui Wang; Antitza Dantcheva; Jean-Claude Broutart; Philippe Robert; François Brémond; Piotr Tadeusz Bilinski,,,acvr2018.txt
-3,2018,paper,Deep Execution Monitor for Robot Assistive Tasks,Lorenzo Mauro; Edoardo Alati; Marta Sanzari; Valsamis Ntouskos; Gianluca Massimiani; Fiora Pirri,,,acvr2018.txt
-3,2018,paper,Chasing Feet in the Wild: A Proposed Egocentric Motion-Aware Gait Assessment Tool,Mina Nouredanesh; Aaron W. Li; Alan Godfrey; Jesse Hoey; James Tung,,,acvr2018.txt
-3,2018,paper,Inferring Human Knowledgeability from Eye Gaze in Mobile Learning Environments,Oya Çeliktutan; Yiannis Demiris,,,acvr2018.txt
-3,2018,session,Organizers,,,,acvr2018.txt
-3,2018,talk,Organizing committee,Giovanni Maria Farinella (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2018.txt
-4,2020,paper,We Learn Better Road Pothole Detection: From Attention Aggregation to Adversarial Domain Adaptation,Rui Fan; Hengli Wang; Mohammud Junaid Bocus; Ming Liu,,,acvr2020.txt
-4,2020,paper,Multi-channel Transformers for Multi-articulatory Sign Language Translation,Necati Cihan Camgöz; Oscar Koller; Simon Hadfield; Richard Bowden,,,acvr2020.txt
-4,2020,paper,Synthetic Convolutional Features for Improved Semantic Segmentation,Yang He; Bernt Schiele; Mario Fritz,,,acvr2020.txt
-4,2020,paper,Autonomous Car Chasing,Pavel Jahoda; Jan Cech; Jiri Matas,,,acvr2020.txt
-4,2020,paper,SignSynth: Data-Driven Sign Language Video Generation,Stephanie Stoll; Simon Hadfield; Richard Bowden,,,acvr2020.txt
-4,2020,paper,ALET (Automated Labeling of Equipment and Tools): A Dataset for Tool Detection and Human Worker Safety Detection,Fatih Can Kurnaz; Burak Hocaoglu; Mert Kaan Yilmaz; Idil Sülo; Sinan Kalkan,,,acvr2020.txt
-4,2020,paper,DMD: A Large-Scale Multi-modal Driver Monitoring Dataset for Attention and Alertness Analysis,Juan Diego Ortega; Neslihan Kose; Paola Natalia Cañas; Min-An Chao; Alexander Unnervik; Marcos Nieto; Oihana Otaegui; Luis Salgado,,,acvr2020.txt
-4,2020,paper,Exploiting Scene-Specific Features for Object Goal Navigation,Tommaso Campari; Paolo Eccher; Luciano Serafini; Lamberto Ballan,,,acvr2020.txt
-4,2020,paper,Active Crowd Analysis for Pandemic Risk Mitigation for Blind or Visually Impaired Persons,Samridha Shrestha; Daohan Lu; Hanlin Tian; Qiming Cao; Julie Liu; John-Ross Rizzo; William H. Seiple; Maurizio Porfiri; Yi Fang,,,acvr2020.txt
-4,2020,paper,Enhancing Robot-Assisted WEEE Disassembly Through Optimizing Automated Detection of Small Components,Ioannis Athanasiadis; Athanasios Psaltis; Apostolos Axenopoulos; Petros Daras,,,acvr2020.txt
-4,2020,paper,Structural Plan of Indoor Scenes with Personalized Preferences,Xinhan Di; Pengqian Yu; Hong Zhu; Lei Cai; Qiuyan Sheng; Changyu Sun; Ling-Qiang Ran,,,acvr2020.txt
-4,2020,paper,Behavioural Pattern Discovery from Collections of Egocentric Photo-Streams,Martín Menchón; Estefanía Talavera; Jose M. Massa; Petia Radeva,,,acvr2020.txt
-4,2020,paper,Motion Prediction for First-Person Vision Multi-object Tracking,Ricardo Sanchez-Matilla; Andrea Cavallaro,,,acvr2020.txt
-4,2020,paper,"i-Walk Intelligent Assessment System: Activity, Mobility, Intention, Communication",Georgia Chalvatzaki; Petros Koutras; Antigoni Tsiami; Costas S. Tzafestas; Petros Maragos,,,acvr2020.txt
-4,2020,paper,Adaptive Virtual Reality Exergame for Individualized Rehabilitation for Persons with Spinal Cord Injury,Shanmugam Muruga Palaniappan; Shruthi Suresh; Jeffrey M. Haddad; Bradley S. Duerstock,,,acvr2020.txt
-4,2020,session,Organizers,,,,acvr2020.txt
-4,2020,talk,Organizing committee,Marco Leo (organizer); Giovanni Maria Farinella (organizer); Antonino Furnari (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2020.txt
-5,2022,paper,Multi-scale Motion-Aware Module for Video Action Recognition,Huai-Wei Peng; Yu-Chee Tseng,,,acvr2022.txt
-5,2022,paper,Detect and Approach: Close-Range Navigation Support for People with Blindness and Low Vision,Yu Hao; Junchi Feng; John-Ross Rizzo; Yao Wang; Yi Fang,,,acvr2022.txt
-5,2022,paper,Multi-modal Depression Estimation Based on Sub-attentional Fusion,Ping-Cheng Wei; Kunyu Peng; Alina Roitberg; Kailun Yang; Jiaming Zhang; Rainer Stiefelhagen,,,acvr2022.txt
-5,2022,paper,Interactive Multimodal Robot Dialog Using Pointing Gesture Recognition,Stefan Constantin; Fevziye Irem Eyiokur; Dogucan Yaman; Leonard Bärmann; Alex Waibel,,,acvr2022.txt
-5,2022,paper,Cross-Domain Representation Learning for Clothes Unfolding in Robot-Assisted Dressing,Jinge Qie; Yixing Gao; Runyang Feng; Xin Wang; Jielong Yang; Esha Dasgupta; Hyung Jin Chang; Yi Chang,,,acvr2022.txt
-5,2022,paper,Depth-Based In-Bed Human Pose Estimation with Synthetic Dataset Generation and Deep Keypoint Estimation,Shunsuke Ochi; Jun Miura,,,acvr2022.txt
-5,2022,paper,Matching Multiple Perspectives for Efficient Representation Learning,Omiros Pantazis; Mathew Salvaris,,,acvr2022.txt
-5,2022,paper,LocaliseBot: Multi-view 3D Object Localisation with Differentiable Rendering for Robot Grasping,Sujal Vijayaraghavan; Redwan Alqasemi; Rajiv V. Dubey; Sudeep Sarkar,,,acvr2022.txt
-5,2022,paper,Fused Multilayer Layer-CAM Fine-Grained Spatial Feature Supervision for Surgical Phase Classification Using CNNs,Chakka Sai Pradeep; Neelam Sinha,,,acvr2022.txt
-5,2022,paper,Representation Learning for Point Clouds with Variational Autoencoders,Szilárd Molnár; Levente Tamás,,,acvr2022.txt
-5,2022,paper,"Tele-EvalNet: A Low-Cost, Teleconsultation System for Home Based Rehabilitation of Stroke Survivors Using Multiscale CNN-ConvLSTM Architecture",Aditya Kanade; Mansi Sharma; Manivannan Muniyandi,,,acvr2022.txt
-5,2022,paper,Towards the Computational Assessment of the Conservation Status of a Habitat,X. Huy Manh; Daniela Gigante; Claudia Angiolini; Simonetta Bagella; Marco Caccianiga; Franco Angelini; Manolo Garabini; Paolo Remagnino,,,acvr2022.txt
-5,2022,paper,Augmenting Simulation Data with Sensor Effects for Improved Domain Transfer,Adam J. Berlier; Anjali Bhatt; Cynthia Matuszek,,,acvr2022.txt
-5,2022,session,Organizers,,,,acvr2022.txt
-5,2022,talk,Organizing committee,Marco Leo (organizer); Giovanni Maria Farinella (organizer); Antonino Furnari (organizer); Mohan Trivedi (organizer); Gerard G. Medioni (organizer),Organizers,,acvr2022.txt
-6,2024,paper,Modelling the Distribution of Human Motion for Sign Language Assessment,Oliver Cory; Ozge Mercanoglu Sincan; Matthew J. Vowels; Alessia Battisti; Franz Holzknecht; Katja Tissi; Sandra Sidler-Miserez; Tobias Haug; Sarah Ebling; Richard Bowden,,,acvr2024.txt
-6,2024,paper,Enhancing Human-Robot Collaborative Search Through Efficient Space Sharing with On-Demand Bidirectional Interaction,Nicholas Lim Hong Da; Jun Miura; Kotaro Hayashi,,,acvr2024.txt
-6,2024,paper,Context-Aware Full Body Anonymization,Pascal Zwick; Kevin Rösch; Marvin Klemp; Oliver Bringmann,,,acvr2024.txt
-6,2024,paper,Hand Gesture Recognition Using Dual Graph Hierarchical Edges Representation and Graph Transformer Network,Mohamed Youssef Memmi; Rim Slama; Stefano Berretti,,,acvr2024.txt
-6,2024,paper,BurnSafe : Automatic Assistive Tool for Burn Severity Assessment by Semantic Segmentation,Corneliu Florea; Laura Florea; Constantin Vertan; Andreea Nitu; Silviu Badoiu,,,acvr2024.txt
-6,2024,paper,DiffSign: AI-Assisted Generation of Customizable Sign Language Videos With Enhanced Realism,Sudha Krishnamurthy; Vimal Bhat; Abhinav Jain,,,acvr2024.txt
-6,2024,paper,Safe Resetless Reinforcement Learning: Enhancing Training Autonomy with Risk-Averse Agents,Tristan Gottwald; Maximilian Schier; Bodo Rosenhahn,,,acvr2024.txt
-6,2024,paper,Multi-view Pose Fusion for Occlusion-Aware 3D Human Pose Estimation,Laura Bragagnolo; Matteo Terreran; Davide Allegro; Stefano Ghidoni,,,acvr2024.txt
-6,2024,paper,HAVANA: Hierarchical Stochastic Neighbor Embedding for Accelerated Video ANnotAtions,Alexandru Bobe; Jan C. van Gemert,,,acvr2024.txt
-6,2024,paper,Aligning Object Detector Bounding Boxes with Human Preference,Ombretta Strafforello; Osman Semih Kayhan; Oana Inel; Klamer Schutte; Jan C. van Gemert,,,acvr2024.txt
-6,2024,paper,GSK-C2F: Graph Skeleton Modelization for Action Segmentation and Recognition Using a Coarse-to-Fine Strategy,Toufik Benmessabih; Rim Slama; Vincent Havard; David Baudry,,,acvr2024.txt
-6,2024,paper,Machine Learning Approaches for Analyzing Physiological Data in Remote Patient Monitoring,Anuradha Banerjee; Abu Sufian; Marco Leo,,,acvr2024.txt
-6,2024,paper,OPPH: A Vision-Based Operator for Measuring Body Movements for Personal Healthcare,Longfei Chen; Subramanian Ramamoorthy; Robert B. Fisher,,,acvr2024.txt
-6,2024,paper,VLM-HOI: Vision Language Models for Interpretable Human-Object Interaction Analysis,Donggoo Kang; Dasol Jeong; Hyunmin Lee; Sangwoo Park; Hasil Park; Sunkyu Kwon; Yeong-Joon Kim; Joonki Paik,,,acvr2024.txt
-6,2024,paper,Video Editing for Video Retrieval,Bin Zhu; Kevin Flanagan; Adriano Fragomeni; Michael Wray; Dima Damen,,,acvr2024.txt
-6,2024,paper,REST-HANDS: Rehabilitation with Egocentric Vision Using Smartglasses for Treatment of Hands After Surviving Stroke,Wiktor Mucha; Kentaro Tanaka; Martin Kampel,,,acvr2024.txt
-6,2024,paper,Towards Wearable Multi-modal Human Activity Recognition with Deep Fusion Networks,Lennart Schiweck; Alaa Saleh; Cristóbal Curio,,,acvr2024.txt
-6,2024,paper,Segmenting Object Affordances: Reproducibility and Sensitivity to Scale,Tommaso Apicella; Alessio Xompero; Paolo Gastaldo; Andrea Cavallaro,,,acvr2024.txt
-6,2024,paper,Target-Oriented Object Grasping via Multimodal Human Guidance,Pengwei Xie; Siang Chen; Yixiang Dai; Dingchang Hu; Kaiqin Yang; Guijin Wang,,,acvr2024.txt
-6,2024,paper,A Light and Smart Wearable Platform with Multimodal Foundation Model for Enhanced Spatial Reasoning in People with Blindness and Low Vision,Alexey Magay; Dhurba Tripathi; Yu Hao; Yi Fang,,,acvr2024.txt
-6,2024,paper,ExeChecker: Where Did I Go Wrong?,Yiwen Gu; Mahir Patel; Margrit Betke,,,acvr2024.txt
-6,2024,paper,Assistive Visual Tool: Enhancing Safe Navigation with Video Remapping in AR Headsets,Arezoo Sadeghzadeh; Md Baharul Islam; Md. Nur Uddin; Tarkan Aydin,,,acvr2024.txt
-6,2024,paper,OpenNav: Efficient Open Vocabulary 3D Object Detection for Smart Wheelchair Navigation,Muhammad Rameez Ur Rahman; Piero Simonetto; Anna Polato; Francesco Pasti; Luca Tonin; Sebastiano Vascon,,,acvr2024.txt
-6,2024,session,Organizers,,,,acvr2024.txt
-6,2024,talk,Organizing committee,Giovanni Maria Farinella (organizer); Antonino Furnari (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Francesco Ragusa (organizer); Mohan Trivedi (organizer),Organizers,,acvr2024.txt
-7,2026,session,Organizers,,,,acvr2026.txt
-7,2026,talk,Organizing committee,Marco Leo (organizer),Organizers,,acvr2026.txt
+2,2015,paper,Recognizing Personal Contexts from Egocentric Images,Antonino Furnari; Giovanni Maria Farinella; Sebastiano Battiato,,,acvr2015.txt
+2,2015,paper,"An Evaluation of Supervised, Novelty-Based and Hybrid Approaches to Fall Detection Using Silmee Accelerometer Data",Aneta Lisowska; Gavin Wheeler; Victor Ceballos Inza; Ian Poole,,,acvr2015.txt
+2,2015,paper,An Intuitive Mobility Aid for Visually Impaired People Based on Stereo Vision,Tobias Schwarze; Martin Lauer; Manuel Schwaab; Michailas Romanovas; Sandra Böhm; Thomas Jürgensohn,,,acvr2015.txt
+2,2015,paper,Improving Indoor Mobility of the Visually Impaired with Depth-Based Spatial Sound,Simon Blessenohl; Cecily Morrison; Antonio Criminisi; Jamie Shotton,,,acvr2015.txt
+2,2015,paper,Estimating Body Pose of Infants in Depth Images Using Random Ferns,Nikolas Hesse; Gregor Stachowiak; Timo Breuer; Michael Arens,,,acvr2015.txt
+2,2015,paper,Accurate Human-Limb Segmentation in RGB-D Images for Intelligent Mobility Assistance Robots,Siddhartha Chandra; Stavros Tsogkas; Iasonas Kokkinos,,,acvr2015.txt
+2,2015,paper,Summarizing While Recording: Context-Based Highlight Detection for Egocentric Videos,Yen-Liang Lin; Vlad I. Morariu; Winston H. Hsu,,,acvr2015.txt
+2,2015,paper,Evaluating Real-Time Mirroring of Head Gestures Using Smart Glasses,Juan R. Terven; Bogdan Raducanu; María Elena Meza-de-Luna; Joaquín Salas,,,acvr2015.txt
+2,2015,paper,Visual Attention-Guided Approach to Monitoring of Medication Dispensing Using Multi-location Feature Saliency Patterns,Roman M. Palenichka; Ahmed Lakhssassi; Myroslav Palenichka,,,acvr2015.txt
+2,2015,paper,Saliency Detection Using Quaternion Sparse Reconstruction,Yi Zeng; Yi Xu,,,acvr2015.txt
+2,2015,paper,Deep Learning of Mouth Shapes for Sign Language,Oscar Koller; Hermann Ney; Richard Bowden,,,acvr2015.txt
+2,2015,paper,A Structured Committee for Food Recognition,Niki Martinel; Claudio Piciarelli; Christian Micheloni; Gian Luca Foresti,,,acvr2015.txt
+2,2015,paper,Single-Frame Indexing for 3D Hand Pose Estimation,Cassandra Carley; Carlo Tomasi,,,acvr2015.txt
+2,2015,paper,A Fast and Accurate Eye Tracker Using Stroboscopic Differential Lighting,Frank Helbert Borsato; Fernando O. Aluani; Carlos H. Morimoto,,,acvr2015.txt
+2,2015,paper,Quantifying Levodopa-Induced Dyskinesia Using Depth Camera,Maria Dyshel; David Arkadir; Hagai Bergman; Daphna Weinshall,,,acvr2015.txt
+2,2015,paper,A Stereo Vision Approach for Cooperative Robotic Movement Therapy,Benjamin Busam; Marco Esposito; Simon Che'Rose; Nassir Navab; Benjamin Frisch,,,acvr2015.txt
+2,2015,paper,Head Nod Detection from a Full 3D Model,Yiqiang Chen; Yu Yu; Jean-Marc Odobez,,,acvr2015.txt
+2,2015,paper,Automatic Emotion Recognition in Robot-Children Interaction for ASD Treatment,Marco Leo; Marco Del Coco; Pierluigi Carcagnì; Cosimo Distante; Giuseppe Massimo Bernava; Giovanni Pioggia; Giuseppe Palestra,,,acvr2015.txt
+2,2015,paper,Fine-Grained Product Class Recognition for Assisted Shopping,Marian George; Dejan Mircic; Gábor Sörös; Christian Floerkemeier; Friedemann Mattern,,,acvr2015.txt
+2,2015,paper,Pedestrian Detection via Mixture of CNN Experts and Thresholded Aggregated Channel Features,Ankit Verma; Ramya Hebbalaguppe; Lovekesh Vig; Swagat Kumar; Ehtesham Hassan,,,acvr2015.txt
+3,2016,paper,Visual and Human-Interpretable Feedback for Assisting Physical Activity,Michel Antunes; Renato Baptista; Girum G. Demisse; Djamila Aouada; Björn E. Ottersten,,,acvr2016.txt
+3,2016,paper,Mobile Mapping and Visualization of Indoor Structures to Simplify Scene Understanding and Location Awareness,Giovanni Pintore; Fabio Ganovelli; Enrico Gobbetti; Roberto Scopigno,,,acvr2016.txt
+3,2016,paper,Automatic Video Captioning via Multi-channel Sequential Encoding,Chenyang Zhang; Yingli Tian,,,acvr2016.txt
+3,2016,paper,Validation of Automated Mobility Assessment Using a Single 3D Sensor,Jiun-Yu Kao; Minh Nguyen; Luciano Nocera; Cyrus Shahabi; Antonio Ortega; Carolee J. Winstein; Ibrahim Sorkhoh; Yu-Chen Chung; Yi-An Chen; Helen Bacon,,,acvr2016.txt
+3,2016,paper,Deep Eye-CU (DECU): Summarization of Patient Motion in the ICU,Carlos Torres; Jeffrey C. Fried; Kenneth Rose; B. S. Manjunath,,,acvr2016.txt
+3,2016,paper,Fall Detection Based on Depth-Data in Practice,Christopher Pramerdorfer; Rainer Planinc; Mark Van Loock; David Fankhauser; Martin Kampel; Michael Brandstötter,,,acvr2016.txt
+3,2016,paper,A Real-Time Vehicular Vision System to Seamlessly See-Through Cars,François Rameau; Hyowon Ha; Kyungdon Joo; Jinsoo Choi; In-So Kweon,,,acvr2016.txt
+3,2016,paper,Solving Rendering Issues in Realistic 3D Immersion for Visual Rehabilitation,Tristan Carrier Baudouin; Claude Chapdelaine; Marc Lalonde; Philippe Quinn; Samuel Foucher,,,acvr2016.txt
+3,2016,paper,Human-Drone-Interaction: A Case Study to Investigate the Relation Between Autonomy and User Experience,Patrick Ferdinand Christ; Florian Lachner; Axel Hösl; Bjoern H. Menze; Klaus Diepold; Andreas Butz,,,acvr2016.txt
+3,2016,paper,Feasibility Analysis of Eye Typing with a Standard Webcam,Yi Liu; Bu-Sung Lee; Andrzej Sluzek; Deepu Rajan; Martin J. McKeown,,,acvr2016.txt
+3,2016,paper,A Technological Framework to Support Standardized Protocols for the Diagnosis and Assessment of ASD,Marco Leo; Marco Del Coco; Pierluigi Carcagnì; Pier Luigi Mazzeo; Paolo Spagnolo; Cosimo Distante,,,acvr2016.txt
+3,2016,paper,Combining Human Body Shape and Pose Estimation for Robust Upper Body Tracking Using a Depth Sensor,Thomas Probst; Andrea Fossati; Luc Van Gool,,,acvr2016.txt
+3,2016,paper,Multi-level Net: A Visual Saliency Prediction Model,Marcella Cornia; Lorenzo Baraldi; Giuseppe Serra; Rita Cucchiara,,,acvr2016.txt
+3,2016,paper,Learning and Detecting Objects with a Mobile Robot to Assist Older Adults in Their Homes,Markus Vincze; Markus Bajones; Markus Suchi; Daniel Wolf; Astrid Weiss; David Fischinger; Paloma de la Puente,,,acvr2016.txt
+3,2016,paper,An Interactive Multimedia System for Treating Autism Spectrum Disorder,Massimo Magrini; Ovidio Salvetti; Andrea Carboni; Olivia Curzio,,,acvr2016.txt
+3,2016,paper,Vision-Based SLAM Navigation for Vibro-Tactile Human-Centered Indoor Guidance,Thomas Gulde; Silke M. Kärcher; Cristóbal Curio,,,acvr2016.txt
+3,2016,paper,Perfect Accuracy with Human-in-the-Loop Object Detection,Rorry Brenner; Jay Priyadarshi; Laurent Itti,,,acvr2016.txt
+3,2016,paper,Using Computer Vision to See,Bogdan Mocanu; Ruxandra Tapu; Titus Zaharia,,,acvr2016.txt
+3,2016,paper,Brazilian Sign Language Recognition Using Kinect,José Elías Yauri Vidalón; José Mario De Martino,,,acvr2016.txt
+3,2016,paper,Human Interaction Prediction Using Deep Temporal Features,Qiuhong Ke; Mohammed Bennamoun; Senjian An; Farid Boussaïd; Ferdous Ahmed Sohel,,,acvr2016.txt
+3,2016,paper,Human Joint Angle Estimation and Gesture Recognition for Assistive Robotic Vision,Riza Alp Güler; Nikolaos Kardaris; Siddhartha Chandra; Vassilis Pitsikalis; Christian Werner; Klaus Hauer; Costas S. Tzafestas; Petros Maragos; Iasonas Kokkinos,,,acvr2016.txt
+3,2016,paper,A 3D Human Posture Approach for Activity Recognition Based on Depth Camera,Alessandro Manzi; Filippo Cavallo; Paolo Dario,,,acvr2016.txt
+3,2016,paper,ISANA: Wearable Context-Aware Indoor Assistive Navigation with Obstacle Avoidance for the Blind,Bing Li; J. Pablo Muñoz; Xuejian Rong; Jizhong Xiao; Yingli Tian; Aries Arditi,,,acvr2016.txt
+3,2016,paper,An Integrated Framework for 24-hours Fire Detection,Jongwon Choi; Jin Young Choi,,,acvr2016.txt
+3,2016,paper,Smart Toothbrushes: Inertial Measurement Sensors Fusion with Visual Tracking,Marco Marcon; Augusto Sarti; Stefano Tubaro,,,acvr2016.txt
+3,2016,paper,Evaluation of Infants with Spinal Muscular Atrophy Type-I Using Convolutional Neural Networks,Bilge Soran; Linda Lowes; Katherine M. Steele,,,acvr2016.txt
+3,2016,session,Organizers,,,,acvr2016.txt
+3,2016,talk,Organizing committee,Giovanni Maria Farinella (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2016.txt
+4,2017,paper,A Long Short-Term Memory Convolutional Neural Network for First-Person Vision Activity Recognition,Girmaw Abebe; Andrea Cavallaro,,,acvr2017.txt
+4,2017,paper,BEHAVE - Behavioral Analysis of Visual Events for Assisted Living Scenarios,Jonas Vlasselaer; Carlos Fernando Crispim Junior; François Brémond; Anton Dries,,,acvr2017.txt
+4,2017,paper,Recurrent Assistance: Cross-Dataset Training of LSTMs on Kitchen Tasks,Toby Perrett; Dima Damen,,,acvr2017.txt
+4,2017,paper,Robust Human Pose Tracking For Realistic Service Robot Applications,Manolis Vasileiadis; Sotiris Malassiotis; Dimitrios Giakoumis; Christos-Savvas Bouganis; Dimitrios Tzovaras,,,acvr2017.txt
+4,2017,paper,A Vision-Based System for In-Bed Posture Tracking,Shuangjun Liu; Sarah Ostadabbas,,,acvr2017.txt
+4,2017,paper,Adaptive Binarization for Weakly Supervised Affordance Segmentation,Juergen Gall; Johann Sawatzky,,,acvr2017.txt
+4,2017,paper,Inertial-Vision: Cross-Domain Knowledge Transfer for Wearable Sensors,Girmaw Abebe; Andrea Cavallaro,,,acvr2017.txt
+4,2017,paper,A Computer Vision Based Approach for Understanding Emotional Involvements in Children with Autism Spectrum Disorders,Marco Del Coco; Marco Leo; Pierluigi Carcagnì; Paolo Spagnolo; Pier Luigi Mazzeo; Giuseppe Massimo Bernava; Flavia Marino; Giovanni Pioggia; Cosimo Distante,,,acvr2017.txt
+4,2017,paper,Postural Assessment in Dentistry Based on Multiple Markers Tracking,Marco Marcon; Alberto Pispero; Nicola Pignatelli; Giovanni Lodi; Stefano Tubaro,,,acvr2017.txt
+4,2017,paper,Use of Thermal Point Cloud for Thermal Comfort Measurement and Human Pose Estimation in Robotic Monitoring,Kaichiro Nishi; Mitsuhiro Demura; Jun Miura; Shuji Oishi,,,acvr2017.txt
+4,2017,paper,Using Technology Developed for Autonomous Cars to Help Navigate Blind People,Manuel Martínez; Alina Roitberg; Daniel Koester; Rainer Stiefelhagen; Boris Schauerte,,,acvr2017.txt
+4,2017,paper,Vision-Based Fallen Person Detection for the Elderly,Markus D. Solbach; John K. Tsotsos,,,acvr2017.txt
+4,2017,paper,Mind the Gap: Virtual Shorelines for Blind and Partially Sighted People,Daniel Koester; Rainer Stiefelhagen; Maximilian Awiszus,,,acvr2017.txt
+4,2017,paper,Seeing Without Sight - An Automatic Cognition System Dedicated to Blind and Visually Impaired People,Bogdan Mocanu; Ruxandra Tapu; Titus Zaharia,,,acvr2017.txt
+4,2017,paper,Estimating Position & Velocity in 3D Space from Monocular Video Sequences Using a Deep Neural Network,Arturo Marbán; Vignesh Srinivasan; Wojciech Samek; Josep Fernández; Alicia Casals,,,acvr2017.txt
+4,2017,paper,To Veer or Not to Veer: Learning from Experts How to Stay Within the Crosswalk,Manfred Diaz; Roger Girgis; Thomas Fevens; Jeremy R. Cooperstock,,,acvr2017.txt
+4,2017,paper,Computer Vision for the Visually Impaired: the Sound of Vision System,Simona Caraiman; Anca Morar; Mateusz Owczarek; Adrian Burlacu; Dariusz Rzeszotarski; Nicolae Botezatu; Paul Herghelegiu; Florica Moldoveanu; Pawel Strumillo; Alin Moldoveanu,,,acvr2017.txt
+4,2017,paper,A Shared Autonomy Approach for Wheelchair Navigation Based on Learned User Preferences,Yizhe Chang; Mohammed Kutbi; Nikolaos Agadakos; Bo Sun; Philippos Mordohai,,,acvr2017.txt
+4,2017,paper,A Wearable Assistive Technology for the Visually Impaired with Door Knob Detection and Real-Time Feedback for Hand-to-Handle Manipulation,Liang Niu; Cheng Qian; John-Ross Rizzo; Todd E. Hudson; Zichen Li; Shane Enright; Eliot Sperling; Kyle Conti; Edward K. Wong; Yi Fang,,,acvr2017.txt
+4,2017,paper,An Innovative Salient Object Detection Using Center-Dark Channel Prior,Chunbiao Zhu; Ge Li; Wenmin Wang; Ronggang Wang,,,acvr2017.txt
+4,2017,paper,Depth and Motion Cues with Phosphene Patterns for Prosthetic Vision,Alejandro Pérez-Yus; Jesus Bermudez-Cameo; José Jesús Guerrero; Gonzalo López-Nicolás,,,acvr2017.txt
+4,2017,paper,Diabetes60 - Inferring Bread Units From Food Images Using Fully Convolutional Neural Networks,Patrick Ferdinand Christ; Sebastian Schlecht; Florian Ettlinger; Felix Grün; Christoph Heinle; Sunil Tatavarty; Seyed-Ahmad Ahmadi; Klaus Diepold; Bjoern H. Menze,,,acvr2017.txt
+4,2017,paper,DSD: Depth Structural Descriptor for Edge-Based Assistive Navigation,David Feng; Nick Barnes; Shaodi You,,,acvr2017.txt
+4,2017,paper,Improved Strategies for HPE Employing Learning-by-Synthesis Approaches,Andoni Larumbe; Mikel Ariz; Jose Javier Bengoechea; Ruben Segura; Rafael Cabeza; Arantxa Villanueva,,,acvr2017.txt
+4,2017,session,Talks and panels,,,,acvr2017.txt
+4,2017,keynote,RoboExNovo: Robots Learning About Objects From Externalized Knowledge Sources,Barbara Caputo,Talks and panels,,acvr2017.txt
+4,2017,keynote,Assistive Technologies for Navigating the Blind,Kris Kitani,Talks and panels,,acvr2017.txt
+4,2017,session,Organizers,,,,acvr2017.txt
+4,2017,talk,Organizing committee,Giovanni Maria Farinella (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2017.txt
+5,2018,paper,Deep Learning for Assistive Computer Vision,Marco Leo; Antonino Furnari; Gerard G. Medioni; Mohan Trivedi; Giovanni Maria Farinella,,,acvr2018.txt
+5,2018,paper,Recovering 6D Object Pose: A Review and Multi-modal Analysis,Caner Sahin; Tae-Kyun Kim,,,acvr2018.txt
+5,2018,paper,Computer Vision for Medical Infant Motion Analysis: State of the Art and RGB-D Data Set,Nikolas Hesse; Christoph Bodensteiner; Michael Arens; Ulrich G. Hofmann; Raphael Weinberger; A. Sebastian Schroeder,,,acvr2018.txt
+5,2018,paper,Vision Augmented Robot Feeding,Alexandre Candeias; Travers Rhodes; Manuel Marques; João Paulo Costeira; Manuela Veloso,,,acvr2018.txt
+5,2018,paper,Human-Computer Interaction Approaches for the Assessment and the Practice of the Cognitive Capabilities of Elderly People,Manuela Chessa; Chiara Bassano; Elisa Gusai; Alice E. Martis; Fabio Solari,,,acvr2018.txt
+5,2018,paper,Analysis of the Effect of Sensors for End-to-End Machine Learning Odometry,Carlos Marquez Rodriguez-Peral; Dexmont Peña,,,acvr2018.txt
+5,2018,paper,RAMCIP Robot: A Personal Robotic Assistant; Demonstration of a Complete Framework,Ioannis Kostavelis; Dimitrios Giakoumis; Georgia Peleka; Andreas Kargakos; Evangelos Skartados; Manolis Vasileiadis; Dimitrios Tzovaras,,,acvr2018.txt
+5,2018,paper,An Empirical Study Towards Understanding How Deep Convolutional Nets Recognize Falls,Yan Zhang; Heiko Neumann,,,acvr2018.txt
+5,2018,paper,ASSIST: Personalized Indoor Navigation via Multimodal Sensors and High-Level Semantic Information,Vishnu Nair; Manjekar Budhai; Greg Olmschenk; William H. Seiple; Zhigang Zhu,,,acvr2018.txt
+5,2018,paper,Comparing Methods for Assessment of Facial Dynamics in Patients with Major Neurocognitive Disorders,Yaohui Wang; Antitza Dantcheva; Jean-Claude Broutart; Philippe Robert; François Brémond; Piotr Tadeusz Bilinski,,,acvr2018.txt
+5,2018,paper,Deep Execution Monitor for Robot Assistive Tasks,Lorenzo Mauro; Edoardo Alati; Marta Sanzari; Valsamis Ntouskos; Gianluca Massimiani; Fiora Pirri,,,acvr2018.txt
+5,2018,paper,Chasing Feet in the Wild: A Proposed Egocentric Motion-Aware Gait Assessment Tool,Mina Nouredanesh; Aaron W. Li; Alan Godfrey; Jesse Hoey; James Tung,,,acvr2018.txt
+5,2018,paper,Inferring Human Knowledgeability from Eye Gaze in Mobile Learning Environments,Oya Çeliktutan; Yiannis Demiris,,,acvr2018.txt
+5,2018,session,Organizers,,,,acvr2018.txt
+5,2018,talk,Organizing committee,Giovanni Maria Farinella (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2018.txt
+6,2019,paper,Forced Spatial Attention for Driver Foot Activity Classification,Akshay Rangesh; Mohan Trivedi,,,acvr2019.txt
+6,2019,paper,Learning to Navigate Robotic Wheelchairs from Demonstration: Is Training in Simulation Viable?,Mohammed Kutbi; Yizhe Chang; Bo Sun; Philippos Mordohai,,,acvr2019.txt
+6,2019,paper,Deep Learning Performance in the Presence of Significant Occlusions - An Intelligent Household Refrigerator Case,Gregor Koporec; Janez Pers,,,acvr2019.txt
+6,2019,paper,Salient Contour-Aware Based Twice Learning Strategy for Saliency Detection,Chunbiao Zhu; Wei Yan; Shan Liu; Thomas H. Li; Ge Li,,,acvr2019.txt
+6,2019,paper,Deep Learning Based Wearable Assistive System for Visually Impaired People,Yimin Lin; Kai Wang; Wanxin Yi; Shiguo Lian,,,acvr2019.txt
+6,2019,paper,Dynamic Subtitles: A Multimodal Video Accessibility Enhancement Dedicated to Deaf and Hearing Impaired Users,Ruxandra Tapu; Bogdan Mocanu; Titus Zaharia,,,acvr2019.txt
+6,2019,paper,Social and Scene-Aware Trajectory Prediction in Crowded Spaces,Matteo Lisotto; Pasquale Coscia; Lamberto Ballan,,,acvr2019.txt
+6,2019,paper,A Realistic Face-to-Face Conversation System Based on Deep Neural Networks,Zezhou Chen; Zhaoxiang Liu; Huan Hu; Jinqiang Bai; Shiguo Lian; Fuyuan Shi; Kai Wang,,,acvr2019.txt
+6,2019,paper,Object Captioning and Retrieval with Natural Language,Anh Nguyen; Quang D. Tran; Thanh-Toan Do; Ian D. Reid; Darwin G. Caldwell; Nikos G. Tsagarakis,,,acvr2019.txt
+6,2019,paper,Street Crossing Aid Using Light-Weight CNNs for the Visually Impaired,Samuel Yu; Heon Lee; Jung Hoon Kim,,,acvr2019.txt
+6,2019,paper,Active 3D Classification of Multiple Objects in Cluttered Scenes,Yiming Wang; Marco Carletti; Francesco Setti; Marco Cristani; Alessio Del Bue,,,acvr2019.txt
+6,2019,paper,Video Indexing Using Face Appearance and Shot Transition Detection,Dario Cazzato; Marco Leo; Pierluigi Carcagnì; Cosimo Distante; Javier Lorenzo-Navarro; Holger Voos,,,acvr2019.txt
+6,2019,paper,Home-Based Physical Therapy with an Interactive Computer Vision System,Yiwen Gu; Shreya Pandit; Elham Saraee; Timothy J. Nordahl; Terry Ellis; Margrit Betke,,,acvr2019.txt
+6,2019,paper,Joint Trajectory and Fatigue Analysis in Wheelchair Users,Maddalena Sebastiani; Nicola Garau; Francesco G. B. De Natale; Nicola Conci,,,acvr2019.txt
+6,2019,session,Organizers,,,,acvr2019.txt
+6,2019,talk,Organizing committee,Giovanni Maria Farinella (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer); Antonino Furnari (organizer),Organizers,,acvr2019.txt
+7,2020,paper,We Learn Better Road Pothole Detection: From Attention Aggregation to Adversarial Domain Adaptation,Rui Fan; Hengli Wang; Mohammud Junaid Bocus; Ming Liu,,,acvr2020.txt
+7,2020,paper,Multi-channel Transformers for Multi-articulatory Sign Language Translation,Necati Cihan Camgöz; Oscar Koller; Simon Hadfield; Richard Bowden,,,acvr2020.txt
+7,2020,paper,Synthetic Convolutional Features for Improved Semantic Segmentation,Yang He; Bernt Schiele; Mario Fritz,,,acvr2020.txt
+7,2020,paper,Autonomous Car Chasing,Pavel Jahoda; Jan Cech; Jiri Matas,,,acvr2020.txt
+7,2020,paper,SignSynth: Data-Driven Sign Language Video Generation,Stephanie Stoll; Simon Hadfield; Richard Bowden,,,acvr2020.txt
+7,2020,paper,ALET (Automated Labeling of Equipment and Tools): A Dataset for Tool Detection and Human Worker Safety Detection,Fatih Can Kurnaz; Burak Hocaoglu; Mert Kaan Yilmaz; Idil Sülo; Sinan Kalkan,,,acvr2020.txt
+7,2020,paper,DMD: A Large-Scale Multi-modal Driver Monitoring Dataset for Attention and Alertness Analysis,Juan Diego Ortega; Neslihan Kose; Paola Natalia Cañas; Min-An Chao; Alexander Unnervik; Marcos Nieto; Oihana Otaegui; Luis Salgado,,,acvr2020.txt
+7,2020,paper,Exploiting Scene-Specific Features for Object Goal Navigation,Tommaso Campari; Paolo Eccher; Luciano Serafini; Lamberto Ballan,,,acvr2020.txt
+7,2020,paper,Active Crowd Analysis for Pandemic Risk Mitigation for Blind or Visually Impaired Persons,Samridha Shrestha; Daohan Lu; Hanlin Tian; Qiming Cao; Julie Liu; John-Ross Rizzo; William H. Seiple; Maurizio Porfiri; Yi Fang,,,acvr2020.txt
+7,2020,paper,Enhancing Robot-Assisted WEEE Disassembly Through Optimizing Automated Detection of Small Components,Ioannis Athanasiadis; Athanasios Psaltis; Apostolos Axenopoulos; Petros Daras,,,acvr2020.txt
+7,2020,paper,Structural Plan of Indoor Scenes with Personalized Preferences,Xinhan Di; Pengqian Yu; Hong Zhu; Lei Cai; Qiuyan Sheng; Changyu Sun; Ling-Qiang Ran,,,acvr2020.txt
+7,2020,paper,Behavioural Pattern Discovery from Collections of Egocentric Photo-Streams,Martín Menchón; Estefanía Talavera; Jose M. Massa; Petia Radeva,,,acvr2020.txt
+7,2020,paper,Motion Prediction for First-Person Vision Multi-object Tracking,Ricardo Sanchez-Matilla; Andrea Cavallaro,,,acvr2020.txt
+7,2020,paper,"i-Walk Intelligent Assessment System: Activity, Mobility, Intention, Communication",Georgia Chalvatzaki; Petros Koutras; Antigoni Tsiami; Costas S. Tzafestas; Petros Maragos,,,acvr2020.txt
+7,2020,paper,Adaptive Virtual Reality Exergame for Individualized Rehabilitation for Persons with Spinal Cord Injury,Shanmugam Muruga Palaniappan; Shruthi Suresh; Jeffrey M. Haddad; Bradley S. Duerstock,,,acvr2020.txt
+7,2020,session,Organizers,,,,acvr2020.txt
+7,2020,talk,Organizing committee,Marco Leo (organizer); Giovanni Maria Farinella (organizer); Antonino Furnari (organizer); Gerard G. Medioni (organizer); Mohan Trivedi (organizer),Organizers,,acvr2020.txt
+8,2021,paper,Virtual Touch: Computer Vision Augmented Touch-Free Scene Exploration for the Blind or Visually Impaired,Xixuan Julie Liu; Yi Fang,,,acvr2021.txt
+8,2021,paper,Audi-Exchange: AI-Guided Hand-based Actions to Assist Human-Human Interactions for the Blind and the Visually Impaired,Daohan Lu; Yi Fang,,,acvr2021.txt
+8,2021,paper,Efficient Search in a Panoramic Image Database for Long-term Visual Localization,Semih Orhan; Yalin Bastanlar,,,acvr2021.txt
+8,2021,paper,Exploiting Egocentric Vision on Shopping Cart for Out-Of-Stock Detection in Retail Environments,Dario Allegra; Mattia Litrico; Maria Ausilia Napoli Spatafora; Filippo Stanco; Giovanni Maria Farinella,,,acvr2021.txt
+8,2021,paper,Optical Braille Recognition Using Object Detection Neural Network,Ilya G. Ovodov,,,acvr2021.txt
+8,2021,paper,FrankMocap: A Monocular 3D Whole-Body Pose Estimation System via Regression and Integration,Yu Rong; Takaaki Shiratori; Hanbyul Joo,,,acvr2021.txt
+8,2021,paper,Trans4Trans: Efficient Transformer for Transparent Object Segmentation to Help Visually Impaired People Navigate in the Real World,Jiaming Zhang; Kailun Yang; Angela Constantinescu; Kunyu Peng; Karin Müller; Rainer Stiefelhagen,,,acvr2021.txt
+8,2021,paper,Deep Embeddings-based Place Recognition Robust to Motion Blur,Piotr Wozniak; Bogdan Kwolek,,,acvr2021.txt
+8,2021,paper,HIDA: Towards Holistic Indoor Understanding for the Visually Impaired via Semantic Instance Segmentation with a Wearable Solid-State LiDAR Sensor,Huayao Liu; Ruiping Liu; Kailun Yang; Jiaming Zhang; Kunyu Peng; Rainer Stiefelhagen,,,acvr2021.txt
+8,2021,paper,ToFNest: Efficient normal estimation for time-of-flight depth cameras,Szilárd Molnár; Benjamin Kelényi; Levente Tamás,,,acvr2021.txt
+8,2021,paper,ORB-SLAM with Near-infrared images and Optical Flow data,Antonio Buemi; Arcangelo Bruna; Sylvain Petinot; Nicolas Roux,,,acvr2021.txt
+9,2022,paper,Multi-scale Motion-Aware Module for Video Action Recognition,Huai-Wei Peng; Yu-Chee Tseng,,,acvr2022.txt
+9,2022,paper,Detect and Approach: Close-Range Navigation Support for People with Blindness and Low Vision,Yu Hao; Junchi Feng; John-Ross Rizzo; Yao Wang; Yi Fang,,,acvr2022.txt
+9,2022,paper,Multi-modal Depression Estimation Based on Sub-attentional Fusion,Ping-Cheng Wei; Kunyu Peng; Alina Roitberg; Kailun Yang; Jiaming Zhang; Rainer Stiefelhagen,,,acvr2022.txt
+9,2022,paper,Interactive Multimodal Robot Dialog Using Pointing Gesture Recognition,Stefan Constantin; Fevziye Irem Eyiokur; Dogucan Yaman; Leonard Bärmann; Alex Waibel,,,acvr2022.txt
+9,2022,paper,Cross-Domain Representation Learning for Clothes Unfolding in Robot-Assisted Dressing,Jinge Qie; Yixing Gao; Runyang Feng; Xin Wang; Jielong Yang; Esha Dasgupta; Hyung Jin Chang; Yi Chang,,,acvr2022.txt
+9,2022,paper,Depth-Based In-Bed Human Pose Estimation with Synthetic Dataset Generation and Deep Keypoint Estimation,Shunsuke Ochi; Jun Miura,,,acvr2022.txt
+9,2022,paper,Matching Multiple Perspectives for Efficient Representation Learning,Omiros Pantazis; Mathew Salvaris,,,acvr2022.txt
+9,2022,paper,LocaliseBot: Multi-view 3D Object Localisation with Differentiable Rendering for Robot Grasping,Sujal Vijayaraghavan; Redwan Alqasemi; Rajiv V. Dubey; Sudeep Sarkar,,,acvr2022.txt
+9,2022,paper,Fused Multilayer Layer-CAM Fine-Grained Spatial Feature Supervision for Surgical Phase Classification Using CNNs,Chakka Sai Pradeep; Neelam Sinha,,,acvr2022.txt
+9,2022,paper,Representation Learning for Point Clouds with Variational Autoencoders,Szilárd Molnár; Levente Tamás,,,acvr2022.txt
+9,2022,paper,"Tele-EvalNet: A Low-Cost, Teleconsultation System for Home Based Rehabilitation of Stroke Survivors Using Multiscale CNN-ConvLSTM Architecture",Aditya Kanade; Mansi Sharma; Manivannan Muniyandi,,,acvr2022.txt
+9,2022,paper,Towards the Computational Assessment of the Conservation Status of a Habitat,X. Huy Manh; Daniela Gigante; Claudia Angiolini; Simonetta Bagella; Marco Caccianiga; Franco Angelini; Manolo Garabini; Paolo Remagnino,,,acvr2022.txt
+9,2022,paper,Augmenting Simulation Data with Sensor Effects for Improved Domain Transfer,Adam J. Berlier; Anjali Bhatt; Cynthia Matuszek,,,acvr2022.txt
+9,2022,session,Organizers,,,,acvr2022.txt
+9,2022,talk,Organizing committee,Marco Leo (organizer); Giovanni Maria Farinella (organizer); Antonino Furnari (organizer); Mohan Trivedi (organizer); Gerard G. Medioni (organizer),Organizers,,acvr2022.txt
+10,2023,paper,Vision-Based Treatment Localization with Limited Data: Automated Documentation of Military Emergency Medical Procedures,Trevor Powers; Elaheh Hatamimajoumerd; William Chu; Vishakk Rajendran; Rishi Shah; Frank Diabour; Marc Vaillant; Richard Fletcher; Sarah Ostadabbas,,,acvr2023.txt
+10,2023,paper,Autonomous mobile robot for automatic out of stock detection in a supermarket,Giuseppe De Simone; Pasquale Foggia; Alessia Saggese; Mario Vento,,,acvr2023.txt
+10,2023,paper,Real-Time Optimisation-Based Path Planning for Visually Impaired People in Dynamic Environments,Hadeel R. Surougi; Julie A. McCann,,,acvr2023.txt
+10,2023,paper,Enhancing Human-Robot Collaborative Object Search through Human Behavior Observation and Dialog,Takahiro Ishii; Jun Miura; Kotaro Hayashi,,,acvr2023.txt
+10,2023,paper,Open Scene Understanding: Grounded Situation Recognition Meets Segment Anything for Helping People with Visual Impairments,Ruiping Liu; Jiaming Zhang; Kunyu Peng; Junwei Zheng; Ke Cao; Yufan Chen; Kailun Yang; Rainer Stiefelhagen,,,acvr2023.txt
+10,2023,paper,Personalized Monitoring in Home Healthcare: An Assistive System for Post Hip Replacement Rehabilitation,Alaa Kryeem; Shmuel Raz; Dana Eluz; Dorit Itah; Hagit Hel-Or; Ilan Shimshoni,,,acvr2023.txt
+10,2023,paper,Repetition-aware Image Sequence Sampling for Recognizing Repetitive Human Actions,Konstantinos Bacharidis; Antonis A. Argyros,,,acvr2023.txt
+10,2023,paper,IFPNet: Integrated Feature Pyramid Network with Fusion Factor for Lane Detection,Zinan Lv; Dong Han; Wenzhe Wang; Cheng Chen,,,acvr2023.txt
+10,2023,paper,Affordance segmentation of hand-occluded containers from exocentric images,Tommaso Apicella; Alessio Xompero; Edoardo Ragusa; Riccardo Berta; Andrea Cavallaro; Paolo Gastaldo,,,acvr2023.txt
+10,2023,paper,Multi-Camera 3D Position Estimation using Conditional Random Field,Shusuke Matsuda; Nattaon Techasarntikul; Hideyuki Shimonishi,,,acvr2023.txt
+10,2023,paper,VLMAH: Visual-Linguistic Modeling of Action History for Effective Action Anticipation,Victoria Manousaki; Konstantinos Bacharidis; Konstantinos E. Papoutsakis; Antonis A. Argyros,,,acvr2023.txt
+10,2023,paper,Towards estimation of human intent in assistive robotic teleoperation using kinaesthetic and visual feedback,Muneeb Ahmed; Brejesh Lall; Rajesh Kumar; Arzad Alam Kherani,,,acvr2023.txt
+10,2023,paper,SHOWMe: Benchmarking Object-agnostic Hand-Object 3D Reconstruction,Anilkumar Swamy; Vincent Leroy; Philippe Weinzaepfel; Fabien Baradel; Salma Galaaoui; Romain Brégier; Matthieu Armando; Jean-Sébastien Franco; Grégory Rogez,,,acvr2023.txt
+10,2023,paper,Learnt Contrastive Concept Embeddings for Sign Recognition,Ryan Wong; Necati Cihan Camgöz; Richard Bowden,,,acvr2023.txt
+10,2023,paper,Is context all you need? Scaling Neural Sign Language Translation to Large Domains of Discourse,Ozge Mercanoglu Sincan; Necati Cihan Camgöz; Richard Bowden,,,acvr2023.txt
+10,2023,paper,A New Dataset for End-to-End Sign Language Translation: The Greek Elementary School Dataset,Andreas Voskou; Konstantinos P. Panousis; Harris Partaourides; Kyriakos Tolias; Sotirios Chatzis,,,acvr2023.txt
+10,2023,paper,Multimodal Error Correction with Natural Language and Pointing Gestures,Stefan Constantin; Fevziye Irem Eyiokur; Dogucan Yaman; Leonard Bärmann; Alex Waibel,,,acvr2023.txt
+10,2023,paper,Modeling Visual Impairments with Artificial Neural Networks: a Review,Lucia Schiatti; Monica Gori; Martin Schrimpf; Giulia Cappagli; Federica Morelli; Sabrina Signorini; Boris Katz; Andrei Barbu,,,acvr2023.txt
+10,2023,paper,Continuous Hand Gesture Recognition for Human-Robot Collaborative Assembly,Bogdan Kwolek,,,acvr2023.txt
+10,2023,paper,From Scarcity to Understanding: Transfer Learning for the Extremely Low Resource Irish Sign Language,Ruth Holmes; Ellen Rushe; Mathieu De Coster; Maxim Bonnaerens; Shinichi Satoh; Akihiro Sugimoto; Anthony Ventresque,,,acvr2023.txt
+10,2023,paper,FewFaceNet: A Lightweight Few-Shot Learning-based Incremental Face Authentication for Edge Cameras,Abu Sufian; Anirudha Ghosh; Debaditya Barman; Marco Leo; Cosimo Distante; Baihua Li,,,acvr2023.txt
+11,2024,paper,Modelling the Distribution of Human Motion for Sign Language Assessment,Oliver Cory; Ozge Mercanoglu Sincan; Matthew J. Vowels; Alessia Battisti; Franz Holzknecht; Katja Tissi; Sandra Sidler-Miserez; Tobias Haug; Sarah Ebling; Richard Bowden,,,acvr2024.txt
+11,2024,paper,Enhancing Human-Robot Collaborative Search Through Efficient Space Sharing with On-Demand Bidirectional Interaction,Nicholas Lim Hong Da; Jun Miura; Kotaro Hayashi,,,acvr2024.txt
+11,2024,paper,Context-Aware Full Body Anonymization,Pascal Zwick; Kevin Rösch; Marvin Klemp; Oliver Bringmann,,,acvr2024.txt
+11,2024,paper,Hand Gesture Recognition Using Dual Graph Hierarchical Edges Representation and Graph Transformer Network,Mohamed Youssef Memmi; Rim Slama; Stefano Berretti,,,acvr2024.txt
+11,2024,paper,BurnSafe : Automatic Assistive Tool for Burn Severity Assessment by Semantic Segmentation,Corneliu Florea; Laura Florea; Constantin Vertan; Andreea Nitu; Silviu Badoiu,,,acvr2024.txt
+11,2024,paper,DiffSign: AI-Assisted Generation of Customizable Sign Language Videos With Enhanced Realism,Sudha Krishnamurthy; Vimal Bhat; Abhinav Jain,,,acvr2024.txt
+11,2024,paper,Safe Resetless Reinforcement Learning: Enhancing Training Autonomy with Risk-Averse Agents,Tristan Gottwald; Maximilian Schier; Bodo Rosenhahn,,,acvr2024.txt
+11,2024,paper,Multi-view Pose Fusion for Occlusion-Aware 3D Human Pose Estimation,Laura Bragagnolo; Matteo Terreran; Davide Allegro; Stefano Ghidoni,,,acvr2024.txt
+11,2024,paper,HAVANA: Hierarchical Stochastic Neighbor Embedding for Accelerated Video ANnotAtions,Alexandru Bobe; Jan C. van Gemert,,,acvr2024.txt
+11,2024,paper,Aligning Object Detector Bounding Boxes with Human Preference,Ombretta Strafforello; Osman Semih Kayhan; Oana Inel; Klamer Schutte; Jan C. van Gemert,,,acvr2024.txt
+11,2024,paper,GSK-C2F: Graph Skeleton Modelization for Action Segmentation and Recognition Using a Coarse-to-Fine Strategy,Toufik Benmessabih; Rim Slama; Vincent Havard; David Baudry,,,acvr2024.txt
+11,2024,paper,Machine Learning Approaches for Analyzing Physiological Data in Remote Patient Monitoring,Anuradha Banerjee; Abu Sufian; Marco Leo,,,acvr2024.txt
+11,2024,paper,OPPH: A Vision-Based Operator for Measuring Body Movements for Personal Healthcare,Longfei Chen; Subramanian Ramamoorthy; Robert B. Fisher,,,acvr2024.txt
+11,2024,paper,VLM-HOI: Vision Language Models for Interpretable Human-Object Interaction Analysis,Donggoo Kang; Dasol Jeong; Hyunmin Lee; Sangwoo Park; Hasil Park; Sunkyu Kwon; Yeong-Joon Kim; Joonki Paik,,,acvr2024.txt
+11,2024,paper,Video Editing for Video Retrieval,Bin Zhu; Kevin Flanagan; Adriano Fragomeni; Michael Wray; Dima Damen,,,acvr2024.txt
+11,2024,paper,REST-HANDS: Rehabilitation with Egocentric Vision Using Smartglasses for Treatment of Hands After Surviving Stroke,Wiktor Mucha; Kentaro Tanaka; Martin Kampel,,,acvr2024.txt
+11,2024,paper,Towards Wearable Multi-modal Human Activity Recognition with Deep Fusion Networks,Lennart Schiweck; Alaa Saleh; Cristóbal Curio,,,acvr2024.txt
+11,2024,paper,Segmenting Object Affordances: Reproducibility and Sensitivity to Scale,Tommaso Apicella; Alessio Xompero; Paolo Gastaldo; Andrea Cavallaro,,,acvr2024.txt
+11,2024,paper,Target-Oriented Object Grasping via Multimodal Human Guidance,Pengwei Xie; Siang Chen; Yixiang Dai; Dingchang Hu; Kaiqin Yang; Guijin Wang,,,acvr2024.txt
+11,2024,paper,A Light and Smart Wearable Platform with Multimodal Foundation Model for Enhanced Spatial Reasoning in People with Blindness and Low Vision,Alexey Magay; Dhurba Tripathi; Yu Hao; Yi Fang,,,acvr2024.txt
+11,2024,paper,ExeChecker: Where Did I Go Wrong?,Yiwen Gu; Mahir Patel; Margrit Betke,,,acvr2024.txt
+11,2024,paper,Assistive Visual Tool: Enhancing Safe Navigation with Video Remapping in AR Headsets,Arezoo Sadeghzadeh; Md Baharul Islam; Md. Nur Uddin; Tarkan Aydin,,,acvr2024.txt
+11,2024,paper,OpenNav: Efficient Open Vocabulary 3D Object Detection for Smart Wheelchair Navigation,Muhammad Rameez Ur Rahman; Piero Simonetto; Anna Polato; Francesco Pasti; Luca Tonin; Sebastiano Vascon,,,acvr2024.txt
+11,2024,session,Organizers,,,,acvr2024.txt
+11,2024,talk,Organizing committee,Giovanni Maria Farinella (organizer); Antonino Furnari (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Francesco Ragusa (organizer); Mohan Trivedi (organizer),Organizers,,acvr2024.txt
+12,2025,paper,Design Practices and Lessons from Deploying On-device Vision-Language Interaction in Robotic Guide Dogs,Jinse Kwon; Jemin Lee; Yongin Kwon,,,acvr2025.txt
+12,2025,paper,Understanding Touch Through Latent Spaces: Can Images and Haptic Maps Reflect Human Perception?,Antonio Luigi Stefani; Sara Baldoni; Niccolò Bisagno; Federica Battisti; Nicola Conci; Francesco G. B. De Natale,,,acvr2025.txt
+12,2025,paper,LLMs as NAO Robot 3D Motion Planners,Riccardo Catalini; Giacomo Salici; Federico Biagi; Guido Borghi; Luigi Biagiotti; Roberto Vezzani,,,acvr2025.txt
+12,2025,paper,CrossCompanion: An Empathetic Real-Time Assistant Supporting Street Crossing for Low-Vision Users,Jiazhao Liang; Yi Fang,,,acvr2025.txt
+12,2025,paper,TriPlanNet: Triangle Path Planning Network for A Variable Truss Robot with Deep Learning,Choonghan Lee; Leah Harris; Sehyun Oh; JooHyoung Cha; Jemin Lee; Yongin Kwon; Andrew Jang-ho Bae,,,acvr2025.txt
+12,2025,paper,Flow-Guided Policies: Overcoming Diffusion Limitations for Robust Robot Imitation Learning,Chanhyuk Jung; Sangwon Kim; Kwang-Ju Kim; Dasom Ahn; Joonki Baek; Sungkeun Yoo; Byoung Chul Ko,,,acvr2025.txt
+12,2025,paper,Towards Proactive Social Robots: Distilling Visual Knowledge from Large Vision-Language Models,Giuseppe De Simone; Loris Roveda; Alessia Saggese; Mario Vento,,,acvr2025.txt
+12,2025,paper,Visual Language Model-Based Food Safety Support for Persons with Blindness and Low Vision,Ryan Hansen; Hardik Setia; Giles Hamilton-Fletcher; Aryan Jain; Zirui Liu; Mariam Zoair; Reem Aboutaleb; Qing Wen; Yu Li; John-Ross Rizzo,,,acvr2025.txt
+12,2025,paper,Towards Effective Human-in-the-Loop Assistive AI Agents,Filippos Bellos; Yayuan Li; Cary Shu; Ruey Day; Jeffrey Mark Siskind; Jason J. Corso,,,acvr2025.txt
+12,2025,paper,"NaVIP: A Low-Cost, Infrastructure-Free Indoor Navigation Solution for Visually Impaired Persons",Jun Yu; Yitian Yang; Vinod Namboodiri,,,acvr2025.txt
+12,2025,session,Organizers,,,,acvr2025.txt
+12,2025,talk,Organizing committee,Giovanni Maria Farinella (organizer); Antonino Furnari (organizer); Marco Leo (organizer); Gerard G. Medioni (organizer); Francesco Ragusa (organizer); Mohan Trivedi (organizer),Organizers,,acvr2025.txt
+13,2026,session,Organizers,,,,acvr2026.txt
+13,2026,talk,Organizing committee,Marco Leo (organizer),Organizers,,acvr2026.txt

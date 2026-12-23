@@ -24,16 +24,78 @@ edition,year,kind,title,people,session,track,programme
 1,2004,keynote,Keynote address,Kevin Warwick,Talks and panels,,hciw2004.txt
 1,2004,session,Organizers,,,,hciw2004.txt
 1,2004,talk,Organizing committee,Nicu Sebe (organizer); Michael S. Lew (organizer); Thomas S. Huang (organizer),Organizers,,hciw2004.txt
-2,2006,paper,Robust Face Alignment Based on Hierarchical Classifier Network,Li Zhang; Haizhou Ai; Shihong Lao,,,hciw2006.txt
-2,2006,paper,EigenExpress Approach in Recognition of Facial Expression Using GPU,Qi Wu; Mingli Song; Jiajun Bu; Chun Chen,,,hciw2006.txt
-2,2006,paper,Face Representation Method Using Pixel-to-Vertex Map (PVM) for 3D Model Based Face Recognition,Taehwa Hong; Hagbae Kim; Hyeonjoon Moon; Yong-Guk Kim; Jong Weon Lee; Seungbin Moon,,,hciw2006.txt
-2,2006,paper,Robust Head Tracking with Particles Based on Multiple Cues Fusion,Yuan Li; Haizhou Ai; Chang Huang; Shihong Lao,,,hciw2006.txt
-2,2006,paper,Vision-Based Interpretation of Hand Gestures for Remote Control of a Computer Mouse,Antonis A. Argyros; Manolis I. A. Lourakis,,,hciw2006.txt
-2,2006,paper,Computing Emotion Awareness Through Facial Electromyography,Egon L. van den Broek; Marleen H. Schut; Joyce H. D. M. Westerink; Jan van Herk; Kees Tuinenbreijer,,,hciw2006.txt
-2,2006,paper,Silhouette-Based Method for Object Classification and Human Action Recognition in Video,Yigithan Dedeoglu; B. Ugur Töreyin; Ugur Güdükbay; A. Enis Çetin,,,hciw2006.txt
-2,2006,paper,Voice Activity Detection Using Wavelet-Based Multiresolution Spectrum and Support Vector Machines and Audio Mixing Algorithm,Wei Xue; Sidan Du; Chengzhi Fang; Yingxian Ye,,,hciw2006.txt
-2,2006,paper,Action Recognition in Broadcast Tennis Video Using Optical Flow and Support Vector Machine,Guangyu Zhu; Changsheng Xu; Wen Gao; Qingming Huang,,,hciw2006.txt
-2,2006,paper,FaceMouse: A Human-Computer Interface for Tetraplegic People,Emanuele Perini; Simone Soria; Andrea Prati; Rita Cucchiara,,,hciw2006.txt
-2,2006,paper,Object Retrieval by Query with Sensibility Based on the KANSEI-Vocabulary Scale,Sunkyoung Baek; Myunggwon Hwang; Miyoung Cho; Chang Choi; Pankoo Kim,,,hciw2006.txt
-2,2006,session,Organizers,,,,hciw2006.txt
-2,2006,talk,Organizing committee,Thomas S. Huang (organizer); Nicu Sebe (organizer); Michael S. Lew (organizer); Vladimir Pavlovic (organizer); Mathias Kölsch (organizer); Aphrodite Galata (organizer); Branislav Kisacanin (organizer),Organizers,,hciw2006.txt
+2,2005,paper,Multimodal Human Computer Interaction: A Survey,Alejandro Jaimes; Nicu Sebe,,,hciw2005.txt
+2,2005,paper,Tracking Body Parts of Multiple People for Multi-person Multimodal Interface,Sébastien Carbini; Jean-Emmanuel Viallet; Olivier Bernier; Benedicte Bascle,,,hciw2005.txt
+2,2005,paper,Articulated Body Tracking Using Dynamic Belief Propagation,Tony X. Han; Thomas S. Huang,,,hciw2005.txt
+2,2005,paper,Recover Human Pose from Monocular Image Under Weak Perspective Projection,Minglei Tong; Yuncai Liu; Thomas S. Huang,,,hciw2005.txt
+2,2005,paper,A Joint System for Person Tracking and Face Detection,ZhenQiu Zhang; Gerasimos Potamianos; Andrew W. Senior; Stephen M. Chu; Thomas S. Huang,,,hciw2005.txt
+2,2005,paper,"Perceptive User Interface, a Generic Approach",Michael Van den Bergh; Ward Servaes; Geert Caenen; Stefaan De Roeck; Luc Van Gool,,,hciw2005.txt
+2,2005,paper,A Vision Based Game Control Method,Peng Lu; Yufeng Chen; Xiangyong Zeng; Yangsheng Wang,,,hciw2005.txt
+2,2005,paper,Mobile Camera-Based User Interaction,Antonio Haro; Koichi Mori; Tolga K. Çapin; Stephen Wilkinson,,,hciw2005.txt
+2,2005,paper,Fast Head Tilt Detection for Human-Computer Interaction,Benjamin N. Waber; John J. Magee; Margrit Betke,,,hciw2005.txt
+2,2005,paper,Attention Monitoring Based on Temporal Signal-Behavior Structures,Akira Utsumi; Shinjiro Kawato; Shinji Abe,,,hciw2005.txt
+2,2005,paper,Action Recognition with Global Features,Arash Mokhber; Catherine Achard; Xingtai Qu; Maurice Milgram,,,hciw2005.txt
+2,2005,paper,3D Human Action Recognition Using Spatio-temporal Motion Templates,Fengjun Lv; Ramakant Nevatia; Mun Wai Lee,,,hciw2005.txt
+2,2005,paper,Interactive Point-and-Click Segmentation for Object Removal in Digital Images,Frank Nielsen; Richard Nock,,,hciw2005.txt
+2,2005,paper,Information Layout and Interaction Techniques on an Augmented Round Table,Shintaro Kajiwara; Hideki Koike; Kentaro Fukuchi; Kenji Oka; Yoichi Sato,,,hciw2005.txt
+2,2005,paper,On-Line Novel View Synthesis Capable of Handling Multiple Moving Objects,Indra Geys; Luc Van Gool,,,hciw2005.txt
+2,2005,paper,Resolving Hand over Face Occlusion,Paul Smith; Niels da Vitoria Lobo; Mubarak Shah,,,hciw2005.txt
+2,2005,paper,Real-Time Adaptive Hand Motion Recognition Using a Sparse Bayesian Classifier,Shu-Fai Wong; Roberto Cipolla,,,hciw2005.txt
+2,2005,paper,Topographic Feature Mapping for Head Pose Estimation with Application to Facial Gesture Interfaces,Bisser Raytchev; Ikushi Yoda; Katsuhiko Sakaue,,,hciw2005.txt
+2,2005,paper,Accurate and Efficient Gesture Spotting via Pruning and Subgesture Reasoning,Jonathan Alon; Vassilis Athitsos; Stan Sclaroff,,,hciw2005.txt
+2,2005,paper,A Study of Detecting Social Interaction with Sensors in a Nursing Home Environment,Datong Chen; Jie Yang; Howard D. Wactlar,,,hciw2005.txt
+2,2005,paper,HMM Based Falling Person Detection Using Both Audio and Video,B. Ugur Töreyin; Yigithan Dedeoglu; A. Enis Çetin,,,hciw2005.txt
+2,2005,paper,Appearance Manifold of Facial Expression,Caifeng Shan; Shaogang Gong; Peter W. McOwan,,,hciw2005.txt
+3,2006,paper,Robust Face Alignment Based on Hierarchical Classifier Network,Li Zhang; Haizhou Ai; Shihong Lao,,,hciw2006.txt
+3,2006,paper,EigenExpress Approach in Recognition of Facial Expression Using GPU,Qi Wu; Mingli Song; Jiajun Bu; Chun Chen,,,hciw2006.txt
+3,2006,paper,Face Representation Method Using Pixel-to-Vertex Map (PVM) for 3D Model Based Face Recognition,Taehwa Hong; Hagbae Kim; Hyeonjoon Moon; Yong-Guk Kim; Jong Weon Lee; Seungbin Moon,,,hciw2006.txt
+3,2006,paper,Robust Head Tracking with Particles Based on Multiple Cues Fusion,Yuan Li; Haizhou Ai; Chang Huang; Shihong Lao,,,hciw2006.txt
+3,2006,paper,Vision-Based Interpretation of Hand Gestures for Remote Control of a Computer Mouse,Antonis A. Argyros; Manolis I. A. Lourakis,,,hciw2006.txt
+3,2006,paper,Computing Emotion Awareness Through Facial Electromyography,Egon L. van den Broek; Marleen H. Schut; Joyce H. D. M. Westerink; Jan van Herk; Kees Tuinenbreijer,,,hciw2006.txt
+3,2006,paper,Silhouette-Based Method for Object Classification and Human Action Recognition in Video,Yigithan Dedeoglu; B. Ugur Töreyin; Ugur Güdükbay; A. Enis Çetin,,,hciw2006.txt
+3,2006,paper,Voice Activity Detection Using Wavelet-Based Multiresolution Spectrum and Support Vector Machines and Audio Mixing Algorithm,Wei Xue; Sidan Du; Chengzhi Fang; Yingxian Ye,,,hciw2006.txt
+3,2006,paper,Action Recognition in Broadcast Tennis Video Using Optical Flow and Support Vector Machine,Guangyu Zhu; Changsheng Xu; Wen Gao; Qingming Huang,,,hciw2006.txt
+3,2006,paper,FaceMouse: A Human-Computer Interface for Tetraplegic People,Emanuele Perini; Simone Soria; Andrea Prati; Rita Cucchiara,,,hciw2006.txt
+3,2006,paper,Object Retrieval by Query with Sensibility Based on the KANSEI-Vocabulary Scale,Sunkyoung Baek; Myunggwon Hwang; Miyoung Cho; Chang Choi; Pankoo Kim,,,hciw2006.txt
+3,2006,session,Organizers,,,,hciw2006.txt
+3,2006,talk,Organizing committee,Thomas S. Huang (organizer); Nicu Sebe (organizer); Michael S. Lew (organizer); Vladimir Pavlovic (organizer); Mathias Kölsch (organizer); Aphrodite Galata (organizer); Branislav Kisacanin (organizer),Organizers,,hciw2006.txt
+4,2007,paper,Human-Computer Intelligent Interaction: A Survey,Michael S. Lew; Erwin M. Bakker; Nicu Sebe; Thomas S. Huang,,,hciw2007.txt
+4,2007,paper,Drowsy Driver Detection Through Facial Movement Analysis,Esra Vural; Müjdat Çetin; Aytül Erçil; Gwen Littlewort; Marian Stewart Bartlett; Javier R. Movellan,,,hciw2007.txt
+4,2007,paper,An Artificial Imagination for Interactive Search,Bart Thomee; Mark J. Huiskes; Erwin M. Bakker; Michael S. Lew,,,hciw2007.txt
+4,2007,paper,Non-intrusive Physiological Monitoring for Automated Stress Detection in Human-Computer Interaction,Armando Barreto; Jing Zhai; Malek Adjouadi,,,hciw2007.txt
+4,2007,paper,PEYE: Toward a Visual Motion Based Perceptual Interface for Mobile Devices,Gang Hua; Ting-Yi Yang; Srinath Vasireddy,,,hciw2007.txt
+4,2007,paper,Vision-Based Projected Tabletop Interface for Finger Interactions,Peng Song; Stefan Winkler; Syed Omer Gilani; Steven Zhiying Zhou,,,hciw2007.txt
+4,2007,paper,"A System for Hybrid Vision- and Sound-Based Interaction with Distal and Proximal Targets on Wall-Sized, High-Resolution Tiled Displays",Daniel Stødle; John Markus Bjørndalen; Otto J. Anshus,,,hciw2007.txt
+4,2007,paper,Real-Time Automatic Kinematic Model Building for Optical Motion Capture Using a Markov Random Field,Stjepan Rajko; Gang Qian,,,hciw2007.txt
+4,2007,paper,Interactive Feedback for Video Tracking Using a Hybrid Maximum Likelihood Similarity Measure,Ard Oerlemans; Bart Thomee,,,hciw2007.txt
+4,2007,paper,Large Lexicon Detection of Sign Language,Helen Cooper; Richard Bowden,,,hciw2007.txt
+4,2007,paper,Nonparametric Modelling and Tracking with Active -GNG,Anastassia Angelopoulou; Alexandra Psarrou; Gaurav Gupta; José García Rodríguez,,,hciw2007.txt
+4,2007,paper,Multiple Cue Integrated Action Detection,Sang-Hack Jung; Yanlin Guo; Harpreet S. Sawhney; Rakesh Kumar,,,hciw2007.txt
+4,2007,paper,Combined Support Vector Machines and Hidden Markov Models for Modeling Facial Action Temporal Dynamics,Michel François Valstar; Maja Pantic,,,hciw2007.txt
+4,2007,paper,Pose and Gaze Estimation in Multi-camera Networks for Non-restrictive HCI,Chung-Ching Chang; Chen Wu; Hamid K. Aghajan,,,hciw2007.txt
+4,2007,paper,Exact Eye Contact with Virtual Humans,Andrei State,,,hciw2007.txt
+4,2007,paper,Real Time Body Pose Tracking in an Immersive Training Environment,Chi-Wei Chu; Ramakant Nevatia,,,hciw2007.txt
+5,2009,paper,Incorporating facial features into a multi-channel gesture recognition system for the interpretation of Irish Sign Language sequences,Daniel Kelly; Jane Reilly Delannoy; John Mc Donald; Charles Markham,,,hciw2009.txt
+5,2009,paper,Feature selection of facial displays for detection of non verbal communication in natural conversation,Tim Sheerman-Chase; Eng-Jon Ong; Richard Bowden,,,hciw2009.txt
+5,2009,paper,Automatic detection of facial actions from 3D data,Arman Savran; Bülent Sankur,,,hciw2009.txt
+5,2009,paper,Automatic sign segmentation from continuous signing via multiple sequence alignment,Pinar Santemiz; Oya Aran; Murat Saraclar; Lale Akarun,,,hciw2009.txt
+5,2009,paper,Learning to rank images from eye movements,Kitsuchart Pasupa; Craig Saunders; Sándor Szedmák; Arto Klami; Samuel Kaski; Steve R. Gunn,,,hciw2009.txt
+5,2009,paper,The use of tongue protrusion gestures for video-based communication,Luis Ricardo Sapaico; Hamid Laga; Masayuki Nakajima,,,hciw2009.txt
+5,2009,paper,Object recognition in service robots: Conducting verbal interaction on color and spatial relationship,Yoshinori Kuno; Katsutoshi Sakata; Yoshinori Kobayashi,,,hciw2009.txt
+5,2009,paper,Is gender recognition affected by age?,Guodong Guo; Charles R. Dyer; Yun Fu; Thomas S. Huang,,,hciw2009.txt
+5,2009,paper,Tracking humans interacting with the environment using efficient hierarchical sampling and layered observation models,Jan Bandouch; Michael Beetz,,,hciw2009.txt
+5,2009,paper,Shoulder gesture interface for operating electric wheelchair,Nobuhiko Sato; Ikushi Yoda; Takenobu Inoue,,,hciw2009.txt
+5,2009,paper,Real-time motion control using pose space probability density estimation,Dumebi Okwechime; Eng-Jon Ong; Richard Bowden,,,hciw2009.txt
+6,2011,paper,Real-time sign language letter and word recognition from depth data,Dominique Uebersax; Juergen Gall; Michael Van den Bergh; Luc Van Gool,,,hciw2011.txt
+6,2011,paper,Real-time upper body tracking with online initialization using a range sensor,Adolfo López-Mendez; Marcel Alcoverro; Montse Pardàs; Josep R. Casas,,,hciw2011.txt
+6,2011,paper,Volumetric 3D graphics on commodity displays using active gaze tracking,Charles Malleson; John P. Collomosse,,,hciw2011.txt
+6,2011,paper,Using segmented 3D point clouds for accurate likelihood approximation in human pose tracking,Nicolas H. Lehment; Moritz Kaiser; Gerhard Rigoll,,,hciw2011.txt
+6,2011,paper,Robust validation of Visual Focus of Attention using adaptive fusion of head and eye gaze patterns,Stylianos Asteriadis; Kostas Karpouzis; Stefanos D. Kollias,,,hciw2011.txt
+6,2011,paper,Measuring and reducing observational latency when recognizing actions,Syed Zain Masood; Christopher Ellis; Adarsh Nagaraja; Marshall F. Tappen; Joseph J. LaViola Jr.; Rahul Sukthankar,,,hciw2011.txt
+6,2011,paper,Monocular omnidirectional head motion capture in the visible light spectrum,Jeroen Lichtenauer; Maja Pantic,,,hciw2011.txt
+6,2011,paper,Developer-centred interface design for computer vision,Gregor Miller; Sidney S. Fels,,,hciw2011.txt
+6,2011,paper,Freehand 3D scanning in a mobile environment using video,Patrick Wollner; Ognjen Arandjelovic,,,hciw2011.txt
+6,2011,paper,Real time feature point tracking with automatic model selection,Mircea C. Ionita; Philip A. Tresadern; Timothy F. Cootes,,,hciw2011.txt
+6,2011,paper,Demonstrations and live evaluation for the gesture recognition challenge,Isabelle Guyon; Vassilis Athitsos,,,hciw2011.txt
+6,2011,paper,MoPaCo: High telepresence video communication system using motion parallax with monocular camera,Ryo Ishii; Shiro Ozawa; Harumi Kawamura; Akira Kojima,,,hciw2011.txt
+6,2011,paper,Mid-air interactive display using modulated display light,Zoran Zivkovic; Hendriek Groot Hulze,,,hciw2011.txt

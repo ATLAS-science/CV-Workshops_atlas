@@ -21,3 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Rao Fu (2025) / Rao Fu (2025)
+- Takehiko Ohkawa (2024) / Take Ohkawa (2025)

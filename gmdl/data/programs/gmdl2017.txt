@@ -1,0 +1,28 @@
+# GMDL 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W17 (which papers belong to the workshop; read 2026-12-23)
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
+Semantic Texture for Robust Dense Tracking | Jan Czarnowski {Jan Czarnowski Dblpbfdxhdeg}; Stefan Leutenegger {Stefan Leutenegger Dblpiexegf}; Andrew J. Davison {Andrew J. Davison Dblpdxandrewjdavison}
+Graph-Based Classification of Omnidirectional Images | Pascal Frossard {Pascal Frossard Dblpgexeggj}; Renata Khasanova {Renata Khasanova Dblpbidxgdjh}
+Image-Based Localization Using Hourglass Networks | Iaroslav Melekhov {Iaroslav Melekhov Dblpbjfxfhbi}; Juha Ylioinas {Juha Ylioinas Dblpegxjfjg}; Juho Kannala {Juho Kannala Dblpehxegfg}; Esa Rahtu {Esa Rahtu Dblpdexdieg}
+Cascade Residual Learning: A Two-Stage Convolutional Neural Network for Stereo Matching | Jiahao Pang {Jiahao Pang Dblpbddxeahe}; Wenxiu Sun {Wenxiu Sun Dblpbgxjihj}; Jimmy S. J. Ren {Jimmy S. J. Ren Dblpedxjaee}; Chengxi Yang {Chengxi Yang Dblpcafxcihh}; Qiong Yan {Qiong Yan Dblpbccxeibe}
+RGB-D Object Recognition Using Deep Convolutional Neural Networks | Saman Zia {Saman Zia Dblpcbdxebea}; Buket Yüksel {Buket Yüksel Dblpbjbxfigf}; Deniz Yuret {Deniz Yuret Dblpiexebga}; Yucel Yemez {Yucel Yemez Dblpyxyucelyemez}
+3D Morphable Models as Spatial Transformer Networks | Anil Bas {Anil Bas Dblpbhgxfbbg}; Patrik Huber {Patrik Huber Dblpbbgxiiai}; William A. P. Smith {William A. P. Smith Dblpiexbbcb}; Muhammad Awais {Muhammad Awais Dblpiaxdgdjyb}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}
+Homography Estimation from Image Pairs with Hierarchical Convolutional Networks | Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz}; Farzan Erlik Nowruzi {Farzan Erlik Nowruzi Dblpcbdxeage}; Robert Laganière {Robert Laganière Dblpdcxbeei}
+3D Scene Mesh from CNN Depth Predictions and Sparse Monocular SLAM | Tomoyuki Mukasa {Tomoyuki Mukasa Dblpcaxdeif}; Jiu Xu {Jiu Xu Dblpcgxbaibg}; Björn Stenger {Björn Stenger Dblpsxbstenger}
+Camera Relocalization by Computing Pairwise Relative Poses Using Convolutional Neural Network | Zakaria Laskar {Zakaria Laskar Dblpbjbxcfij}; Iaroslav Melekhov {Iaroslav Melekhov Dblpbjfxfhbi}; Surya Kalia {Surya Kalia Dblpcadxibcj}; Juho Kannala {Juho Kannala Dblpehxegfg}
+Scaling CNNs for High Resolution Volumetric Reconstruction from a Single Image | Adrian Johnston {Adrian Johnston Dblpafxjdib}; Ravi Garg {Ravi Garg Dblpjfxihfj}; Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj}; Ian D. Reid {Ian D. Reid Dblprxiandreidb}
+Vision-as-Inverse-Graphics: Obtaining a Rich 3D Explanation of a Scene from a Single Image | Lukasz Romaszko {Lukasz Romaszko Dblpgdxjace}; Christopher K. I. Williams {Christopher K. I. Williams Dblpwxchristopherkiwilliams}; Pol Moreno {Pol Moreno Dblpbdcxcbdd}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}
+@session Talks and panels |
+@invited Deep Learning for Robot Perception | Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}
+@invited Structured Visual Dynamics Models for Robot Manipulation | Dieter Fox {Dieter Fox Dblpfxdieterfox}; Arunkumar Byravan {Arunkumar Byravan Dblpbfbxjeaa}
+@invited Generative Modeling With Optimal Transport | Marco Cuturi {Marco Cuturi Dblpifxfbac}
+@invited Invited talk | Thomas Brox {Thomas Brox Dblpjhxefig}
+@invited Has End-To-End Deep Learning Killed Geometry or Can We Do Better? | Alex Kendall {Alex Kendall Dblpbgdxbjeg}
+@invited Multi-View Convolutional Networks for Shape Analysis and Synthesis | Vangelis Kalogerakis {Vangelis Kalogerakis Dblpdgxdbih}
+@invited Learning to Generate 3D Shapes by Geometric Part Assembly | Hao Su
+@invited Cross-Modal Analysis for Factorizing Shape and Appearance Variations | Niloy J. Mitra {Niloy J. Mitra Dblpefxbfhf}
+@invited Joint 2D and 3D Human Pose Estimation From a Single Image | Lourdes Agapito {Lourdes Agapito Dblphaxdgjh}
+@session Organizers |
+@talk Organizing committee | Xiaowei Zhou {Xiaowei Zhou Dblpdaxbchdyb} [organizer]; Emanuele Rodolà {Emanuele Rodolà Dblpfexieab} [organizer]; Jonathan Masci {Jonathan Masci Dblpefxjccc} [organizer]; Sanja Fidler {Sanja Fidler Dblpaixggah} [organizer]; Michael Bronstein {Michael Bronstein Dblpahxcggi} [organizer]; Pierre Vandergheynst {Pierre Vandergheynst Dblpbgxdff} [organizer]; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis} [organizer]

@@ -18,6 +18,15 @@
    "web": "https://link.springer.com/book/10.1007/978-3-030-11021-5",
    "programme": true,
    "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "October 27 - November 2, 2019",
+   "place": "Seoul, South Korea",
+   "web": "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_AUTONUE",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
@@ -27,6 +36,18 @@
    "aliases": [],
    "dblp": [
     "90/4844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
+   "name": "Senthil Kumar Yogamani",
+   "aliases": [],
+   "dblp": [
+    "141/1308"
    ],
    "orcid": "",
    "affiliations": [],
@@ -70,11 +91,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:antonin-vobecky-dblpcbixefhd",
+   "name": "Antonín Vobecký",
+   "aliases": [],
+   "dblp": [
+    "218/4573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:b-ravi-kiran-dblpgbxbbcgf",
    "name": "B. Ravi Kiran",
    "aliases": [],
    "dblp": [
     "61/11265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benyamin-akdemir-dblpcgaxddic",
+   "name": "Benyamin Akdemir",
+   "aliases": [],
+   "dblp": [
+    "260/3382"
    ],
    "orcid": "",
    "affiliations": [],
@@ -106,11 +151,71 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:david-hurych-dblpbgxijda",
+   "name": "David Hurych",
+   "aliases": [],
+   "dblp": [
+    "16/8930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federica-arrigoni-dblpbfjxbjbb",
+   "name": "Federica Arrigoni",
+   "aliases": [],
+   "dblp": [
+    "159/1911"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-ni-dblpdfxhhgb",
+   "name": "Feng Ni",
+   "aliases": [],
+   "dblp": [
+    "35/7761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ganesh-sistu-dblpcdcxihcg",
+   "name": "Ganesh Sistu",
+   "aliases": [],
+   "dblp": [
+    "232/8726"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:guillaume-trehard-dblpbfcxeabc",
    "name": "Guillaume Trehard",
    "aliases": [],
    "dblp": [
     "152/4012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hazem-rashed-dblpcdexihib",
+   "name": "Hazem Rashed",
+   "aliases": [],
+   "dblp": [
+    "234/8781"
    ],
    "orcid": "",
    "affiliations": [],
@@ -135,6 +240,18 @@
    "aliases": [],
    "dblp": [
     "234/1728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-ulicny-dblpbhbxeeaa",
+   "name": "Ján Ulicný",
+   "aliases": [],
+   "dblp": [
+    "171/4400"
    ],
    "orcid": "",
    "affiliations": [],
@@ -238,11 +355,59 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:michal-uricar-dblpfexbbede",
+   "name": "Michal Uricár",
+   "aliases": [],
+   "dblp": [
+    "54/11434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
    "name": "Mohan M. Trivedi",
    "aliases": [],
    "dblp": [
     "t/MohanMTrivedi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nabil-belbachir-dblpjfxgfhf",
+   "name": "Nabil Belbachir",
+   "aliases": [],
+   "dblp": [
+    "95/6575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nadia-noori-dblpbiixedha",
+   "name": "Nadia Noori",
+   "aliases": [],
+   "dblp": [
+    "188/4370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nitheesh-lakshminarayana-dblpcgaxddba",
+   "name": "Nitheesh Lakshminarayana",
+   "aliases": [],
+   "dblp": [
+    "260/3310"
    ],
    "orcid": "",
    "affiliations": [],
@@ -267,6 +432,30 @@
    "aliases": [],
    "dblp": [
     "76/6371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavel-krizek-dblpbaxfaib",
+   "name": "Pavel Krízek",
+   "aliases": [],
+   "dblp": [
+    "10/5081"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prajjwal-bhargava-dblpccfxfebf",
+   "name": "Prajjwal Bhargava",
+   "aliases": [],
+   "dblp": [
+    "225/5415"
    ],
    "orcid": "",
    "affiliations": [],
@@ -334,18 +523,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
-   "name": "Senthil Kumar Yogamani",
-   "aliases": [],
-   "dblp": [
-    "141/1308"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:shanti-medasani-dblpcbbxhgbe",
    "name": "Shanti Medasani",
    "aliases": [],
@@ -363,6 +540,18 @@
    "aliases": [],
    "dblp": [
     "14/5849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-pajdla-dblppxtomaspajdla",
+   "name": "Tomás Pajdla",
+   "aliases": [],
+   "dblp": [
+    "p/TomasPajdla"
    ],
    "orcid": "",
    "affiliations": [],
@@ -411,6 +600,18 @@
    "aliases": [],
    "dblp": [
     "24/8843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuehan-yao-dblpcfhxgheb",
+   "name": "Yuehan Yao",
+   "aliases": [],
+   "dblp": [
+    "257/6741"
    ],
    "orcid": "",
    "affiliations": [],
@@ -471,6 +672,18 @@
    "aliases": [],
    "dblp": [
     "17/4216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:girish-varma-dblpaaxibhb",
+   "name": "Girish Varma",
+   "aliases": [],
+   "dblp": [
+    "00/8171"
    ],
    "orcid": "",
    "affiliations": [],
@@ -745,6 +958,183 @@
     {
      "id": "name:anbumani-subramanian-dblpajxcfgg",
      "as_printed": "Anbumani Subramanian",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "autonue2019:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Multi-Task Learning via Scale Aware Feature Pyramid Networks and Effective Joint Head",
+   "session": "",
+   "people": [
+    {
+     "id": "name:feng-ni-dblpdfxhhgb",
+     "as_printed": "Feng Ni"
+    },
+    {
+     "id": "name:yuehan-yao-dblpcfhxgheb",
+     "as_printed": "Yuehan Yao"
+    }
+   ]
+  },
+  {
+   "id": "autonue2019:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Desoiling Dataset: Restoring Soiled Areas on Automotive Fisheye Cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michal-uricar-dblpfexbbede",
+     "as_printed": "Michal Uricár"
+    },
+    {
+     "id": "name:jan-ulicny-dblpbhbxeeaa",
+     "as_printed": "Ján Ulicný"
+    },
+    {
+     "id": "name:ganesh-sistu-dblpcdcxihcg",
+     "as_printed": "Ganesh Sistu"
+    },
+    {
+     "id": "name:hazem-rashed-dblpcdexihib",
+     "as_printed": "Hazem Rashed"
+    },
+    {
+     "id": "name:pavel-krizek-dblpbaxfaib",
+     "as_printed": "Pavel Krízek"
+    },
+    {
+     "id": "name:david-hurych-dblpbgxijda",
+     "as_printed": "David Hurych"
+    },
+    {
+     "id": "name:antonin-vobecky-dblpcbixefhd",
+     "as_printed": "Antonín Vobecký"
+    },
+    {
+     "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
+     "as_printed": "Senthil Kumar Yogamani"
+    }
+   ]
+  },
+  {
+   "id": "autonue2019:002",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Motion Segmentation via Synchronization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:federica-arrigoni-dblpbfjxbjbb",
+     "as_printed": "Federica Arrigoni"
+    },
+    {
+     "id": "name:tomas-pajdla-dblppxtomaspajdla",
+     "as_printed": "Tomás Pajdla"
+    }
+   ]
+  },
+  {
+   "id": "autonue2019:003",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Real-Time Vehicle Localization using on-Board Visual SLAM for Detection and Tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nabil-belbachir-dblpjfxgfhf",
+     "as_printed": "Nabil Belbachir"
+    },
+    {
+     "id": "name:nadia-noori-dblpbiixedha",
+     "as_printed": "Nadia Noori"
+    },
+    {
+     "id": "name:benyamin-akdemir-dblpcgaxddic",
+     "as_printed": "Benyamin Akdemir"
+    }
+   ]
+  },
+  {
+   "id": "autonue2019:004",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "On Generalizing Detection Models for Unconstrained Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:prajjwal-bhargava-dblpccfxfebf",
+     "as_printed": "Prajjwal Bhargava"
+    }
+   ]
+  },
+  {
+   "id": "autonue2019:005",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Large Scale Multimodal Data Capture, Evaluation and Maintenance Framework for Autonomous Driving Datasets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nitheesh-lakshminarayana-dblpcgaxddba",
+     "as_printed": "Nitheesh Lakshminarayana"
+    }
+   ]
+  },
+  {
+   "id": "autonue2019:006",
+   "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "autonue2019:007",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:manmohan-chandraker-dblphjxfij",
+     "as_printed": "Manmohan Chandraker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:c-v-jawahar-dblpjxcvjawahar",
+     "as_printed": "C. V. Jawahar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anoop-m-namboodiri-dblpbgxbed",
+     "as_printed": "Anoop M. Namboodiri",
+     "role": "organizer"
+    },
+    {
+     "id": "name:srikumar-ramalingam-dblpbhxecbg",
+     "as_printed": "Srikumar Ramalingam",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anbumani-subramanian-dblpajxcfgg",
+     "as_printed": "Anbumani Subramanian",
+     "role": "organizer"
+    },
+    {
+     "id": "name:girish-varma-dblpaaxibhb",
+     "as_printed": "Girish Varma",
      "role": "organizer"
     }
    ]

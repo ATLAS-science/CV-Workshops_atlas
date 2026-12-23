@@ -21,7 +21,15 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Li Liu (2018) / Li Liu (2019)
-- Li Liu (2018) / Li Liu (2018)
+- Zhimin Gao (2017) / Zhiyong Gao (2019)
+- Wang Li (2017) / Wanqing Li (2017)
+- Li Liu (2017, 2019) / Li Liu (2018, 2019)
+- Li Liu (2017, 2019) / Li Liu (2019)
+- Li Liu (2017, 2019) / Li Liu (2018)
+- Li Liu (2018, 2019) / Li Liu (2019)
+- Li Liu (2018, 2019) / Li Liu (2018)
 - Li Liu (2019) / Li Liu (2018)
-- Mohammad Javad Shafiee (2019) / Mohammad Saeed Shafiee (2019)
+- Mohammad Javad Shafiee (2017, 2019) / Mohammad Saeed Shafiee (2019)
+- Yu Wang (2019) / Yu-Xiong Wang (2017)
+- Bo Zhang (2017) / Bo Zhang (2019)
+- Xiaolong Zhang (2019) / Xiaoyun Zhang (2019)

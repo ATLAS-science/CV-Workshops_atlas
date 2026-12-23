@@ -11,5 +11,6 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-92808-6", program: "ai4va2024.txt", checked: true, host: eccv}
-- {n: 2, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/AI4VA", program: "ai4va2026cvpr.txt", checked: true, host: cvpr}
-- {n: 3, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3123", program: "ai4va2026eccv.txt", checked: true, host: eccv}
+- {n: 2, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025_workshops/AI4VA", program: "ai4va2025.txt", checked: true, host: iccv}
+- {n: 3, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/AI4VA", program: "ai4va2026cvpr.txt", checked: true, host: cvpr}
+- {n: 4, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3123", program: "ai4va2026eccv.txt", checked: true, host: eccv}

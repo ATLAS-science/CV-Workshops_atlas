@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2021,
+   "dates": "October 10-17, 2021",
+   "place": "online (planned in Montreal, Canada)",
+   "web": "https://openaccess.thecvf.com/ICCV2021_workshops/ABAW",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2022,
    "dates": "June 18-24, 2022",
    "place": "New Orleans, LA, USA",
@@ -20,7 +29,7 @@
    "host": "cvpr"
   },
   {
-   "n": 2,
+   "n": 3,
    "year": 2022,
    "dates": "October 23-27, 2022",
    "place": "Tel Aviv, Israel",
@@ -29,7 +38,7 @@
    "host": "eccv"
   },
   {
-   "n": 3,
+   "n": 4,
    "year": 2023,
    "dates": "June 17-24, 2023",
    "place": "Vancouver, Canada",
@@ -38,7 +47,7 @@
    "host": "cvpr"
   },
   {
-   "n": 4,
+   "n": 5,
    "year": 2024,
    "dates": "June 16-22, 2024",
    "place": "Seattle, WA, USA",
@@ -47,7 +56,7 @@
    "host": "cvpr"
   },
   {
-   "n": 5,
+   "n": 6,
    "year": 2024,
    "dates": "September 29-October 4, 2024",
    "place": "Milan, Italy",
@@ -56,7 +65,7 @@
    "host": "eccv"
   },
   {
-   "n": 6,
+   "n": 7,
    "year": 2025,
    "dates": "June 11-15, 2025",
    "place": "Nashville, TN, USA",
@@ -65,7 +74,16 @@
    "host": "cvpr"
   },
   {
-   "n": 7,
+   "n": 8,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/ABAW",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 9,
    "year": 2026,
    "dates": "June 3-7, 2026",
    "place": "Denver, CO, USA",
@@ -74,7 +92,7 @@
    "host": "cvpr"
   },
   {
-   "n": 8,
+   "n": 10,
    "year": 2026,
    "dates": "September 8-12, 2026",
    "place": "Malmö, Sweden",
@@ -109,6 +127,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:wei-zhang-dblpbaxeggbycbj",
+   "name": "Wei Zhang",
+   "aliases": [],
+   "dblp": [
+    "10/4661-219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:andrey-v-savchenko-dblpcfxjidc",
    "name": "Andrey V. Savchenko",
    "aliases": [
@@ -135,11 +165,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:wei-zhang-dblpbaxeggbycbj",
-   "name": "Wei Zhang",
+   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+   "name": "Stefanos Zafeiriou",
    "aliases": [],
    "dblp": [
-    "10/4661-219"
+    "25/1885"
    ],
    "orcid": "",
    "affiliations": [],
@@ -231,11 +261,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
-   "name": "Stefanos Zafeiriou",
+   "id": "name:chunchang-shao-dblpdhbxfbba",
+   "name": "Chunchang Shao",
    "aliases": [],
    "dblp": [
-    "25/1885"
+    "371/5110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guanyu-hu-dblpbhcxdfeayd",
+   "name": "Guanyu Hu",
+   "aliases": [],
+   "dblp": [
+    "172/3540-3"
    ],
    "orcid": "",
    "affiliations": [],
@@ -248,6 +290,18 @@
    "aliases": [],
    "dblp": [
     "227/5169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lincheng-li-dblpcbgxdcajyb",
+   "name": "Lincheng Li",
+   "aliases": [],
+   "dblp": [
+    "216/3209-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -279,6 +333,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sejoon-lim-dblpbexeije",
+   "name": "Sejoon Lim",
+   "aliases": [],
+   "dblp": [
+    "14/4894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soo-hyung-kim-dblpbfxfhfj",
+   "name": "Soo-Hyung Kim",
+   "aliases": [],
+   "dblp": [
+    "15/5759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:wenqiang-jiang-dblpchgxjiia",
    "name": "Wenqiang Jiang",
    "aliases": [],
@@ -303,23 +381,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:chunchang-shao-dblpdhbxfbba",
-   "name": "Chunchang Shao",
+   "id": "name:irene-kotsia-dblpjdxbcbh",
+   "name": "Irene Kotsia",
    "aliases": [],
    "dblp": [
-    "371/5110"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:guanyu-hu-dblpbhcxdfeayd",
-   "name": "Guanyu Hu",
-   "aliases": [],
-   "dblp": [
-    "172/3540-3"
+    "93/1217"
    ],
    "orcid": "",
    "affiliations": [],
@@ -356,18 +422,6 @@
    "aliases": [],
    "dblp": [
     "181/2817-203"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:lincheng-li-dblpcbgxdcajyb",
-   "name": "Lincheng Li",
-   "aliases": [],
-   "dblp": [
-    "216/3209-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -413,35 +467,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sejoon-lim-dblpbexeije",
-   "name": "Sejoon Lim",
-   "aliases": [],
-   "dblp": [
-    "14/4894"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:simon-bacon-dblpbdcxjifi",
    "name": "Simon Bacon",
    "aliases": [],
    "dblp": [
     "132/9858"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:soo-hyung-kim-dblpbfxfhfj",
-   "name": "Soo-Hyung Kim",
-   "aliases": [],
-   "dblp": [
-    "15/5759"
    ],
    "orcid": "",
    "affiliations": [],
@@ -485,6 +515,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yu-ding-dblphhxgihbyb",
+   "name": "Yu Ding",
+   "aliases": [],
+   "dblp": [
+    "77/6871-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:zerui-zhang-dblpcedxhbgg",
    "name": "Zerui Zhang",
    "aliases": [],
@@ -509,11 +551,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:irene-kotsia-dblpjdxbcbh",
-   "name": "Irene Kotsia",
+   "id": "name:alan-cowen-dblpdbjxgfih",
+   "name": "Alan Cowen",
    "aliases": [],
    "dblp": [
-    "93/1217"
+    "319/6587"
    ],
    "orcid": "",
    "affiliations": [],
@@ -521,11 +563,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alan-cowen-dblpdbjxgfih",
-   "name": "Alan Cowen",
+   "id": "name:alexey-karpov-dblpbaxdaa",
+   "name": "Alexey Karpov",
    "aliases": [],
    "dblp": [
-    "319/6587"
+    "10/300"
    ],
    "orcid": "",
    "affiliations": [],
@@ -559,11 +601,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:dmitry-ryumin-dblpcabxjiaa",
+   "name": "Dmitry Ryumin",
+   "aliases": [],
+   "dblp": [
+    "201/9800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elena-ryumina-dblpchgxbfda",
+   "name": "Elena Ryumina",
+   "aliases": [],
+   "dblp": [
+    "276/1530"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:francois-bremond-dblpjaxgebi",
    "name": "François Brémond",
    "aliases": [],
    "dblp": [
     "90/6418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maxim-markitantov-dblpcegxgabh",
+   "name": "Maxim Markitantov",
+   "aliases": [],
+   "dblp": [
+    "246/6017"
    ],
    "orcid": "",
    "affiliations": [],
@@ -588,6 +666,18 @@
    "aliases": [],
    "dblp": [
     "133/8998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petros-maragos-dblpccxeaad",
+   "name": "Petros Maragos",
+   "aliases": [],
+   "dblp": [
+    "22/4003"
    ],
    "orcid": "",
    "affiliations": [],
@@ -624,18 +714,6 @@
    "aliases": [],
    "dblp": [
     "162/0062"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:yu-ding-dblphhxgihbyb",
-   "name": "Yu Ding",
-   "aliases": [],
-   "dblp": [
-    "77/6871-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -681,11 +759,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alexey-karpov-dblpbaxdaa",
-   "name": "Alexey Karpov",
+   "id": "name:alexandr-axyonov-dblpccgxbdhj",
+   "name": "Alexandr Axyonov",
    "aliases": [],
    "dblp": [
-    "10/300"
+    "226/1379"
    ],
    "orcid": "",
    "affiliations": [],
@@ -729,6 +807,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:bertram-e-shi-dblpdhxfgca",
+   "name": "Bertram E. Shi",
+   "aliases": [],
+   "dblp": [
+    "37/5620"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bir-bhanu-dblpbxbirbhanu",
    "name": "Bir Bhanu",
    "aliases": [],
@@ -765,11 +855,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:dmitry-ryumin-dblpcabxjiaa",
-   "name": "Dmitry Ryumin",
+   "id": "name:cuntai-guan-dblpjfxhaag",
+   "name": "Cuntai Guan",
    "aliases": [],
    "dblp": [
-    "201/9800"
+    "95/7006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darshan-gera-dblpcdgxejfi",
+   "name": "Darshan Gera",
+   "aliases": [],
+   "dblp": [
+    "236/4958"
    ],
    "orcid": "",
    "affiliations": [],
@@ -789,11 +891,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:elena-ryumina-dblpchgxbfda",
-   "name": "Elena Ryumina",
+   "id": "name:eunil-park-dblpfgxjcff",
+   "name": "Eunil Park",
    "aliases": [],
    "dblp": [
-    "276/1530"
+    "56/9255"
    ],
    "orcid": "",
    "affiliations": [],
@@ -808,6 +910,18 @@
    ],
    "dblp": [
     "158/9777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guee-sang-lee-dblpaexbabe",
+   "name": "Guee-Sang Lee",
+   "aliases": [],
+   "dblp": [
+    "04/1014"
    ],
    "orcid": "",
    "affiliations": [],
@@ -839,11 +953,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:helen-schneider-dblpbchxfddi",
+   "name": "Helen Schneider",
+   "aliases": [],
+   "dblp": [
+    "127/5338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:heming-du-dblpceexibdd",
    "name": "Heming Du",
    "aliases": [],
    "dblp": [
     "244/8133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyung-jeong-yang-dblpfdxbjjh",
+   "name": "Hyung-Jeong Yang",
+   "aliases": [],
+   "dblp": [
+    "53/1997"
    ],
    "orcid": "",
    "affiliations": [],
@@ -875,6 +1013,21 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:j-marius-zollner-dblpjhxdefc",
+   "name": "Johann Marius Zöllner",
+   "aliases": [
+    "Marius Zöllner",
+    "J. Marius Zöllner"
+   ],
+   "dblp": [
+    "97/3452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:josep-cabacas-maso-dblpdidxibeg",
    "name": "Josep Cabacas-Maso",
    "aliases": [],
@@ -892,18 +1045,6 @@
    "aliases": [],
    "dblp": [
     "298/4598"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:maxim-markitantov-dblpcegxgabh",
-   "name": "Maxim Markitantov",
-   "aliases": [],
-   "dblp": [
-    "246/6017"
    ],
    "orcid": "",
    "affiliations": [],
@@ -935,11 +1076,49 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:panagiotis-paraskevas-filntisis-dblpcbaxbjch",
+   "name": "Panagiotis Paraskevas Filntisis",
+   "aliases": [
+    "Panagiotis P Filntisis"
+   ],
+   "dblp": [
+    "210/1927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:renda-li-dblpdecxhgdj",
    "name": "Renda Li",
    "aliases": [],
    "dblp": [
     "342/7639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:su-zhang-dblpdixdaggye",
+   "name": "Su Zhang",
+   "aliases": [],
+   "dblp": [
+    "38/3066-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:svetlana-pavlitska-dblpcfdxgbjb",
+   "name": "Svetlana Pavlitska",
+   "aliases": [],
+   "dblp": [
+    "253/6191"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1007,11 +1186,49 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yubeen-lee-dblpeahxjiei",
+   "name": "Yubeen Lee",
+   "aliases": [],
+   "dblp": [
+    "407/9848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:abhinav-dhall-dblpafxhfjb",
    "name": "Abhinav Dhall",
    "aliases": [],
    "dblp": [
     "05/7591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregory-g-slabaugh-dblpsxgregorygslabaugh",
+   "name": "Gregory G. Slabaugh",
+   "aliases": [
+    "Greg Slabaugh"
+   ],
+   "dblp": [
+    "s/GregoryGSlabaugh"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aboli-marathe-dblpchgxiddj",
+   "name": "Aboli Marathe",
+   "aliases": [],
+   "dblp": [
+    "276/8339"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1036,18 +1253,6 @@
    "aliases": [],
    "dblp": [
     "b/AlbertoDelBimbo"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:alexandr-axyonov-dblpccgxbdhj",
-   "name": "Alexandr Axyonov",
-   "aliases": [],
-   "dblp": [
-    "226/1379"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1103,18 +1308,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:bertram-e-shi-dblpdhxfgca",
-   "name": "Bertram E. Shi",
-   "aliases": [],
-   "dblp": [
-    "37/5620"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:bin-liu-dblpdfxidhyeb",
    "name": "Bin Liu",
    "aliases": [],
@@ -1163,18 +1356,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:cuntai-guan-dblpjfxhaag",
-   "name": "Cuntai Guan",
-   "aliases": [],
-   "dblp": [
-    "95/7006"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:dadong-wang-dblpagxcbig",
    "name": "Dadong Wang",
    "aliases": [],
@@ -1187,11 +1368,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:darshan-gera-dblpcdgxejfi",
-   "name": "Darshan Gera",
+   "id": "name:damith-chamalke-senadeera-dblpcddxiida",
+   "name": "Damith Chamalke Senadeera",
    "aliases": [],
    "dblp": [
-    "236/4958"
+    "233/8830"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1204,6 +1385,18 @@
    "aliases": [],
    "dblp": [
     "229/4189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:didan-deng-dblpccaxffac",
+   "name": "Didan Deng",
+   "aliases": [],
+   "dblp": [
+    "220/5502"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1235,11 +1428,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:eunil-park-dblpfgxjcff",
-   "name": "Eunil Park",
+   "id": "name:euiseok-jeong-dblpcijxadgi",
+   "name": "Euiseok Jeong",
    "aliases": [],
    "dblp": [
-    "56/9255"
+    "289/0368"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1283,11 +1476,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ghazal-alinezhad-noghre-dblpdbdxbghi",
-   "name": "Ghazal Alinezhad Noghre",
+   "id": "name:geesung-oh-dblpcijxadcc",
+   "name": "Geesung Oh",
    "aliases": [],
    "dblp": [
-    "313/1678"
+    "289/0322"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1295,11 +1488,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:guee-sang-lee-dblpaexbabe",
-   "name": "Guee-Sang Lee",
+   "id": "name:ghazal-alinezhad-noghre-dblpdbdxbghi",
+   "name": "Ghazal Alinezhad Noghre",
    "aliases": [],
    "dblp": [
-    "04/1014"
+    "313/1678"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1355,18 +1548,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:helen-schneider-dblpbchxfddi",
-   "name": "Helen Schneider",
-   "aliases": [],
-   "dblp": [
-    "127/5338"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:heysem-kaya-dblphhxicbc",
    "name": "Heysem Kaya",
    "aliases": [],
@@ -1391,11 +1572,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:hongsuk-choi-dblpccjxdgij",
-   "name": "Hongsuk Choi",
+   "id": "name:hongqian-wen-dblpdahxjaeg",
+   "name": "Hongqian Wen",
    "aliases": [],
    "dblp": [
-    "229/3689"
+    "307/9046"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1403,11 +1584,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:hyung-jeong-yang-dblpfdxbjjh",
-   "name": "Hyung-Jeong Yang",
+   "id": "name:hongsuk-choi-dblpccjxdgij",
+   "name": "Hongsuk Choi",
    "aliases": [],
    "dblp": [
-    "53/1997"
+    "229/3689"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1463,6 +1644,54 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jin-qi-dblpgcxchae",
+   "name": "Jin Qi",
+   "aliases": [],
+   "dblp": [
+    "62/2704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-hwa-kim-dblpcgdxbeag",
+   "name": "Jun-Hwa Kim",
+   "aliases": [],
+   "dblp": [
+    "263/1406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junyeop-cha-dblpdgdxjegh",
+   "name": "Junyeop Cha",
+   "aliases": [],
+   "dblp": [
+    "363/9467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenji-suzuki-dblpjjxfeebyb",
+   "name": "Kenji Suzuki",
+   "aliases": [],
+   "dblp": [
+    "99/5441-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:kosmas-pinitas-dblpdaexhhcd",
    "name": "Kosmas Pinitas",
    "aliases": [],
@@ -1511,11 +1740,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:liuwei-an-dblpdcgxcccb",
-   "name": "Liuwei An",
+   "id": "name:liang-wu-dblpcaxfcddyj",
+   "name": "Liang Wu",
    "aliases": [],
    "dblp": [
-    "326/2221"
+    "20/5233-9"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1523,13 +1752,35 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:j-marius-zollner-dblpjhxdefc",
-   "name": "Marius Zöllner",
-   "aliases": [
-    "J. Marius Zöllner"
-   ],
+   "id": "name:linbo-qing-dblpbdcxficj",
+   "name": "Linbo Qing",
+   "aliases": [],
    "dblp": [
-    "97/3452"
+    "132/5829"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lingfeng-wang-dblpagxecfa",
+   "name": "Lingfeng Wang",
+   "aliases": [],
+   "dblp": [
+    "06/4250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liuwei-an-dblpdcgxcccb",
+   "name": "Liuwei An",
+   "aliases": [],
+   "dblp": [
+    "326/2221"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1554,6 +1805,18 @@
    "aliases": [],
    "dblp": [
     "95/11425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikhail-dolgushin-dblpdabxjifd",
+   "name": "Mikhail Dolgushin",
+   "aliases": [],
+   "dblp": [
+    "301/9853"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1599,20 +1862,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:panagiotis-p-filntisis-dblpcbaxbjch",
-   "name": "Panagiotis Paraskevas Filntisis",
-   "aliases": [
-    "Panagiotis P Filntisis"
-   ],
-   "dblp": [
-    "210/1927"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:parnian-azizian-dblpdigxcdci",
    "name": "Parnian Azizian",
    "aliases": [],
@@ -1637,11 +1886,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:petros-maragos-dblpccxeaad",
-   "name": "Petros Maragos",
+   "id": "name:qin-jin-dblpehxcgha",
+   "name": "Qin Jin",
    "aliases": [],
    "dblp": [
-    "22/4003"
+    "47/2670"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1649,11 +1898,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:qin-jin-dblpehxcgha",
-   "name": "Qin Jin",
+   "id": "name:rulong-jin-dblpdahxieeh",
+   "name": "Rulong Jin",
    "aliases": [],
    "dblp": [
-    "47/2670"
+    "307/8447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-balasubramanian-dblpdaixiehj",
+   "name": "S. Balasubramanian",
+   "aliases": [],
+   "dblp": [
+    "308/8479"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1723,6 +1984,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:siyang-song-dblpccaxdajg",
+   "name": "Siyang Song",
+   "aliases": [],
+   "dblp": [
+    "220/3096"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:stefano-berretti-dblpebxfgb",
    "name": "Stefano Berretti",
    "aliases": [],
@@ -1735,35 +2008,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:su-zhang-dblpdixdaggye",
-   "name": "Su Zhang",
-   "aliases": [],
-   "dblp": [
-    "38/3066-4"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:sudarshan-pant-dblpdaixbadb",
    "name": "Sudarshan Pant",
    "aliases": [],
    "dblp": [
     "308/1031"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:svetlana-pavlitska-dblpcfdxgbjb",
-   "name": "Svetlana Pavlitska",
-   "aliases": [],
-   "dblp": [
-    "253/6191"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1855,11 +2104,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yubeen-lee-dblpeahxjiei",
-   "name": "Yubeen Lee",
+   "id": "name:yi-ding-dblpijxffadybc",
+   "name": "Yi Ding",
    "aliases": [],
    "dblp": [
-    "407/9848"
+    "89/5503-12"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yibo-huang-dblpbfixddijyd",
+   "name": "Yibo Huang",
+   "aliases": [],
+   "dblp": [
+    "158/3389-3"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1903,6 +2164,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:zhimeng-zhang-dblpcbbxhjhi",
+   "name": "Zhimeng Zhang",
+   "aliases": [],
+   "dblp": [
+    "211/7978"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:zishun-cui-dblpdecxhgde",
    "name": "Zishun Cui",
    "aliases": [],
@@ -1939,11 +2212,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:abdulmotaleb-el-saddik-dblpagxbiih",
-   "name": "Abdulmotaleb El Saddik",
+   "id": "name:abdullah-aldwyish-dblpecaxahab",
+   "name": "Abdullah Aldwyish",
    "aliases": [],
    "dblp": [
-    "06/1887"
+    "420/0701"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1951,11 +2224,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:aboli-marathe-dblpchgxiddj",
-   "name": "Aboli Marathe",
+   "id": "name:abdulmotaleb-el-saddik-dblpagxbiih",
+   "name": "Abdulmotaleb El Saddik",
    "aliases": [],
    "dblp": [
-    "276/8339"
+    "06/1887"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2251,6 +2524,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:annemarie-hoffsornmer-dblpecixihif",
+   "name": "Annemarie Hoffsornmer",
+   "aliases": [],
+   "dblp": [
+    "428/8785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonyo-musabini-dblpcggxdbff",
+   "name": "Antonyo Musabini",
+   "aliases": [],
+   "dblp": [
+    "266/3155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ao-xu-dblpbeexbgga",
    "name": "Ao Xu",
    "aliases": [],
@@ -2347,11 +2644,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:benjamin-greenberg-dblpdeexcdbe",
+   "name": "Benjamin Greenberg",
+   "aliases": [],
+   "dblp": [
+    "344/2314"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bennett-liu-dblpdbcxjjdd",
    "name": "Bennett Liu",
    "aliases": [],
    "dblp": [
     "312/9933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bertrand-luvison-dblpeexeaej",
+   "name": "Bertrand Luvison",
+   "aliases": [],
+   "dblp": [
+    "44/4049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beverly-p-woolf-dblpwxbeverlyparkwoolf",
+   "name": "Beverly P. Woolf",
+   "aliases": [],
+   "dblp": [
+    "w/BeverlyParkWoolf"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2395,6 +2728,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:bo-liu-dblpfixcgha",
+   "name": "Bo Liu",
+   "aliases": [],
+   "dblp": [
+    "58/2670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bobbili-veerendra-raj-kumar-dblpdcexiijb",
    "name": "Bobbili Veerendra Raj Kumar",
    "aliases": [],
@@ -2412,6 +2757,18 @@
    "aliases": [],
    "dblp": [
     "264/5740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bonaventure-f-p-dossou-dblpcgbxjfag",
+   "name": "Bonaventure F. P. Dossou",
+   "aliases": [],
+   "dblp": [
+    "261/9506"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2489,11 +2846,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chaewon-park-dblpcfhxdhad",
+   "name": "Chaewon Park",
+   "aliases": [],
+   "dblp": [
+    "257/3703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changjie-fan-dblphbxiic",
+   "name": "Changjie Fan",
+   "aliases": [],
+   "dblp": [
+    "71/882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:chanyeong-park-dblpdeaxgbid",
    "name": "Chanyeong Park",
    "aliases": [],
    "dblp": [
     "340/6183"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-gao-dblpigxfdff",
+   "name": "Chao Gao",
+   "aliases": [],
+   "dblp": [
+    "86/5355"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2657,18 +3050,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:damith-chamalke-senadeera-dblpcddxiida",
-   "name": "Damith Chamalke Senadeera",
-   "aliases": [],
-   "dblp": [
-    "233/8830"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:dang-khanh-nguyen-dblpdcexidid",
    "name": "Dang-Khanh Nguyen",
    "aliases": [],
@@ -2686,6 +3067,18 @@
    "aliases": [],
    "dblp": [
     "334/4041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:danielle-allessio-dblpbghxfbai",
+   "name": "Danielle Allessio",
+   "aliases": [],
+   "dblp": [
+    "167/5108"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2758,18 +3151,6 @@
    "aliases": [],
    "dblp": [
     "187/1379"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:didan-deng-dblpccaxffac",
-   "name": "Didan Deng",
-   "aliases": [],
-   "dblp": [
-    "220/5502"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2933,18 +3314,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:euiseok-jeong-dblpcijxadgi",
-   "name": "Euiseok Jeong",
-   "aliases": [],
-   "dblp": [
-    "289/0368"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:eunbin-choi-dblpcdexdebg",
    "name": "Eunbin Choi",
    "aliases": [],
@@ -2998,6 +3367,18 @@
    "aliases": [],
    "dblp": [
     "202/6802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatimah-alghamdi-dblpcdfxgghe",
+   "name": "Fatimah Alghamdi",
+   "aliases": [],
+   "dblp": [
+    "235/6674"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3149,18 +3530,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:geesung-oh-dblpcijxadcc",
-   "name": "Geesung Oh",
-   "aliases": [],
-   "dblp": [
-    "289/0322"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:gengchen-li-dblpdhaxaihc",
    "name": "Gengchen Li",
    "aliases": [],
@@ -3257,18 +3626,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:gregory-g-slabaugh-dblpsxgregorygslabaugh",
-   "name": "Gregory G. Slabaugh",
-   "aliases": [],
-   "dblp": [
-    "s/GregoryGSlabaugh"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:guan-ming-su-dblpagxgjbd",
    "name": "Guan-Ming Su",
    "aliases": [],
@@ -3298,6 +3655,18 @@
    "aliases": [],
    "dblp": [
     "92/4520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guoqiang-xu-dblpgaxhead",
+   "name": "Guoqiang Xu",
+   "aliases": [],
+   "dblp": [
+    "60/7403"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3401,6 +3770,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hao-yu-dblpgexeidcybe",
+   "name": "Hao Yu",
+   "aliases": [],
+   "dblp": [
+    "64/4832-14"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:hao-zeng-dblpfjxgfbfyb",
    "name": "Hao Zeng",
    "aliases": [],
@@ -3497,6 +3878,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hoang-manh-hung-dblpcgdxhjcf",
+   "name": "Hoang Manh Hung",
+   "aliases": [],
+   "dblp": [
+    "263/7925"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:hoang-thien-nguyen-dblpdigxjfbd",
    "name": "Hoang-Thien Nguyen",
    "aliases": [],
@@ -3562,6 +3955,18 @@
    "aliases": [],
    "dblp": [
     "266/6935-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huda-alamri-dblpegxigch",
+   "name": "Huda AlAmri",
+   "aliases": [],
+   "dblp": [
+    "46/8627"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3653,6 +4058,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ioannis-pikoulis-dblpcjcxichc",
+   "name": "Ioannis Pikoulis",
+   "aliases": [],
+   "dblp": [
+    "292/8272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivon-arroyo-dblpbaxbegc",
+   "name": "Ivon Arroyo",
+   "aliases": [],
+   "dblp": [
+    "10/1462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ivan-ferre-dblpebdxebbg",
    "name": "Iván Ferre",
    "aliases": [],
@@ -3665,11 +4094,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jacob-feldman-dblpfbxfgbd",
+   "name": "Jacob Feldman",
+   "aliases": [],
+   "dblp": [
+    "51/5613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jaebong-lee-dblpaaxgdga",
    "name": "Jaebong Lee",
    "aliases": [],
    "dblp": [
     "00/6360"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jagdish-bhanushali-dblpchaxafjb",
+   "name": "Jagdish Bhanushali",
+   "aliases": [],
+   "dblp": [
+    "270/0591"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3857,6 +4310,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jianian-zheng-dblpcefxhhhd",
+   "name": "Jianian Zheng",
+   "aliases": [],
+   "dblp": [
+    "245/7773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jiankang-deng-dblpbfgxhiai",
    "name": "Jiankang Deng",
    "aliases": [],
@@ -3941,11 +4406,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jin-qi-dblpgcxchae",
-   "name": "Jin Qi",
+   "id": "name:jingang-yi-dblpgfxdfeg",
+   "name": "Jingang Yi",
    "aliases": [],
    "dblp": [
-    "62/2704"
+    "65/3546"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4107,6 +4572,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:juan-manuel-origgi-dblpdahxjadh",
+   "name": "Juan Manuel Origgi",
+   "aliases": [],
+   "dblp": [
+    "307/9037"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:juan-xu-dblpecxfjfd",
    "name": "Juan Xu",
    "aliases": [],
@@ -4155,6 +4632,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jun-rekimoto-dblphjxgafd",
+   "name": "Jun Rekimoto",
+   "aliases": [],
+   "dblp": [
+    "79/6053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jun-yao-dblpeexfhdd",
    "name": "Jun Yao",
    "aliases": [],
@@ -4172,18 +4661,6 @@
    "aliases": [],
    "dblp": [
     "50/5754"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:jun-hwa-kim-dblpcgdxbeag",
-   "name": "Jun-Hwa Kim",
-   "aliases": [],
-   "dblp": [
-    "263/1406"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4227,18 +4704,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:junyeop-cha-dblpdgdxjegh",
-   "name": "Junyeop Cha",
-   "aliases": [],
-   "dblp": [
-    "363/9467"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:kaiping-peng-dblpbcbxdjea",
    "name": "Kaiping Peng",
    "aliases": [],
@@ -4275,11 +4740,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:karin-stromswold-dblpbifxhcae",
+   "name": "Karin Stromswold",
+   "aliases": [],
+   "dblp": [
+    "185/7204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:kateryna-chumachenko-dblpcdjxfhfa",
    "name": "Kateryna Chumachenko",
    "aliases": [],
    "dblp": [
     "239/5750"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaushal-k-k-yadav-dblpeajxjehf",
+   "name": "Kaushal K. K. Yadav",
+   "aliases": [],
+   "dblp": [
+    "409/9475"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4311,11 +4800,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kazuki-kawamura-dblpchexicjdyb",
+   "name": "Kazuki Kawamura",
+   "aliases": [],
+   "dblp": [
+    "274/8293-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:keisuke-toida-dblpdihxccch",
    "name": "Keisuke Toida",
    "aliases": [],
    "dblp": [
     "387/2227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kengo-nakai-dblpdiixdfdd",
+   "name": "Kengo Nakai",
+   "aliases": [],
+   "dblp": [
+    "388/3533"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4347,11 +4860,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:kenji-suzuki-dblpjjxfeebyb",
-   "name": "Kenji Suzuki",
+   "id": "name:kenny-kwan-dblpdgexehbh",
+   "name": "Kenny Kwan",
    "aliases": [],
    "dblp": [
-    "99/5441-1"
+    "364/4717"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4359,11 +4872,35 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:kenny-kwan-dblpdgexehbh",
-   "name": "Kenny Kwan",
+   "id": "name:ketan-kotecha-dblpggxbbbj",
+   "name": "Ketan Kotecha",
    "aliases": [],
    "dblp": [
-    "364/4717"
+    "66/1119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-delgado-dblpdahxjbce",
+   "name": "Kevin Delgado",
+   "aliases": [],
+   "dblp": [
+    "307/9124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keyu-chen-dblpbcjxeaaj",
+   "name": "Keyu Chen",
+   "aliases": [],
+   "dblp": [
+    "129/4009"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4400,6 +4937,18 @@
    "aliases": [],
    "dblp": [
     "117/2150"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-spathis-dblpeaixgcgg",
+   "name": "Konstantinos Spathis",
+   "aliases": [],
+   "dblp": [
+    "408/6266"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4491,6 +5040,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:layla-varghese-dblpecixigij",
+   "name": "Layla Varghese",
+   "aliases": [],
+   "dblp": [
+    "428/8689"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:leandro-honorato-silva",
    "name": "Leandro Honorato Silva",
    "aliases": [],
@@ -4506,6 +5067,18 @@
    "aliases": [],
    "dblp": [
     "212/6968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leiming-xiao-dblpdahxjbba",
+   "name": "Leiming Xiao",
+   "aliases": [],
+   "dblp": [
+    "307/9110"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4537,18 +5110,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:liang-wu-dblpcaxfcddyj",
-   "name": "Liang Wu",
-   "aliases": [],
-   "dblp": [
-    "20/5233-9"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:licai-sun-dblpcebxdegg",
    "name": "Licai Sun",
    "aliases": [],
@@ -4561,11 +5122,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:lingfeng-wang-dblpagxecfa",
-   "name": "Lingfeng Wang",
+   "id": "name:lindong-li-dblpccgxjffd",
+   "name": "Lindong Li",
    "aliases": [],
    "dblp": [
-    "06/4250"
+    "226/9553"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4626,6 +5187,18 @@
    "aliases": [],
    "dblp": [
     "40/2448-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-liu-dblpdbxcaiiyb",
+   "name": "Lu Liu",
+   "aliases": [],
+   "dblp": [
+    "31/2088-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4717,6 +5290,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:manh-tu-vu-dblpcjaxhgae",
+   "name": "Manh-Tu Vu",
+   "aliases": [],
+   "dblp": [
+    "290/7604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:mani-kumar-tellamekala-dblpcffxaadb",
    "name": "Mani Kumar Tellamekala",
    "aliases": [],
@@ -4789,11 +5374,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:margrit-betke-dblpbxmargritbetke",
+   "name": "Margrit Betke",
+   "aliases": [],
+   "dblp": [
+    "b/MargritBetke"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:maria-a-zuluaga-dblpgjxjbcc",
    "name": "Maria A. Zuluaga",
    "aliases": [],
    "dblp": [
     "69/9122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-valero-dblpbgjxdbeh",
+   "name": "Maria Valero",
+   "aliases": [],
+   "dblp": [
+    "169/3147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-beurton-aimar-dblpfexcffh",
+   "name": "Marie Beurton-Aimar",
+   "aliases": [],
+   "dblp": [
+    "54/2557"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4849,6 +5470,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mei-liu-dblpgfxfbjf",
+   "name": "Mei Liu",
+   "aliases": [],
+   "dblp": [
+    "65/5195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:meike-emilie-schadt-dblpdidxhggh",
    "name": "Meike Emilie Schadt",
    "aliases": [],
@@ -4873,6 +5506,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:michael-grossi-dblpecixihjf",
+   "name": "Michael Grossi",
+   "aliases": [],
+   "dblp": [
+    "428/8795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:michail-tarasiou-dblpcdjxfcca",
    "name": "Michail Tarasiou",
    "aliases": [],
@@ -4890,18 +5535,6 @@
    "aliases": [],
    "dblp": [
     "00/2794"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:mikhail-dolgushin-dblpdabxjifd",
-   "name": "Mikhail Dolgushin",
-   "aliases": [],
-   "dblp": [
-    "301/9853"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5041,6 +5674,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:muhammad-kamran-j-khan-dblpecaxbjge",
+   "name": "Muhammad Kamran J. Khan",
+   "aliases": [],
+   "dblp": [
+    "420/1964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:mustaqeem-khan-dblpcfgxdbfe",
    "name": "Mustaqeem Khan",
    "aliases": [],
@@ -5070,6 +5715,18 @@
    "aliases": [],
    "dblp": [
     "238/8811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nam-ho-kim-dblpfexfiig",
+   "name": "Nam-Ho Kim",
+   "aliases": [],
+   "dblp": [
+    "54/5886"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5233,6 +5890,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:nikolaos-kardaris-dblpbiaxchda",
+   "name": "Nikolaos Kardaris",
+   "aliases": [],
+   "dblp": [
+    "180/2730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nikolaos-sarafianos-dblpbgjxdcbf",
    "name": "Nikolaos Sarafianos",
    "aliases": [],
@@ -5269,11 +5938,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:norio-tagawa-dblpbixgjii",
+   "name": "Norio Tagawa",
+   "aliases": [],
+   "dblp": [
+    "18/6988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:olaf-hellwich-dblpidxdfhc",
    "name": "Olaf Hellwich",
    "aliases": [],
    "dblp": [
     "83/3572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omar-alharbi-dblpcagxhdcg",
+   "name": "Omar Alharbi",
+   "aliases": [],
+   "dblp": [
+    "206/7326"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5321,6 +6014,18 @@
    "name": "Pablo Barros",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-antoniadis-dblpcjexfabg",
+   "name": "Panagiotis Antoniadis",
+   "aliases": [],
+   "dblp": [
+    "294/5016"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -5423,6 +6128,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:phan-tran-dac-thinh-dblpcfdxjabf",
+   "name": "Phan Tran Dac Thinh",
+   "aliases": [],
+   "dblp": [
+    "253/9015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:pia-bideau-dblpbhjxcgcj",
    "name": "Pia Bideau",
    "aliases": [],
@@ -5512,6 +6229,42 @@
    "aliases": [],
    "dblp": [
     "408/0333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rachid-benmokhtar-dblpdbxejfg",
+   "name": "Rachid Benmokhtar",
+   "aliases": [],
+   "dblp": [
+    "31/4956"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rahee-walambe-dblpccaxecec",
+   "name": "Rahee Walambe",
+   "aliases": [],
+   "dblp": [
+    "220/4242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raied-aljadaany-dblpbhcxjffi",
+   "name": "Raied Aljadaany",
+   "aliases": [],
+   "dblp": [
+    "172/9558"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5651,6 +6404,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:runze-wu-dblpbiaxeffayb",
+   "name": "Runze Wu",
+   "aliases": [],
+   "dblp": [
+    "180/4550-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ruyi-an-dblpdbhxbdjb",
    "name": "Ruyi An",
    "aliases": [],
@@ -5668,18 +6433,6 @@
    "aliases": [],
    "dblp": [
     "144/1380"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:s-balasubramanian-dblpdaixiehj",
-   "name": "S. Balasubramanian",
-   "aliases": [],
-   "dblp": [
-    "308/8479"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5723,6 +6476,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sai-likhith-karri-dblpecaxebdd",
+   "name": "Sai Likhith Karri",
+   "aliases": [],
+   "dblp": [
+    "420/4133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:samed-rouven-vossberg-dblpdfjxidci",
    "name": "Samed Rouven Vossberg",
    "aliases": [],
@@ -5759,6 +6524,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sangeun-lee-dblpfjxgj",
+   "name": "Sangeun Lee",
+   "aliases": [],
+   "dblp": [
+    "59/69"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:sanghwa-hong-dblpbgbxdfai",
    "name": "Sanghwa Hong",
    "aliases": [],
@@ -5776,6 +6553,30 @@
    "aliases": [],
    "dblp": [
     "347/3267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santiago-clemente-dblpecixihea",
+   "name": "Santiago Clemente",
+   "aliases": [],
+   "dblp": [
+    "428/8740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sarah-adel-bargal-dblpbggxeici",
+   "name": "Sarah Adel Bargal",
+   "aliases": [],
+   "dblp": [
+    "166/4828"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5812,6 +6613,18 @@
    "aliases": [],
    "dblp": [
     "372/3489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:serge-marchand-dblpdahxiigh",
+   "name": "Serge Marchand",
+   "aliases": [],
+   "dblp": [
+    "307/8867"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5891,6 +6704,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:shengyu-xu-dblpcfbxfifi",
+   "name": "Shengyu Xu",
+   "aliases": [],
+   "dblp": [
+    "251/5858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:shiguang-shan-dblpsxshiguangshan",
    "name": "Shiguang Shan",
    "aliases": [],
@@ -5927,11 +6752,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:shisen-wang-dblpcjgxbjeg",
+   "name": "Shisen Wang",
+   "aliases": [],
+   "dblp": [
+    "296/1946"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:shuaiwei-wang-dblpdadxchca",
    "name": "Shuaiwei Wang",
    "aliases": [],
    "dblp": [
     "303/2720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuhei-tarashima-dblpbdgxajhh",
+   "name": "Shuhei Tarashima",
+   "aliases": [],
+   "dblp": [
+    "136/0977"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5992,18 +6841,6 @@
    "aliases": [],
    "dblp": [
     "170/3371-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:siyang-song-dblpccaxdajg",
-   "name": "Siyang Song",
-   "aliases": [],
-   "dblp": [
-    "220/3096"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6263,6 +7100,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tangjie-lv-dblpcchxcbfb",
+   "name": "Tangjie Lv",
+   "aliases": [],
+   "dblp": [
+    "227/2151"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tania-hasanpoor-dblpdahxiedb",
+   "name": "Tania Hasanpoor",
+   "aliases": [],
+   "dblp": [
+    "307/8431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:tapio-seppanen-dblpeixgacd",
    "name": "Tapio Seppänen",
    "aliases": [],
@@ -6335,6 +7196,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tianqing-zheng-dblpcjhxdjjj",
+   "name": "Tianqing Zheng",
+   "aliases": [],
+   "dblp": [
+    "297/3999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:tianyi-zhang-dblpbhxdcc",
    "name": "Tianyi Zhang",
    "aliases": [],
@@ -6388,6 +7261,18 @@
    "aliases": [],
    "dblp": [
     "29/3826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tong-niu-dblpiixhhdd",
+   "name": "Tong Niu",
+   "aliases": [],
+   "dblp": [
+    "88/7733"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6467,6 +7352,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:valentina-nino-dblpdchxhjea",
+   "name": "Valentina Nino",
+   "aliases": [],
+   "dblp": [
+    "327/7940"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:vasiliki-vasileiou-dblpcjfxjehe",
    "name": "Vasiliki Vasileiou",
    "aliases": [],
@@ -6484,6 +7381,18 @@
    "aliases": [],
    "dblp": [
     "g/VenuGovindaraju"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-galizzi-dblpdibxhijg",
+   "name": "Victor Galizzi",
+   "aliases": [],
+   "dblp": [
+    "381/7896"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6657,6 +7566,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:william-lee-dblpdixfijgyc",
+   "name": "William Lee",
+   "aliases": [],
+   "dblp": [
+    "38/5896-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:winnie-lin-dblpcbhxbabh",
    "name": "Winnie Lin",
    "aliases": [],
@@ -6674,6 +7595,18 @@
    "aliases": [],
    "dblp": [
     "364/4760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xavier-perrotton-dblpfjxffbb",
+   "name": "Xavier Perrotton",
+   "aliases": [],
+   "dblp": [
+    "59/5511"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6801,6 +7734,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:xinyi-ni-dblpddcxjddj",
+   "name": "Xinyi Ni",
+   "aliases": [],
+   "dblp": [
+    "332/9339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:xuan-bach-nguyen-dblpdigxjhih",
    "name": "Xuan-Bach Nguyen",
    "aliases": [],
@@ -6818,6 +7763,18 @@
    "aliases": [],
    "dblp": [
     "119/8485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xue-jiang-dblphaxiafg",
+   "name": "Xue Jiang",
+   "aliases": [],
+   "dblp": [
+    "70/8056"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6957,11 +7914,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yi-ding-dblpijxffadybc",
-   "name": "Yi Ding",
+   "id": "name:yeno-k-s-gbenou-dblpdecxjcba",
+   "name": "Yeno K. S. Gbenou",
    "aliases": [],
    "dblp": [
-    "89/5503-12"
+    "342/9210"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7077,6 +8034,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yonghong-peng-dblpiaxchcf",
+   "name": "Yonghong Peng",
+   "aliases": [],
+   "dblp": [
+    "80/2725"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:youqiang-dong-dblpccjxejed",
    "name": "Youqiang Dong",
    "aliases": [],
@@ -7142,6 +8111,30 @@
    "aliases": [],
    "dblp": [
     "53/6225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuchen-wang-dblpicxifjj",
+   "name": "Yuchen Wang",
+   "aliases": [],
+   "dblp": [
+    "82/8599"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-jin-dblpfhxcgcc",
+   "name": "Yue Jin",
+   "aliases": [],
+   "dblp": [
+    "57/2622"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7226,6 +8219,18 @@
    "aliases": [],
    "dblp": [
     "387/8930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yushan-wang-dblpbdaxfhfa",
+   "name": "Yushan Wang",
+   "aliases": [],
+   "dblp": [
+    "130/5750"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7353,18 +8358,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:zhimeng-zhang-dblpcbbxhjhi",
-   "name": "Zhimeng Zhang",
-   "aliases": [],
-   "dblp": [
-    "211/7978"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:zhongsong-ma-dblpcdixafif",
    "name": "Zhongsong Ma",
    "aliases": [],
@@ -7437,11 +8430,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:zijian-wu-dblpbeixhbge",
+   "name": "Zijian Wu",
+   "aliases": [],
+   "dblp": [
+    "148/7164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ziqiang-li-dblpbhxgbg",
    "name": "Ziqiang Li",
    "aliases": [],
    "dblp": [
     "17/616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziquan-wei-dblpcagxfggj",
+   "name": "Ziquan Wei",
+   "aliases": [],
+   "dblp": [
+    "206/5669"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7478,6 +8495,18 @@
    "aliases": [],
    "dblp": [
     "147/1229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zunhu-guo-dblpcjhxdehi",
+   "name": "Zunhu Guo",
+   "aliases": [],
+   "dblp": [
+    "297/3478"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7535,8 +8564,468 @@
  ],
  "items": [
   {
-   "id": "abaw2022:000",
+   "id": "abaw2021:000",
    "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "FSER: Deep Convolutional Neural Networks for Speech Emotion Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bonaventure-f-p-dossou-dblpcgbxjfag",
+     "as_printed": "Bonaventure F. P. Dossou"
+    },
+    {
+     "id": "name:yeno-k-s-gbenou-dblpdecxjcba",
+     "as_printed": "Yeno K. S. Gbenou"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Prior Aided Streaming Network for Multi-task Affective Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-zhang-dblpbaxeggbycbj",
+     "as_printed": "Wei Zhang"
+    },
+    {
+     "id": "name:zunhu-guo-dblpcjhxdehi",
+     "as_printed": "Zunhu Guo"
+    },
+    {
+     "id": "name:keyu-chen-dblpbcjxeaaj",
+     "as_printed": "Keyu Chen"
+    },
+    {
+     "id": "name:lincheng-li-dblpcbgxdcajyb",
+     "as_printed": "Lincheng Li"
+    },
+    {
+     "id": "name:zhimeng-zhang-dblpcbbxhjhi",
+     "as_printed": "Zhimeng Zhang"
+    },
+    {
+     "id": "name:yu-ding-dblphhxgihbyb",
+     "as_printed": "Yu Ding"
+    },
+    {
+     "id": "name:runze-wu-dblpbiaxeffayb",
+     "as_printed": "Runze Wu"
+    },
+    {
+     "id": "name:tangjie-lv-dblpcchxcbfb",
+     "as_printed": "Tangjie Lv"
+    },
+    {
+     "id": "name:changjie-fan-dblphbxiic",
+     "as_printed": "Changjie Fan"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Causal affect prediction model using a past facial image sequence",
+   "session": "",
+   "people": [
+    {
+     "id": "name:geesung-oh-dblpcijxadcc",
+     "as_printed": "Geesung Oh"
+    },
+    {
+     "id": "name:euiseok-jeong-dblpcijxadgi",
+     "as_printed": "Euiseok Jeong"
+    },
+    {
+     "id": "name:sejoon-lim-dblpbexeije",
+     "as_printed": "Sejoon Lim"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Iterative Distillation for Better Uncertainty Estimates in Multitask Emotion Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:didan-deng-dblpccaxffac",
+     "as_printed": "Didan Deng"
+    },
+    {
+     "id": "name:liang-wu-dblpcaxfcddyj",
+     "as_printed": "Liang Wu"
+    },
+    {
+     "id": "name:bertram-e-shi-dblpdhxfgca",
+     "as_printed": "Bertram E. Shi"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Continuous Emotion Recognition with Audio-visual Leader-follower Attentive Fusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:su-zhang-dblpdixdaggye",
+     "as_printed": "Su Zhang"
+    },
+    {
+     "id": "name:yi-ding-dblpijxffadybc",
+     "as_printed": "Yi Ding"
+    },
+    {
+     "id": "name:ziquan-wei-dblpcagxfggj",
+     "as_printed": "Ziquan Wei"
+    },
+    {
+     "id": "name:cuntai-guan-dblpjfxhaag",
+     "as_printed": "Cuntai Guan"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Evaluating the Performance of Ensemble Methods and Voting Strategies for Dense 2D Pedestrian Detection in the Wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aboli-marathe-dblpchgxiddj",
+     "as_printed": "Aboli Marathe"
+    },
+    {
+     "id": "name:rahee-walambe-dblpccaxecec",
+     "as_printed": "Rahee Walambe"
+    },
+    {
+     "id": "name:ketan-kotecha-dblpggxbbbj",
+     "as_printed": "Ketan Kotecha"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Noisy Annotations Robust Consensual Collaborative Affect Expression Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:darshan-gera-dblpcdgxejfi",
+     "as_printed": "Darshan Gera"
+    },
+    {
+     "id": "name:s-balasubramanian-dblpdaixiehj",
+     "as_printed": "S. Balasubramanian"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Emotion Recognition With Sequential Multi-task Learning Technique",
+   "session": "",
+   "people": [
+    {
+     "id": "name:phan-tran-dac-thinh-dblpcfdxjabf",
+     "as_printed": "Phan Tran Dac Thinh"
+    },
+    {
+     "id": "name:hoang-manh-hung-dblpcgdxhjcf",
+     "as_printed": "Hoang Manh Hung"
+    },
+    {
+     "id": "name:hyung-jeong-yang-dblpfdxbjjh",
+     "as_printed": "Hyung-Jeong Yang"
+    },
+    {
+     "id": "name:soo-hyung-kim-dblpbfxfhfj",
+     "as_printed": "Soo-Hyung Kim"
+    },
+    {
+     "id": "name:guee-sang-lee-dblpaexbabe",
+     "as_printed": "Guee-Sang Lee"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "MTMSN: Multi-Task and Multi-Modal Sequence Network for Facial Action Unit and Expression Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yue-jin-dblpfhxcgcc",
+     "as_printed": "Yue Jin"
+    },
+    {
+     "id": "name:tianqing-zheng-dblpcjhxdjjj",
+     "as_printed": "Tianqing Zheng"
+    },
+    {
+     "id": "name:chao-gao-dblpigxfdff",
+     "as_printed": "Chao Gao"
+    },
+    {
+     "id": "name:guoqiang-xu-dblpgaxhead",
+     "as_printed": "Guoqiang Xu"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Multi-task Mean Teacher for Semi-supervised Facial Affective Behavior Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lingfeng-wang-dblpagxecfa",
+     "as_printed": "Lingfeng Wang"
+    },
+    {
+     "id": "name:shisen-wang-dblpcjgxbjeg",
+     "as_printed": "Shisen Wang"
+    },
+    {
+     "id": "name:jin-qi-dblpgcxchae",
+     "as_printed": "Jin Qi"
+    },
+    {
+     "id": "name:kenji-suzuki-dblpjjxfeebyb",
+     "as_printed": "Kenji Suzuki"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Emotion Recognition Based on Body and Context Fusion in the Wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yibo-huang-dblpbfixddijyd",
+     "as_printed": "Yibo Huang"
+    },
+    {
+     "id": "name:hongqian-wen-dblpdahxjaeg",
+     "as_printed": "Hongqian Wen"
+    },
+    {
+     "id": "name:linbo-qing-dblpbdcxficj",
+     "as_printed": "Linbo Qing"
+    },
+    {
+     "id": "name:rulong-jin-dblpdahxieeh",
+     "as_printed": "Rulong Jin"
+    },
+    {
+     "id": "name:leiming-xiao-dblpdahxjbba",
+     "as_printed": "Leiming Xiao"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Public Life in Public Space (PLPS): A multi-task, multi-group video dataset for public life research",
+   "session": "",
+   "people": [
+    {
+     "id": "name:linbo-qing-dblpbdcxficj",
+     "as_printed": "Linbo Qing"
+    },
+    {
+     "id": "name:lindong-li-dblpccgxjffd",
+     "as_printed": "Lindong Li"
+    },
+    {
+     "id": "name:shengyu-xu-dblpcfbxfifi",
+     "as_printed": "Shengyu Xu"
+    },
+    {
+     "id": "name:yibo-huang-dblpbfixddijyd",
+     "as_printed": "Yibo Huang"
+    },
+    {
+     "id": "name:mei-liu-dblpgfxfbjf",
+     "as_printed": "Mei Liu"
+    },
+    {
+     "id": "name:rulong-jin-dblpdahxieeh",
+     "as_printed": "Rulong Jin"
+    },
+    {
+     "id": "name:bo-liu-dblpfixcgha",
+     "as_printed": "Bo Liu"
+    },
+    {
+     "id": "name:tong-niu-dblpiixhhdd",
+     "as_printed": "Tong Niu"
+    },
+    {
+     "id": "name:hongqian-wen-dblpdahxjaeg",
+     "as_printed": "Hongqian Wen"
+    },
+    {
+     "id": "name:yuchen-wang-dblpicxifjj",
+     "as_printed": "Yuchen Wang"
+    },
+    {
+     "id": "name:xue-jiang-dblphaxiafg",
+     "as_printed": "Xue Jiang"
+    },
+    {
+     "id": "name:yonghong-peng-dblpiaxchcf",
+     "as_printed": "Yonghong Peng"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Student Engagement Dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-delgado-dblpdahxjbce",
+     "as_printed": "Kevin Delgado"
+    },
+    {
+     "id": "name:juan-manuel-origgi-dblpdahxjadh",
+     "as_printed": "Juan Manuel Origgi"
+    },
+    {
+     "id": "name:tania-hasanpoor-dblpdahxiedb",
+     "as_printed": "Tania Hasanpoor"
+    },
+    {
+     "id": "name:hao-yu-dblpgexeidcybe",
+     "as_printed": "Hao Yu"
+    },
+    {
+     "id": "name:danielle-allessio-dblpbghxfbai",
+     "as_printed": "Danielle Allessio"
+    },
+    {
+     "id": "name:ivon-arroyo-dblpbaxbegc",
+     "as_printed": "Ivon Arroyo"
+    },
+    {
+     "id": "name:william-lee-dblpdixfijgyc",
+     "as_printed": "William Lee"
+    },
+    {
+     "id": "name:margrit-betke-dblpbxmargritbetke",
+     "as_printed": "Margrit Betke"
+    },
+    {
+     "id": "name:beverly-p-woolf-dblpwxbeverlyparkwoolf",
+     "as_printed": "Beverly P. Woolf"
+    },
+    {
+     "id": "name:sarah-adel-bargal-dblpbggxeici",
+     "as_printed": "Sarah Adel Bargal"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Multitask Multi-database Emotion Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manh-tu-vu-dblpcjaxhgae",
+     "as_printed": "Manh-Tu Vu"
+    },
+    {
+     "id": "name:marie-beurton-aimar-dblpfexcffh",
+     "as_printed": "Marie Beurton-Aimar"
+    },
+    {
+     "id": "name:serge-marchand-dblpdahxiigh",
+     "as_printed": "Serge Marchand"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "An audiovisual and contextual approach for categorical and continuous emotion recognition in-the-wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:panagiotis-antoniadis-dblpcjexfabg",
+     "as_printed": "Panagiotis Antoniadis"
+    },
+    {
+     "id": "name:ioannis-pikoulis-dblpcjcxichc",
+     "as_printed": "Ioannis Pikoulis"
+    },
+    {
+     "id": "name:panagiotis-paraskevas-filntisis-dblpcbaxbjch",
+     "as_printed": "Panagiotis Paraskevas Filntisis"
+    },
+    {
+     "id": "name:petros-maragos-dblpccxeaad",
+     "as_printed": "Petros Maragos"
+    }
+   ]
+  },
+  {
+   "id": "abaw2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Analysing Affective Behavior in the second ABAW2 Competition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dimitrios-kollias-dblpbhdxihih",
+     "as_printed": "Dimitrios Kollias"
+    },
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou"
+    }
+   ]
+  },
+  {
+   "id": "abaw2022:000",
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "NeuralAnnot: Neural Annotator for 3D Human Mesh Training Sets",
@@ -7558,7 +9047,7 @@
   },
   {
    "id": "abaw2022:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Accurate 3D Hand Pose Estimation for Whole-Body 3D Human Mesh Estimation",
@@ -7580,7 +9069,7 @@
   },
   {
    "id": "abaw2022:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "The Best of Both Worlds: Combining Model-based and Nonparametric Approaches for 3D Human Body Estimation",
@@ -7602,7 +9091,7 @@
   },
   {
    "id": "abaw2022:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "ABAW: Valence-Arousal Estimation, Expression Recognition, Action Unit Detection & Multi-Task Learning Challenges",
@@ -7616,7 +9105,7 @@
   },
   {
    "id": "abaw2022:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Model Level Ensemble for Facial Action Unit Recognition at the 3rd ABAW Challenge",
@@ -7650,7 +9139,7 @@
   },
   {
    "id": "abaw2022:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Valence and Arousal Estimation based on Multimodal Temporal-Aware Features for Videos in the Wild",
@@ -7692,7 +9181,7 @@
   },
   {
    "id": "abaw2022:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Classification of Facial Expression In-the-Wild based on Ensemble of Multi-head Cross Attention Networks",
@@ -7726,7 +9215,7 @@
   },
   {
    "id": "abaw2022:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Video-based Frame-level Facial Analysis of Affective Behavior on Mobile Devices using EfficientNets",
@@ -7740,7 +9229,7 @@
   },
   {
    "id": "abaw2022:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "MixAugment & Mixup: Augmentation Methods for Facial Expression Recognition",
@@ -7758,7 +9247,7 @@
   },
   {
    "id": "abaw2022:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Continuous Emotion Recognition using Visual-audio-linguistic Information: A Technical Report for ABAW3",
@@ -7784,7 +9273,7 @@
   },
   {
    "id": "abaw2022:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Time-Continuous Audiovisual Fusion with Recurrence vs Attention for In-The-Wild Affect Recognition",
@@ -7814,7 +9303,7 @@
   },
   {
    "id": "abaw2022:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Estimating Multiple Emotion Descriptors by Separating Description and Inference",
@@ -7832,7 +9321,7 @@
   },
   {
    "id": "abaw2022:012",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Bridging the Gap Between Automated and Human Facial Emotion Perception",
@@ -7850,7 +9339,7 @@
   },
   {
    "id": "abaw2022:013",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Coarse-to-Fine Cascaded Networks with Smooth Predicting for Video Facial Expression Recognition",
@@ -7880,7 +9369,7 @@
   },
   {
    "id": "abaw2022:014",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Long-term Action Forecasting Using Multi-headed Attention-based Variational Recurrent Neural Networks",
@@ -7902,7 +9391,7 @@
   },
   {
    "id": "abaw2022:015",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Transformer-based Multimodal Information Fusion for Facial Expression Analysis",
@@ -7944,7 +9433,7 @@
   },
   {
    "id": "abaw2022:016",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Multi-task Learning for Human Affect Prediction with Auditory-Visual Synchronized Representation",
@@ -7966,7 +9455,7 @@
   },
   {
    "id": "abaw2022:017",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Cross Transferring Activity Recognition to Word Level Sign Language Detection",
@@ -7996,7 +9485,7 @@
   },
   {
    "id": "abaw2022:018",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "An Attention-based Method for Multi-label Facial Action Unit Detection",
@@ -8038,7 +9527,7 @@
   },
   {
    "id": "abaw2022:019",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Video-based multimodal spontaneous emotion recognition using facial expressions and physiological signals",
@@ -8064,7 +9553,7 @@
   },
   {
    "id": "abaw2022:020",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Action unit detection by exploiting spatial-temporal and label-wise attention with transformer",
@@ -8090,7 +9579,7 @@
   },
   {
    "id": "abaw2022:021",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Three Stream Graph Attention Network using Dynamic Patch Selection for the classification of micro-expressions",
@@ -8108,7 +9597,7 @@
   },
   {
    "id": "abaw2022:022",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "A Joint Cross-Attention Model for Audio-Visual Fusion in Dimensional Emotion Recognition",
@@ -8162,7 +9651,7 @@
   },
   {
    "id": "abaw2022:023",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "TikTok for good: Creating a diverse emotion expression database",
@@ -8228,7 +9717,7 @@
   },
   {
    "id": "abaw2022:024",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Facial Expression Classification using Fusion of Deep Neural Network in Video",
@@ -8254,7 +9743,7 @@
   },
   {
    "id": "abaw2022:025",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "An Ensemble Approach for Facial Behavior Analysis in-the-wild Video",
@@ -8276,7 +9765,7 @@
   },
   {
    "id": "abaw2022b:000",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Geometric Pose Affordance: Monocular 3D Human Pose Estimation with Scene Constraints",
@@ -8306,7 +9795,7 @@
   },
   {
    "id": "abaw2022b:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Affective Behaviour Analysis Using Pretrained Model with Facial Prior",
@@ -8336,7 +9825,7 @@
   },
   {
    "id": "abaw2022b:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Facial Affect Recognition Using Semi-supervised Learning with Adaptive Threshold",
@@ -8362,7 +9851,7 @@
   },
   {
    "id": "abaw2022b:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "MT-EmotiEffNet for Multi-task Human Affective Behavior Analysis and Learning from Synthetic Data",
@@ -8376,7 +9865,7 @@
   },
   {
    "id": "abaw2022b:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Ensemble of Multi-task Learning Networks for Facial Expression Recognition In-the-Wild with Learning from Synthetic Data",
@@ -8414,7 +9903,7 @@
   },
   {
    "id": "abaw2022b:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "PERI: Part Aware Emotion Recognition in the Wild",
@@ -8432,7 +9921,7 @@
   },
   {
    "id": "abaw2022b:006",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Facial Expression Recognition with Mid-level Representation Enhancement and Graph Embedded Uncertainty Suppressing",
@@ -8474,7 +9963,7 @@
   },
   {
    "id": "abaw2022b:007",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Deep Semantic Manipulation of Facial Videos",
@@ -8492,7 +9981,7 @@
   },
   {
    "id": "abaw2022b:008",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "BYEL: Bootstrap Your Emotion Latent",
@@ -8514,7 +10003,7 @@
   },
   {
    "id": "abaw2022b:009",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Affective Behavior Analysis Using Action Unit Relation Graph and Multi-task Cross Attention",
@@ -8548,7 +10037,7 @@
   },
   {
    "id": "abaw2022b:010",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Multi-Task Learning Framework for Emotion Recognition In-the-Wild",
@@ -8598,7 +10087,7 @@
   },
   {
    "id": "abaw2022b:011",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "ABAW: Learning from Synthetic Data & Multi-task Learning Challenges",
@@ -8612,7 +10101,7 @@
   },
   {
    "id": "abaw2022b:012",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Two-Aspect Information Interaction Model for ABAW4 Multi-task Challenge",
@@ -8650,7 +10139,7 @@
   },
   {
    "id": "abaw2022b:013",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "paper",
    "title": "Facial Expression Recognition In-the-Wild with Deep Pre-trained Models",
@@ -8688,7 +10177,7 @@
   },
   {
    "id": "abaw2022b:014",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "session",
    "title": "Organizers",
@@ -8697,7 +10186,7 @@
   },
   {
    "id": "abaw2022b:015",
-   "edition": 2,
+   "edition": 3,
    "year": 2022,
    "kind": "talk",
    "title": "Organizing committee",
@@ -8727,7 +10216,7 @@
   },
   {
    "id": "abaw2023:000",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Frame Level Emotion Guided Dynamic Facial Expression Recognition with Emotion Grouping",
@@ -8753,7 +10242,7 @@
   },
   {
    "id": "abaw2023:001",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Large-Scale Facial Expression Recognition Using Dual-Domain Affect Fusion for Noisy Labels",
@@ -8775,7 +10264,7 @@
   },
   {
    "id": "abaw2023:002",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Exploring Expression-related Self-supervised Learning and Spatial Reserve Pooling for Affective Behaviour Analysis",
@@ -8797,7 +10286,7 @@
   },
   {
    "id": "abaw2023:003",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Dynamic Noise Injection for Facial Expression Recognition In-the-Wild",
@@ -8815,7 +10304,7 @@
   },
   {
    "id": "abaw2023:004",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "EmotiEffNets for Facial Processing in Video-based Valence-Arousal Prediction, Expression Classification and Action Unit Detection",
@@ -8829,7 +10318,7 @@
   },
   {
    "id": "abaw2023:005",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "ABAW5 Challenge: A Facial Affect Recognition Approach Utilizing Transformer Encoder and Audiovisual Fusion",
@@ -8879,7 +10368,7 @@
   },
   {
    "id": "abaw2023:006",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Compound Expression Recognition In-the-wild with AU-assisted Meta Multi-task Learning",
@@ -8905,14 +10394,14 @@
   },
   {
    "id": "abaw2023:007",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "SPECTRE: Visual Speech-Informed Perceptual 3D Facial Expression Reconstruction from Videos",
    "session": "",
    "people": [
     {
-     "id": "name:panagiotis-p-filntisis-dblpcbaxbjch",
+     "id": "name:panagiotis-paraskevas-filntisis-dblpcbaxbjch",
      "as_printed": "Panagiotis Paraskevas Filntisis"
     },
     {
@@ -8939,7 +10428,7 @@
   },
   {
    "id": "abaw2023:008",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Leveraging TCN and Transformer for effective visual-audio fusion in continuous emotion recognition",
@@ -8965,7 +10454,7 @@
   },
   {
    "id": "abaw2023:009",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Multimodal Continuous Emotion Recognition: A Technical Report for ABAW5",
@@ -8987,7 +10476,7 @@
   },
   {
    "id": "abaw2023:010",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Ensemble Spatial and Temporal Vision Transformer for Action Units Detection",
@@ -9013,7 +10502,7 @@
   },
   {
    "id": "abaw2023:011",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Multi-modal Emotion Reaction Intensity Estimation with Temporal Augmentation",
@@ -9039,7 +10528,7 @@
   },
   {
    "id": "abaw2023:012",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Local Region Perception and Relationship Learning Combined with Feature Fusion for Facial Action Unit Detection",
@@ -9097,7 +10586,7 @@
   },
   {
    "id": "abaw2023:013",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Multi-modal Facial Affective Analysis based on Masked Autoencoder",
@@ -9123,7 +10612,7 @@
   },
   {
    "id": "abaw2023:014",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Exploring Large-scale Unlabeled Faces to Enhance Facial Expression Recognition",
@@ -9181,7 +10670,7 @@
   },
   {
    "id": "abaw2023:015",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "A Dual Branch Network for Emotional Reaction Intensity Estimation",
@@ -9239,7 +10728,7 @@
   },
   {
    "id": "abaw2023:016",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Relational Edge-Node Graph Attention Network for Classification of Micro-Expressions",
@@ -9257,7 +10746,7 @@
   },
   {
    "id": "abaw2023:017",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Analysis of Emotion Annotation Strength Improves Generalization in Speech Emotion Recognition Models",
@@ -9283,7 +10772,7 @@
   },
   {
    "id": "abaw2023:018",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Multimodal Feature Extraction and Fusion for Emotional Reaction Intensity Estimation and Expression Classification in Videos with Transformers",
@@ -9329,7 +10818,7 @@
   },
   {
    "id": "abaw2023:019",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "t-RAIN: Robust generalization under weather-aliasing label shift attacks",
@@ -9347,7 +10836,7 @@
   },
   {
    "id": "abaw2023:020",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Multi-modal Information Fusion for Action Unit Detection in the Wild",
@@ -9381,7 +10870,7 @@
   },
   {
    "id": "abaw2023:021",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "EVAEF: Ensemble Valence-Arousal Estimation Framework in the Wild",
@@ -9427,7 +10916,7 @@
   },
   {
    "id": "abaw2023:022",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Facial Expression Recognition Based on Multi-modal Features for Videos in the Wild",
@@ -9469,7 +10958,7 @@
   },
   {
    "id": "abaw2023:023",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Inferring Affective Experience from the Big Picture Metaphor: A Two-dimensional Visual Breadth Model",
@@ -9503,7 +10992,7 @@
   },
   {
    "id": "abaw2023:024",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "ABAW: Valence-Arousal Estimation, Expression Recognition, Action Unit Detection & Emotional Reaction Intensity Estimation Challenges",
@@ -9533,7 +11022,7 @@
   },
   {
    "id": "abaw2023:025",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Spatial-Temporal Graph-Based AU Relationship Learning for Facial Action Unit Detection",
@@ -9571,7 +11060,7 @@
   },
   {
    "id": "abaw2023:026",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Unmasking Your Expression: Expression-Conditioned GAN for Masked Face Inpainting",
@@ -9589,7 +11078,7 @@
   },
   {
    "id": "abaw2023:027",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "TempT: Temporal consistency for Test-time adaptation",
@@ -9615,7 +11104,7 @@
   },
   {
    "id": "abaw2023:028",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "A Unified Approach to Facial Affect Analysis: the MAE-Face Visual Representation",
@@ -9641,7 +11130,7 @@
   },
   {
    "id": "abaw2023:029",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Integrating Holistic and Local Information to Estimate Emotional Reaction Intensity",
@@ -9667,7 +11156,7 @@
   },
   {
    "id": "abaw2024:000",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "The 6th Affective Behavior Analysis in-the-wild (ABAW) Competition",
@@ -9713,7 +11202,7 @@
   },
   {
    "id": "abaw2024:001",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Unsupervised Multi-Person 3D Human Pose Estimation From 2D Poses Alone",
@@ -9731,7 +11220,7 @@
   },
   {
    "id": "abaw2024:002",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Multi-Task Multi-Modal Self-Supervised Learning for Facial Expression Recognition",
@@ -9765,7 +11254,7 @@
   },
   {
    "id": "abaw2024:003",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Purposeful Regularization with Reinforcement Learning for Facial Expression Recognition In-the-Wild",
@@ -9779,7 +11268,7 @@
   },
   {
    "id": "abaw2024:004",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Joint Multimodal Transformer for Emotion Recognition in the Wild",
@@ -9821,7 +11310,7 @@
   },
   {
    "id": "abaw2024:005",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "CMOSE: Comprehensive Multi-Modality Online Student Engagement Dataset with High-Quality Labels",
@@ -9867,7 +11356,7 @@
   },
   {
    "id": "abaw2024:006",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "3D Human Pose Estimation with Occlusions: Introducing BlendMimic3D Dataset and GCN Refinement",
@@ -9889,7 +11378,7 @@
   },
   {
    "id": "abaw2024:007",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Unimodal Multi-Task Fusion for Emotional Mimicry Intensity Prediction",
@@ -9915,7 +11404,7 @@
   },
   {
    "id": "abaw2024:008",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Enhancing Emotion Recognition with Pre-trained Masked Autoencoders and Sequential Learning",
@@ -9945,7 +11434,7 @@
   },
   {
    "id": "abaw2024:009",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "MMA-DFER: MultiModal Adaptation of unimodal models for Dynamic Facial Expression Recognition in-the-wild",
@@ -9967,7 +11456,7 @@
   },
   {
    "id": "abaw2024:010",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "CAGE: Circumplex Affect Guided Expression Inference",
@@ -10001,7 +11490,7 @@
   },
   {
    "id": "abaw2024:011",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Video Representation Learning for Conversational Facial Expression Recognition Guided by Multiple View Reconstruction",
@@ -10031,7 +11520,7 @@
   },
   {
    "id": "abaw2024:012",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Leveraging Pre-trained Multi-task Deep Models for Trustworthy Facial Analysis in Affective Behaviour Analysis in-the-Wild",
@@ -10045,7 +11534,7 @@
   },
   {
    "id": "abaw2024:013",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Drone-HAT: Hybrid Attention Transformer for Complex Action Recognition in Drone Surveillance Videos",
@@ -10079,7 +11568,7 @@
   },
   {
    "id": "abaw2024:014",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "TCCT-Net: Two-Stream Network Architecture for Fast and Efficient Engagement Estimation via Behavioral Feature Signals",
@@ -10109,7 +11598,7 @@
   },
   {
    "id": "abaw2024:015",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Learning Transferable Compound Expressions from Masked AutoEncoder Pretraining",
@@ -10147,7 +11636,7 @@
   },
   {
    "id": "abaw2024:016",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Language-guided Multi-modal Emotional Mimicry Intensity Estimation",
@@ -10185,7 +11674,7 @@
   },
   {
    "id": "abaw2024:017",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Zero-Shot Audio-Visual Compound Expression Recognition Method based on Emotion Probability Fusion",
@@ -10215,7 +11704,7 @@
   },
   {
    "id": "abaw2024:018",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "An Effective Ensemble Learning Framework for Affective Behaviour Analysis",
@@ -10253,7 +11742,7 @@
   },
   {
    "id": "abaw2024:019",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Multi-modal Arousal and Valence Estimation under Noisy Conditions",
@@ -10283,7 +11772,7 @@
   },
   {
    "id": "abaw2024:020",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Emotic Masked Autoencoder on Dual-views with Attention Fusion for Facial Expression Recognition",
@@ -10313,7 +11802,7 @@
   },
   {
    "id": "abaw2024:021",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "REFA: Real-time Egocentric Facial Animations for Virtual Reality",
@@ -10411,7 +11900,7 @@
   },
   {
    "id": "abaw2024:022",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Recursive Joint Cross-Modal Attention for Multimodal Fusion in Dimensional Emotion Recognition",
@@ -10429,7 +11918,7 @@
   },
   {
    "id": "abaw2024:023",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "AUD-TGN: Advancing Action Unit Detection with Temporal Convolution and GPT-2 in Wild Audiovisual Contexts",
@@ -10483,7 +11972,7 @@
   },
   {
    "id": "abaw2024:024",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Uncovering Hidden Emotions with Adaptive Multi-Attention Graph Networks",
@@ -10501,7 +11990,7 @@
   },
   {
    "id": "abaw2024:025",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Evaluating the Effectiveness of Video Anomaly Detection in the Wild Online Learning and Inference for Real-world Deployment",
@@ -10527,7 +12016,7 @@
   },
   {
    "id": "abaw2024:026",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Unravelling Robustness of Deep Face Recognition Networks Against Illicit Drug Abuse Images",
@@ -10545,7 +12034,7 @@
   },
   {
    "id": "abaw2024:027",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "EmotiEffNet and Temporal Convolutional Networks in Video-based Facial Expression Recognition and Action Unit Detection",
@@ -10563,7 +12052,7 @@
   },
   {
    "id": "abaw2024:028",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Emotion Recognition Using Transformers with Random Masking",
@@ -10585,7 +12074,7 @@
   },
   {
    "id": "abaw2024:029",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Efficient Feature Extraction and Late Fusion Strategy for Audiovisual Emotional Mimicry Intensity Estimation",
@@ -10635,7 +12124,7 @@
   },
   {
    "id": "abaw2024:030",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Multi Model Ensemble for Compound Expression Recognition",
@@ -10685,7 +12174,7 @@
   },
   {
    "id": "abaw2024:031",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Exploring Facial Expression Recognition through Semi-Supervised Pre-training and Temporal Modeling",
@@ -10739,7 +12228,7 @@
   },
   {
    "id": "abaw2024:032",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "CUE-Net: Violence Detection Video Analytics with Spatial Cropping, Enhanced UniformerV2 and Modified Efficient Additive Attention",
@@ -10765,7 +12254,7 @@
   },
   {
    "id": "abaw2024:033",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Advanced Facial Analysis in Multi-Modal Data with Cascaded Cross-Attention based Transformer",
@@ -10791,7 +12280,7 @@
   },
   {
    "id": "abaw2024:034",
-   "edition": 4,
+   "edition": 5,
    "year": 2024,
    "kind": "paper",
    "title": "Improving Valence-Arousal Estimation with Spatiotemporal Relationship Learning and Multimodal Fusion",
@@ -10853,7 +12342,7 @@
   },
   {
    "id": "abaw2024b:000",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "MMA-MRNNet: Harnessing Multiple Models of Affect and Dynamic Masked RNN for Precise Facial Expression Intensity Estimation",
@@ -10891,7 +12380,7 @@
   },
   {
    "id": "abaw2024b:001",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "ToddlerAct: A Toddler Action Recognition Dataset for Gross Motor Development Assessment",
@@ -10929,7 +12418,7 @@
   },
   {
    "id": "abaw2024b:002",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "7th ABAW Competition: Multi-task Learning and Compound Expression Recognition",
@@ -10967,7 +12456,7 @@
   },
   {
    "id": "abaw2024b:003",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Are Visual-Language Models Effective in Action Recognition? A Comparative Study",
@@ -10989,7 +12478,7 @@
   },
   {
    "id": "abaw2024b:004",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Textualized and Feature-Based Models for Compound Multimodal Emotion Recognition in the Wild",
@@ -11043,7 +12532,7 @@
   },
   {
    "id": "abaw2024b:005",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Gr-IoU: Ground-Intersection over Union for Robust Multi-object Tracking with 3D Geometric Constraints",
@@ -11073,7 +12562,7 @@
   },
   {
    "id": "abaw2024b:006",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Single Image 3D Human Pose Estimation Using Sequential Joint Group Generation",
@@ -11095,7 +12584,7 @@
   },
   {
    "id": "abaw2024b:007",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "MVP: Multimodal Emotion Recognition Based on Video and Physiological Signals",
@@ -11153,7 +12642,7 @@
   },
   {
    "id": "abaw2024b:008",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Facial Expression-Enhanced TTS: Combining Face Representation and Emotion Intensity for Adaptive Speech",
@@ -11175,7 +12664,7 @@
   },
   {
    "id": "abaw2024b:009",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Massively Multi-person 3D Human Motion Forecasting with Scene Context",
@@ -11197,7 +12686,7 @@
   },
   {
    "id": "abaw2024b:010",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "TalkinNeRF: Animatable Neural Fields for Full-Body Talking Humans",
@@ -11231,7 +12720,7 @@
   },
   {
    "id": "abaw2024b:011",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Improving Face Generation Quality and Prompt Following with Synthetic Captions",
@@ -11257,7 +12746,7 @@
   },
   {
    "id": "abaw2024b:012",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Tracking Virtual Meetings in the Wild: Re-identification in Multi-participant Virtual Meetings",
@@ -11283,7 +12772,7 @@
   },
   {
    "id": "abaw2024b:013",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "rPPG-SysDiaGAN: Systolic-Diastolic Feature Localization in rPPG Using Generative Adversarial Network with Multi-domain Discriminator",
@@ -11301,7 +12790,7 @@
   },
   {
    "id": "abaw2024b:014",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "MST-KD: Multiple Specialized Teachers Knowledge Distillation for Fair Face Recognition",
@@ -11327,7 +12816,7 @@
   },
   {
    "id": "abaw2024b:015",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Predicting Emotions in Interpersonal Interaction Videos: I Know What You Feel",
@@ -11357,7 +12846,7 @@
   },
   {
    "id": "abaw2024b:016",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Multi-task Affective Behaviour Analysis Based on MT-EmotiNet Models",
@@ -11371,7 +12860,7 @@
   },
   {
    "id": "abaw2024b:017",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Smoothing Predictions of Multi-task EmotiNet Models for Compound Facial Expression Recognition",
@@ -11385,7 +12874,7 @@
   },
   {
    "id": "abaw2024b:018",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "ABAW7 Challenge: A Facial Affect Recognition Approach Based on Transformer Encoder and Multilayer Perceptron",
@@ -11447,7 +12936,7 @@
   },
   {
    "id": "abaw2024b:019",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Compound Expression Recognition via Curriculum Learning",
@@ -11481,7 +12970,7 @@
   },
   {
    "id": "abaw2024b:020",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Boundary Matching and Refinement Network with Cross-Modal Contrastive Learning for Temporal Moment Localization",
@@ -11503,7 +12992,7 @@
   },
   {
    "id": "abaw2024b:021",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Enhancing Facial Expression Recognition Through Dual-Direction Attention Mixed Feature Networks: Application to 7th ABAW Challenge",
@@ -11529,7 +13018,7 @@
   },
   {
    "id": "abaw2024b:022",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Introducing Gating and Context Into Temporal Action Detection",
@@ -11559,7 +13048,7 @@
   },
   {
    "id": "abaw2024b:023",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Better Spanish Emotion Recognition In-the-Wild: Bringing Attention to Deep Spectrum Voice Analysis",
@@ -11585,7 +13074,7 @@
   },
   {
    "id": "abaw2024b:024",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Monitoring Viewer Attention During Online Ads",
@@ -11611,7 +13100,7 @@
   },
   {
    "id": "abaw2024b:025",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Affective Behaviour Analysis via Progressive Learning",
@@ -11645,7 +13134,7 @@
   },
   {
    "id": "abaw2024b:026",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Are We Friends? End-to-End Prediction of Child Rapport in Guided Play",
@@ -11675,7 +13164,7 @@
   },
   {
    "id": "abaw2024b:027",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Affective Behavior Analysis Using Task-Adaptive and AU-Assisted Graph",
@@ -11697,7 +13186,7 @@
   },
   {
    "id": "abaw2024b:028",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "paper",
    "title": "Ig3D: Integrating 3D Face Representations in Facial Expression Inference",
@@ -11727,7 +13216,7 @@
   },
   {
    "id": "abaw2024b:029",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "session",
    "title": "Organizers",
@@ -11736,7 +13225,7 @@
   },
   {
    "id": "abaw2024b:030",
-   "edition": 5,
+   "edition": 6,
    "year": 2024,
    "kind": "talk",
    "title": "Organizing committee",
@@ -11781,7 +13270,7 @@
   },
   {
    "id": "abaw2025:000",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Learning Pose-aware Representations in Vision Transformers for Understanding Activities of Daily Living",
@@ -11803,7 +13292,7 @@
   },
   {
    "id": "abaw2025:001",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Decoupling Identity Confounders for Enhanced Facial Expression Recognition: An Information-Theoretic Approach",
@@ -11825,7 +13314,7 @@
   },
   {
    "id": "abaw2025:002",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Leveraging Synthetic Adult Datasets for Unsupervised Infant Pose Estimation",
@@ -11859,7 +13348,7 @@
   },
   {
    "id": "abaw2025:003",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Advancements in Affective and Behavior Analysis: The 8th ABAW Workshop and Competition",
@@ -11925,7 +13414,7 @@
   },
   {
    "id": "abaw2025:004",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Face Reconstruction from Face Embeddings using Adapter to a Face Foundation Model",
@@ -11947,7 +13436,7 @@
   },
   {
    "id": "abaw2025:005",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "DAF: Distillation, Augmentation and Filtering based Framework for Efficient Smartphone Human Activity Recognition",
@@ -11965,7 +13454,7 @@
   },
   {
    "id": "abaw2025:006",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Is Multi-Person Gait Recognition Feasible under Mutual Occlusion? A Human Model Regression-based Approach",
@@ -11995,7 +13484,7 @@
   },
   {
    "id": "abaw2025:007",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Advancing Facial Age Progression for Occluded Faces",
@@ -12013,7 +13502,7 @@
   },
   {
    "id": "abaw2025:008",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "VRU-CIPI: Crossing Intention Prediction at Intersections for Improving Vulnerable Road Users Safety",
@@ -12035,7 +13524,7 @@
   },
   {
    "id": "abaw2025:009",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "EmoVLM-KD: Fusing Distilled Expertise with Vision-Language Models for Visual Emotion Analysis",
@@ -12057,7 +13546,7 @@
   },
   {
    "id": "abaw2025:010",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "V-NAW: Video-based Noise-aware Adaptive Weighting for Facial Expression Recognition",
@@ -12087,7 +13576,7 @@
   },
   {
    "id": "abaw2025:011",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Mamba-VA: A Mamba-based Approach for Continuous Emotion Recognition in Valence-Arousal Space",
@@ -12117,7 +13606,7 @@
   },
   {
    "id": "abaw2025:012",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Datasets for Valence and Arousal Inference: A Survey",
@@ -12143,7 +13632,7 @@
   },
   {
    "id": "abaw2025:013",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Enhancing Facial Expression Recognition with LSTM through Dual-Direction Attention Mixed Feature Networks and CLIP",
@@ -12169,7 +13658,7 @@
   },
   {
    "id": "abaw2025:014",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Read My Ears! Horse Ear Movement Detection for Equine Affective State Assessment",
@@ -12191,7 +13680,7 @@
   },
   {
    "id": "abaw2025:015",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Multimodal Emotion Prediction in Interpersonal Videos Integrating Facial and Speech Cues",
@@ -12217,7 +13706,7 @@
   },
   {
    "id": "abaw2025:016",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "MMDrive: Multi-modal Remote Physiological Signal Measurement Dataset for Driver Status Monitoring",
@@ -12235,7 +13724,7 @@
   },
   {
    "id": "abaw2025:017",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Interactive Multimodal Framework with Temporal Modeling for Emotion Recognition",
@@ -12265,7 +13754,7 @@
   },
   {
    "id": "abaw2025:018",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Cross-Modal Facial Expression Recognition with Global Channel-Spatial Attention: Modal Enhancement and Proportional Criterion Fusion",
@@ -12295,7 +13784,7 @@
   },
   {
    "id": "abaw2025:019",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Semantic Matters: Multimodal Features for Affective Analysis",
@@ -12325,7 +13814,7 @@
   },
   {
    "id": "abaw2025:020",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Towards Robust Multimodal AU Detection: STN-Enhanced Visual Encoding and Audio-Visual Spatial-Temporal Alignment",
@@ -12371,7 +13860,7 @@
   },
   {
    "id": "abaw2025:021",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Dual-Stage Cross-Modal Network with Dynamic Feature Fusion for Emotional Mimicry Intensity Estimation",
@@ -12409,7 +13898,7 @@
   },
   {
    "id": "abaw2025:022",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "United we stand, Divided we fall: Handling Weak Complementarity for Audio-Visual Emotion Recognition in Valence-Arousal Space",
@@ -12431,7 +13920,7 @@
   },
   {
    "id": "abaw2025:023",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Shopformer: Transformer-Based Framework for Detecting Shoplifting via Human Pose",
@@ -12461,7 +13950,7 @@
   },
   {
    "id": "abaw2025:024",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Neighbor-Based Feature and Index Enhancement for Person Re-Identification",
@@ -12483,7 +13972,7 @@
   },
   {
    "id": "abaw2025:025",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Robust Stage-Wise LVLM Adaptation: Multi-Phase Prompt Lora Fine-tuning for Compound Expression Recognition",
@@ -12521,7 +14010,7 @@
   },
   {
    "id": "abaw2025:026",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Leveraging Lightweight Facial Models and Textual Modality in Audio-visual Emotional Understanding in-the-Wild",
@@ -12539,7 +14028,7 @@
   },
   {
    "id": "abaw2025:027",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "MAVEN: Multi-modal Attention for Valence-Arousal Emotion Network",
@@ -12577,7 +14066,7 @@
   },
   {
    "id": "abaw2025:028",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Selective Test-time Domain Adaptation Using Fisher Information for Robust Facial Expression Recognition In-the-wild",
@@ -12607,7 +14096,7 @@
   },
   {
    "id": "abaw2025:029",
-   "edition": 6,
+   "edition": 7,
    "year": 2025,
    "kind": "paper",
    "title": "Safe-Construct: Redefining Construction Safety Violation Recognition as 3D Multi-View Engagement Task",
@@ -12632,8 +14121,421 @@
    ]
   },
   {
+   "id": "abaw2025b:000",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "From Emotions to Violence: Multimodal Fine-Grained Behavior Analysis at the 9th ABAW",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dimitrios-kollias-dblpbhdxihih",
+     "as_printed": "Dimitrios Kollias"
+    },
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou"
+    },
+    {
+     "id": "name:irene-kotsia-dblpjdxbcbh",
+     "as_printed": "Irene Kotsia"
+    },
+    {
+     "id": "name:gregory-g-slabaugh-dblpsxgregorygslabaugh",
+     "as_printed": "Gregory G. Slabaugh"
+    },
+    {
+     "id": "name:damith-chamalke-senadeera-dblpcddxiida",
+     "as_printed": "Damith Chamalke Senadeera"
+    },
+    {
+     "id": "name:jianian-zheng-dblpcefxhhhd",
+     "as_printed": "Jianian Zheng"
+    },
+    {
+     "id": "name:kaushal-k-k-yadav-dblpeajxjehf",
+     "as_printed": "Kaushal K. K. Yadav"
+    },
+    {
+     "id": "name:chunchang-shao-dblpdhbxfbba",
+     "as_printed": "Chunchang Shao"
+    },
+    {
+     "id": "name:guanyu-hu-dblpbhcxdfeayd",
+     "as_printed": "Guanyu Hu"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:001",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "On the Use of Hierarchical Vision Foundation Models for Low-Cost Human Mesh Recovery and Pose Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shuhei-tarashima-dblpbdgxajhh",
+     "as_printed": "Shuhei Tarashima"
+    },
+    {
+     "id": "name:yushan-wang-dblpbdaxfhfa",
+     "as_printed": "Yushan Wang"
+    },
+    {
+     "id": "name:norio-tagawa-dblpbixgjii",
+     "as_printed": "Norio Tagawa"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:002",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Valeo Near-Field: A Novel Dataset for Pedestrian Intent Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antonyo-musabini-dblpcggxdbff",
+     "as_printed": "Antonyo Musabini"
+    },
+    {
+     "id": "name:rachid-benmokhtar-dblpdbxejfg",
+     "as_printed": "Rachid Benmokhtar"
+    },
+    {
+     "id": "name:xavier-perrotton-dblpfjxffbb",
+     "as_printed": "Xavier Perrotton"
+    },
+    {
+     "id": "name:jagdish-bhanushali-dblpchaxafjb",
+     "as_printed": "Jagdish Bhanushali"
+    },
+    {
+     "id": "name:victor-galizzi-dblpdibxhijg",
+     "as_printed": "Victor Galizzi"
+    },
+    {
+     "id": "name:bertrand-luvison-dblpeexeaej",
+     "as_printed": "Bertrand Luvison"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:003",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Sweating the Stress: GSR Insights into Cognitive Load and Distraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:santiago-clemente-dblpecixihea",
+     "as_printed": "Santiago Clemente"
+    },
+    {
+     "id": "name:layla-varghese-dblpecixigij",
+     "as_printed": "Layla Varghese"
+    },
+    {
+     "id": "name:valentina-nino-dblpdchxhjea",
+     "as_printed": "Valentina Nino"
+    },
+    {
+     "id": "name:maria-valero-dblpbgjxdbeh",
+     "as_printed": "Maria Valero"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:004",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "A Multimodal Dataset of Viewer Responses to Japanese Manzai Comedy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kazuki-kawamura-dblpchexicjdyb",
+     "as_printed": "Kazuki Kawamura"
+    },
+    {
+     "id": "name:kengo-nakai-dblpdiixdfdd",
+     "as_printed": "Kengo Nakai"
+    },
+    {
+     "id": "name:jun-rekimoto-dblphjxgafd",
+     "as_printed": "Jun Rekimoto"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:005",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "DEAP DIVE: Dataset Investigation with Vision Transformers for EEG Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:annemarie-hoffsornmer-dblpecixihif",
+     "as_printed": "Annemarie Hoffsornmer"
+    },
+    {
+     "id": "name:helen-schneider-dblpbchxfddi",
+     "as_printed": "Helen Schneider"
+    },
+    {
+     "id": "name:svetlana-pavlitska-dblpcfdxgbjb",
+     "as_printed": "Svetlana Pavlitska"
+    },
+    {
+     "id": "name:j-marius-zollner-dblpjhxdefc",
+     "as_printed": "Johann Marius Zöllner"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:006",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Dynamic Temporal Gating Networks for Cross-Modal Valence-Arousal Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yubeen-lee-dblpeahxjiei",
+     "as_printed": "Yubeen Lee"
+    },
+    {
+     "id": "name:sangeun-lee-dblpfjxgj",
+     "as_printed": "Sangeun Lee"
+    },
+    {
+     "id": "name:chaewon-park-dblpcfhxdhad",
+     "as_printed": "Chaewon Park"
+    },
+    {
+     "id": "name:junyeop-cha-dblpdgdxjegh",
+     "as_printed": "Junyeop Cha"
+    },
+    {
+     "id": "name:eunil-park-dblpfgxjcff",
+     "as_printed": "Eunil Park"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:007",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Zero-Shot Multimodal Compound Expression Recognition Approach Using Off-the-Shelf Large Visual-Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elena-ryumina-dblpchgxbfda",
+     "as_printed": "Elena Ryumina"
+    },
+    {
+     "id": "name:maxim-markitantov-dblpcegxgabh",
+     "as_printed": "Maxim Markitantov"
+    },
+    {
+     "id": "name:alexandr-axyonov-dblpccgxbdhj",
+     "as_printed": "Alexandr Axyonov"
+    },
+    {
+     "id": "name:dmitry-ryumin-dblpcabxjiaa",
+     "as_printed": "Dmitry Ryumin"
+    },
+    {
+     "id": "name:mikhail-dolgushin-dblpdabxjifd",
+     "as_printed": "Mikhail Dolgushin"
+    },
+    {
+     "id": "name:alexey-karpov-dblpbaxdaa",
+     "as_printed": "Alexey Karpov"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:008",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Face Video Steganography for Privacy-Protection Automatic Depression Assessment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xinyi-ni-dblpddcxjddj",
+     "as_printed": "Xinyi Ni"
+    },
+    {
+     "id": "name:zijian-wu-dblpbeixhbge",
+     "as_printed": "Zijian Wu"
+    },
+    {
+     "id": "name:lu-liu-dblpdbxcaiiyb",
+     "as_printed": "Lu Liu"
+    },
+    {
+     "id": "name:siyang-song-dblpccaxdajg",
+     "as_printed": "Siyang Song"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:009",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "VelocityNet: Real-Time Crowd Anomaly Detection via Person-Specific Velocity Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fatimah-alghamdi-dblpcdfxgghe",
+     "as_printed": "Fatimah Alghamdi"
+    },
+    {
+     "id": "name:omar-alharbi-dblpcagxhdcg",
+     "as_printed": "Omar Alharbi"
+    },
+    {
+     "id": "name:abdullah-aldwyish-dblpecaxahab",
+     "as_printed": "Abdullah Aldwyish"
+    },
+    {
+     "id": "name:raied-aljadaany-dblpbhcxjffi",
+     "as_printed": "Raied Aljadaany"
+    },
+    {
+     "id": "name:muhammad-kamran-j-khan-dblpecaxbjge",
+     "as_printed": "Muhammad Kamran J. Khan"
+    },
+    {
+     "id": "name:huda-alamri-dblpegxigch",
+     "as_printed": "Huda AlAmri"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:010",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Multi-Task Learning for Joint Action and Gesture Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:konstantinos-spathis-dblpeaixgcgg",
+     "as_printed": "Konstantinos Spathis"
+    },
+    {
+     "id": "name:nikolaos-kardaris-dblpbiaxchda",
+     "as_printed": "Nikolaos Kardaris"
+    },
+    {
+     "id": "name:petros-maragos-dblpccxeaad",
+     "as_printed": "Petros Maragos"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:011",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Experimental Evaluation of the Impact of Robot Path Shape and Speed on Human Affective States in a Hallway-Passing Scenario",
+   "session": "",
+   "people": [
+    {
+     "id": "name:benjamin-greenberg-dblpdeexcdbe",
+     "as_printed": "Benjamin Greenberg"
+    },
+    {
+     "id": "name:michael-grossi-dblpecixihjf",
+     "as_printed": "Michael Grossi"
+    },
+    {
+     "id": "name:sai-likhith-karri-dblpecaxebdd",
+     "as_printed": "Sai Likhith Karri"
+    },
+    {
+     "id": "name:jingang-yi-dblpgfxdfeg",
+     "as_printed": "Jingang Yi"
+    },
+    {
+     "id": "name:jacob-feldman-dblpfbxfgbd",
+     "as_printed": "Jacob Feldman"
+    },
+    {
+     "id": "name:karin-stromswold-dblpbifxhcae",
+     "as_printed": "Karin Stromswold"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:012",
+   "edition": 8,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Aligning Multimodal Data for Fine-Grained Video Understanding via Cross-Attentive Recurrent Fusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nam-ho-kim-dblpfexfiig",
+     "as_printed": "Nam-Ho Kim"
+    },
+    {
+     "id": "name:jun-hwa-kim-dblpcgdxbeag",
+     "as_printed": "Jun-Hwa Kim"
+    }
+   ]
+  },
+  {
+   "id": "abaw2025b:013",
+   "edition": 8,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "abaw2025b:014",
+   "edition": 8,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:dimitrios-kollias-dblpbhdxihih",
+     "as_printed": "Dimitrios Kollias",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:irene-kotsia-dblpjdxbcbh",
+     "as_printed": "Irene Kotsia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gregory-g-slabaugh-dblpsxgregorygslabaugh",
+     "as_printed": "Greg Slabaugh",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
    "id": "abaw2026:000",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "SenBen: Sensitive Scene Graphs for Explainable Content Moderation",
@@ -12651,7 +14553,7 @@
   },
   {
    "id": "abaw2026:001",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Dimensional Distribution Emotion State: Leveraging Valence and Arousal as a Common Embedding Space for Visual Emotion Analysis",
@@ -12677,7 +14579,7 @@
   },
   {
    "id": "abaw2026:002",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Multimodal Expression Recognition Via Bi-directional Cross-Attention and Temporal Modeling",
@@ -12699,7 +14601,7 @@
   },
   {
    "id": "abaw2026:003",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Two-Stage Multimodal Framework for Emotion Mimicry Intensity Prediction",
@@ -12729,7 +14631,7 @@
   },
   {
    "id": "abaw2026:004",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Deconfounding Demographic Bias Estimation in Facial Expression Recognition",
@@ -12755,7 +14657,7 @@
   },
   {
    "id": "abaw2026:005",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "MTLLFM: Multimodal-Temporal Laughter Localization: UR-FUNNY-Temporal and SMILE-Temporal Benchmarks with an Adaptive Multimodal Fusion Model",
@@ -12793,7 +14695,7 @@
   },
   {
    "id": "abaw2026:006",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Beyond the Fold: Quantifying Split-Level Noise and the Case for Leave-One-Dataset-Out AU Evaluation",
@@ -12823,7 +14725,7 @@
   },
   {
    "id": "abaw2026:007",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Multimodal Emotion Regression with Multi-Objective Optimization and VAD-Aware Audio Modeling for the 10th ABAW EMI Track",
@@ -12873,7 +14775,7 @@
   },
   {
    "id": "abaw2026:008",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Distance-Aware Soft Prompt Guidance for Multimodal Valence-Arousal Estimation",
@@ -12895,7 +14797,7 @@
   },
   {
    "id": "abaw2026:009",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "From Affect to Complex Behavior: Advancing Multimodal Human-Centered AI at the 10th ABAW Workshop & Competition",
@@ -12957,7 +14859,7 @@
   },
   {
    "id": "abaw2026:010",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "SAGE: Stage-Adaptive Guided Reliability Modeling for Continuous Valence-Arousal Estimation",
@@ -12983,7 +14885,7 @@
   },
   {
    "id": "abaw2026:011",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "MuPPet: Multi-person 2D-to-3D Pose Lifting",
@@ -13013,7 +14915,7 @@
   },
   {
    "id": "abaw2026:012",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Topology-Guided Test-Time Adaptation via Persistent Homology: From Affective Behavior Analysis to Autonomous Driving",
@@ -13043,7 +14945,7 @@
   },
   {
    "id": "abaw2026:013",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Trust What You Fuse: Reliability-Aware Cross-Attention for Multimodal Physiological Stress Assessment in the Wild",
@@ -13061,7 +14963,7 @@
   },
   {
    "id": "abaw2026:014",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "SBF: Augmenting Skeleton for Effective Video-based Human Action Recognition",
@@ -13087,7 +14989,7 @@
   },
   {
    "id": "abaw2026:015",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "BROTHER: Behavioral Recognition Optimized Through Heterogeneous Ensemble Regularization for Ambivalence and Hesitancy",
@@ -13109,7 +15011,7 @@
   },
   {
    "id": "abaw2026:016",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Beyond the Mean: Modelling Annotation Distributions in Continuous Affect Prediction",
@@ -13127,7 +15029,7 @@
   },
   {
    "id": "abaw2026:017",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "LaScA: Language-Conditioned Scalable Modelling of Affective Dynamics",
@@ -13145,7 +15047,7 @@
   },
   {
    "id": "abaw2026:018",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "From Frames to Events: Rethinking Evaluation in Human-Centric Video Anomaly Detection",
@@ -13175,7 +15077,7 @@
   },
   {
    "id": "abaw2026:019",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Pose2Lang3D: Distilling 3D Reasoning from 2D Skeletons via Language Supervision",
@@ -13193,7 +15095,7 @@
   },
   {
    "id": "abaw2026:020",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Ensemble-based Prototype-Augmented Multimodal Fusion for Ambivalence/Hesitancy Recognition",
@@ -13231,7 +15133,7 @@
   },
   {
    "id": "abaw2026:021",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "From Faces to Behavior Analysis: Adaptive Multimodal Fusion for Valence-Arousal Estimation in-the-Wild",
@@ -13269,7 +15171,7 @@
   },
   {
    "id": "abaw2026:022",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Confidence-Gated Calibration for Video-based Facial Expression Recognition in-the-Wild",
@@ -13283,7 +15185,7 @@
   },
   {
    "id": "abaw2026:023",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Efficient Pretrained Representations for Video-based Fine-Grained Violence Detection, Action Unit Detection, and Valence-Arousal Estimation",
@@ -13301,7 +15203,7 @@
   },
   {
    "id": "abaw2026:024",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "DivFusion: Divergence-Based Multimodal Fusion for Ambivalence and Hesitancy Recognition",
@@ -13327,7 +15229,7 @@
   },
   {
    "id": "abaw2026:025",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "A Two-Stage Dual-Modality Model for Facial Expression Recognition",
@@ -13345,7 +15247,7 @@
   },
   {
    "id": "abaw2026:026",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "VGGT-HPE: Reframing Head Pose Estimation as Relative Pose Prediction",
@@ -13356,7 +15258,7 @@
      "as_printed": "Vasiliki Vasileiou"
     },
     {
-     "id": "name:panagiotis-p-filntisis-dblpcbaxbjch",
+     "id": "name:panagiotis-paraskevas-filntisis-dblpcbaxbjch",
      "as_printed": "Panagiotis P Filntisis"
     },
     {
@@ -13371,7 +15273,7 @@
   },
   {
    "id": "abaw2026:027",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "A Dual-Branch Transformer for Affective Computing: Tackling Missing Modalities and Imbalance via Safe Attention and Focal Loss",
@@ -13413,7 +15315,7 @@
   },
   {
    "id": "abaw2026:028",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Hierarchical Granularity Alignment and State Space Modeling for Robust Multimodal AU Detection in the Wild",
@@ -13443,7 +15345,7 @@
   },
   {
    "id": "abaw2026:029",
-   "edition": 7,
+   "edition": 9,
    "year": 2026,
    "kind": "paper",
    "title": "Anchoring Emotions in Text: Robust Multimodal Fusion for Mimicry Intensity Estimation",
@@ -13493,7 +15395,7 @@
   },
   {
    "id": "abaw2026b:000",
-   "edition": 8,
+   "edition": 10,
    "year": 2026,
    "kind": "session",
    "title": "Organizers",
@@ -13502,7 +15404,7 @@
   },
   {
    "id": "abaw2026b:001",
-   "edition": 8,
+   "edition": 10,
    "year": 2026,
    "kind": "talk",
    "title": "Organizing committee",

@@ -12,6 +12,7 @@
 
 - {n: 1, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_SkelNetOn", program: "dlgc2019.txt", checked: true, host: cvpr}
 - {n: 2, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w16", program: "dlgc2020.txt", checked: true, host: cvpr}
-- {n: 3, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/DLGC", program: "dlgc2022.txt", checked: true, host: cvpr}
-- {n: 4, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/DLGC", program: "dlgc2023.txt", checked: true, host: cvpr}
-- {n: 5, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/DLGC", program: "dlgc2024.txt", checked: true, host: cvpr}
+- {n: 3, year: 2021, dates: "October 10-17, 2021", place: "online (planned in Montreal, Canada)", web: "https://openaccess.thecvf.com/ICCV2021_workshops/DLGC", program: "dlgc2021.txt", checked: true, host: iccv}
+- {n: 4, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/DLGC", program: "dlgc2022.txt", checked: true, host: cvpr}
+- {n: 5, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/DLGC", program: "dlgc2023.txt", checked: true, host: cvpr}
+- {n: 6, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/DLGC", program: "dlgc2024.txt", checked: true, host: cvpr}
