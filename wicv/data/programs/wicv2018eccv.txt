@@ -1,8 +1,9 @@
 # WiCV 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11018-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 WiCV at ECCV2018: The Fifth Women in Computer Vision Workshop | Zeynep Akata {Zeynep Akata Dblpbbhxeidi}; Dena Bazazian {Dena Bazazian Dblpbhexbijd}; Yana Hasson {Yana Hasson Dblpcdexcceg}; Angjoo Kanazawa {Angjoo Kanazawa Dblpbbjxbdaf}; Hildegard Kuehne {Hildegard Kuehne Dblpefxejgd}; Gül Varol {Gül Varol Dblpbecxdagg}
 Gait Energy Image Reconstruction from Degraded Gait Cycle Using Deep Learning | Maryam Babaee {Maryam Babaee Dblpbhdxahjd}; Linwei Li {Linwei Li Dblpbdfxijia}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
 Hierarchical Video Understanding | Farzaneh Mahdisoltani {Farzaneh Mahdisoltani Dblpeixbbcfi}; Roland Memisevic {Roland Memisevic Dblpjixefai}; David J. Fleet {David J. Fleet Dblpahxcajj}
@@ -20,5 +21,9 @@ End-to-End Trained CNN Encoder-Decoder Networks for Image Steganography | Atique
 Cancelable Knuckle Template Generation Based on LBP-CNN | Avantika Singh {Avantika Singh Dblpcahxhgjd}; Shreya Hasmukh Patel {Shreya Hasmukh Patel Dblpcdcxbgha}; Aditya Nigam {Aditya Nigam Dblpgaxhjfa}
 A 2.5D Deep Learning-Based Approach for Prostate Cancer Detection on T2-Weighted Magnetic Resonance Imaging | Ruba Alkadi {Ruba Alkadi Dblpcdexccha}; Ayman El-Baz {Ayman El-Baz Dblphfxcgb}; Fatma Taher {Fatma Taher Dblpddxicdi}; Naoufel Werghi {Naoufel Werghi Dblpdgxfbbf}
 GreenWarps: A Two-Stage Warping Model for Stitching Images Using Diffeomorphic Meshes and Green Coordinates | Geethu Miriam Jacob {Geethu Miriam Jacob Dblpbjcxceed}; Sukhendu Das {Sukhendu Das Dblpjgxbcei}
+@session Talks and panels |
+@keynote Vision & Language | Tamara L. Berg {Tamara L. Berg Dblpgdxghih}
+@keynote Adapting Neural Networks to New Tasks | Svetlana Lazebnik {Svetlana Lazebnik Dblpffxfbia}
+@keynote Explainable AI Models and Why We Need Them | Kate Saenko {Kate Saenko Dblpiixchfe}
 @session Organizers |
 @talk Organizing committee | Zeynep Akata {Zeynep Akata Dblpbbhxeidi} [organizer]; Dena Bazazian {Dena Bazazian Dblpbhexbijd} [organizer]; Yana Hasson {Yana Hasson Dblpcdexcceg} [organizer]; Angjoo Kanazawa {Angjoo Kanazawa Dblpbbjxbdaf} [organizer]; Hildegard Kuehne {Hildegard Kuehne Dblpefxejgd} [organizer]; Gül Varol {Gül Varol Dblpbecxdagg} [organizer]

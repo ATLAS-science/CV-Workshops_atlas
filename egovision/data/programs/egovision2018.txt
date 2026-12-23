@@ -1,11 +1,16 @@
 # EgoVis 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11021-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 MAM: Transfer Learning for Fully Automatic Video Annotation and Specialized Detector Creation | Wolfgang Fuhl {Wolfgang Fuhl Dblpbghxcaff}; Nora Castner {Nora Castner Dblpcbixgdac}; Lin Zhuang {Lin Zhuang Dblphhxhcba}; Markus Holzer {Markus Holzer Dblphxmarkusholzerc}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}; Enkelejda Kasneci {Enkelejda Kasneci Dblpaixbgba}
 Leveraging Uncertainty to Rethink Loss Functions and Evaluation Measures for Egocentric Action Anticipation | Antonino Furnari {Antonino Furnari Dblpbehxdjfc}; Sebastiano Battiato {Sebastiano Battiato Dblpbxsbattiato}; Giovanni Maria Farinella {Giovanni Maria Farinella Dblpdbxgged}
 PathGAN: Visual Scanpath Prediction with Generative Adversarial Networks | Marc Assens {Marc Assens Dblpcadxiidj}; Xavier Giró-i-Nieto {Xavier Giró-i-Nieto Dblpbcxhcaf}; Kevin McGuinness {Kevin McGuinness Dblpihxbjdi}; Noel E. O'Connor {Noel E. O'Connor Dblpabxceih}
 MACNet: Multi-scale Atrous Convolution Networks for Food Places Classification in Egocentric Photo-Streams | Md. Mostafa Kamal Sarker {Md. Mostafa Kamal Sarker Dblpbfdxggga}; Hatem A. Rashwan {Hatem A. Rashwan Dblpfexbahib}; Estefanía Talavera {Estefanía Talavera Dblpbgdxccgj}; Syeda Furruka Banu {Syeda Furruka Banu Dblpccaxdjef}; Petia Radeva {Petia Radeva Dblprxpetiaradeva}; Domenec Puig {Domenec Puig Dblphgxeeh}
+@session Talks and panels |
+@keynote Capturing First-Person alongside Third-Person Videos in the Wild | Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}
+@keynote Video Understanding: Learning More with Less Annotation | Ivan Laptev {Ivan Laptev Dblpebxbife}
+@keynote Multimodal and Open-ended Learning | Barbara Caputo {Barbara Caputo Dblpaexhadi}
 @session Organizers |
 @talk Organizing committee | Dima Damen {Dima Damen Dblpjfxdgbi} [organizer]; Giuseppe Serra {Giuseppe Serra Dblpbcxbjifyb} [organizer]; David Crandall {David Crandall Dblpcxdavidcrandall} [organizer]; Giovanni Maria Farinella {Giovanni Maria Farinella Dblpdbxgged} [organizer]; Antonino Furnari {Antonino Furnari Dblpbehxdjfc} [organizer]

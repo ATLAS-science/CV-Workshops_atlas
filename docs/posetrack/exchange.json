@@ -271,6 +271,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:george-papandreou-dblphjxgdc",
+   "name": "George Papandreou",
+   "aliases": [],
+   "dblp": [
+    "79/632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:juergen-gall-dblpbdxgjca",
    "name": "Juergen Gall",
    "aliases": [],
@@ -319,6 +331,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:christian-theobalt-dblpffxddeg",
+   "name": "Christian Theobalt",
+   "aliases": [],
+   "dblp": [
+    "55/3346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:christoph-lassner-dblpbeexdcac",
    "name": "Christoph Lassner",
    "aliases": [],
@@ -331,11 +355,23 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:george-papandreou-dblphjxgdc",
-   "name": "George Papandreou",
+   "id": "name:cristian-sminchisescu-dblpjgxdicg",
+   "name": "Cristian Sminchisescu",
    "aliases": [],
    "dblp": [
-    "79/632"
+    "96/3826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:iasonas-kokkinos-dblpcbxejcc",
+   "name": "Iasonas Kokkinos",
+   "aliases": [],
+   "dblp": [
+    "21/4922"
    ],
    "orcid": "",
    "affiliations": [],
@@ -640,12 +676,77 @@
    "edition": 2,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "posetrack2018:005",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:christian-theobalt-dblpffxddeg",
+     "as_printed": "Christian Theobalt"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2018:006",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:george-papandreou-dblphjxgdc",
+     "as_printed": "George Papandreou"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2018:007",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cristian-sminchisescu-dblpjgxdicg",
+     "as_printed": "Cristian Sminchisescu"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2018:008",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:iasonas-kokkinos-dblpcbxejcc",
+     "as_printed": "Iasonas Kokkinos"
+    }
+   ]
+  },
+  {
+   "id": "posetrack2018:009",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "posetrack2018:010",
    "edition": 2,
    "year": 2018,
    "kind": "talk",

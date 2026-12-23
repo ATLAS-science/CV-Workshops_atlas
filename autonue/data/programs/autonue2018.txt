@@ -1,8 +1,9 @@
 # AutoNUE 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11021-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Removal of Visual Disruption Caused by Rain Using Cycle-Consistent Generative Adversarial Networks | Lai Meng Tang {Lai Meng Tang Dblpcdcxdiec}; Li Hong Lim {Li Hong Lim Dblpcdcxdhjj}; Paul Siebert {Paul Siebert Dblphgxgdhb}
 Real-Time Dynamic Object Detection for Autonomous Driving Using Prior 3D-Maps | B. Ravi Kiran {B. Ravi Kiran Dblpgbxbbcgf}; Luis Roldão {Luis Roldão Dblpbhgxcebh}; Beñat Irastorza {Beñat Irastorza Dblpcdexbhbh}; Renzo Verastegui {Renzo Verastegui Dblpcchxciia}; Sebastian Süss {Sebastian Süss Dblpcdexbhde}; Senthil Kumar Yogamani {Senthil Kumar Yogamani Dblpbebxbdai}; Victor Talpaert {Victor Talpaert Dblpcchxccdc}; Alexandre Lepoutre {Alexandre Lepoutre Dblpbdcxehhb}; Guillaume Trehard {Guillaume Trehard Dblpbfcxeabc}
 Learning Driving Behaviors for Automated Cars in Unstructured Environments | Meha Kaushik {Meha Kaushik Dblpbifxajjj}; K. Madhava Krishna {K. Madhava Krishna Dblpjaxeiee}
@@ -12,5 +13,9 @@ Driving Data Collection Framework Using Low Cost Hardware | Johnny Jacob {Johnny
 MASON: A Model AgnoStic ObjectNess Framework | K. J. Joseph {K. J. Joseph Dblpcchxdbgf}; Rajiv Chunilal Patel {Rajiv Chunilal Patel Dblpcdexbgie}; Amit Srivastava {Amit Srivastava Dblpijxgdec}; Uma Gupta {Uma Gupta Dblpbegxafge}; Vineeth N. Balasubramanian {Vineeth N. Balasubramanian Dblpiixegjb}
 Object Detection at 200 Frames per Second | Rakesh Mehta {Rakesh Mehta Dblpbdfxdcgd}; Cemalettin Öztürk {Cemalettin Öztürk Dblpbffxiaeg}
 Motion Segmentation Using Spectral Clustering on Indian Road Scenes | Mahtab Sandhu {Mahtab Sandhu Dblpccixehie}; Sarthak Upadhyay {Sarthak Upadhyay Dblpbgcxgbhi}; K. Madhava Krishna {K. Madhava Krishna Dblpjaxeiee}; Shanti Medasani {Shanti Medasani Dblpcbbxhgbe}
+@session Talks and panels |
+@keynote Keynote | Jitendra Malik {Jitendra Malik Dblpfixcjee}
+@keynote Keynote | Vladlen Koltun {Vladlen Koltun Dblpggxfefi}
+@keynote Keynote | Andreas Geiger {Andreas Geiger Dblpeaxficfyb}
 @session Organizers |
 @talk Organizing committee | Manmohan Chandraker {Manmohan Chandraker Dblphjxfij} [organizer]; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar} [organizer]; Anoop M. Namboodiri {Anoop M. Namboodiri Dblpbgxbed} [organizer]; Srikumar Ramalingam {Srikumar Ramalingam Dblpbhxecbg} [organizer]; Anbumani Subramanian {Anbumani Subramanian Dblpajxcfgg} [organizer]

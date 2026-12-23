@@ -159,6 +159,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:larry-davis-dblpdxlarrysdavis",
+   "name": "Larry Davis",
+   "aliases": [
+    "Larry S. Davis"
+   ],
+   "dblp": [
+    "d/LarrySDavis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:aiyu-cui-dblpcjaxbfhf",
    "name": "Aiyu Cui",
    "aliases": [],
@@ -396,18 +410,6 @@
    ],
    "dblp": [
     "182/2932"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:larry-davis-dblpdxlarrysdavis",
-   "name": "Larry Davis",
-   "aliases": [],
-   "dblp": [
-    "d/LarrySDavis"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4175,6 +4177,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:kristen-grauman-dblpfhxeffd",
+   "name": "Kristen Grauman",
+   "aliases": [],
+   "dblp": [
+    "57/4553"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:luba-elliott-dblpcjcxjhab",
    "name": "Luba Elliott",
    "aliases": [],
@@ -4225,11 +4239,47 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:tao-mei-dblpbcxfeeeyb",
+   "name": "Tao Mei",
+   "aliases": [],
+   "dblp": [
+    "12/5444-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:aaron-courville-dblpeeexhdhc",
    "name": "Aaron Courville",
    "aliases": [],
    "dblp": [
     "444/7372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aaron-hertzmann-dblpjbxdbdc",
+   "name": "Aaron Hertzmann",
+   "aliases": [],
+   "dblp": [
+    "91/3132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anna-ridler-dblpdejxaaga",
+   "name": "Anna Ridler",
+   "aliases": [],
+   "dblp": [
+    "349/0060"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4271,11 +4321,23 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:kristen-grauman-dblpfhxeffd",
-   "name": "Kristen Grauman",
+   "id": "name:kavita-bala-dblpbxkavitabala",
+   "name": "Kavita Bala",
    "aliases": [],
    "dblp": [
-    "57/4553"
+    "b/KavitaBala"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mario-klingemann-dblpdfcxgigf",
+   "name": "Mario Klingemann",
+   "aliases": [],
+   "dblp": [
+    "352/6865"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4334,18 +4396,6 @@
    "aliases": [],
    "dblp": [
     "08/6607"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:tao-mei-dblpbcxfeeeyb",
-   "name": "Tao Mei",
-   "aliases": [],
-   "dblp": [
-    "12/5444-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5001,12 +5051,119 @@
    "edition": 2,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "cvfad2018:010",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kristen-grauman-dblpfhxeffd",
+     "as_printed": "Kristen Grauman"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:011",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mario-klingemann-dblpdfcxgigf",
+     "as_printed": "Mario Klingemann"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:012",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tao-mei-dblpbcxfeeeyb",
+     "as_printed": "Tao Mei"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:013",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anna-ridler-dblpdejxaaga",
+     "as_printed": "Anna Ridler"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:014",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kavita-bala-dblpbxkavitabala",
+     "as_printed": "Kavita Bala"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:015",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aaron-hertzmann-dblpjbxdbdc",
+     "as_printed": "Aaron Hertzmann"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:016",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:larry-davis-dblpdxlarrysdavis",
+     "as_printed": "Larry S. Davis"
+    }
+   ]
+  },
+  {
+   "id": "cvfad2018:017",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvfad2018:018",
    "edition": 2,
    "year": 2018,
    "kind": "talk",

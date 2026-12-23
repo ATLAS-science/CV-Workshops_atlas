@@ -789,6 +789,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+   "name": "Andrew Zisserman",
+   "aliases": [],
+   "dblp": [
+    "z/AndrewZisserman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:balakrishnan-varadarajan-dblpaixhech",
    "name": "Balakrishnan Varadarajan",
    "aliases": [],
@@ -861,6 +873,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:josef-sivic-dblphbxfaag",
+   "name": "Josef Sivic",
+   "aliases": [],
+   "dblp": [
+    "71/5006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:julia-elliott-dblpcjgxecji",
    "name": "Julia Elliott",
    "aliases": [],
@@ -883,11 +907,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:manohar-paluri-dblpbbgxihjd",
+   "name": "Manohar Paluri",
+   "aliases": [],
+   "dblp": [
+    "116/8793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:nisarg-kothari-dblpbbhxfcee",
    "name": "Nisarg Kothari",
    "aliases": [],
    "dblp": [
     "117/5244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rene-vidal-dblpvxrenevidal",
+   "name": "René Vidal",
+   "aliases": [],
+   "dblp": [
+    "v/ReneVidal"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1341,12 +1389,77 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "yt8m2018:015",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman"
+    }
+   ]
+  },
+  {
+   "id": "yt8m2018:016",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rene-vidal-dblpvxrenevidal",
+     "as_printed": "René Vidal"
+    }
+   ]
+  },
+  {
+   "id": "yt8m2018:017",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:josef-sivic-dblphbxfaag",
+     "as_printed": "Josef Sivic"
+    }
+   ]
+  },
+  {
+   "id": "yt8m2018:018",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:manohar-paluri-dblpbbgxihjd",
+     "as_printed": "Manohar Paluri"
+    }
+   ]
+  },
+  {
+   "id": "yt8m2018:019",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "yt8m2018:020",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

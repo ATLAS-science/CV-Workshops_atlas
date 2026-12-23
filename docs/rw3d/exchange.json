@@ -1111,6 +1111,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:andrea-fusiello-dblpfxandreafusiello",
+   "name": "Andrea Fusiello",
+   "aliases": [],
+   "dblp": [
+    "f/AndreaFusiello"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:jan-michael-frahm-dblpbjxgabb",
    "name": "Jan-Michael Frahm",
    "aliases": [],
@@ -1123,11 +1135,59 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:long-quan-dblpaexfhf",
+   "name": "Long Quan",
+   "aliases": [],
+   "dblp": [
+    "04/575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-zollhofer-dblpfcxifhd",
+   "name": "Michael Zollhöfer",
+   "aliases": [],
+   "dblp": [
+    "52/8573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:shohei-nobuhara-dblpccxeage",
    "name": "Shohei Nobuhara",
    "aliases": [],
    "dblp": [
     "22/4064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srikumar-ramalingam-dblpbhxecbg",
+   "name": "Srikumar Ramalingam",
+   "aliases": [],
+   "dblp": [
+    "17/4216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yaser-sheikh-dblphbxdfbg",
+   "name": "Yaser Sheikh",
+   "aliases": [],
+   "dblp": [
+    "71/3516"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1463,12 +1523,91 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "rw3d2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Computer Vision, Visual Learning, and 3D Reconstruction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:long-quan-dblpaexfhf",
+     "as_printed": "Long Quan"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:015",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "The Long March of 3D Reconstruction: From Tabletop to Outer Space",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrea-fusiello-dblpfxandreafusiello",
+     "as_printed": "Andrea Fusiello"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:016",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Born in the wild: Self-supervised 3D Face Model Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-zollhofer-dblpfcxifhd",
+     "as_printed": "Michael Zollhöfer"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:017",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Social Perception with Machine Vision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yaser-sheikh-dblphbxdfbg",
+     "as_printed": "Yaser Sheikh"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:018",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Depth, Semantics, and Localization for Autonomous Driving Applications",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:srikumar-ramalingam-dblpbhxecbg",
+     "as_printed": "Srikumar Ramalingam"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2018:019",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rw3d2018:020",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

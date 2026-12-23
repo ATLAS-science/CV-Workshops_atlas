@@ -679,11 +679,47 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:andreas-geiger-dblpeaxficfyb",
+   "name": "Andreas Geiger",
+   "aliases": [],
+   "dblp": [
+    "40/5825-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:girish-varma-dblpaaxibhb",
    "name": "Girish Varma",
    "aliases": [],
    "dblp": [
     "00/8171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jitendra-malik-dblpfixcjee",
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "dblp": [
+    "58/2944"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladlen-koltun-dblpggxfefi",
+   "name": "Vladlen Koltun",
+   "aliases": [],
+   "dblp": [
+    "66/5458"
    ],
    "orcid": "",
    "affiliations": [],
@@ -923,12 +959,63 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "autonue2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jitendra-malik-dblpfixcjee",
+     "as_printed": "Jitendra Malik"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vladlen-koltun-dblpggxfefi",
+     "as_printed": "Vladlen Koltun"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andreas-geiger-dblpeaxficfyb",
+     "as_printed": "Andreas Geiger"
+    }
+   ]
+  },
+  {
+   "id": "autonue2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "autonue2018:014",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

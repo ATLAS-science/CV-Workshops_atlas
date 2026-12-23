@@ -3259,11 +3259,47 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:abhinav-gupta-dblpdgxhaceyb",
+   "name": "Abhinav Gupta",
+   "aliases": [],
+   "dblp": [
+    "36/7024-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:barbara-caputo-dblpaexhadi",
+   "name": "Barbara Caputo",
+   "aliases": [],
+   "dblp": [
+    "04/7038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:hazel-doughty-dblpbjixaicd",
    "name": "Hazel Doughty",
    "aliases": [],
    "dblp": [
     "198/0823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ivan-laptev-dblpebxbife",
+   "name": "Ivan Laptev",
+   "aliases": [],
+   "dblp": [
+    "41/1854"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4822,12 +4858,63 @@
    "edition": 7,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "egovision2018:005",
+   "edition": 7,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Capturing First-Person alongside Third-Person Videos in the Wild",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:abhinav-gupta-dblpdgxhaceyb",
+     "as_printed": "Abhinav Gupta"
+    }
+   ]
+  },
+  {
+   "id": "egovision2018:006",
+   "edition": 7,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Video Understanding: Learning More with Less Annotation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ivan-laptev-dblpebxbife",
+     "as_printed": "Ivan Laptev"
+    }
+   ]
+  },
+  {
+   "id": "egovision2018:007",
+   "edition": 7,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Multimodal and Open-ended Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:barbara-caputo-dblpaexhadi",
+     "as_printed": "Barbara Caputo"
+    }
+   ]
+  },
+  {
+   "id": "egovision2018:008",
+   "edition": 7,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egovision2018:009",
    "edition": 7,
    "year": 2018,
    "kind": "talk",

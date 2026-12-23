@@ -1,8 +1,9 @@
 # BIC 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11024-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Automatic Classification of Low-Resolution Chromosomal Images | Swati {Swati Dblpihxbaiic}; Monika Sharma {Monika Sharma Dblpjexibef}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}
 Feature2Mass: Visual Feature Processing in Latent Space for Realistic Labeled Mass Generation | Jae-Hyeok Lee {Jae-Hyeok Lee Dblpbcfxbeai}; Seong Tae Kim {Seong Tae Kim Dblphaxehjjyb}; Hakmin Lee {Hakmin Lee Dblpcbfxefba}; Yong Man Ro {Yong Man Ro Dblpacxbccb}
 Ordinal Regression with Neuron Stick-Breaking for Medical Diagnosis | Xiaofeng Liu {Xiaofeng Liu Dblpjfxgddcyb}; Yang Zou {Yang Zou Dblpadxheehyd}; Yuhang Song {Yuhang Song Dblpbhhxijaiyd}; Chao Yang {Chao Yang Dblpaaxfighybb}; Jane You {Jane You Dblpyxjaneyou}; B. V. K. Vijaya Kumar {B. V. K. Vijaya Kumar Dblphexbhjj}
@@ -20,5 +21,11 @@ Automatic Fusion of Segmentation and Tracking Labels | Cem Emre Akbas {Cem Emre 
 Identification of C. elegans Strains Using a Fully Convolutional Neural Network on Behavioural Dynamics | Avelino Javer {Avelino Javer Dblpcdexbhbc}; André E. X. Brown {André E. X. Brown Dblpbgixacjc}; Iasonas Kokkinos {Iasonas Kokkinos Dblpcbxejcc}; Jens Rittscher {Jens Rittscher Dblpbbxdhh}
 Towards Automated Multiscale Imaging and Analysis in TEM: Glomerulus Detection by Fusion of CNN and LBP Maps | Elisabeth Wetzer {Elisabeth Wetzer Dblpcdexbgje}; Joakim Lindblad {Joakim Lindblad Dblpjfxccid}; Ida-Maria Sintorn {Ida-Maria Sintorn Dblpddxcdac}; Kjell Hultenby {Kjell Hultenby Dblpcdexbgif}; Natasa Sladoje {Natasa Sladoje Dblpahxcgfc}
 Pre-training on Grayscale ImageNet Improves Medical Image Classification | Yiting Xie {Yiting Xie Dblpbedxechi}; David Richmond {David Richmond Dblpbjexcidj}
+@session Talks and panels |
+@invited Invited talk | René Vidal {René Vidal Dblpvxrenevidal}
+@invited Invited talk | Jean-Christophe Olivo-Marin {Jean-Christophe Olivo-Marin Dblpbhxdgea}
+@invited Invited talk | Rainer Heintzmann {Rainer Heintzmann Dblpgcxfceg}
+@invited Mathematical models for bioimage analysis | Virginie Uhlmann {Virginie Uhlmann Dblpbeixjhji}
+@invited Visualising & Interpreting Molecular Landscapes by In-Cell Cryo-Electron Tomography | Julia Mahamid {Julia Mahamid Dblpeacxeigd}
 @session Organizers |
 @talk Organizing committee | Jens Rittscher {Jens Rittscher Dblpbbxdhh} [organizer]; Anna Kreshuk {Anna Kreshuk Dblpecxgbhe} [organizer]; Florian Jug {Florian Jug Dblpafxbici} [organizer]

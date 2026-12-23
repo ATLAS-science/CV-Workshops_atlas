@@ -5586,6 +5586,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mubarak-shah-dblpsxmubarakshah",
+   "name": "Mubarak Shah",
+   "aliases": [],
+   "dblp": [
+    "s/MubarakShah"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -6552,12 +6576,49 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "visdrone2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Direct Visual SLAM for Autonomous Vehicles",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    }
+   ]
+  },
+  {
+   "id": "visdrone2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Airborne Video Surveillance and Camera Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mubarak-shah-dblpsxmubarakshah",
+     "as_printed": "Mubarak Shah"
+    }
+   ]
+  },
+  {
+   "id": "visdrone2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "visdrone2018:007",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

@@ -1,8 +1,9 @@
 # CVFAD 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11015-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Deep Learning for Automated Tagging of Fashion Images | Patricia Gutierrez {Patricia Gutierrez Dblpbgxidgb}; Pierre-Antoine Sondag {Pierre-Antoine Sondag Dblpcdexaajc}; Petar Butkovic {Petar Butkovic Dblpcdexaaii}; Mauro Lacy {Mauro Lacy Dblpcddxjjga}; Jordi Berges {Jordi Berges Dblpcdexaaig}; Felipe Bertrand {Felipe Bertrand Dblphjxbjee}; Arne Knudson {Arne Knudson Dblpcdexaaff}
 Brand > Logo: Visual Analysis of Fashion Brands | M. Hadi Kiapour {M. Hadi Kiapour Dblpbbhxehib}; Robinson Piramuthu {Robinson Piramuthu Dblpcjxbddd}
 Tiered Deep Similarity Search for Fashion | Dipu Manandhar {Dipu Manandhar Dblpbibxieef}; Muhammet Bastan {Muhammet Bastan Dblpfjxbgaj}; Kim-Hui Yap {Kim-Hui Yap Dblpejxbdag}
@@ -12,5 +13,13 @@ FashionSearchNet: Fashion Search with Attribute Manipulation | Kenan E. Ak {Kena
 CRAFT: Complementary Recommendation by Adversarial Feature Transform | Cong Phuoc Huynh {Cong Phuoc Huynh Dblpafxebcd}; Arridhana Ciptadi {Arridhana Ciptadi Dblpehxiej}; Ambrish Tyagi {Ambrish Tyagi Dblpgcxfaba}; Amit Agrawal {Amit Agrawal Dblpfdxddddyc}
 Full-Body High-Resolution Anime Generation with Progressive Structure-Conditional Generative Adversarial Networks | Koichi Hamada {Koichi Hamada Dblpbcexihfj}; Kentaro Tachibana {Kentaro Tachibana Dblpdfxiafg}; Tianqi Li {Tianqi Li Dblpcjxbafjb}; Hiroto Honda {Hiroto Honda Dblpcaxihjc}; Yusuke Uchida {Yusuke Uchida Dblphgxhaie}
 Convolutional Photomosaic Generation via Multi-scale Perceptual Losses | Matthew Tesfaldet {Matthew Tesfaldet Dblpcacxccbi}; Nariman Saftarli {Nariman Saftarli Dblpcdexaabg}; Marcus A. Brubaker {Marcus A. Brubaker Dblpbixdaga}; Konstantinos G. Derpanis {Konstantinos G. Derpanis Dblpdjxcfd}
+@session Talks and panels |
+@invited Invited talk | Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+@invited Invited talk | Mario Klingemann {Mario Klingemann Dblpdfcxgigf}
+@invited Invited talk | Tao Mei {Tao Mei Dblpbcxfeeeyb}
+@invited Invited talk | Anna Ridler {Anna Ridler Dblpdejxaaga}
+@invited Invited talk | Kavita Bala {Kavita Bala Dblpbxkavitabala}
+@invited Invited talk | Aaron Hertzmann {Aaron Hertzmann Dblpjbxdbdc}
+@invited Invited talk | Larry S. Davis {Larry Davis Dblpdxlarrysdavis}
 @session Organizers |
 @talk Organizing committee | Hui Wu {Hui Wu Dblpbhxjjfyj} [organizer]; Negar Rostamzadeh {Negar Rostamzadeh Dblpbcgxajic} [organizer]; Leonidas Lefakis {Leonidas Lefakis Dblpcixdejc} [organizer]; Joy Tang [organizer]; Rogerio Feris {Rogerio Feris Dblpfxrogerioschmidtferis} [organizer]; Tamara Berg {Tamara Berg Dblpgdxghih} [organizer]; Luba Elliott {Luba Elliott Dblpcjcxjhab} [organizer]; Aaron Courville {Aaron Courville Dblpeeexhdhc} [organizer]; Chris Pal {Chris Pal Dblpefxbcbh} [organizer]; Sanja Fidler {Sanja Fidler Dblpaixggah} [organizer]; Xavier Snelgrove {Xavier Snelgrove Dblpbffxjgcf} [organizer]; David Vazquez {David Vazquez Dblpjexigfd} [organizer]; Julia Lasserre {Julia Lasserre Dblpcaxbbaab} [organizer]; Thomas Boquet {Thomas Boquet Dblpcbbxhiib} [organizer]; Nana Yamazaki [organizer]

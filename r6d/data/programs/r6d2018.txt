@@ -1,8 +1,9 @@
 # R6D 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 A Summary of the 4th International Workshop on Recovering 6D Object Pose | Tomás Hodan {Tomas Hodan Dblpbhcxefij}; Rigas Kouskouridas {Rigas Kouskouridas Dblphixhgcg}; Tae-Kyun Kim {Tae-Kyun Kim Dblpcixhihyb}; Federico Tombari {Federico Tombari Dblpbgxdfdj}; Kostas E. Bekris {Kostas E. Bekris Dblpecxbha}; Bertram Drost {Bertram Drost Dblpihxigfd}; Thibault Groueix {Thibault Groueix Dblpcbfxedab}; Krzysztof Walas {Krzysztof Walas Dblpafxjifi}; Vincent Lepetit {Vincent Lepetit Dblpiaxfffg}; Ales Leonardis {Ales Leonardis Dblplxalesleonardis}; Carsten Steger {Carsten Steger Dblpgdxgejc}; Frank Michel {Frank Michel Dblpfgxecihyc}; Caner Sahin {Caner Sahin Dblpbhhxijbh}; Carsten Rother {Carsten Rother Dblprxcarstenrother}; Jiri Matas {Jiri Matas Dblpmxjirimatas}
 Image-to-Voxel Model Translation with Conditional Adversarial Networks | Vladimir A. Knyaz {Vladimir A. Knyaz Dblpbibxieja}; Vladimir V. Kniaz {Vladimir V. Kniaz Dblpbibxjgih}; Fabio Remondino {Fabio Remondino Dblpdcxgdae}
 3D Pose Estimation for Fine-Grained Object Categories | Yaming Wang {Yaming Wang Dblpjgxgigi}; Xiao Tan {Xiao Tan Dblpbbgxhbedyb}; Yi Yang {Yi Yang Dblpddxeifeyh}; Xiao Liu {Xiao Liu Dblpicxbdgeycc}; Errui Ding {Errui Ding Dblpbiaxffdb}; Feng Zhou {Feng Zhou Dblpcbxgedayc}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
@@ -14,5 +15,10 @@ Convolutional Networks for Object Category and 3D Pose Estimation from 2D Images
 Occlusion Resistant Object Rotation Regression from Point Cloud Segments | Ge Gao {Ge Gao Dblpbgxhaea}; Mikko Lauri {Mikko Lauri Dblpdbxbaaeg}; Jianwei Zhang {Jianwei Zhang Dblpzxjianweizhangb}; Simone Frintrop {Simone Frintrop Dblpjjxbjc}
 Camera Tracking for SLAM in Deformable Maps | Jose Lamarca {Jose Lamarca Dblpcdexaage}; J. M. M. Montiel {J. M. M. Montiel Dblpccxfdhb}
 RPNet: An End-to-End Network for Relative Camera Pose Estimation | Sovann En {Sovann En Dblpbggxeicg}; Alexis Lechervy {Alexis Lechervy Dblpjfxigbe}; Frédéric Jurie {Frédéric Jurie Dblpdexeich}
+@session Talks and panels |
+@invited Invited talk | Federico Tombari {Federico Tombari Dblpbgxdfdj}
+@invited Invited talk | Kostas E. Bekris {Kostas E. Bekris Dblpecxbha}
+@invited Invited talk | Kurt Konolige {Kurt Konolige Dblpkxkurtkonolige}
+@invited Invited talk | Thibault Groueix {Thibault Groueix Dblpcbfxedab}
 @session Organizers |
 @talk Organizing committee | Tomas Hodan {Tomas Hodan Dblpbhcxefij} [organizer]; Rigas Kouskouridas {Rigas Kouskouridas Dblphixhgcg} [organizer]; Krzysztof Walas {Krzysztof Walas Dblpafxjifi} [organizer]; Tae-Kyun Kim {Tae-Kyun Kim Dblpcixhihyb} [organizer]; Jiří Matas {Jiri Matas Dblpmxjirimatas} [organizer]; Carsten Rother {Carsten Rother Dblprxcarstenrother} [organizer]; Frank Michel {Frank Michel Dblpfgxecihyc} [organizer]; Vincent Lepetit {Vincent Lepetit Dblpiaxfffg} [organizer]; Ales Leonardis {Ales Leonardis Dblplxalesleonardis} [organizer]; Carsten Steger {Carsten Steger Dblpgdxgejc} [organizer]; Caner Sahin {Caner Sahin Dblpbhhxijbh} [organizer]

@@ -1,8 +1,9 @@
 # MULA 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11024-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Boosting LiDAR-Based Semantic Labeling by Cross-modal Training Data Generation | Florian Piewak {Florian Piewak Dblpcadxifhi}; Peter Pinggera {Peter Pinggera Dblpbcixhifh}; Manuel Schäfer {Manuel Schäfer Dblpcbixgehj}; David Peter {David Peter Dblpcbixgbdf}; Beate Schwarz {Beate Schwarz Dblpbcixhigc}; Nick Schneider {Nick Schneider Dblpbiexidfa}; Markus Enzweiler {Markus Enzweiler Dblpjaxejdc}; David Pfeiffer {David Pfeiffer Dblpfixhchb}; J. Marius Zöllner {J. Marius Zöllner Dblpjhxdefc}
 Learning to Learn from Web Data Through Deep Semantic Embeddings | Raul Gomez {Raul Gomez Dblpfbxjcjj}; Lluís Gómez {Lluís Gómez Dblpbdgxeagi}; Jaume Gibert {Jaume Gibert Dblpjgxichi}; Dimosthenis Karatzas {Dimosthenis Karatzas Dblpadxgfaj}
 Learning from #Barcelona Instagram Data What Locals and Tourists Post About Its Neighbourhoods | Raul Gomez {Raul Gomez Dblpfbxjcjj}; Lluís Gómez {Lluís Gómez Dblpbdgxeagi}; Jaume Gibert {Jaume Gibert Dblpjgxichi}; Dimosthenis Karatzas {Dimosthenis Karatzas Dblpadxgfaj}
@@ -14,5 +15,8 @@ ThermalGAN: Multimodal Color-to-Thermal Image Translation for Person Re-identifi
 Visual-Semantic Alignment Across Domains Using a Semi-Supervised Approach | Angelo Carraggi {Angelo Carraggi Dblpcdexbhai}; Marcella Cornia {Marcella Cornia Dblpbigxibjg}; Lorenzo Baraldi {Lorenzo Baraldi Dblpbfixfhhf}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
 Generalized Bayesian Canonical Correlation Analysis with Missing Modalities | Toshihiko Matsuura {Toshihiko Matsuura Dblpcdcxcdac}; Kuniaki Saito {Kuniaki Saito Dblpbicxbjfh}; Yoshitaka Ushiku {Yoshitaka Ushiku Dblpcexiied}; Tatsuya Harada {Tatsuya Harada Dblpbexfiej}
 Unpaired Thermal to Visible Spectrum Transfer Using Adversarial Training | Adam Nyberg {Adam Nyberg Dblpcagxgchd}; Abdelrahman Eldesokey {Abdelrahman Eldesokey Dblpbfexjaia}; David Bergström {David Bergström Dblpbjdxibfdyb}; David Gustafsson {David Gustafsson Dblpbdgxacci}
+@session Talks and panels |
+@invited Invited talk | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+@invited Invited talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
 @session Organizers |
 @talk Organizing committee | Paolo Rota {Paolo Rota Dblpbbjxbgag} [organizer]; Vittorio Murino {Vittorio Murino Dblpgcxghja} [organizer]; Michael Yang {Michael Yang Dblpbhxjhh} [organizer]; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd} [organizer]
