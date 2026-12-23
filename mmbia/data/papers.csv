@@ -38,98 +38,148 @@ edition,year,kind,title,people,session,track,programme
 1,2006,paper,Illumination Correction for Content Analysis in Uterine Cervix Images,Hila Dvir; Shiri Gordon; Hayit Greenspan,,,mmbia2006.txt
 1,2006,paper,Bayesian Estimation of Smooth Parameter Maps for Dynamic Contrast-Enhanced MR Images with Block-ICM,B. Michael Kelm; Natalie Mueller; Bjoern H. Menze; Fred A. Hamprecht,,,mmbia2006.txt
 1,2006,paper,Optimizing the selection of Flip Angle acquisitions for T1 measurement in Breast,Georgios Ketsetzis; Michael Brady,,,mmbia2006.txt
-2,2008,paper,Asymmetric and symmetric unbiased image registration: Statistical assessment of performance,Igor Yanovsky; Paul M. Thompson; Stanley J. Osher; Alex D. Leow,,,mmbia2008.txt
-2,2008,paper,Revisiting overlap invariance in medical image alignment,Nathan D. Cahill; Julia A. Schnabel; J. Alison Noble; David J. Hawkes,,,mmbia2008.txt
-2,2008,paper,A stable optic-flow based method for tracking colonoscopy images,Jianfei Liu; Kalpathi R. Subramanian; Terry S. Yoo; Robert Van Uitert,,,mmbia2008.txt
-2,2008,paper,Multi-fiber reconstruction from DW-MRI using a continuous mixture of von Mises-Fisher distributions,Ritwik Kumar; Angelos Barmpoutis; Baba C. Vemuri; Paul R. Carney; Thomas H. Mareci,,,mmbia2008.txt
-2,2008,paper,Multivariate analysis of thalamo-cortical connectivity loss in TBI,Jeffrey T. Duda; Brian B. Avants; Junghoon Kim; Hui Zhang; Sunil Patel; John Whyte; James C. Gee,,,mmbia2008.txt
-2,2008,paper,Robust regularization for the estimation of intra-voxel axon fiber orientations,Alonso Ramirez-Manzanares; Hui Zhang; Mariano Rivera; James C. Gee,,,mmbia2008.txt
-2,2008,paper,Geometric modeling of tubular structures,Mehmet Akif Gülsün; Hüseyin Tek,,,mmbia2008.txt
-2,2008,paper,Neighbor-constrained active contours without edges,Hongda Mao; Huafeng Liu; Pengcheng Shi,,,mmbia2008.txt
-2,2008,paper,Statistical shape modelling: How many modes should be retained?,Lin Mei; Michael Figl; Daniel Rueckert; Ara Darzi; Philip J. Edwards,,,mmbia2008.txt
-2,2008,paper,"Sticky vector fields, and other geometric measures on diffusion tensor images",Laura Astola; Luc Florack,,,mmbia2008.txt
-2,2008,paper,Classification trees for fast segmentation of DTI brain fiber tracts,Gali Zimmerman-Moreno; Arnaldo Mayer; Hayit Greenspan,,,mmbia2008.txt
-2,2008,paper,Localized statistics for DW-MRI fiber bundle segmentation,Shawn Lankton; John Melonakos; James G. Malcolm; Samuel Dambreville; Allen R. Tannenbaum,,,mmbia2008.txt
-2,2008,paper,Dealing with uncertainty in the principal directions of tensors,Maxime Boucher; Alan C. Evans,,,mmbia2008.txt
-2,2008,paper,Two-tensor streamline tractography through white matter intra-voxel fiber crossings: Assessed by fMRI,Arish A. Qazi; Gordon L. Kindlmann; Lauren O'Donnell; Sharon Peled; Alireza Radmanesh; Stephen Whalen; Alexandra J. Golby; Carl-Fredrik Westin,,,mmbia2008.txt
-2,2008,paper,A ray tracing method for geodesic based tractography in diffusion tensor images,Neda Sepasian; Anna Vilanova; Luc Florack; Bart M. ter Haar Romeny,,,mmbia2008.txt
-2,2008,paper,Modeling of anatomical information in clustering of white matter fiber trajectories using Dirichlet distribution,Mahnaz Maddah; Lilla Zöllei; W. Eric L. Grimson; William M. Wells III,,,mmbia2008.txt
-2,2008,paper,A statistical framework for the registration of 3D knee implant components to single-plane X-ray images,Jeroen Hermans; Johan Bellemans; Frederik Maes; Dirk Vandermeulen; Paul Suetens,,,mmbia2008.txt
-2,2008,paper,Algorithms for computing the group exponential of diffeomorphisms: Performance evaluation,Matías N. Bossa; Ernesto Zacur; Salvador Olmos,,,mmbia2008.txt
-2,2008,paper,Learning-based deformation estimation for fast non-rigid registration,Min-Jeong Kim; Myoung-Hee Kim; Dinggang Shen,,,mmbia2008.txt
-2,2008,paper,Integrated segmentation and motion analysis of cardiac MR images using a subject-specific dynamical model,Yun Zhu; Xenophon Papademetris; Albert J. Sinusas; James S. Duncan,,,mmbia2008.txt
-2,2008,paper,Exploiting spatio-temporal information for view recognition in cardiac echo videos,David Beymer; Tanveer F. Syeda-Mahmood; Fei Wang,,,mmbia2008.txt
-2,2008,paper,Learning-based analysis of emotional impairments in schizophrenia,Peng Wang; Christian Köhler; Elizabeth Martin; Neal Stolar; Ragini Verma,,,mmbia2008.txt
-2,2008,paper,Circular generalized cylinder fitting for 3D reconstruction in endoscopic imaging based on MRF,Jin Zhou; Ananya Das; Feng Li; Baoxin Li,,,mmbia2008.txt
-2,2008,paper,Multivariate nonlinear mixed model to analyze longitudinal image data: MRI study of early brain development,Shun Xu; Martin Styner; John H. Gilmore; Joseph Piven; Guido Gerig,,,mmbia2008.txt
-2,2008,paper,Variational shape detection in microscope images based on joint shape and image feature statistics,Matthias Fuchs; Samuel Gerber,,,mmbia2008.txt
-2,2008,paper,A multiple geometric deformable model framework for homeomorphic 3D medical image segmentation,Xian Fan; Pierre-Louis Bazin; John A. Bogovic; Ying Bai; Jerry L. Prince,,,mmbia2008.txt
-2,2008,paper,Image segmentation using an efficient rotationally invariant 3D region-based hidden Markov model,Albert Huang; Rafeef Abugharbieh; Roger C. Tam,,,mmbia2008.txt
-2,2008,paper,Principal curves to extract vessels in 3D angiograms,Wilbur C. K. Wong; Albert C. S. Chung,,,mmbia2008.txt
-2,2008,paper,Quantifying cortical surface asymmetry via logistic discriminant analysis,Moo K. Chung; Daniel J. Kelley; Kim M. Dalton; Richard J. Davidson,,,mmbia2008.txt
-2,2008,paper,Rotational flows for interpolation between sampled surfaces,Joshua H. Levy; Mark Foskey; Stephen M. Pizer,,,mmbia2008.txt
-2,2008,paper,Anisotropic Laplace-Beltrami eigenmaps: Bridging Reeb graphs and skeletons,Yonggang Shi; Rongjie Lai; Sheila Krishna; Nancy L. Sicotte; Ivo D. Dinov; Arthur W. Toga,,,mmbia2008.txt
-2,2008,paper,A large-to-fine-scale shape prior for probabilistic segmentations using a deformable m-rep,Xiaoxiao Liu; Ja-Yeon Jeong; Joshua H. Levy; Rohit R. Saboo; Edward L. Chaney; Stephen M. Pizer,,,mmbia2008.txt
-2,2008,paper,Stratified regularity measures with Jensen-Shannon divergence,Kazunori Okada; Senthil Periaswamy; Jinbo Bi,,,mmbia2008.txt
-2,2008,paper,IVUS tissue characterization with sub-class error-correcting output codes,Sergio Escalera; Oriol Pujol; Josepa Mauri; Petia Radeva,,,mmbia2008.txt
-2,2008,paper,Regional image similarity criteria based on the Kozachenko-Leonenko entropy estimator,Juan D. García-Arteaga; Jan Kybic,,,mmbia2008.txt
-2,2008,paper,Full orientation invariance and improved feature selectivity of 3D SIFT with application to medical image analysis,Stéphane Allaire; John J. Kim; Stephen L. Breen; David A. Jaffray; Vladimir Pekar,,,mmbia2008.txt
-2,2008,paper,Manifold learning for 4D CT reconstruction of the lung,Manfred Georg; Richard Souvenir; Andrew Hope; Robert Pless,,,mmbia2008.txt
-2,2008,paper,A kidney segmentation approach from DCE-MRI using level sets,Hossam El Din Hassan Abd El Munim; Aly A. Farag; William Miller; Mohamed Abou El-Ghar,,,mmbia2008.txt
-2,2008,paper,Automated characterization of bacteria in confocal microscope images,Felida Roa; Antonio Bravo; Alexis Valery,,,mmbia2008.txt
-2,2008,paper,On non-linear characterization of tissue abnormality by constructing disease manifolds,Nematollah Batmanghelich; Ragini Verma,,,mmbia2008.txt
-2,2008,paper,Estimation of acoustic impedance from multiple ultrasound images with application to spatial compounding,Christian Wachinger; Ramtin Shams; Nassir Navab,,,mmbia2008.txt
-2,2008,paper,CTREC: C-arm tracking and reconstruction using elliptic curves,Gouthami Chintalapani; Ameet K. Jain; David H. Burkhardt; Jerry L. Prince; Gabor Fichtinger,,,mmbia2008.txt
-3,2009,paper,TIMER: Tensor Image Morphing for Elastic Registration,Pew-Thian Yap; Guorong Wu; Hongtu Zhu; Weili Lin; Dinggang Shen,,,mmbia2009.txt
-3,2009,paper,An optimal control approach for deformable registration,Gabriel L. Hart; Christopher Zach; Marc Niethammer,,,mmbia2009.txt
-3,2009,paper,Image registration by minimization of Mapping Complexity,Andriy Myronenko; Xubo B. Song,,,mmbia2009.txt
-3,2009,paper,Automatic detection of body parts in x-ray images,Vincent Jeanne; Devrim Ünay; Vincent Jacquet,,,mmbia2009.txt
-3,2009,paper,Automatic Multiple Sclerosis detection based on integrated square estimation,Jundong Liu; Charles D. Smith; Hima Chebrolu,,,mmbia2009.txt
-3,2009,paper,Cortical enhanced tissue segmentation of neonatal brain MR images acquired by a dedicated phased array coil,Feng Shi; Pew-Thian Yap; Yong Fan; Jie-Zhi Cheng; Lawrence L. Wald; Guido Gerig; Weili Lin; Dinggang Shen,,,mmbia2009.txt
-3,2009,paper,Echocardiographic contour extraction with local and global priors through boosting and level sets,Ayse Betül Oktay; Yusuf Sinan Akgül,,,mmbia2009.txt
-3,2009,paper,Regularization of diffusion tensor field using coupled robust anisotropic diffusion filters,Songyuan Tang; Yong Fan; Hongtu Zhu; Pew-Thian Yap; Wei Gao; Weili Lin; Dinggang Shen,,,mmbia2009.txt
-3,2009,paper,Learning to segment using machine-learned penalized logistic models,Yong Yue; Hemant D. Tagare,,,mmbia2009.txt
-3,2009,paper,The shading zone problem in geodesic voting and its solutions for the segmentation of tree structures. Application to the segmentation of Microglia extensions,Youssef Rouchdy; Laurent D. Cohen,,,mmbia2009.txt
-3,2009,paper,Tunable tensor voting improves grouping of membrane-bound macromolecules,Leandro A. Loss; George Bebis; Bahram Parvin,,,mmbia2009.txt
-3,2009,paper,Automatic symmetry-integrated brain injury detection in MRI sequences,Yu Sun; Bir Bhanu; Shiv Bhanu,,,mmbia2009.txt
-3,2009,paper,Dense iterative contextual pixel classification using Kriging,Melanie Ganz; Marco Loog; Sami S. Brandt; Mads Nielsen,,,mmbia2009.txt
-3,2009,paper,3D segmentation of rodent brains using deformable models and variational methods,Shaoting Zhang; Jinghao Zhou; Xiaoxu Wang; Sukmoon Chang; Dimitris N. Metaxas; George J. Pappas; Foteini Delis; Nora D. Volkow; Gene-Jack Wang; Panayotis K. Thanos; Chandra Kambhamettu,,,mmbia2009.txt
-3,2009,paper,Accurate estimation of pulmonary nodule's growth rate in CT images with nonrigid registration and precise nodule detection and segmentation,Yuanjie Zheng; Chandra Kambhamettu; Thomas L. Bauer; Karl V. Steiner,,,mmbia2009.txt
-3,2009,paper,Distance guided selection of the best base classifier in an ensemble with application to cervigram image segmentation,Wei Wang; Xiaolei Huang,,,mmbia2009.txt
-3,2009,paper,Quasiconvex alignment of multimodal skin images for quantitative dermatology,Siddharth K. Madan; Kristin J. Dana; Oana G. Cula,,,mmbia2009.txt
-3,2009,paper,Non-rigid registration between histological and MR images of the prostate: A joint segmentation and registration framework,Yangming Ou; Dinggang Shen; Michael D. Feldman; John Tomaszewski; Christos Davatzikos,,,mmbia2009.txt
-3,2009,paper,Groupwise morphometric analysis based on morphological appearance manifold,Naixiang Lian; Christos Davatzikos,,,mmbia2009.txt
-3,2009,paper,"GPU-accelerated, gradient-free MI deformable registration for atlas-based MR brain image segmentation",Xiao Han; Lyndon S. Hibbard; Virgil Willcut,,,mmbia2009.txt
-3,2009,paper,Deformable tree models for 2D and 3D branching structures extraction,Julien Mille; Laurent D. Cohen,,,mmbia2009.txt
-3,2009,paper,Bicycle chain shape models,Stefan Sommer; Aditya Tatu; Chen Chen; D. R. Jurgensen; Marleen de Bruijne; Marco Loog; Mads Nielsen; François Lauze,,,mmbia2009.txt
-3,2009,paper,Automatic estimation of left ventricular dysfunction from echocardiogram videos,David Beymer; Tanveer F. Syeda-Mahmood; Arnon Amir; Fei Wang; Scott Adelman,,,mmbia2009.txt
-3,2009,paper,3-D reconstruction and measurement of microtubules from multiple angle-total internal reflection fluorescence microscopy,Qian Yang; Alexander Karpikov; Derek Toomre; James S. Duncan,,,mmbia2009.txt
-3,2009,paper,3D stochastic completion fields for fiber tractography,Parya Momayyez; Kaleem Siddiqi,,,mmbia2009.txt
-3,2009,paper,Tracking of cell populations to understand their spatio-temporal behavior in response to physical stimuli,David House; Matthew L. Walker; Zheng Wu; Joyce Y. Wong; Margrit Betke,,,mmbia2009.txt
-3,2009,paper,Robust estimation of stem cell lineages using local graph matching,Min Liu; Amit K. Roy-Chowdhury; G. Venugopala Reddy,,,mmbia2009.txt
-4,2010,paper,Topology-preserving STAPLE,John A. Bogovic; Pierre-Louis Bazin; Jerry L. Prince,,,mmbia2010.txt
-4,2010,paper,A supervised clustering approach for extracting predictive information from brain activation images,Vincent Michel; Evelyn Eger; Christine Keribin; Jean-Baptiste Poline; Bertrand Thirion,,,mmbia2010.txt
-4,2010,paper,Nonparametric hierarchical Bayesian model for functional brain parcellation,Danial Lashkari; Ramesh Sridharan; Ed Vul; Po-Jang Hsieh; Nancy Kanwisher; Polina Golland,,,mmbia2010.txt
-4,2010,paper,Structural image representation for image registration,Christian Wachinger; Nassir Navab,,,mmbia2010.txt
-4,2010,paper,An MRF-based statistical deformation model for morphological image analysis,Jesus J. Caban; Penny Rheingans; Terry S. Yoo,,,mmbia2010.txt
-4,2010,paper,An EM algorithm for brain tumor image registration: A tumor growth modeling based approach,Ali Gooya; George Biros; Christos Davatzikos,,,mmbia2010.txt
-4,2010,paper,Groupwise morphometric analysis based on high dimensional clustering,Dong Hye Ye; Kilian M. Pohl; Harold Litt; Christos Davatzikos,,,mmbia2010.txt
-4,2010,paper,Synthesis of stereoscopic views from monocular endoscopic videos,Jin Zhou; Qiang Zhang; Baoxin Li; Ananya Das,,,mmbia2010.txt
-4,2010,paper,Robust feature selection in resting-state fMRI connectivity based on population studies,Archana Venkataraman; Marek Kubicki; Carl-Fredrik Westin; Polina Golland,,,mmbia2010.txt
-4,2010,paper,Tracking of cell population from time lapse and end point confocal microscopy images with multiple hypothesis Kalman smoothing filters,Lee-Ling S. Ong; Marcelo H. Ang Jr.; H. Harry Asada,,,mmbia2010.txt
-4,2010,paper,Two-point correlation as a feature for histology images: Feature space structure and correlation updating,Lee Cooper; Joel H. Saltz; Raghu Machiraju; Kun Huang,,,mmbia2010.txt
-4,2010,paper,Local concept-based medical image retrieval with correlation-enhanced similarity matching based on global analysis,Md. Mahmudur Rahman; Sameer K. Antani; George R. Thoma,,,mmbia2010.txt
-4,2010,paper,Direction field diffusion on cortical surface via graph cuts,Gang Li; Lei Guo; Jingxin Nie; Kaiming Li; Tianming Liu,,,mmbia2010.txt
-4,2010,paper,Predicting the histology of colorectal lesions in a probabilistic framework,Roland Kwitt; Andreas Uhl; Michael Häfner; Alfred Gangl; Friedrich Wrba; Andreas Vécsei,,,mmbia2010.txt
-4,2010,paper,A mutual-information scale-space for image feature detection and feature-based classification of volumetric brain images,Matthew Toews; William M. Wells III,,,mmbia2010.txt
-4,2010,paper,Aligning endoluminal scene sequences in wireless capsule endoscopy,Michal Drozdzal; Laura Igual; Jordi Vitrià; Carolina Malagelada; Fernando Azpiroz; Petia Radeva,,,mmbia2010.txt
-4,2010,paper,Stability effects of finite difference methods on a mathematical tumor growth model,Parisa Mosayebi; Dana Cobzas; Martin Jägersand; Albert Murtha,,,mmbia2010.txt
-4,2010,paper,Constrained non-rigid registration using Lagrange multipliers for application in prostate radiotherapy,Chao Lu; Sudhakar Chelikani; Xenophon Papademetris; Lawrence H. Staib; James S. Duncan,,,mmbia2010.txt
-4,2010,paper,Learning high-dimensional image statistics for abnormality detection on medical images,Güray Erus; Evangelia I. Zacharaki; R. Nick Bryan; Christos Davatzikos,,,mmbia2010.txt
-4,2010,paper,Application of trace-norm and low-rank matrix decomposition for computational anatomy,Nematollah Batmanghelich; Ali Gooya; Stathis Kanterakis; Ben Taskar; Christos Davatzikos,,,mmbia2010.txt
-4,2010,paper,Graph-based tracking of the tongue contour in ultrasound sequences with adaptive temporal regularization,Lisa Tang; Ghassan Hamarneh,,,mmbia2010.txt
-4,2010,paper,Cardiac disease detection from echocardiogram using edge filtered scale-invariant motion features,Ritwik Kumar; Fei Wang; David Beymer; Tanveer F. Syeda-Mahmood,,,mmbia2010.txt
-4,2010,paper,Directional mean shift and its application for topology classification of local 3D structures,Mehran Kafai; Yiyi Miao; Kazunori Okada,,,mmbia2010.txt
-4,2010,paper,Vascular tree reconstruction by minimizing a physiological functional cost,Yifeng Jiang; Zhen W. Zhuang; Albert J. Sinusas; Xenophon Papademetris,,,mmbia2010.txt
-4,2010,paper,Radon-Like features and their application to connectomics,Ritwik Kumar; Amelio Vázquez Reina; Hanspeter Pfister,,,mmbia2010.txt
-4,2010,paper,Structural correspondence as a contour grouping problem,Elena Bernardis; Stella X. Yu,,,mmbia2010.txt
+2,2007,paper,Registration of anatomical images using geodesic paths of diffeomorphisms parameterized with stationary vector fields,Monica Hernandez; Matías N. Bossa; Salvador Olmos,,,mmbia2007.txt
+2,2007,paper,Robust Image Registration using Mixtures of t-distributions,Demetrios Gerogiannis; Christophoros Nikou; Aristidis Likas,,,mmbia2007.txt
+2,2007,paper,Rectified Surface Mosaics,Robert E. Carroll; Steven M. Seitz,,,mmbia2007.txt
+2,2007,paper,From Uncertainties to Statistical Model Building and Segmentation of the Left Ventricle,Maxime Taron; Nikos Paragios; Marie-Pierre Jolly,,,mmbia2007.txt
+2,2007,paper,3D Variational Brain Tumor Segmentation using a High Dimensional Feature Set,Dana Cobzas; Neil Birkbeck; Mark Schmidt; Martin Jägersand; Albert Murtha,,,mmbia2007.txt
+2,2007,paper,Using the Pn Potts model with learning methods to segment live cell images,Christopher Russell; Dimitris N. Metaxas; Christophe Restif; Philip H. S. Torr,,,mmbia2007.txt
+2,2007,paper,Implicit Meshing for Finite Element Methods using Levelsets,Théodore Papadopoulo; Sylvain Vallaghé,,,mmbia2007.txt
+2,2007,paper,Bilinear Models for Spatio-Temporal Point Distribution Analysis: Application to Extrapolation of Whole Heart Cardiac Dynamics,Corné Hoogendoorn; Federico Sukno; Sebastián Ordas; Alejandro F. Frangi,,,mmbia2007.txt
+2,2007,paper,A Novel Image Based Verification Method for Respiratory Motion Management in Radiation Therapy,Ali Khamene; Christian Schaller; Joachim Hornegger; Juan Carlos Celi; Barbara Ofstad; Eike Rietzel; X. Allen Li; An Tai; John E. Bayouth,,,mmbia2007.txt
+2,2007,paper,Nonrigid Intraoperative Cortical Surface Tracking Using Game Theory,Christine DeLorenzo; Xenophon Papademetris; Lawrence H. Staib; Kenneth P. Vives; Dennis D. Spencer; James S. Duncan,,,mmbia2007.txt
+2,2007,paper,Measuring Cortical Thickness Using An Image Domain Local Surface Model And Topology Preserving Segmentation,Sandhitsu R. Das; Brian B. Avants; Murray Grossman; James C. Gee,,,mmbia2007.txt
+2,2007,paper,Cortical Folding Development Study based on Over-Complete Spherical Wavelets,Peng Yu; B. T. Thomas Yeo; Patricia Ellen Grant; Bruce Fischl; Polina Golland,,,mmbia2007.txt
+2,2007,paper,Detecting Cortical Surface Regions in Structural MR Data,Biswajit Bose; John W. Fisher III; Bruce Fischl; Oliver Hinds; Eric Grimson,,,mmbia2007.txt
+2,2007,paper,3D Topology Preserving Flows for Viewpoint-Based Cortical Unfolding,Kelvin R. Rocha; Ganesh Sundaramoorthi; Anthony J. Yezzi,,,mmbia2007.txt
+2,2007,paper,Diffusion Tensor Estimation by Maximizing Rician Likelihood,Bennett A. Landman; Pierre-Louis Bazin; Jerry L. Prince,,,mmbia2007.txt
+2,2007,paper,Axon radius measurements in vivo from diffusion MRI: a feasibility study,Daniel C. Alexander,,,mmbia2007.txt
+2,2007,paper,Fast Invariant Riemannian DT-MRI Regularization,Yaniv Gur; Nir A. Sochen,,,mmbia2007.txt
+2,2007,paper,A Robust Algorithm for Fiber-Bundle Atlas Construction,Ulas Ziyan; Mert R. Sabuncu; Eric Grimson; Carl-Fredrik Westin,,,mmbia2007.txt
+2,2007,paper,A reliable skin mole localization scheme,Taeg Sang Cho; William T. Freeman; Hensin Tsao,,,mmbia2007.txt
+2,2007,paper,Curvature Estimation for Enhancement of Crossing Curves,Erik Franken; Remco Duits; Bart M. ter Haar Romeny,,,mmbia2007.txt
+2,2007,paper,Limited view CT reconstruction via constrained metric labeling,Vikas Singh; Petru M. Dinu; Lopamudra Mukherjee; Jinhui Xu; Kenneth R. Hoffmann,,,mmbia2007.txt
+2,2007,paper,Dense Multiscale Motion Extraction from Cardiac Cine MR Tagging using HARP Technology,Luc Florack; Hans C. van Assen; Avan Suinesiaputra,,,mmbia2007.txt
+2,2007,paper,A Variational Approach for Combined Segmentation and Estimation of Respiratory Motion in Temporal Image Sequences,Jan Ehrhardt; Alexander Schmidt-Richberg; Heinz Handels,,,mmbia2007.txt
+2,2007,paper,Motion Analysis of Endovascular Stent-Grafts by MDL Based Registration,Georg Langs; Nikos Paragios; Rene Donner; Pascal Desgranges; Alain Rahmouni; Hicham Kobeiter,,,mmbia2007.txt
+2,2007,paper,Lung Nodule Growth Analysis from 3D CT Data with a Coupled Segmentation and Registration Framework,Yuanjie Zheng; Karl V. Steiner; Thomas L. Bauer; Jingyi Yu; Dinggang Shen; Chandra Kambhamettu,,,mmbia2007.txt
+2,2007,paper,Coupling CRFs and Deformable Models for 3D Medical Image Segmentation,Gabriel Tsechpenakis; Jianhua Wang; Brandon Mayer; Dimitris N. Metaxas,,,mmbia2007.txt
+2,2007,paper,Region-Based Segmentation via Non-Rigid Template Matching,Kinda Anna Saddi; Christophe Chefd'Hotel; Mikaël Rousson; Farida Cheriet,,,mmbia2007.txt
+2,2007,paper,Spatially Varying Classification with Localization Certainty in Level Set Segmentation,Jenny Folkesson; Carl-Fredrik Westin,,,mmbia2007.txt
+2,2007,paper,Fuzzy classificationof brain MRI using a priori knowledge: weighted fuzzy C-means,Olivier Salvado; Pierrick Bourgeat; Oscar Acosta Tamayo; Maria A. Zuluaga; Sébastien Ourselin,,,mmbia2007.txt
+2,2007,paper,Finding a Closed Boundary by Growing Minimal Paths from a Single Point on 2D or 3D Images,Fethallah Benmansour; Stephane Bonneau; Laurent D. Cohen,,,mmbia2007.txt
+2,2007,paper,What Data to Co-register for Computing Atlases,B. T. Thomas Yeo; Mert R. Sabuncu; Hartmut Mohlberg; Katrin Amunts; Karl Zilles; Polina Golland; Bruce Fischl,,,mmbia2007.txt
+2,2007,paper,A Statistical Approach to Determine Symmetrical Solutions for the Registration of 3D Knee Implant Models to Sagittal Fluoroscopy Images,Jeroen Hermans; Johan Bellemans; Dirk Vandermeulen; Paul Suetens,,,mmbia2007.txt
+2,2007,paper,Multi-start Method with Prior Learning for Image Registration,Gang Song; Brian B. Avants; James C. Gee,,,mmbia2007.txt
+2,2007,paper,A Unified and Efficient Approach for Free-form Deformable Registration,Ali Khamene; Fred S. Azar; Loren Arthur Schwarz; Darko Zikic; Nassir Navab; Eike Rietzel,,,mmbia2007.txt
+2,2007,paper,Improved FFD B-Spline Image Registration,Nicholas J. Tustison; Brian B. Avants; James C. Gee,,,mmbia2007.txt
+2,2007,paper,Correspondence Establishment in Statistical Modeling of Shapes with Arbitrary Topology,Ekaterina Syrkina; Miguel Ángel González Ballester; Gábor Székely,,,mmbia2007.txt
+2,2007,paper,Type-Constrained Robust Fitting of Quadrics with Application to the 3D Morphological Characterization of Saddle-Shaped Articular Surfaces,Stéphane Allaire; Jean-José Jacq; Valérie Burdin; C. Couture,,,mmbia2007.txt
+2,2007,paper,Modeling Brain Anatomy with 3D Arrangements of Curves,Washington Mio; John Christopher Bowers; Monica K. Hurdal; Xiuwen Liu,,,mmbia2007.txt
+2,2007,paper,Diffusion Tensor Image Smoothing Using Efficient and Effective Anisotropic Filtering,Qing Xu; Adam W. Anderson; John C. Gore; Zhaohua Ding,,,mmbia2007.txt
+2,2007,paper,Diffusion Maps Segmentation of Magnetic Resonance Q-Ball Imaging,Demian Wassermann; Maxime Descoteaux; Rachid Deriche,,,mmbia2007.txt
+2,2007,paper,Locally-Constrained Region-Based Methods for DW-MRI Segmentation,John Melonakos; Marc Niethammer; Vandana Mohan; Marek Kubicki; James V. Miller; Allen R. Tannenbaum,,,mmbia2007.txt
+2,2007,paper,Exploiting peak anisotropy for tracking through complex structures,Kiran K. Seunarine; Philip A. Cook; Matt G. Hall; Karl V. Embleton; Geoffrey J. M. Parker; Daniel C. Alexander,,,mmbia2007.txt
+2,2007,paper,Structure-Specific Statistical Mapping of White Matter Tracts using the Continuous Medial Representation,Paul A. Yushkevich; Hui Zhang; Tony J. Simon; James C. Gee,,,mmbia2007.txt
+2,2007,paper,Modeling the Marginal Distributions of Complex Wavelet Coefficient Magnitudes for the Classification of Zoom-Endoscopy Images,Roland Kwitt; Andreas Uhl,,,mmbia2007.txt
+2,2007,paper,On Detecting Subtle Pathology via Tissue Clustering of Multi-parametric Data using Affinity Propagation,Ragini Verma; Peng Wang,,,mmbia2007.txt
+2,2007,paper,Detection of Complex Vascular Structures using Polar Neighborhood Intensity Profile,Xiaoning Qian; Matthew P. Brennan; Donald P. Dione; Lawrence W. Dobrucki,,,mmbia2007.txt
+2,2007,paper,Optimization Algorithms for Labeling Brain Sulci Based on Graph Matching,Faguo Yang; Frithjof Kruggel,,,mmbia2007.txt
+2,2007,paper,A Tool for Topographic Analysis of Electrode Contacts in Human Cortical Stimulation,Jean-Marie Favreau; Simone Hemm; Christophe Nuti; Jérôme Coste; Vincent Barra; Jean-Jacques Lemaire,,,mmbia2007.txt
+2,2007,paper,Can Born Approximate the Unborn? A New Validity Criterion for the Born Approximation in Microscopic Imaging,Sigal Trattner; Micha Feigin; Hayit Greenspan; Nir A. Sochen,,,mmbia2007.txt
+2,2007,paper,Efficient Computation of the Inverse Gradient on Irregular Domains,Gunnar Farnebäck; Joakim Rydell; Tino Ebbers; Mats T. Andersson; Hans Knutsson,,,mmbia2007.txt
+3,2008,paper,Asymmetric and symmetric unbiased image registration: Statistical assessment of performance,Igor Yanovsky; Paul M. Thompson; Stanley J. Osher; Alex D. Leow,,,mmbia2008.txt
+3,2008,paper,Revisiting overlap invariance in medical image alignment,Nathan D. Cahill; Julia A. Schnabel; J. Alison Noble; David J. Hawkes,,,mmbia2008.txt
+3,2008,paper,A stable optic-flow based method for tracking colonoscopy images,Jianfei Liu; Kalpathi R. Subramanian; Terry S. Yoo; Robert Van Uitert,,,mmbia2008.txt
+3,2008,paper,Multi-fiber reconstruction from DW-MRI using a continuous mixture of von Mises-Fisher distributions,Ritwik Kumar; Angelos Barmpoutis; Baba C. Vemuri; Paul R. Carney; Thomas H. Mareci,,,mmbia2008.txt
+3,2008,paper,Multivariate analysis of thalamo-cortical connectivity loss in TBI,Jeffrey T. Duda; Brian B. Avants; Junghoon Kim; Hui Zhang; Sunil Patel; John Whyte; James C. Gee,,,mmbia2008.txt
+3,2008,paper,Robust regularization for the estimation of intra-voxel axon fiber orientations,Alonso Ramirez-Manzanares; Hui Zhang; Mariano Rivera; James C. Gee,,,mmbia2008.txt
+3,2008,paper,Geometric modeling of tubular structures,Mehmet Akif Gülsün; Hüseyin Tek,,,mmbia2008.txt
+3,2008,paper,Neighbor-constrained active contours without edges,Hongda Mao; Huafeng Liu; Pengcheng Shi,,,mmbia2008.txt
+3,2008,paper,Statistical shape modelling: How many modes should be retained?,Lin Mei; Michael Figl; Daniel Rueckert; Ara Darzi; Philip J. Edwards,,,mmbia2008.txt
+3,2008,paper,"Sticky vector fields, and other geometric measures on diffusion tensor images",Laura Astola; Luc Florack,,,mmbia2008.txt
+3,2008,paper,Classification trees for fast segmentation of DTI brain fiber tracts,Gali Zimmerman-Moreno; Arnaldo Mayer; Hayit Greenspan,,,mmbia2008.txt
+3,2008,paper,Localized statistics for DW-MRI fiber bundle segmentation,Shawn Lankton; John Melonakos; James G. Malcolm; Samuel Dambreville; Allen R. Tannenbaum,,,mmbia2008.txt
+3,2008,paper,Dealing with uncertainty in the principal directions of tensors,Maxime Boucher; Alan C. Evans,,,mmbia2008.txt
+3,2008,paper,Two-tensor streamline tractography through white matter intra-voxel fiber crossings: Assessed by fMRI,Arish A. Qazi; Gordon L. Kindlmann; Lauren O'Donnell; Sharon Peled; Alireza Radmanesh; Stephen Whalen; Alexandra J. Golby; Carl-Fredrik Westin,,,mmbia2008.txt
+3,2008,paper,A ray tracing method for geodesic based tractography in diffusion tensor images,Neda Sepasian; Anna Vilanova; Luc Florack; Bart M. ter Haar Romeny,,,mmbia2008.txt
+3,2008,paper,Modeling of anatomical information in clustering of white matter fiber trajectories using Dirichlet distribution,Mahnaz Maddah; Lilla Zöllei; Eric Grimson; William M. Wells III,,,mmbia2008.txt
+3,2008,paper,A statistical framework for the registration of 3D knee implant components to single-plane X-ray images,Jeroen Hermans; Johan Bellemans; Frederik Maes; Dirk Vandermeulen; Paul Suetens,,,mmbia2008.txt
+3,2008,paper,Algorithms for computing the group exponential of diffeomorphisms: Performance evaluation,Matías N. Bossa; Ernesto Zacur; Salvador Olmos,,,mmbia2008.txt
+3,2008,paper,Learning-based deformation estimation for fast non-rigid registration,Min-Jeong Kim; Myoung-Hee Kim; Dinggang Shen,,,mmbia2008.txt
+3,2008,paper,Integrated segmentation and motion analysis of cardiac MR images using a subject-specific dynamical model,Yun Zhu; Xenophon Papademetris; Albert J. Sinusas; James S. Duncan,,,mmbia2008.txt
+3,2008,paper,Exploiting spatio-temporal information for view recognition in cardiac echo videos,David Beymer; Tanveer F. Syeda-Mahmood; Fei Wang,,,mmbia2008.txt
+3,2008,paper,Learning-based analysis of emotional impairments in schizophrenia,Peng Wang; Christian Köhler; Elizabeth Martin; Neal Stolar; Ragini Verma,,,mmbia2008.txt
+3,2008,paper,Circular generalized cylinder fitting for 3D reconstruction in endoscopic imaging based on MRF,Jin Zhou; Ananya Das; Feng Li; Baoxin Li,,,mmbia2008.txt
+3,2008,paper,Multivariate nonlinear mixed model to analyze longitudinal image data: MRI study of early brain development,Shun Xu; Martin Styner; John H. Gilmore; Joseph Piven; Guido Gerig,,,mmbia2008.txt
+3,2008,paper,Variational shape detection in microscope images based on joint shape and image feature statistics,Matthias Fuchs; Samuel Gerber,,,mmbia2008.txt
+3,2008,paper,A multiple geometric deformable model framework for homeomorphic 3D medical image segmentation,Xian Fan; Pierre-Louis Bazin; John A. Bogovic; Ying Bai; Jerry L. Prince,,,mmbia2008.txt
+3,2008,paper,Image segmentation using an efficient rotationally invariant 3D region-based hidden Markov model,Albert Huang; Rafeef Abugharbieh; Roger C. Tam,,,mmbia2008.txt
+3,2008,paper,Principal curves to extract vessels in 3D angiograms,Wilbur C. K. Wong; Albert C. S. Chung,,,mmbia2008.txt
+3,2008,paper,Quantifying cortical surface asymmetry via logistic discriminant analysis,Moo K. Chung; Daniel J. Kelley; Kim M. Dalton; Richard J. Davidson,,,mmbia2008.txt
+3,2008,paper,Rotational flows for interpolation between sampled surfaces,Joshua H. Levy; Mark Foskey; Stephen M. Pizer,,,mmbia2008.txt
+3,2008,paper,Anisotropic Laplace-Beltrami eigenmaps: Bridging Reeb graphs and skeletons,Yonggang Shi; Rongjie Lai; Sheila Krishna; Nancy L. Sicotte; Ivo D. Dinov; Arthur W. Toga,,,mmbia2008.txt
+3,2008,paper,A large-to-fine-scale shape prior for probabilistic segmentations using a deformable m-rep,Xiaoxiao Liu; Ja-Yeon Jeong; Joshua H. Levy; Rohit R. Saboo; Edward L. Chaney; Stephen M. Pizer,,,mmbia2008.txt
+3,2008,paper,Stratified regularity measures with Jensen-Shannon divergence,Kazunori Okada; Senthil Periaswamy; Jinbo Bi,,,mmbia2008.txt
+3,2008,paper,IVUS tissue characterization with sub-class error-correcting output codes,Sergio Escalera; Oriol Pujol; Josepa Mauri; Petia Radeva,,,mmbia2008.txt
+3,2008,paper,Regional image similarity criteria based on the Kozachenko-Leonenko entropy estimator,Juan D. García-Arteaga; Jan Kybic,,,mmbia2008.txt
+3,2008,paper,Full orientation invariance and improved feature selectivity of 3D SIFT with application to medical image analysis,Stéphane Allaire; John J. Kim; Stephen L. Breen; David A. Jaffray; Vladimir Pekar,,,mmbia2008.txt
+3,2008,paper,Manifold learning for 4D CT reconstruction of the lung,Manfred Georg; Richard Souvenir; Andrew Hope; Robert Pless,,,mmbia2008.txt
+3,2008,paper,A kidney segmentation approach from DCE-MRI using level sets,Hossam El Din Hassan Abd El Munim; Aly A. Farag; William Miller; Mohamed Abou El-Ghar,,,mmbia2008.txt
+3,2008,paper,Automated characterization of bacteria in confocal microscope images,Felida Roa; Antonio Bravo; Alexis Valery,,,mmbia2008.txt
+3,2008,paper,On non-linear characterization of tissue abnormality by constructing disease manifolds,Nematollah Batmanghelich; Ragini Verma,,,mmbia2008.txt
+3,2008,paper,Estimation of acoustic impedance from multiple ultrasound images with application to spatial compounding,Christian Wachinger; Ramtin Shams; Nassir Navab,,,mmbia2008.txt
+3,2008,paper,CTREC: C-arm tracking and reconstruction using elliptic curves,Gouthami Chintalapani; Ameet K. Jain; David H. Burkhardt; Jerry L. Prince; Gabor Fichtinger,,,mmbia2008.txt
+4,2009,paper,TIMER: Tensor Image Morphing for Elastic Registration,Pew-Thian Yap; Guorong Wu; Hongtu Zhu; Weili Lin; Dinggang Shen,,,mmbia2009.txt
+4,2009,paper,An optimal control approach for deformable registration,Gabriel L. Hart; Christopher Zach; Marc Niethammer,,,mmbia2009.txt
+4,2009,paper,Image registration by minimization of Mapping Complexity,Andriy Myronenko; Xubo B. Song,,,mmbia2009.txt
+4,2009,paper,Automatic detection of body parts in x-ray images,Vincent Jeanne; Devrim Ünay; Vincent Jacquet,,,mmbia2009.txt
+4,2009,paper,Automatic Multiple Sclerosis detection based on integrated square estimation,Jundong Liu; Charles D. Smith; Hima Chebrolu,,,mmbia2009.txt
+4,2009,paper,Cortical enhanced tissue segmentation of neonatal brain MR images acquired by a dedicated phased array coil,Feng Shi; Pew-Thian Yap; Yong Fan; Jie-Zhi Cheng; Lawrence L. Wald; Guido Gerig; Weili Lin; Dinggang Shen,,,mmbia2009.txt
+4,2009,paper,Echocardiographic contour extraction with local and global priors through boosting and level sets,Ayse Betül Oktay; Yusuf Sinan Akgül,,,mmbia2009.txt
+4,2009,paper,Regularization of diffusion tensor field using coupled robust anisotropic diffusion filters,Songyuan Tang; Yong Fan; Hongtu Zhu; Pew-Thian Yap; Wei Gao; Weili Lin; Dinggang Shen,,,mmbia2009.txt
+4,2009,paper,Learning to segment using machine-learned penalized logistic models,Yong Yue; Hemant D. Tagare,,,mmbia2009.txt
+4,2009,paper,The shading zone problem in geodesic voting and its solutions for the segmentation of tree structures. Application to the segmentation of Microglia extensions,Youssef Rouchdy; Laurent D. Cohen,,,mmbia2009.txt
+4,2009,paper,Tunable tensor voting improves grouping of membrane-bound macromolecules,Leandro A. Loss; George Bebis; Bahram Parvin,,,mmbia2009.txt
+4,2009,paper,Automatic symmetry-integrated brain injury detection in MRI sequences,Yu Sun; Bir Bhanu; Shiv Bhanu,,,mmbia2009.txt
+4,2009,paper,Dense iterative contextual pixel classification using Kriging,Melanie Ganz; Marco Loog; Sami S. Brandt; Mads Nielsen,,,mmbia2009.txt
+4,2009,paper,3D segmentation of rodent brains using deformable models and variational methods,Shaoting Zhang; Jinghao Zhou; Xiaoxu Wang; Sukmoon Chang; Dimitris N. Metaxas; George J. Pappas; Foteini Delis; Nora D. Volkow; Gene-Jack Wang; Panayotis K. Thanos; Chandra Kambhamettu,,,mmbia2009.txt
+4,2009,paper,Accurate estimation of pulmonary nodule's growth rate in CT images with nonrigid registration and precise nodule detection and segmentation,Yuanjie Zheng; Chandra Kambhamettu; Thomas L. Bauer; Karl V. Steiner,,,mmbia2009.txt
+4,2009,paper,Distance guided selection of the best base classifier in an ensemble with application to cervigram image segmentation,Wei Wang; Xiaolei Huang,,,mmbia2009.txt
+4,2009,paper,Quasiconvex alignment of multimodal skin images for quantitative dermatology,Siddharth K. Madan; Kristin J. Dana; Oana G. Cula,,,mmbia2009.txt
+4,2009,paper,Non-rigid registration between histological and MR images of the prostate: A joint segmentation and registration framework,Yangming Ou; Dinggang Shen; Michael D. Feldman; John Tomaszewski; Christos Davatzikos,,,mmbia2009.txt
+4,2009,paper,Groupwise morphometric analysis based on morphological appearance manifold,Naixiang Lian; Christos Davatzikos,,,mmbia2009.txt
+4,2009,paper,"GPU-accelerated, gradient-free MI deformable registration for atlas-based MR brain image segmentation",Xiao Han; Lyndon S. Hibbard; Virgil Willcut,,,mmbia2009.txt
+4,2009,paper,Deformable tree models for 2D and 3D branching structures extraction,Julien Mille; Laurent D. Cohen,,,mmbia2009.txt
+4,2009,paper,Bicycle chain shape models,Stefan Sommer; Aditya Tatu; Chen Chen; D. R. Jurgensen; Marleen de Bruijne; Marco Loog; Mads Nielsen; François Lauze,,,mmbia2009.txt
+4,2009,paper,Automatic estimation of left ventricular dysfunction from echocardiogram videos,David Beymer; Tanveer F. Syeda-Mahmood; Arnon Amir; Fei Wang; Scott Adelman,,,mmbia2009.txt
+4,2009,paper,3-D reconstruction and measurement of microtubules from multiple angle-total internal reflection fluorescence microscopy,Qian Yang; Alexander Karpikov; Derek Toomre; James S. Duncan,,,mmbia2009.txt
+4,2009,paper,3D stochastic completion fields for fiber tractography,Parya Momayyez; Kaleem Siddiqi,,,mmbia2009.txt
+4,2009,paper,Tracking of cell populations to understand their spatio-temporal behavior in response to physical stimuli,David House; Matthew L. Walker; Zheng Wu; Joyce Y. Wong; Margrit Betke,,,mmbia2009.txt
+4,2009,paper,Robust estimation of stem cell lineages using local graph matching,Min Liu; Amit K. Roy-Chowdhury; G. Venugopala Reddy,,,mmbia2009.txt
+5,2010,paper,Topology-preserving STAPLE,John A. Bogovic; Pierre-Louis Bazin; Jerry L. Prince,,,mmbia2010.txt
+5,2010,paper,A supervised clustering approach for extracting predictive information from brain activation images,Vincent Michel; Evelyn Eger; Christine Keribin; Jean-Baptiste Poline; Bertrand Thirion,,,mmbia2010.txt
+5,2010,paper,Nonparametric hierarchical Bayesian model for functional brain parcellation,Danial Lashkari; Ramesh Sridharan; Ed Vul; Po-Jang Hsieh; Nancy Kanwisher; Polina Golland,,,mmbia2010.txt
+5,2010,paper,Structural image representation for image registration,Christian Wachinger; Nassir Navab,,,mmbia2010.txt
+5,2010,paper,An MRF-based statistical deformation model for morphological image analysis,Jesus J. Caban; Penny Rheingans; Terry S. Yoo,,,mmbia2010.txt
+5,2010,paper,An EM algorithm for brain tumor image registration: A tumor growth modeling based approach,Ali Gooya; George Biros; Christos Davatzikos,,,mmbia2010.txt
+5,2010,paper,Groupwise morphometric analysis based on high dimensional clustering,Dong Hye Ye; Kilian M. Pohl; Harold Litt; Christos Davatzikos,,,mmbia2010.txt
+5,2010,paper,Synthesis of stereoscopic views from monocular endoscopic videos,Jin Zhou; Qiang Zhang; Baoxin Li; Ananya Das,,,mmbia2010.txt
+5,2010,paper,Robust feature selection in resting-state fMRI connectivity based on population studies,Archana Venkataraman; Marek Kubicki; Carl-Fredrik Westin; Polina Golland,,,mmbia2010.txt
+5,2010,paper,Tracking of cell population from time lapse and end point confocal microscopy images with multiple hypothesis Kalman smoothing filters,Lee-Ling S. Ong; Marcelo H. Ang Jr.; H. Harry Asada,,,mmbia2010.txt
+5,2010,paper,Two-point correlation as a feature for histology images: Feature space structure and correlation updating,Lee Cooper; Joel H. Saltz; Raghu Machiraju; Kun Huang,,,mmbia2010.txt
+5,2010,paper,Local concept-based medical image retrieval with correlation-enhanced similarity matching based on global analysis,Md. Mahmudur Rahman; Sameer K. Antani; George R. Thoma,,,mmbia2010.txt
+5,2010,paper,Direction field diffusion on cortical surface via graph cuts,Gang Li; Lei Guo; Jingxin Nie; Kaiming Li; Tianming Liu,,,mmbia2010.txt
+5,2010,paper,Predicting the histology of colorectal lesions in a probabilistic framework,Roland Kwitt; Andreas Uhl; Michael Häfner; Alfred Gangl; Friedrich Wrba; Andreas Vécsei,,,mmbia2010.txt
+5,2010,paper,A mutual-information scale-space for image feature detection and feature-based classification of volumetric brain images,Matthew Toews; William M. Wells III,,,mmbia2010.txt
+5,2010,paper,Aligning endoluminal scene sequences in wireless capsule endoscopy,Michal Drozdzal; Laura Igual; Jordi Vitrià; Carolina Malagelada; Fernando Azpiroz; Petia Radeva,,,mmbia2010.txt
+5,2010,paper,Stability effects of finite difference methods on a mathematical tumor growth model,Parisa Mosayebi; Dana Cobzas; Martin Jägersand; Albert Murtha,,,mmbia2010.txt
+5,2010,paper,Constrained non-rigid registration using Lagrange multipliers for application in prostate radiotherapy,Chao Lu; Sudhakar Chelikani; Xenophon Papademetris; Lawrence H. Staib; James S. Duncan,,,mmbia2010.txt
+5,2010,paper,Learning high-dimensional image statistics for abnormality detection on medical images,Güray Erus; Evangelia I. Zacharaki; R. Nick Bryan; Christos Davatzikos,,,mmbia2010.txt
+5,2010,paper,Application of trace-norm and low-rank matrix decomposition for computational anatomy,Nematollah Batmanghelich; Ali Gooya; Stathis Kanterakis; Ben Taskar; Christos Davatzikos,,,mmbia2010.txt
+5,2010,paper,Graph-based tracking of the tongue contour in ultrasound sequences with adaptive temporal regularization,Lisa Tang; Ghassan Hamarneh,,,mmbia2010.txt
+5,2010,paper,Cardiac disease detection from echocardiogram using edge filtered scale-invariant motion features,Ritwik Kumar; Fei Wang; David Beymer; Tanveer F. Syeda-Mahmood,,,mmbia2010.txt
+5,2010,paper,Directional mean shift and its application for topology classification of local 3D structures,Mehran Kafai; Yiyi Miao; Kazunori Okada,,,mmbia2010.txt
+5,2010,paper,Vascular tree reconstruction by minimizing a physiological functional cost,Yifeng Jiang; Zhen W. Zhuang; Albert J. Sinusas; Xenophon Papademetris,,,mmbia2010.txt
+5,2010,paper,Radon-Like features and their application to connectomics,Ritwik Kumar; Amelio Vázquez Reina; Hanspeter Pfister,,,mmbia2010.txt
+5,2010,paper,Structural correspondence as a contour grouping problem,Elena Bernardis; Stella X. Yu,,,mmbia2010.txt

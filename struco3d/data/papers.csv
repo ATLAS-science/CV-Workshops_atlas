@@ -1,6 +1,9 @@
 edition,year,kind,title,people,session,track,programme
-1,2023,paper,Octree Transformer: Autoregressive 3D Shape Generation on Hierarchically Structured Sequences,Moritz Ibing; Gregor Kobsik; Leif Kobbelt,,,struco3d2023.txt
-1,2023,paper,3DSSR: 3D Subscene Retrieval,Reza Asad; Manolis Savva,,,struco3d2023.txt
-1,2023,paper,Attention-based Part Assembly for 3D Volumetric Shape Modeling,Chengzhi Wu; Junwei Zheng; Julius Pfrommer; Jürgen Beyerer,,,struco3d2023.txt
-1,2023,paper,SepicNet: Sharp Edges Recovery by Parametric Inference of Curves in 3D Shapes,Kseniya Cherenkova; Elona Dupont; Anis Kacem; Ilya Arzhannikov; Gleb Gusev; Djamila Aouada,,,struco3d2023.txt
-1,2023,paper,IPD-Net: SO(3) Invariant Primitive Decompositional Network for 3D Point Clouds,Ramesh Ashok Tabib; Nitishkumar Upasi; Tejas Anvekar; Dikshit Hegde; Uma Mudenagudi,,,struco3d2023.txt
+1,2021,paper,3D Scene Angles using UL Decomposition of Planar Homography,Pinak Paliwal; Vikas Paliwal,,,struco3d2021.txt
+1,2021,paper,MRGAN: Multi-Rooted 3D Shape Representation Learning with Unsupervised Part Disentanglement,Rinon Gal; Amit Bermano; Hao Zhang; Daniel Cohen-Or,,,struco3d2021.txt
+1,2021,paper,ABD-Net: Attention Based Decomposition Network for 3D Point Cloud Decomposition,Siddharth Katageri; Shashidhar Veerappa Kudari; Akshaykumar Gunari; Ramesh Ashok Tabib; Uma Mudenagudi,,,struco3d2021.txt
+2,2023,paper,Octree Transformer: Autoregressive 3D Shape Generation on Hierarchically Structured Sequences,Moritz Ibing; Gregor Kobsik; Leif Kobbelt,,,struco3d2023.txt
+2,2023,paper,3DSSR: 3D Subscene Retrieval,Reza Asad; Manolis Savva,,,struco3d2023.txt
+2,2023,paper,Attention-based Part Assembly for 3D Volumetric Shape Modeling,Chengzhi Wu; Junwei Zheng; Julius Pfrommer; Jürgen Beyerer,,,struco3d2023.txt
+2,2023,paper,SepicNet: Sharp Edges Recovery by Parametric Inference of Curves in 3D Shapes,Kseniya Cherenkova; Elona Dupont; Anis Kacem; Ilya Arzhannikov; Gleb Gusev; Djamila Aouada,,,struco3d2023.txt
+2,2023,paper,IPD-Net: SO(3) Invariant Primitive Decompositional Network for 3D Point Clouds,Ramesh Ashok Tabib; Nitishkumar Upasi; Tejas Anvekar; Dikshit Hegde; Uma Mudenagudi,,,struco3d2023.txt

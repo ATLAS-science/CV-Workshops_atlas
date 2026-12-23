@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2017,
+   "dates": "October 22-29, 2017",
+   "place": "Venice, Italy",
+   "web": "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W30",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2018,
    "dates": "September 8-14, 2018",
    "place": "Munich, Germany",
@@ -20,7 +29,7 @@
    "host": "eccv"
   },
   {
-   "n": 2,
+   "n": 3,
    "year": 2019,
    "dates": "June 16-20, 2019",
    "place": "Long Beach, CA, USA",
@@ -29,7 +38,7 @@
    "host": "cvpr"
   },
   {
-   "n": 3,
+   "n": 4,
    "year": 2020,
    "dates": "August 23-28, 2020",
    "place": "online (planned in Glasgow, UK)",
@@ -162,6 +171,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:toon-goedeme-dblpbdxbadc",
+   "name": "Toon Goedemé",
+   "aliases": [],
+   "dblp": [
+    "13/1032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:arne-schumann-dblpbbjxiegb",
    "name": "Arne Schumann",
    "aliases": [],
@@ -258,11 +279,35 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:toon-goedeme-dblpbdxbadc",
-   "name": "Toon Goedemé",
+   "id": "name:ahu-ozturk-dblpcbdxeaih",
+   "name": "Ahu Ozturk",
    "aliases": [],
    "dblp": [
-    "13/1032"
+    "213/4087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alina-marcu-dblpbiaxfghf",
+   "name": "Alina Marcu",
+   "aliases": [],
+   "dblp": [
+    "180/5675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aykut-erdem-dblpaexbidc",
+   "name": "Aykut Erdem",
+   "aliases": [],
+   "dblp": [
+    "04/1832"
    ],
    "orcid": "",
    "affiliations": [],
@@ -332,6 +377,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:dragos-costea-dblpbiaxfgee",
+   "name": "Dragos Costea",
+   "aliases": [],
+   "dblp": [
+    "180/5644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emil-slusanschi-dblpgbxdabf",
+   "name": "Emil Slusanschi",
+   "aliases": [],
+   "dblp": [
+    "61/3015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erkut-erdem-dblphjxgfgj",
+   "name": "Erkut Erdem",
+   "aliases": [],
+   "dblp": [
+    "79/6569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:gennaro-vessio-dblpbfbxfica",
    "name": "Gennaro Vessio",
    "aliases": [],
@@ -349,6 +430,18 @@
    "aliases": [],
    "dblp": [
     "94/398"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hazal-lezki-dblpcbdxebef",
+   "name": "Hazal Lezki",
+   "aliases": [],
+   "dblp": [
+    "213/4145"
    ],
    "orcid": "",
    "affiliations": [],
@@ -392,6 +485,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:k-berker-logoglu-dblpeexbaebb",
+   "name": "K. Berker Logoglu",
+   "aliases": [],
+   "dblp": [
+    "44/10411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:marco-cianciotta-dblpchgxeahd",
    "name": "Marco Cianciotta",
    "aliases": [],
@@ -404,11 +509,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:marius-leordeanu-dblpcbxfjif",
+   "name": "Marius Leordeanu",
+   "aliases": [],
+   "dblp": [
+    "21/5985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:matthias-muller-dblpbgjxegigyb",
    "name": "Matthias Müller",
    "aliases": [],
    "dblp": [
     "169/4686-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehmet-kerim-yucel-dblpccaxeche",
+   "name": "Mehmet Kerim Yucel",
+   "aliases": [],
+   "dblp": [
+    "220/4274"
    ],
    "orcid": "",
    "affiliations": [],
@@ -572,18 +701,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ahu-ozturk-dblpcbdxeaih",
-   "name": "Ahu Ozturk",
-   "aliases": [],
-   "dblp": [
-    "213/4087"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:akshaya-ramaswamy-dblpcbbxeacg",
    "name": "Akshaya Ramaswamy",
    "aliases": [],
@@ -601,6 +718,18 @@
    "aliases": [],
    "dblp": [
     "274/1332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aleksandr-y-aravkin-dblpifxbafeb",
+   "name": "Aleksandr Y. Aravkin",
+   "aliases": [],
+   "dblp": [
+    "85/10541"
    ],
    "orcid": "",
    "affiliations": [],
@@ -632,11 +761,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alina-marcu-dblpbiaxfghf",
-   "name": "Alina Marcu",
+   "id": "name:alper-kucukkomurler-dblpcbdxeajc",
+   "name": "Alper Kucukkomurler",
    "aliases": [],
    "dblp": [
-    "180/5675"
+    "213/4092"
    ],
    "orcid": "",
    "affiliations": [],
@@ -716,18 +845,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:aykut-erdem-dblpaexbidc",
-   "name": "Aykut Erdem",
-   "aliases": [],
-   "dblp": [
-    "04/1832"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:ayush-jain-dblpbdbxgcid",
    "name": "Ayush Jain",
    "aliases": [],
@@ -745,6 +862,18 @@
    "aliases": [],
    "dblp": [
     "282/1833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:batuhan-karagoz-dblpbcjxbdhj",
+   "name": "Batuhan Karagöz",
+   "aliases": [],
+   "dblp": [
+    "129/1379"
    ],
    "orcid": "",
    "affiliations": [],
@@ -829,6 +958,18 @@
    "aliases": [],
    "dblp": [
     "51/5110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bruno-volckaert-dblpfgxdfef",
+   "name": "Bruno Volckaert",
+   "aliases": [],
+   "dblp": [
+    "56/3545"
    ],
    "orcid": "",
    "affiliations": [],
@@ -925,6 +1066,18 @@
    "aliases": [],
    "dblp": [
     "95/9663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chung-ching-lin-dblpdhxigbg",
+   "name": "Chung-Ching Lin",
+   "aliases": [],
+   "dblp": [
+    "37/8616"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1040,47 +1193,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:dragos-costea-dblpbiaxfgee",
-   "name": "Dragos Costea",
-   "aliases": [],
-   "dblp": [
-    "180/5644"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:duo-xu-dblpffxbhbfyh",
    "name": "Duo Xu",
    "aliases": [],
    "dblp": [
     "55/1715-7"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:emil-slusanschi-dblpgbxdabf",
-   "name": "Emil Slusanschi",
-   "aliases": [],
-   "dblp": [
-    "61/3015"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:erkut-erdem-dblphjxgfgj",
-   "name": "Erkut Erdem",
-   "aliases": [],
-   "dblp": [
-    "79/6569"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1117,6 +1234,18 @@
    "aliases": [],
    "dblp": [
     "46/7666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filip-de-turck-dblpdaxiii",
+   "name": "Filip De Turck",
+   "aliases": [],
+   "dblp": [
+    "30/888"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1292,11 +1421,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:hazal-lezki-dblpcbdxebef",
-   "name": "Hazal Lezki",
+   "id": "name:helene-roggeman-dblpcbdxebfe",
+   "name": "Helene Roggeman",
    "aliases": [],
    "dblp": [
-    "213/4145"
+    "213/4154"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1580,6 +1709,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:julien-marzat-dblpbcgxhebe",
+   "name": "Julien Marzat",
+   "aliases": [],
+   "dblp": [
+    "126/7414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jun-yu-dblpfaxfhfe",
    "name": "Jun Yu",
    "aliases": [],
@@ -1616,18 +1757,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:k-berker-logoglu-dblpeexbaebb",
-   "name": "K. Berker Logoglu",
-   "aliases": [],
-   "dblp": [
-    "44/10411"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:kannappan-palaniappan-dblpcbxhaa",
    "name": "Kannappan Palaniappan",
    "aliases": [],
@@ -1645,6 +1774,30 @@
    "aliases": [],
    "dblp": [
     "282/2130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karim-amer-dblpcbdxdjjg",
+   "name": "Karim Amer",
+   "aliases": [],
+   "dblp": [
+    "213/3996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karthikeyan-natesan-ramamurthy-dblpfixhiaa",
+   "name": "Karthikeyan Natesan Ramamurthy",
+   "aliases": [],
+   "dblp": [
+    "58/7800"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1832,11 +1985,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:marc-van-droogenbroeck-dblpidxehda",
-   "name": "Marc Van Droogenbroeck",
+   "id": "name:mahmoud-shaker-dblphjxhfdf",
+   "name": "Mahmoud Shaker",
    "aliases": [],
    "dblp": [
-    "83/4730"
+    "79/7535"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1844,11 +1997,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:marius-leordeanu-dblpcbxfjif",
-   "name": "Marius Leordeanu",
+   "id": "name:marc-van-droogenbroeck-dblpidxehda",
+   "name": "Marc Van Droogenbroeck",
    "aliases": [],
    "dblp": [
-    "21/5985"
+    "83/4730"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1880,11 +2033,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:mehmet-kerim-yucel-dblpccaxeche",
-   "name": "Mehmet Kerim Yucel",
+   "id": "name:maxime-derome-dblpbgaxhccj",
+   "name": "Maxime Derome",
    "aliases": [],
    "dblp": [
-    "220/4274"
+    "160/7229"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1976,6 +2129,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mohamed-elhelw-dblpbhxiccb",
+   "name": "Mohamed ElHelw",
+   "aliases": [],
+   "dblp": [
+    "17/8221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-samy-dblpcbdxeaif",
+   "name": "Mohamed Samy",
+   "aliases": [],
+   "dblp": [
+    "213/4085"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:mohammud-junaid-bocus-dblpbjcxdgfc",
    "name": "Mohammud Junaid Bocus",
    "aliases": [],
@@ -2017,6 +2194,18 @@
    "aliases": [],
    "dblp": [
     "146/8400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nils-tijtgat-dblpcbdxeaci",
+   "name": "Nils Tijtgat",
+   "aliases": [],
+   "dblp": [
+    "213/4028"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2204,6 +2393,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:raphael-viguier-dblpbhdxhbfa",
+   "name": "Raphael Viguier",
+   "aliases": [],
+   "dblp": [
+    "173/7150"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reda-elhakim-dblpbixiccb",
+   "name": "Reda ElHakim",
+   "aliases": [],
+   "dblp": [
+    "18/8221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:rhandley-cajote-dblpchbxhaaf",
    "name": "Rhandley Cajote",
    "aliases": [],
@@ -2324,11 +2537,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:shandong-wu-dblpiaxcfbd",
+   "name": "Shandong Wu",
+   "aliases": [],
+   "dblp": [
+    "80/2513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:shaojie-shen-dblpahxjjgi",
    "name": "Shaojie Shen",
    "aliases": [],
    "dblp": [
     "07/9968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharath-pankanti-dblpcfxebda",
+   "name": "Sharath Pankanti",
+   "aliases": [],
+   "dblp": [
+    "25/4130"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2672,6 +2909,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:wei-shi-dblpeexeagg",
+   "name": "Wei Shi",
+   "aliases": [],
+   "dblp": [
+    "44/4066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:wei-tian-dblpfgxdigayb",
    "name": "Wei Tian",
    "aliases": [],
@@ -2773,6 +3022,18 @@
    "aliases": [],
    "dblp": [
     "273/2988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wiebe-van-ranst-dblpbhaxeage",
+   "name": "Wiebe Van Ranst",
+   "aliases": [],
+   "dblp": [
+    "170/4064"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3085,6 +3346,18 @@
    "aliases": [],
    "dblp": [
     "282/2124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yong-wang-dblpiexcgje",
+   "name": "Yong Wang",
+   "aliases": [],
+   "dblp": [
+    "84/2694"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3452,6 +3725,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:luca-benini-dblpbxlucabenini",
+   "name": "Luca Benini",
+   "aliases": [],
+   "dblp": [
+    "b/LucaBenini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marian-verhelst-dblpjcxdcdd",
+   "name": "Marian Verhelst",
+   "aliases": [],
+   "dblp": [
+    "92/3233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:pengfei-zhu",
    "name": "Pengfei Zhu",
    "aliases": [],
@@ -3464,8 +3761,296 @@
  ],
  "items": [
   {
-   "id": "uavision2018:000",
+   "id": "uavision2017:000",
    "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Detection, Estimation and Avoidance of Mobile Objects Using Stereo-Vision and Model Predictive Control",
+   "session": "",
+   "people": [
+    {
+     "id": "name:helene-roggeman-dblpcbdxebfe",
+     "as_printed": "Helene Roggeman"
+    },
+    {
+     "id": "name:julien-marzat-dblpbcgxhebe",
+     "as_printed": "Julien Marzat"
+    },
+    {
+     "id": "name:maxime-derome-dblpbgaxhccj",
+     "as_printed": "Maxime Derome"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Creating Roadmaps in Aerial Images with Generative Adversarial Networks and Smoothing-Based Optimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dragos-costea-dblpbiaxfgee",
+     "as_printed": "Dragos Costea"
+    },
+    {
+     "id": "name:alina-marcu-dblpbiaxfghf",
+     "as_printed": "Alina Marcu"
+    },
+    {
+     "id": "name:marius-leordeanu-dblpcbxfjif",
+     "as_printed": "Marius Leordeanu"
+    },
+    {
+     "id": "name:emil-slusanschi-dblpgbxdabf",
+     "as_printed": "Emil Slusanschi"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Embedded Real-Time Object Detection for a UAV Warning System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nils-tijtgat-dblpcbdxeaci",
+     "as_printed": "Nils Tijtgat"
+    },
+    {
+     "id": "name:wiebe-van-ranst-dblpbhaxeage",
+     "as_printed": "Wiebe Van Ranst"
+    },
+    {
+     "id": "name:bruno-volckaert-dblpfgxdfef",
+     "as_printed": "Bruno Volckaert"
+    },
+    {
+     "id": "name:toon-goedeme-dblpbdxbadc",
+     "as_printed": "Toon Goedemé"
+    },
+    {
+     "id": "name:filip-de-turck-dblpdaxiii",
+     "as_printed": "Filip De Turck"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Feature-Based Efficient Moving Object Detection for Low-Altitude Aerial Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:k-berker-logoglu-dblpeexbaebb",
+     "as_printed": "K. Berker Logoglu"
+    },
+    {
+     "id": "name:hazal-lezki-dblpcbdxebef",
+     "as_printed": "Hazal Lezki"
+    },
+    {
+     "id": "name:mehmet-kerim-yucel-dblpccaxeche",
+     "as_printed": "Mehmet Kerim Yucel"
+    },
+    {
+     "id": "name:ahu-ozturk-dblpcbdxeaih",
+     "as_printed": "Ahu Ozturk"
+    },
+    {
+     "id": "name:alper-kucukkomurler-dblpcbdxeajc",
+     "as_printed": "Alper Kucukkomurler"
+    },
+    {
+     "id": "name:batuhan-karagoz-dblpbcjxbdhj",
+     "as_printed": "Batuhan Karagöz"
+    },
+    {
+     "id": "name:aykut-erdem-dblpaexbidc",
+     "as_printed": "Aykut Erdem"
+    },
+    {
+     "id": "name:erkut-erdem-dblphjxgfgj",
+     "as_printed": "Erkut Erdem"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Robust UAV-Based Tracking Using Hybrid Classifiers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-shi-dblpeexeagg",
+     "as_printed": "Wei Shi"
+    },
+    {
+     "id": "name:yong-wang-dblpiexcgje",
+     "as_printed": "Yong Wang"
+    },
+    {
+     "id": "name:shandong-wu-dblpiaxcfbd",
+     "as_printed": "Shandong Wu"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Convolutional Neural Network-Based Deep Urban Signatures with Application to Drone Localization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karim-amer-dblpcbdxdjjg",
+     "as_printed": "Karim Amer"
+    },
+    {
+     "id": "name:mohamed-samy-dblpcbdxeaif",
+     "as_printed": "Mohamed Samy"
+    },
+    {
+     "id": "name:reda-elhakim-dblpbixiccb",
+     "as_printed": "Reda ElHakim"
+    },
+    {
+     "id": "name:mahmoud-shaker-dblphjxhfdf",
+     "as_printed": "Mahmoud Shaker"
+    },
+    {
+     "id": "name:mohamed-elhelw-dblpbhxiccb",
+     "as_printed": "Mohamed ElHelw"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Distributed Bundle Adjustment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karthikeyan-natesan-ramamurthy-dblpfixhiaa",
+     "as_printed": "Karthikeyan Natesan Ramamurthy"
+    },
+    {
+     "id": "name:chung-ching-lin-dblpdhxigbg",
+     "as_printed": "Chung-Ching Lin"
+    },
+    {
+     "id": "name:aleksandr-y-aravkin-dblpifxbafeb",
+     "as_printed": "Aleksandr Y. Aravkin"
+    },
+    {
+     "id": "name:sharath-pankanti-dblpcfxebda",
+     "as_printed": "Sharath Pankanti"
+    },
+    {
+     "id": "name:raphael-viguier-dblpbhdxhbfa",
+     "as_printed": "Raphael Viguier"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "uavision2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "Agile, Vision-Controlled Drones: From Active to Event Vision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:davide-scaramuzza-dblpgcxddbi",
+     "as_printed": "Davide Scaramuzza"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "Visual Navigation in a mW? A Parallel Ultra Low Power Platform for Pico-UAVs and Beyond",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini"
+    }
+   ]
+  },
+  {
+   "id": "uavision2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "uavision2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marian-verhelst-dblpjcxdcdd",
+     "as_printed": "Marian Verhelst",
+     "role": "organizer"
+    },
+    {
+     "id": "name:toon-goedeme-dblpbdxbadc",
+     "as_printed": "Toon Goedemé",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kristof-van-beeck-dblpbbhxihab",
+     "as_printed": "Kristof Van Beeck",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tinne-tuytelaars-dblphjxcdic",
+     "as_printed": "Tinne Tuytelaars",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini",
+     "role": "organizer"
+    },
+    {
+     "id": "name:davide-scaramuzza-dblpgcxddbi",
+     "as_printed": "Davide Scaramuzza",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "uavision2018:000",
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Real-Time Embedded Computer Vision on UAVs - UAVision2018 Workshop Summary",
@@ -3491,7 +4076,7 @@
   },
   {
    "id": "uavision2018:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Teaching UAVs to Race: End-to-End Regression of Agile Controls in Simulation",
@@ -3521,7 +4106,7 @@
   },
   {
    "id": "uavision2018:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Onboard Hyperspectral Image Compression Using Compressed Sensing and Deep Learning",
@@ -3547,7 +4132,7 @@
   },
   {
    "id": "uavision2018:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "SafeUAV: Learning to Estimate Depth and Safe Landing Areas for UAVs from Synthetic Data",
@@ -3581,7 +4166,7 @@
   },
   {
    "id": "uavision2018:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Aerial GANeration: Towards Realistic Data Augmentation Using Conditional GANs",
@@ -3603,7 +4188,7 @@
   },
   {
    "id": "uavision2018:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Metrics for Real-Time Mono-VSLAM Evaluation Including IMU Induced Drift with Application to UAV Flight",
@@ -3629,7 +4214,7 @@
   },
   {
    "id": "uavision2018:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "ShuffleDet: Real-Time Vehicle Detection Network in On-Board Embedded UAV Imagery",
@@ -3643,7 +4228,7 @@
   },
   {
    "id": "uavision2018:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Joint Exploitation of Features and Optical Flow for Real-Time Moving Object Detection on Drones",
@@ -3681,7 +4266,7 @@
   },
   {
    "id": "uavision2018:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "UAV-GESTURE: A Dataset for UAV Control and Gesture Recognition",
@@ -3703,7 +4288,7 @@
   },
   {
    "id": "uavision2018:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "ChangeNet: A Deep Learning Architecture for Visual Change Detection",
@@ -3729,7 +4314,7 @@
   },
   {
    "id": "uavision2018:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "session",
    "title": "Organizers",
@@ -3738,7 +4323,7 @@
   },
   {
    "id": "uavision2018:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "talk",
    "title": "Organizing committee",
@@ -3768,7 +4353,7 @@
   },
   {
    "id": "uavision2019:000",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "Deep-Learning-Based Aerial Image Classification for Emergency Response Applications Using Unmanned Aerial Vehicles",
@@ -3786,7 +4371,7 @@
   },
   {
    "id": "uavision2019:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "HadaNets: Flexible Quantization Strategies for Neural Networks",
@@ -3800,7 +4385,7 @@
   },
   {
    "id": "uavision2019:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "Real-Time Dense Stereo Embedded in a UAV for Road Inspection",
@@ -3834,7 +4419,7 @@
   },
   {
    "id": "uavision2019:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "UAV-Net: A Fast Aerial Vehicle Detector for Mobile Platforms",
@@ -3864,7 +4449,7 @@
   },
   {
    "id": "uavision2019:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "Mid-Air: A Multi-Modal Dataset for Extremely Low Altitude Drone Flights",
@@ -3882,7 +4467,7 @@
   },
   {
    "id": "uavision2019:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "A Hybrid Method for Tracking of Objects by UAVs",
@@ -3912,7 +4497,7 @@
   },
   {
    "id": "uavision2019:006",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "Learning a Controller Fusion Network by Online Trajectory Filtering for Vision-Based UAV Racing",
@@ -3946,7 +4531,7 @@
   },
   {
    "id": "uavision2019:007",
-   "edition": 2,
+   "edition": 3,
    "year": 2019,
    "kind": "paper",
    "title": "The Power of Tiling for Small Object Detection",
@@ -3968,7 +4553,7 @@
   },
   {
    "id": "uavision2020:000",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "ATG-PVD: Ticketing Parking Violations on a Drone",
@@ -4022,7 +4607,7 @@
   },
   {
    "id": "uavision2020:001",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "Next-Best View Policy for 3D Reconstruction",
@@ -4056,7 +4641,7 @@
   },
   {
    "id": "uavision2020:002",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "A Flow Base Bi-path Network for Cross-Scene Video Crowd Understanding in Aerial View",
@@ -4086,7 +4671,7 @@
   },
   {
    "id": "uavision2020:003",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "Multi-view Convolutional Network for Crowd Counting in Drone-Captured Images",
@@ -4116,7 +4701,7 @@
   },
   {
    "id": "uavision2020:004",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "PAS Tracker: Position-, Appearance- and Size-Aware Multi-object Tracking in Drone Videos",
@@ -4138,7 +4723,7 @@
   },
   {
    "id": "uavision2020:005",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "Insights on Evaluation of Camera Re-localization Using Relative Pose Regression",
@@ -4164,7 +4749,7 @@
   },
   {
    "id": "uavision2020:006",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "A Deep Learning Filter for Visual Drone Single Object Tracking",
@@ -4202,7 +4787,7 @@
   },
   {
    "id": "uavision2020:007",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "Object Detection Using Clustering Algorithm Adaptive Searching Regions in Aerial Images",
@@ -4224,7 +4809,7 @@
   },
   {
    "id": "uavision2020:008",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "Real-Time Embedded Computer Vision on UAVs: - UAVision2020 Workshop Summary",
@@ -4258,7 +4843,7 @@
   },
   {
    "id": "uavision2020:009",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "VisDrone-CC2020: The Vision Meets Drone Crowd Counting Challenge Results",
@@ -4488,7 +5073,7 @@
   },
   {
    "id": "uavision2020:010",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "VisDrone-DET2020: The Vision Meets Drone Object Detection in Image Challenge Results",
@@ -4830,7 +5415,7 @@
   },
   {
    "id": "uavision2020:011",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "VisDrone-MOT2020: The Vision Meets Drone Multiple Object Tracking Challenge Results",
@@ -5012,7 +5597,7 @@
   },
   {
    "id": "uavision2020:012",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "paper",
    "title": "VisDrone-SOT2020: The Vision Meets Drone Single Object Tracking Challenge Results",
@@ -5226,7 +5811,7 @@
   },
   {
    "id": "uavision2020:013",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "session",
    "title": "Organizers",
@@ -5235,7 +5820,7 @@
   },
   {
    "id": "uavision2020:014",
-   "edition": 3,
+   "edition": 4,
    "year": 2020,
    "kind": "talk",
    "title": "Organizing committee",

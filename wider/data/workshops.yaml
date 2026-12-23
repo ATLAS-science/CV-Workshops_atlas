@@ -11,3 +11,4 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11009-3", program: "wider2018.txt", checked: true, host: eccv}
+- {n: 2, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_WIDER", program: "wider2019.txt", checked: true, host: iccv}

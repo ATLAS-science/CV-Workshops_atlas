@@ -21,3 +21,7 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Sang-goo Lee (2019) / Sangho Lee (2022)
+- Yuan Li (2017) / Yuan Li (2019)
+- Matthew Tesfaldet (2018) / Mattie Tesfaldet (2019)
+- Hui Wu (2018) / Hui Wu (2019)

@@ -18,15 +18,24 @@
    "web": "https://link.springer.com/book/10.1007/978-3-319-48881-3",
    "programme": true,
    "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "October 27 - November 2, 2019",
+   "place": "Seoul, South Korea",
+   "web": "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_3DFAW",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
   {
-   "id": "name:georgios-tzimiropoulos-dblpadxdchd",
-   "name": "Georgios Tzimiropoulos",
+   "id": "name:lijun-yin-dblpyxlijunyin",
+   "name": "Lijun Yin",
    "aliases": [],
    "dblp": [
-    "03/3273"
+    "y/LijunYin"
    ],
    "orcid": "",
    "affiliations": [],
@@ -34,11 +43,38 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:lijun-yin-dblpyxlijunyin",
-   "name": "Lijun Yin",
+   "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+   "name": "Jeffrey F. Cohn",
    "aliases": [],
    "dblp": [
-    "y/LijunYin"
+    "54/1171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laszlo-a-jeni-dblpdfxhfeh",
+   "name": "László Attila Jeni",
+   "aliases": [
+    "Laszlo A. Jeni",
+    "László A. Jeni"
+   ],
+   "dblp": [
+    "35/7547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-tzimiropoulos-dblpadxdchd",
+   "name": "Georgios Tzimiropoulos",
+   "aliases": [],
+   "dblp": [
+    "03/3273"
    ],
    "orcid": "",
    "affiliations": [],
@@ -142,6 +178,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:eduard-ramon-dblpbjbxchai",
+   "name": "Eduard Ramon",
+   "aliases": [],
+   "dblp": [
+    "191/2708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:fei-yue-wang-dblpbexdheyb",
    "name": "Fei-Yue Wang",
    "aliases": [],
@@ -166,11 +214,35 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jeffrey-f-cohn-dblpfexbbhb",
-   "name": "Jeffrey F. Cohn",
+   "id": "name:huiyuan-yang-dblpbfaxeaih",
+   "name": "Huiyuan Yang",
    "aliases": [],
    "dblp": [
-    "54/1171"
+    "150/4087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janna-escur-dblpcdixaeff",
+   "name": "Janna Escur",
+   "aliases": [],
+   "dblp": [
+    "238/0455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiangjing-lyu-dblpcgaxcihf",
+   "name": "Jiangjing Lyu",
+   "aliases": [],
+   "dblp": [
+    "260/2875"
    ],
    "orcid": "",
    "affiliations": [],
@@ -183,6 +255,30 @@
    "aliases": [],
    "dblp": [
     "188/7463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junliang-xing-dblpedxhgfj",
+   "name": "Junliang Xing",
+   "aliases": [],
+   "dblp": [
+    "43/7659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lijun-zhang-dblphgxeabf",
+   "name": "Lijun Zhang",
+   "aliases": [],
+   "dblp": [
+    "76/4015"
    ],
    "orcid": "",
    "affiliations": [],
@@ -214,18 +310,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:laszlo-a-jeni-dblpdfxhfeh",
-   "name": "László A. Jeni",
-   "aliases": [],
-   "dblp": [
-    "35/7547"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:olga-r-p-bellon-dblpcgxdijc",
    "name": "Olga R. P. Bellon",
    "aliases": [],
@@ -243,6 +327,18 @@
    "aliases": [],
    "dblp": [
     "42/3586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rohith-krishnan-pillai-dblpcadxacbb",
+   "name": "Rohith Krishnan Pillai",
+   "aliases": [],
+   "dblp": [
+    "203/0211"
    ],
    "orcid": "",
    "affiliations": [],
@@ -286,6 +382,54 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:xavier-giro-i-nieto-dblpbcxhcaf",
+   "name": "Xavier Giró-i-Nieto",
+   "aliases": [],
+   "dblp": [
+    "12/7205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangdong-zhou-dblpijxffi",
+   "name": "Xiangdong Zhou",
+   "aliases": [],
+   "dblp": [
+    "89/558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaobo-li-dblpbibxcieb",
+   "name": "Xiaobo Li",
+   "aliases": [],
+   "dblp": [
+    "181/2841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaohu-shao-dblpbihxjbei",
+   "name": "Xiaohu Shao",
+   "aliases": [],
+   "dblp": [
+    "187/9148"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yan-wang-dblpfjxccch",
    "name": "Yan Wang",
    "aliases": [],
@@ -322,11 +466,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yu-shi-dblpffxehdgyd",
+   "name": "Yu Shi",
+   "aliases": [],
+   "dblp": [
+    "55/4736-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yue-wu-dblpebxfjhjyc",
    "name": "Yue Wu",
    "aliases": [],
    "dblp": [
     "41/5979-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-zhang-dblpbibxcgcbycd",
+   "name": "Zheng Zhang",
+   "aliases": [],
+   "dblp": [
+    "181/2621-23"
    ],
    "orcid": "",
    "affiliations": [],
@@ -624,6 +792,134 @@
     {
      "id": "name:sergey-tulyakov-dblpeaxgbbf",
      "as_printed": "Sergey Tulyakov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lijun-yin-dblpyxlijunyin",
+     "as_printed": "Lijun Yin",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "The 2nd 3D Face Alignment in the Wild Challenge (3DFAW-Video): Dense Reconstruction From Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rohith-krishnan-pillai-dblpcadxacbb",
+     "as_printed": "Rohith Krishnan Pillai"
+    },
+    {
+     "id": "name:laszlo-a-jeni-dblpdfxhfeh",
+     "as_printed": "László Attila Jeni"
+    },
+    {
+     "id": "name:huiyuan-yang-dblpbfaxeaih",
+     "as_printed": "Huiyuan Yang"
+    },
+    {
+     "id": "name:zheng-zhang-dblpbibxcgcbycd",
+     "as_printed": "Zheng Zhang"
+    },
+    {
+     "id": "name:lijun-yin-dblpyxlijunyin",
+     "as_printed": "Lijun Yin"
+    },
+    {
+     "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+     "as_printed": "Jeffrey F. Cohn"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "3D Face Shape Regression From 2D Videos with Multi-Reconstruction and Mesh Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiaohu-shao-dblpbihxjbei",
+     "as_printed": "Xiaohu Shao"
+    },
+    {
+     "id": "name:jiangjing-lyu-dblpcgaxcihf",
+     "as_printed": "Jiangjing Lyu"
+    },
+    {
+     "id": "name:junliang-xing-dblpedxhgfj",
+     "as_printed": "Junliang Xing"
+    },
+    {
+     "id": "name:lijun-zhang-dblphgxeabf",
+     "as_printed": "Lijun Zhang"
+    },
+    {
+     "id": "name:xiaobo-li-dblpbibxcieb",
+     "as_printed": "Xiaobo Li"
+    },
+    {
+     "id": "name:xiangdong-zhou-dblpijxffi",
+     "as_printed": "Xiangdong Zhou"
+    },
+    {
+     "id": "name:yu-shi-dblpffxehdgyd",
+     "as_printed": "Yu Shi"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:002",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Multi-View 3D Face Reconstruction in the Wild Using Siamese Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eduard-ramon-dblpbjbxchai",
+     "as_printed": "Eduard Ramon"
+    },
+    {
+     "id": "name:janna-escur-dblpcdixaeff",
+     "as_printed": "Janna Escur"
+    },
+    {
+     "id": "name:xavier-giro-i-nieto-dblpbcxhcaf",
+     "as_printed": "Xavier Giró-i-Nieto"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:003",
+   "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "fa3d2019:004",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:laszlo-a-jeni-dblpdfxhfeh",
+     "as_printed": "Laszlo A. Jeni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+     "as_printed": "Jeffrey F. Cohn",
      "role": "organizer"
     },
     {

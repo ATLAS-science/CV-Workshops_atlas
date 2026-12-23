@@ -21,4 +21,13 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Tae-Kyun Kim (2021) / Taehwan Kim (2019)
+- Tae-Kyun Kim (2017, 2021) / Taehwan Kim (2019)
+- Xiang Li (2023) / Xiaodong Li (2019)
+- Chang Hong Liu (2003) / Chang Liu (2005)
+- Haibo Wang (2018) / Haitao Wang (2003)
+- Ruiping Wang (2005) / Ruizhe Wang (2019)
+- Zhaoqi Wang (2003) / Zhangyang Wang (2017)
+- Jian Yang (2005) / Jiaolong Yang (2019)
+- Lei Zhang (2003) / Lei Zhang (2017)
+- Lei Zhang (2003) / Lei Zhang (2017)
+- Lei Zhang (2017) / Lei Zhang (2017)

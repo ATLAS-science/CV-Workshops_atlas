@@ -10,4 +10,5 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/AIGENS", program: "aigens2026.txt", checked: true, host: cvpr}
+- {n: 1, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025_workshops/AIGENS", program: "aigens2025.txt", checked: true, host: iccv}
+- {n: 2, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/AIGENS", program: "aigens2026.txt", checked: true, host: cvpr}

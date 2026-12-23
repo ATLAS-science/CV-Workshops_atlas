@@ -21,3 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Martin R. Oswald (2017) / Martin Oswald (2017)
+- Wei Shen (2017) / Wei Shen (2017)

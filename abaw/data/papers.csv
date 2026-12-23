@@ -1,201 +1,232 @@
 edition,year,kind,title,people,session,track,programme
-1,2022,paper,NeuralAnnot: Neural Annotator for 3D Human Mesh Training Sets,Gyeongsik Moon; Hongsuk Choi; Kyoung Mu Lee,,,abaw2022cvpr.txt
-1,2022,paper,Accurate 3D Hand Pose Estimation for Whole-Body 3D Human Mesh Estimation,Gyeongsik Moon; Hongsuk Choi; Kyoung Mu Lee,,,abaw2022cvpr.txt
-1,2022,paper,The Best of Both Worlds: Combining Model-based and Nonparametric Approaches for 3D Human Body Estimation,Zhe Wang; Jimei Yang; Charless C. Fowlkes,,,abaw2022cvpr.txt
-1,2022,paper,"ABAW: Valence-Arousal Estimation, Expression Recognition, Action Unit Detection & Multi-Task Learning Challenges",Dimitrios Kollias,,,abaw2022cvpr.txt
-1,2022,paper,Model Level Ensemble for Facial Action Unit Recognition at the 3rd ABAW Challenge,Wenqiang Jiang; Yannan Wu; Fengsheng Qiao; Liyu Meng; Yuanyuan Deng; Chuanhe Liu,,,abaw2022cvpr.txt
-1,2022,paper,Valence and Arousal Estimation based on Multimodal Temporal-Aware Features for Videos in the Wild,Liyu Meng; Yuchen Liu; Xiaolong Liu; Zhaopei Huang; Wenqiang Jiang; Tenggan Zhang; Chuanhe Liu; Qin Jin,,,abaw2022cvpr.txt
-1,2022,paper,Classification of Facial Expression In-the-Wild based on Ensemble of Multi-head Cross Attention Networks,Jae-Yeop Jeong; Yeong-Gi Hong; Daun Kim; Jin-Woo Jeong; Yuchul Jung; Sang-Ho Kim,,,abaw2022cvpr.txt
-1,2022,paper,Video-based Frame-level Facial Analysis of Affective Behavior on Mobile Devices using EfficientNets,Andrey V. Savchenko,,,abaw2022cvpr.txt
-1,2022,paper,MixAugment & Mixup: Augmentation Methods for Facial Expression Recognition,Andreas Psaroudakis; Dimitrios Kollias,,,abaw2022cvpr.txt
-1,2022,paper,Continuous Emotion Recognition using Visual-audio-linguistic Information: A Technical Report for ABAW3,Su Zhang; Ruyi An; Yi Ding; Cuntai Guan,,,abaw2022cvpr.txt
-1,2022,paper,Time-Continuous Audiovisual Fusion with Recurrence vs Attention for In-The-Wild Affect Recognition,Vincent Karas; Mani Kumar Tellamekala; Adria Mallol-Ragolta; Michel F. Valstar; Björn W. Schuller,,,abaw2022cvpr.txt
-1,2022,paper,Estimating Multiple Emotion Descriptors by Separating Description and Inference,Didan Deng; Bertram E. Shi,,,abaw2022cvpr.txt
-1,2022,paper,Bridging the Gap Between Automated and Human Facial Emotion Perception,Derek Stratton; Emily M. Hand,,,abaw2022cvpr.txt
-1,2022,paper,Coarse-to-Fine Cascaded Networks with Smooth Predicting for Video Facial Expression Recognition,Fanglei Xue; Zichang Tan; Yu Zhu; Zhongsong Ma; Guodong Guo,,,abaw2022cvpr.txt
-1,2022,paper,Long-term Action Forecasting Using Multi-headed Attention-based Variational Recurrent Neural Networks,Siyuan Brandon Loh; Debaditya Roy; Basura Fernando,,,abaw2022cvpr.txt
-1,2022,paper,Transformer-based Multimodal Information Fusion for Facial Expression Analysis,Wei Zhang; Feng Qiu; Suzhen Wang; Hao Zeng; Zhimeng Zhang; Rudong An; Bowen Ma; Yu Ding,,,abaw2022cvpr.txt
-1,2022,paper,Multi-task Learning for Human Affect Prediction with Auditory-Visual Synchronized Representation,Euiseok Jeong; Geesung Oh; Sejoon Lim,,,abaw2022cvpr.txt
-1,2022,paper,Cross Transferring Activity Recognition to Word Level Sign Language Detection,Srijith Radhakrishnan; Nikhil C. Mohan; Manisimha Varma; Jaithra Varma; Smitha N. Pai,,,abaw2022cvpr.txt
-1,2022,paper,An Attention-based Method for Multi-label Facial Action Unit Detection,Duy Le Hoai; Eunchae Lim; Eunbin Choi; Sieun Kim; Sudarshan Pant; Guee-Sang Lee; Soo-Hyung Kim; Hyung-Jeong Yang,,,abaw2022cvpr.txt
-1,2022,paper,Video-based multimodal spontaneous emotion recognition using facial expressions and physiological signals,Yassine Ouzar; Frédéric Bousefsaf; Djamaleddine Djeldjli; Choubeila Maaoui,,,abaw2022cvpr.txt
-1,2022,paper,Action unit detection by exploiting spatial-temporal and label-wise attention with transformer,Lingfeng Wang; Jin Qi; Jian Cheng; Kenji Suzuki,,,abaw2022cvpr.txt
-1,2022,paper,Three Stream Graph Attention Network using Dynamic Patch Selection for the classification of micro-expressions,Ankith Jain Rakesh Kumar; Bir Bhanu,,,abaw2022cvpr.txt
-1,2022,paper,A Joint Cross-Attention Model for Audio-Visual Fusion in Dimensional Emotion Recognition,Gnana Praveen Rajasekhar; Wheidima Carneiro de Melo; Nasib Ullah; Muhammad Haseeb Aslam; Muhammad Osama Zeeshan; Théo Denorme; Marco Pedersoli; Alessandro Lameiras Koerich; Simon Bacon; Patrick Cardinal; Eric Granger,,,abaw2022cvpr.txt
-1,2022,paper,TikTok for good: Creating a diverse emotion expression database,Saimourya Surabhi; Bhavik Shah; Peter Washington; Onur Cezmi Mutlu; Émilie Leblanc; Prathamesh Mohite; Arman Husic; Aaron Kline; Kaitlyn Dunlap; Maya McNealis; Bennett Liu; Nick Deveaux; Essam Sleiman; Dennis P. Wall,,,abaw2022cvpr.txt
-1,2022,paper,Facial Expression Classification using Fusion of Deep Neural Network in Video,Kim Ngan Phan; Hong Hai Nguyen; Van Thong Huynh; Soo-Hyung Kim,,,abaw2022cvpr.txt
-1,2022,paper,An Ensemble Approach for Facial Behavior Analysis in-the-wild Video,Hong Hai Nguyen; Van Thong Huynh; Soo-Hyung Kim,,,abaw2022cvpr.txt
-2,2022,paper,Geometric Pose Affordance: Monocular 3D Human Pose Estimation with Scene Constraints,Zhe Wang; Liyan Chen; Shaurya Rathore; Daeyun Shin; Charless C. Fowlkes,,,abaw2022eccv.txt
-2,2022,paper,Affective Behaviour Analysis Using Pretrained Model with Facial Prior,Yifan Li; Haomiao Sun; Zhaori Liu; Hu Han; Shiguang Shan,,,abaw2022eccv.txt
-2,2022,paper,Facial Affect Recognition Using Semi-supervised Learning with Adaptive Threshold,Darshan Gera; Bobbili Veerendra Raj Kumar; Badveeti Naveen Siva Kumar; S. Balasubramanian,,,abaw2022eccv.txt
-2,2022,paper,MT-EmotiEffNet for Multi-task Human Affective Behavior Analysis and Learning from Synthetic Data,Andrey V. Savchenko,,,abaw2022eccv.txt
-2,2022,paper,Ensemble of Multi-task Learning Networks for Facial Expression Recognition In-the-Wild with Learning from Synthetic Data,Jae-Yeop Jeong; Yeong-Gi Hong; Sumin Hong; Jiyeon Oh; Yuchul Jung; Sang-Ho Kim; Jin-Woo Jeong,,,abaw2022eccv.txt
-2,2022,paper,PERI: Part Aware Emotion Recognition in the Wild,Akshita Mittel; Shashank Tripathi,,,abaw2022eccv.txt
-2,2022,paper,Facial Expression Recognition with Mid-level Representation Enhancement and Graph Embedded Uncertainty Suppressing,Jie Lei; Zhao Liu; Zeyu Zou; Tong Li; Juan Xu; Shuaiwei Wang; Guoyu Yang; Zunlei Feng,,,abaw2022eccv.txt
-2,2022,paper,Deep Semantic Manipulation of Facial Videos,Girish Kumar Solanki; Anastasios Roussos,,,abaw2022eccv.txt
-2,2022,paper,BYEL: Bootstrap Your Emotion Latent,Hyungjun Lee; Hwangyu Lim; Sejoon Lim,,,abaw2022eccv.txt
-2,2022,paper,Affective Behavior Analysis Using Action Unit Relation Graph and Multi-task Cross Attention,Dang-Khanh Nguyen; Sudarshan Pant; Ngoc-Huynh Ho; Guee-Sang Lee; Soo-Hyung Kim; Hyung-Jeong Yang,,,abaw2022eccv.txt
-2,2022,paper,Multi-Task Learning Framework for Emotion Recognition In-the-Wild,Tenggan Zhang; Chuanhe Liu; Xiaolong Liu; Yuchen Liu; Liyu Meng; Lei Sun; Wenqiang Jiang; Fengyuan Zhang; Jinming Zhao; Qin Jin,,,abaw2022eccv.txt
-2,2022,paper,ABAW: Learning from Synthetic Data & Multi-task Learning Challenges,Dimitrios Kollias,,,abaw2022eccv.txt
-2,2022,paper,Two-Aspect Information Interaction Model for ABAW4 Multi-task Challenge,Haiyang Sun; Zheng Lian; Bin Liu; Jianhua Tao; Licai Sun; Cong Cai; Yu He,,,abaw2022eccv.txt
-2,2022,paper,Facial Expression Recognition In-the-Wild with Deep Pre-trained Models,Siyang Li; Yifan Xu; Huanyu Wu; Dongrui Wu; Yingjie Yin; Jiajiong Cao; Jingting Ding,,,abaw2022eccv.txt
-2,2022,session,Organizers,,,,abaw2022eccv.txt
-2,2022,talk,Organizing committee,Dimitrios Kollias (organizer); Stefanos Zafeiriou (organizer); Elnar Hajiyev (organizer); Viktoriia Sharmanska (organizer),Organizers,,abaw2022eccv.txt
-3,2023,paper,Frame Level Emotion Guided Dynamic Facial Expression Recognition with Emotion Grouping,Bokyeung Lee; Hyunuk Shin; Bonhwa Ku; Hanseok Ko,,,abaw2023.txt
-3,2023,paper,Large-Scale Facial Expression Recognition Using Dual-Domain Affect Fusion for Noisy Labels,Dexter Neo; Tsuhan Chen; Stefan Winkler,,,abaw2023.txt
-3,2023,paper,Exploring Expression-related Self-supervised Learning and Spatial Reserve Pooling for Affective Behaviour Analysis,Fanglei Xue; Yifan Sun; Yi Yang,,,abaw2023.txt
-3,2023,paper,Dynamic Noise Injection for Facial Expression Recognition In-the-Wild,Sanghwa Hong; Jin-Woo Jeong,,,abaw2023.txt
-3,2023,paper,"EmotiEffNets for Facial Processing in Video-based Valence-Arousal Prediction, Expression Classification and Action Unit Detection",Andrey V. Savchenko,,,abaw2023.txt
-3,2023,paper,ABAW5 Challenge: A Facial Affect Recognition Approach Utilizing Transformer Encoder and Audiovisual Fusion,Ziyang Zhang; Liuwei An; Zishun Cui; Ao Xu; Tengteng Dong; Yueqi Jiang; Jingyi Shi; Xin Liu; Xiao Sun; Meng Wang,,,abaw2023.txt
-3,2023,paper,Compound Expression Recognition In-the-wild with AU-assisted Meta Multi-task Learning,Ximan Li; Weihong Deng; Shan Li; Yong Li,,,abaw2023.txt
-3,2023,paper,SPECTRE: Visual Speech-Informed Perceptual 3D Facial Expression Reconstruction from Videos,Panagiotis Paraskevas Filntisis; George Retsinas; Foivos Paraperas Papantoniou; Athanasios Katsamanis; Anastasios Roussos; Petros Maragos,,,abaw2023.txt
-3,2023,paper,Leveraging TCN and Transformer for effective visual-audio fusion in continuous emotion recognition,Weiwei Zhou; Jiada Lu; Zhaolong Xiong; Weifeng Wang,,,abaw2023.txt
-3,2023,paper,Multimodal Continuous Emotion Recognition: A Technical Report for ABAW5,Su Zhang; Ziyuan Zhao; Cuntai Guan,,,abaw2023.txt
-3,2023,paper,Ensemble Spatial and Temporal Vision Transformer for Action Units Detection,Vu Ngoc Tu; Van Thong Huynh; Trong Nghia Nguyen; Soo-Hyung Kim,,,abaw2023.txt
-3,2023,paper,Multi-modal Emotion Reaction Intensity Estimation with Temporal Augmentation,Feng Qiu; Bowen Ma; Wei Zhang; Yu Ding,,,abaw2023.txt
-3,2023,paper,Local Region Perception and Relationship Learning Combined with Feature Fusion for Facial Action Unit Detection,Jun Yu; Renda Li; Zhongpeng Cai; Gongpeng Zhao; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qiang Ling; Lei Wang; Cong Wang; Luyu Qiu; Wei Zheng,,,abaw2023.txt
-3,2023,paper,Multi-modal Facial Affective Analysis based on Masked Autoencoder,Wei Zhang; Bowen Ma; Feng Qiu; Yu Ding,,,abaw2023.txt
-3,2023,paper,Exploring Large-scale Unlabeled Faces to Enhance Facial Expression Recognition,Jun Yu; Zhongpeng Cai; Renda Li; Gongpeng Zhao; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qiang Ling; Lei Wang; Cong Wang; Luyu Qiu; Wei Zheng,,,abaw2023.txt
-3,2023,paper,A Dual Branch Network for Emotional Reaction Intensity Estimation,Jun Yu; Jichao Zhu; Wangyuan Zhu; Zhongpeng Cai; Guochen Xie; Renda Li; Gongpeng Zhao; Qiang Ling; Lei Wang; Cong Wang; Luyu Qiu; Wei Zheng,,,abaw2023.txt
-3,2023,paper,Relational Edge-Node Graph Attention Network for Classification of Micro-Expressions,Ankith Jain Rakesh Kumar; Bir Bhanu,,,abaw2023.txt
-3,2023,paper,Analysis of Emotion Annotation Strength Improves Generalization in Speech Emotion Recognition Models,Joao Palotti; Gagan Narula; Lekan Raheem; Herbert Bay,,,abaw2023.txt
-3,2023,paper,Multimodal Feature Extraction and Fusion for Emotional Reaction Intensity Estimation and Expression Classification in Videos with Transformers,Jia Li; Yin Chen; Xuesong Zhang; Jiantao Nie; Ziqiang Li; Yangchen Yu; Yan Zhang; Richang Hong; Meng Wang,,,abaw2023.txt
-3,2023,paper,t-RAIN: Robust generalization under weather-aliasing label shift attacks,Aboli Marathe; Sanjana Prabhu,,,abaw2023.txt
-3,2023,paper,Multi-modal Information Fusion for Action Unit Detection in the Wild,Yuanyuan Deng; Xiaolong Liu; Liyu Meng; Wenqiang Jiang; Youqiang Dong; Chuanhe Liu,,,abaw2023.txt
-3,2023,paper,EVAEF: Ensemble Valence-Arousal Estimation Framework in the Wild,Xiaolong Liu; Lei Sun; Wenqiang Jiang; Fengyuan Zhang; Yuanyuan Deng; Zhaopei Huang; Liyu Meng; Yuchen Liu; Chuanhe Liu,,,abaw2023.txt
-3,2023,paper,Facial Expression Recognition Based on Multi-modal Features for Videos in the Wild,Chuanhe Liu; Xinjie Zhang; Xiaolong Liu; Tenggan Zhang; Liyu Meng; Yuchen Liu; Yuanyuan Deng; Wenqiang Jiang,,,abaw2023.txt
-3,2023,paper,Inferring Affective Experience from the Big Picture Metaphor: A Two-dimensional Visual Breadth Model,Song Tong; Jingyi Duan; Xuefeng Liang; Takatsune Kumada; Kaiping Peng; Ryoichi Nakashima,,,abaw2023.txt
-3,2023,paper,"ABAW: Valence-Arousal Estimation, Expression Recognition, Action Unit Detection & Emotional Reaction Intensity Estimation Challenges",Dimitrios Kollias; Panagiotis Tzirakis; Alice Baird; Alan Cowen; Stefanos Zafeiriou,,,abaw2023.txt
-3,2023,paper,Spatial-Temporal Graph-Based AU Relationship Learning for Facial Action Unit Detection,Zihan Wang; Siyang Song; Cheng Luo; Yuzhi Zhou; Shiling Wu; Weicheng Xie; Linlin Shen,,,abaw2023.txt
-3,2023,paper,Unmasking Your Expression: Expression-Conditioned GAN for Masked Face Inpainting,Sridhar Sola; Darshan Gera,,,abaw2023.txt
-3,2023,paper,TempT: Temporal consistency for Test-time adaptation,Onur Cezmi Mutlu; Mohammadmahdi Honarmand; Saimourya Surabhi; Dennis P. Wall,,,abaw2023.txt
-3,2023,paper,A Unified Approach to Facial Affect Analysis: the MAE-Face Visual Representation,Bowen Ma; Wei Zhang; Feng Qiu; Yu Ding,,,abaw2023.txt
-3,2023,paper,Integrating Holistic and Local Information to Estimate Emotional Reaction Intensity,Yini Fang; Liang Wu; Frederic Jumelle; Bertram E. Shi,,,abaw2023.txt
-4,2024,paper,The 6th Affective Behavior Analysis in-the-wild (ABAW) Competition,Dimitrios Kollias; Panagiotis Tzirakis; Alan Cowen; Stefanos Zafeiriou; Irene Kotsia; Alice Baird; Chris Gagne; Chunchang Shao; Guanyu Hu,,,abaw2024cvpr.txt
-4,2024,paper,Unsupervised Multi-Person 3D Human Pose Estimation From 2D Poses Alone,Peter Hardy; Hansung Kim,,,abaw2024cvpr.txt
-4,2024,paper,Multi-Task Multi-Modal Self-Supervised Learning for Facial Expression Recognition,Marah Halawa; Florian Blume; Pia Bideau; Martin Maier; Rasha Abdel Rahman; Olaf Hellwich,,,abaw2024cvpr.txt
-4,2024,paper,Purposeful Regularization with Reinforcement Learning for Facial Expression Recognition In-the-Wild,SangHwa Hong,,,abaw2024cvpr.txt
-4,2024,paper,Joint Multimodal Transformer for Emotion Recognition in the Wild,Paul Waligora; Muhammad Haseeb Aslam; Muhammad Osama Zeeshan; Soufiane Belharbi; Alessandro Lameiras Koerich; Marco Pedersoli; Simon Bacon; Eric Granger,,,abaw2024cvpr.txt
-4,2024,paper,CMOSE: Comprehensive Multi-Modality Online Student Engagement Dataset with High-Quality Labels,Chi-Hsuan Wu; Shih-Yang Liu; Xijie Huang; Xingbo Wang; Rong Zhang; Luca Minciullo; Wong Kai Yiu; Kenny Kwan; Kwang-Ting Cheng,,,abaw2024cvpr.txt
-4,2024,paper,3D Human Pose Estimation with Occlusions: Introducing BlendMimic3D Dataset and GCN Refinement,Filipa Lino; Carlos Santiago; Manuel Marques,,,abaw2024cvpr.txt
-4,2024,paper,Unimodal Multi-Task Fusion for Emotional Mimicry Intensity Prediction,Tobias Hallmen; Fabian Deuser; Norbert Oswald; Elisabeth André,,,abaw2024cvpr.txt
-4,2024,paper,Enhancing Emotion Recognition with Pre-trained Masked Autoencoders and Sequential Learning,Weiwei Zhou; Jiada Lu; Chenkun Ling; Weifeng Wang; Shaowei Liu,,,abaw2024cvpr.txt
-4,2024,paper,MMA-DFER: MultiModal Adaptation of unimodal models for Dynamic Facial Expression Recognition in-the-wild,Kateryna Chumachenko; Alexandros Iosifidis; Moncef Gabbouj,,,abaw2024cvpr.txt
-4,2024,paper,CAGE: Circumplex Affect Guided Expression Inference,Niklas Wagner; Felix Mätzler; Samed Rouven Vossberg; Helen Schneider; Svetlana Pavlitska; Marius Zöllner,,,abaw2024cvpr.txt
-4,2024,paper,Video Representation Learning for Conversational Facial Expression Recognition Guided by Multiple View Reconstruction,Valeriya Strizhkova; Laura M. Ferrari; Hadi Kachmar; Antitza Dantcheva; François Brémond,,,abaw2024cvpr.txt
-4,2024,paper,Leveraging Pre-trained Multi-task Deep Models for Trustworthy Facial Analysis in Affective Behaviour Analysis in-the-Wild,Andrey V. Savchenko,,,abaw2024cvpr.txt
-4,2024,paper,Drone-HAT: Hybrid Attention Transformer for Complex Action Recognition in Drone Surveillance Videos,Mustaqeem Khan; Jamil Ahmad; Abdulmotaleb El Saddik; Wail Gueaieb; Giulia De Masi; Fakhri Karray,,,abaw2024cvpr.txt
-4,2024,paper,TCCT-Net: Two-Stream Network Architecture for Fast and Efficient Engagement Estimation via Behavioral Feature Signals,Alexander Vedernikov; Puneet Kumar; Haoyu Chen; Tapio Seppänen; Xiaobai Li,,,abaw2024cvpr.txt
-4,2024,paper,Learning Transferable Compound Expressions from Masked AutoEncoder Pretraining,Feng Qiu; Heming Du; Wei Zhang; Chen Liu; Lincheng Li; Tianchen Guo; Xin Yu,,,abaw2024cvpr.txt
-4,2024,paper,Language-guided Multi-modal Emotional Mimicry Intensity Estimation,Feng Qiu; Wei Zhang; Chen Liu; Lincheng Li; Heming Du; Tianchen Guo; Xin Yu,,,abaw2024cvpr.txt
-4,2024,paper,Zero-Shot Audio-Visual Compound Expression Recognition Method based on Emotion Probability Fusion,Elena Ryumina; Maxim Markitantov; Dmitry Ryumin; Heysem Kaya; Alexey Karpov,,,abaw2024cvpr.txt
-4,2024,paper,An Effective Ensemble Learning Framework for Affective Behaviour Analysis,Wei Zhang; Feng Qiu; Chen Liu; Lincheng Li; Heming Du; Tianchen Guo; Xin Yu,,,abaw2024cvpr.txt
-4,2024,paper,Multi-modal Arousal and Valence Estimation under Noisy Conditions,Denis Dresvyanskiy; Maxim Markitantov; Jiawei Yu; Heysem Kaya; Alexey Karpov,,,abaw2024cvpr.txt
-4,2024,paper,Emotic Masked Autoencoder on Dual-views with Attention Fusion for Facial Expression Recognition,Xuan-Bach Nguyen; Hoang-Thien Nguyen; Thanh-Huy Nguyen; Nhu-Tai Do; Quang Vinh Dinh,,,abaw2024cvpr.txt
-4,2024,paper,REFA: Real-time Egocentric Facial Animations for Virtual Reality,Qiang Zhang; Tong Xiao; Haroun Habeeb; Larissa Laich; Sofien Bouaziz; Patrick Snape; Wenjing Zhang; Matthew Cioffi; Peizhao Zhang; Pavel Pidlypenskyi; Winnie Lin; Luming Ma; Mengjiao Wang; Kunpeng Li; Chengjiang Long; Steven Song; Martin Prazák; Alexander Sjoholm; Ajinkya Deogade; Jaebong Lee; Julio Delgado Mangas; Amaury Aubel,,,abaw2024cvpr.txt
-4,2024,paper,Recursive Joint Cross-Modal Attention for Multimodal Fusion in Dimensional Emotion Recognition,Gnana Praveen Rajasekhar; Jahangir Alam,,,abaw2024cvpr.txt
-4,2024,paper,AUD-TGN: Advancing Action Unit Detection with Temporal Convolution and GPT-2 in Wild Audiovisual Contexts,Jun Yu; Zerui Zhang; Zhihong Wei; Gongpeng Zhao; Zhongpeng Cai; Yongqi Wang; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
-4,2024,paper,Uncovering Hidden Emotions with Adaptive Multi-Attention Graph Networks,Ankith Jain Rakesh Kumar; Bir Bhanu,,,abaw2024cvpr.txt
-4,2024,paper,Evaluating the Effectiveness of Video Anomaly Detection in the Wild Online Learning and Inference for Real-world Deployment,Shanle Yao; Ghazal Alinezhad Noghre; Armin Danesh Pazho; Hamed Tabkhi,,,abaw2024cvpr.txt
-4,2024,paper,Unravelling Robustness of Deep Face Recognition Networks Against Illicit Drug Abuse Images,Hruturaj Dhake; Akshay Agarwal,,,abaw2024cvpr.txt
-4,2024,paper,EmotiEffNet and Temporal Convolutional Networks in Video-based Facial Expression Recognition and Action Unit Detection,Andrey V. Savchenko; Anna P. Sidorova,,,abaw2024cvpr.txt
-4,2024,paper,Emotion Recognition Using Transformers with Random Masking,Seongjae Min; Junseok Yang; Sejoon Lim,,,abaw2024cvpr.txt
-4,2024,paper,Efficient Feature Extraction and Late Fusion Strategy for Audiovisual Emotional Mimicry Intensity Estimation,Jun Yu; Wangyuan Zhu; Jichao Zhu; Zhongpeng Cai; Gongpeng Zhao; Zerui Zhang; Guochen Xie; Zhihong Wei; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
-4,2024,paper,Multi Model Ensemble for Compound Expression Recognition,Jun Yu; Jichao Zhu; Wangyuan Zhu; Zhongpeng Cai; Gongpeng Zhao; Zhihong Wei; Guochen Xie; Zerui Zhang; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
-4,2024,paper,Exploring Facial Expression Recognition through Semi-Supervised Pre-training and Temporal Modeling,Jun Yu; Zhihong Wei; Zhongpeng Cai; Gongpeng Zhao; Zerui Zhang; Yongqi Wang; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
-4,2024,paper,"CUE-Net: Violence Detection Video Analytics with Spatial Cropping, Enhanced UniformerV2 and Modified Efficient Additive Attention",Damith Chamalke Senadeera; Xiaoyun Yang; Dimitrios Kollias; Gregory G. Slabaugh,,,abaw2024cvpr.txt
-4,2024,paper,Advanced Facial Analysis in Multi-Modal Data with Cascaded Cross-Attention based Transformer,Jun-Hwa Kim; Namho Kim; Minsoo Hong; Chee Sun Won,,,abaw2024cvpr.txt
-4,2024,paper,Improving Valence-Arousal Estimation with Spatiotemporal Relationship Learning and Multimodal Fusion,Jun Yu; Gongpeng Zhao; Yongqi Wang; Zhihong Wei; Zerui Zhang; Zhongpeng Cai; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Shuoping Yang; Yang Zheng; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
-5,2024,paper,MMA-MRNNet: Harnessing Multiple Models of Affect and Dynamic Masked RNN for Precise Facial Expression Intensity Estimation,Dimitrios Kollias; Andreas Psaroudakis; Anastasios Arsenos; Paraskevi Theofilou; Chunchang Shao; Guanyu Hu; Ioannis Patras,,,abaw2024eccv.txt
-5,2024,paper,ToddlerAct: A Toddler Action Recognition Dataset for Gross Motor Development Assessment,Hsiang-Wei Huang; Jiacheng Sun; Cheng-Yen Yang; Zhongyu Jiang; Li-Yu Huang; Jenq-Neng Hwang; Yu-Ching Yeh,,,abaw2024eccv.txt
-5,2024,paper,7th ABAW Competition: Multi-task Learning and Compound Expression Recognition,Dimitrios Kollias; Stefanos Zafeiriou; Irene Kotsia; Abhinav Dhall; Shreya Ghosh; Chunchang Shao; Guanyu Hu,,,abaw2024eccv.txt
-5,2024,paper,Are Visual-Language Models Effective in Action Recognition? A Comparative Study,Mahmoud Ali; Di Yang; François Brémond,,,abaw2024eccv.txt
-5,2024,paper,Textualized and Feature-Based Models for Compound Multimodal Emotion Recognition in the Wild,Nicolas Richet; Soufiane Belharbi; Muhammad Haseeb Aslam; Meike Emilie Schadt; Manuela González-González; Gustave Cortal; Alessandro Lameiras Koerich; Marco Pedersoli; Alain Finkel; Simon Bacon; Eric Granger,,,abaw2024eccv.txt
-5,2024,paper,Gr-IoU: Ground-Intersection over Union for Robust Multi-object Tracking with 3D Geometric Constraints,Keisuke Toida; Naoki Kato; Osamu Segawa; Takeshi Nakamura; Kazuhiro Hotta,,,abaw2024eccv.txt
-5,2024,paper,Single Image 3D Human Pose Estimation Using Sequential Joint Group Generation,Szymon Lisowski; Peter Hardy; Hansung Kim,,,abaw2024eccv.txt
-5,2024,paper,MVP: Multimodal Emotion Recognition Based on Video and Physiological Signals,Valeriya Strizhkova; Hadi Kachmar; Hava Chaptoukaev; Raphael Kalandadze; Natia Kukhilava; Tatia Tsmindashvili; Nibras Abo Alzahab; Maria A. Zuluaga; Michal Balazia; Antitza Dantcheva; François Brémond; Laura M. Ferrari,,,abaw2024eccv.txt
-5,2024,paper,Facial Expression-Enhanced TTS: Combining Face Representation and Emotion Intensity for Adaptive Speech,Yunji Chu; Yunseob Shim; Unsang Park,,,abaw2024eccv.txt
-5,2024,paper,Massively Multi-person 3D Human Motion Forecasting with Scene Context,Felix B. Müller; Julian Tanke; Juergen Gall,,,abaw2024eccv.txt
-5,2024,paper,TalkinNeRF: Animatable Neural Fields for Full-Body Talking Humans,Aggelina Chatziagapi; Bindita Chaudhuri; Amit Kumar; Rakesh Ranjan; Dimitris Samaras; Nikolaos Sarafianos,,,abaw2024eccv.txt
-5,2024,paper,Improving Face Generation Quality and Prompt Following with Synthetic Captions,Michail Tarasiou; Stylianos Moschoglou; Jiankang Deng; Stefanos Zafeiriou,,,abaw2024eccv.txt
-5,2024,paper,Tracking Virtual Meetings in the Wild: Re-identification in Multi-participant Virtual Meetings,Oriel Perl; Ido Leshem; Uria Franko; Yuval Goldman,,,abaw2024eccv.txt
-5,2024,paper,rPPG-SysDiaGAN: Systolic-Diastolic Feature Localization in rPPG Using Generative Adversarial Network with Multi-domain Discriminator,Banafsheh Adami; Nima Karimian,,,abaw2024eccv.txt
-5,2024,paper,MST-KD: Multiple Specialized Teachers Knowledge Distillation for Fair Face Recognition,Eduarda Caldeira; Jaime S. Cardoso; Ana Filipa Sequeira; Pedro C. Neto,,,abaw2024eccv.txt
-5,2024,paper,Predicting Emotions in Interpersonal Interaction Videos: I Know What You Feel,Hajer Guerdelli; Claudio Ferrari; Stefano Berretti; Walid Barhoumi; Alberto Del Bimbo,,,abaw2024eccv.txt
-5,2024,paper,Multi-task Affective Behaviour Analysis Based on MT-EmotiNet Models,Andrey V. Savchenko,,,abaw2024eccv.txt
-5,2024,paper,Smoothing Predictions of Multi-task EmotiNet Models for Compound Facial Expression Recognition,Andrey V. Savchenko,,,abaw2024eccv.txt
-5,2024,paper,ABAW7 Challenge: A Facial Affect Recognition Approach Based on Transformer Encoder and Multilayer Perceptron,Xuxiong Liu; Kang Shen; Jun Yao; Boyan Wang; Yu Wang; Yujie Guan; Xin Liu; Gengchen Li; Liuwei An; Zishun Cui; Minrui Liu; Xiao Sun; Weijie Feng,,,abaw2024eccv.txt
-5,2024,paper,Compound Expression Recognition via Curriculum Learning,Chen Liu; Feng Qiu; Wei Zhang; Lincheng Li; Dadong Wang; Xin Yu,,,abaw2024eccv.txt
-5,2024,paper,Boundary Matching and Refinement Network with Cross-Modal Contrastive Learning for Temporal Moment Localization,Jinyoung Moon; Muah Seol; Jonghee Kim,,,abaw2024eccv.txt
-5,2024,paper,Enhancing Facial Expression Recognition Through Dual-Direction Attention Mixed Feature Networks: Application to 7th ABAW Challenge,Josep Cabacas-Maso; Elena Ortega-Beltrán; Ismael Benito-Altamirano; Carles Ventura,,,abaw2024eccv.txt
-5,2024,paper,Introducing Gating and Context Into Temporal Action Detection,Aglind Reka; Diana Laura Borza; Dominick Reilly; Michal Balazia; François Brémond,,,abaw2024eccv.txt
-5,2024,paper,Better Spanish Emotion Recognition In-the-Wild: Bringing Attention to Deep Spectrum Voice Analysis,Elena Ortega-Beltrán; Josep Cabacas-Maso; Ismael Benito-Altamirano; Carles Ventura,,,abaw2024eccv.txt
-5,2024,paper,Monitoring Viewer Attention During Online Ads,Mina Bishay; Graham Page; Waleed Emad; Mohammad Mavadati,,,abaw2024eccv.txt
-5,2024,paper,Affective Behaviour Analysis via Progressive Learning,Chen Liu; Wei Zhang; Feng Qiu; Lincheng Li; Dadong Wang; Xin Yu,,,abaw2024eccv.txt
-5,2024,paper,Are We Friends? End-to-End Prediction of Child Rapport in Guided Play,Marc Fraile; Giovanna Varni; Joakim Lindblad; Natasa Sladoje; Ginevra Castellano,,,abaw2024eccv.txt
-5,2024,paper,Affective Behavior Analysis Using Task-Adaptive and AU-Assisted Graph,Xiaodong Li; Wenchao Du; Hongyu Yang,,,abaw2024eccv.txt
-5,2024,paper,Ig3D: Integrating 3D Face Representations in Facial Expression Inference,Lu Dong; Xiao Wang; Srirangaraj Setlur; Venu Govindaraju; Ifeoma Nwogu,,,abaw2024eccv.txt
-5,2024,session,Organizers,,,,abaw2024eccv.txt
-5,2024,talk,Organizing committee,Dimitrios Kollias (organizer); Stefanos Zafeiriou (organizer); Irene Kotsia (organizer); Abhinav Dhall (organizer); Shreya Ghosh (organizer); Chunchang Shao (organizer); Guanyu Hu (organizer),Organizers,,abaw2024eccv.txt
-6,2025,paper,Learning Pose-aware Representations in Vision Transformers for Understanding Activities of Daily Living,Dominick Reilly; Srijita Das; Srijan Das,,,abaw2025.txt
-6,2025,paper,Decoupling Identity Confounders for Enhanced Facial Expression Recognition: An Information-Theoretic Approach,Mohd Aquib; Nishchal K. Verma; M. Jaleel Akhtar,,,abaw2025.txt
-6,2025,paper,Leveraging Synthetic Adult Datasets for Unsupervised Infant Pose Estimation,Sarosij Bose; Hannah Dela Cruz; Arindam Dutta; Elena Kokkoni; Konstantinos Karydis; Amit K. Roy-Chowdhury,,,abaw2025.txt
-6,2025,paper,Advancements in Affective and Behavior Analysis: The 8th ABAW Workshop and Competition,Dimitrios Kollias; Panagiotis Tzirakis; Alan Cowen; Stefanos Zafeiriou; Irene Kotsia; Eric Granger; Marco Pedersoli; Simon Bacon; Alice Baird; Chris Gagne; Chunchang Shao; Guanyu Hu; Soufiane Belharbi; Muhammad Haseeb Aslam,,,abaw2025.txt
-6,2025,paper,Face Reconstruction from Face Embeddings using Adapter to a Face Foundation Model,Hatef Otroshi Shahreza; Anjith George; Sébastien Marcel,,,abaw2025.txt
-6,2025,paper,"DAF: Distillation, Augmentation and Filtering based Framework for Efficient Smartphone Human Activity Recognition",Ujjal Kr Dutta; Guan-Ming Su,,,abaw2025.txt
-6,2025,paper,Is Multi-Person Gait Recognition Feasible under Mutual Occlusion? A Human Model Regression-based Approach,Ziruo Li; Chi Xu; Xiang Li; Shuqiong Wu; Yasushi Yagi,,,abaw2025.txt
-6,2025,paper,Advancing Facial Age Progression for Occluded Faces,Ankit Birla; Akshay Agarwal,,,abaw2025.txt
-6,2025,paper,VRU-CIPI: Crossing Intention Prediction at Intersections for Improving Vulnerable Road Users Safety,Ahmed S. Abdelrahman; Mohamed A. Abdel-Aty; Quoc Dai Tran,,,abaw2025.txt
-6,2025,paper,EmoVLM-KD: Fusing Distilled Expertise with Vision-Language Models for Visual Emotion Analysis,SangEun Lee; Yubeen Lee; Eunil Park,,,abaw2025.txt
-6,2025,paper,V-NAW: Video-based Noise-aware Adaptive Weighting for Facial Expression Recognition,JunGyu Lee; Kunyoung Lee; Haesol Park; Ig-Jae Kim; Gi Pyo Nam,,,abaw2025.txt
-6,2025,paper,Mamba-VA: A Mamba-based Approach for Continuous Emotion Recognition in Valence-Arousal Space,Yuheng Liang; Zheyu Wang; Feng Liu; Mingzhou Liu; Yu Yao,,,abaw2025.txt
-6,2025,paper,Datasets for Valence and Arousal Inference: A Survey,Helen Schneider; Svetlana Pavlitska; Helen Gremmelmaier; Marius Zöllner,,,abaw2025.txt
-6,2025,paper,Enhancing Facial Expression Recognition with LSTM through Dual-Direction Attention Mixed Feature Networks and CLIP,Josep Cabacas-Maso; Elena Ortega-Beltrán; Ismael Benito-Altamirano; Carles Ventura,,,abaw2025.txt
-6,2025,paper,Read My Ears! Horse Ear Movement Detection for Equine Affective State Assessment,João Alves; Pia Haubro Andersen; Rikke Gade,,,abaw2025.txt
-6,2025,paper,Multimodal Emotion Prediction in Interpersonal Videos Integrating Facial and Speech Cues,Hajer Guerdelli; Claudio Ferrari; Stefano Berretti; Alberto Del Bimbo,,,abaw2025.txt
-6,2025,paper,MMDrive: Multi-modal Remote Physiological Signal Measurement Dataset for Driver Status Monitoring,Jiho Choi; Sang Jun Lee,,,abaw2025.txt
-6,2025,paper,Interactive Multimodal Framework with Temporal Modeling for Emotion Recognition,Jun Yu; Yongqi Wang; Lei Wang; Yang Zheng; Shengfan Xu,,,abaw2025.txt
-6,2025,paper,Cross-Modal Facial Expression Recognition with Global Channel-Spatial Attention: Modal Enhancement and Proportional Criterion Fusion,Jun Yu; Yang Zheng; Lei Wang; Yongqi Wang; Shengfan Xu,,,abaw2025.txt
-6,2025,paper,Semantic Matters: Multimodal Features for Affective Analysis,Tobias Hallmen; Robin-Nico Kampa; Fabian Deuser; Norbert Oswald; Elisabeth André,,,abaw2025.txt
-6,2025,paper,Towards Robust Multimodal AU Detection: STN-Enhanced Visual Encoding and Audio-Visual Spatial-Temporal Alignment,Jun Yu; Yunxiang Zhang; Fengzhao Sun; Leilei Wang; Renjie Lu; Lingsi Zhu; Xilong Lu; Yang Zheng; Yongqi Wang,,,abaw2025.txt
-6,2025,paper,Dual-Stage Cross-Modal Network with Dynamic Feature Fusion for Emotional Mimicry Intensity Estimation,Jun Yu; Lingsi Zhu; Yanjun Chi; Yunxiang Zhang; Yang Zhen; Yongqi Wang; Xilong Lu,,,abaw2025.txt
-6,2025,paper,"United we stand, Divided we fall: Handling Weak Complementarity for Audio-Visual Emotion Recognition in Valence-Arousal Space",Gnana Praveen Rajasekhar; Jahangir Alam; Eric Charton,,,abaw2025.txt
-6,2025,paper,Shopformer: Transformer-Based Framework for Detecting Shoplifting via Human Pose,Narges Rashvand; Ghazal Alinezhad Noghre; Armin Danesh Pazho; Babak Rahimi Ardabili; Hamed Tabkhi,,,abaw2025.txt
-6,2025,paper,Neighbor-Based Feature and Index Enhancement for Person Re-Identification,Chao Yuan; Tianyi Zhang; Guanglin Niu,,,abaw2025.txt
-6,2025,paper,Robust Stage-Wise LVLM Adaptation: Multi-Phase Prompt Lora Fine-tuning for Compound Expression Recognition,Xilong Lu; Jun Yu; Yunxiang Zhang; Lingsi Zhu; Yang Zheng; Yongqi Wang; Qiang Ling,,,abaw2025.txt
-6,2025,paper,Leveraging Lightweight Facial Models and Textual Modality in Audio-visual Emotional Understanding in-the-Wild,Andrey V. Savchenko; Lyudmila V. Savchenko,,,abaw2025.txt
-6,2025,paper,MAVEN: Multi-modal Attention for Valence-Arousal Emotion Network,Vrushank Ahire; Kunal Shah; Mudasir Nazir Khan; Nikhil Pakhale; Lownish Rai Sookha; Mudasir Ahmad Ganaie; Abhinav Dhall,,,abaw2025.txt
-6,2025,paper,Selective Test-time Domain Adaptation Using Fisher Information for Robust Facial Expression Recognition In-the-wild,Mohammadmahdi Honarmand; Onur Cezmi Mutlu; Parnian Azizian; Saimourya Surabhi; Dennis P. Wall,,,abaw2025.txt
-6,2025,paper,Safe-Construct: Redefining Construction Safety Violation Recognition as 3D Multi-View Engagement Task,Aviral Chharia; Tianyu Ren; Tomotake Furuhata; Kenji Shimada,,,abaw2025.txt
-7,2026,paper,SenBen: Sensitive Scene Graphs for Explainable Content Moderation,Fatih Cagatay Akyon; Alptekin Temizel,,,abaw2026cvpr.txt
-7,2026,paper,Dimensional Distribution Emotion State: Leveraging Valence and Arousal as a Common Embedding Space for Visual Emotion Analysis,Emile Bergeron; Tadagbé Dhossou; Sébastien Tremblay; Jean-François Lalonde,,,abaw2026cvpr.txt
-7,2026,paper,Multimodal Expression Recognition Via Bi-directional Cross-Attention and Temporal Modeling,Junhyeong Byeon; Jeongyeol Kim; Sejoon Lim,,,abaw2026cvpr.txt
-7,2026,paper,Two-Stage Multimodal Framework for Emotion Mimicry Intensity Prediction,Dinithi Dissanayake; Shaveen Silva; Ovindu Atukorala; Prasanth Sasikumar; Suranga Nanayakkara,,,abaw2026cvpr.txt
-7,2026,paper,Deconfounding Demographic Bias Estimation in Facial Expression Recognition,Iván Ferre; Roberto Valle; José M. Buenaposada; Luis Baumela,,,abaw2026cvpr.txt
-7,2026,paper,MTLLFM: Multimodal-Temporal Laughter Localization: UR-FUNNY-Temporal and SMILE-Temporal Benchmarks with an Adaptive Multimodal Fusion Model,Eyal Hanania; Nadav Kirsch; Daniel Arkushin; Jonathan Benvenisti; Amos Bercovich; Elie Zemmour; Sahar Froim,,,abaw2026cvpr.txt
-7,2026,paper,Beyond the Fold: Quantifying Split-Level Noise and the Case for Leave-One-Dataset-Out AU Evaluation,Saurabh Hinduja; Gurmeet Kaur; Maneesh Bilalpur; Jeffrey F. Cohn; Shaun Canavan,,,abaw2026cvpr.txt
-7,2026,paper,Multimodal Emotion Regression with Multi-Objective Optimization and VAD-Aware Audio Modeling for the 10th ABAW EMI Track,Jiawen Huang; Chenxi Huang; Zhuofan Wen; Hailiang Yao; Shun Chen; Longjiang Yang; Cong Yu; Fengyu Zhang; Ran Liu; Bin Liu,,,abaw2026cvpr.txt
-7,2026,paper,Distance-Aware Soft Prompt Guidance for Multimodal Valence-Arousal Estimation,Byeongjin Jung; Chanyeong Park; Sejoon Lim,,,abaw2026cvpr.txt
-7,2026,paper,From Affect to Complex Behavior: Advancing Multimodal Human-Centered AI at the 10th ABAW Workshop & Competition,Dimitrios Kollias; Panagiotis Tzirakis; Alan Cowen; Stefanos Zafeiriou; Irene Kotsia; Eric Granger; Marco Pedersoli; Simon Bacon; Jens Madsen; Soufiane Belharbi; Muhammad Haseeb Aslam; Chunchang Shao; Guanyu Hu,,,abaw2026cvpr.txt
-7,2026,paper,SAGE: Stage-Adaptive Guided Reliability Modeling for Continuous Valence-Arousal Estimation,Yubeen Lee; SangEun Lee; Junyeop Cha; Eunil Park,,,abaw2026cvpr.txt
-7,2026,paper,MuPPet: Multi-person 2D-to-3D Pose Lifting,Thomas Markhorst; Zhi-Yi Lin; Jouh Yeong Chew; Jan Van Gemert; Xucong Zhang,,,abaw2026cvpr.txt
-7,2026,paper,Topology-Guided Test-Time Adaptation via Persistent Homology: From Affective Behavior Analysis to Autonomous Driving,Onur Cezmi Mutlu; Mohammadmahdi Honarmand; Parnian Azizian; Saimourya Surabhi; Dennis P. Wall,,,abaw2026cvpr.txt
-7,2026,paper,Trust What You Fuse: Reliability-Aware Cross-Attention for Multimodal Physiological Stress Assessment in the Wild,Kaveti Pavan Kumar; Nagarajan Ganapathy,,,abaw2026cvpr.txt
-7,2026,paper,SBF: Augmenting Skeleton for Effective Video-based Human Action Recognition,Zhuoxuan Peng; Yiyi Ding; Yang Lin; S.-H. Gary Chan,,,abaw2026cvpr.txt
-7,2026,paper,BROTHER: Behavioral Recognition Optimized Through Heterogeneous Ensemble Regularization for Ambivalence and Hesitancy,Alexandre Pereira; Pablo Barros; Bruno Fernandes,,,abaw2026cvpr.txt
-7,2026,paper,Beyond the Mean: Modelling Annotation Distributions in Continuous Affect Prediction,Kosmas Pinitas; Ilias Maglogiannis,,,abaw2026cvpr.txt
-7,2026,paper,LaScA: Language-Conditioned Scalable Modelling of Affective Dynamics,Kosmas Pinitas; Ilias Maglogiannis,,,abaw2026cvpr.txt
-7,2026,paper,From Frames to Events: Rethinking Evaluation in Human-Centric Video Anomaly Detection,Narges Rashvand; Shanle Yao; Armin Danesh Pazho; Babak Rahimi Ardabili; Hamed Tabkhi,,,abaw2026cvpr.txt
-7,2026,paper,Pose2Lang3D: Distilling 3D Reasoning from 2D Skeletons via Language Supervision,Sai Bhargav Rongali; Kenji Okuma,,,abaw2026cvpr.txt
-7,2026,paper,Ensemble-based Prototype-Augmented Multimodal Fusion for Ambivalence/Hesitancy Recognition,Elena Ryumina; Alexandr Axyonov; Dmitry Sysoev; Timur Abdulkadirov; Kirill Almetov; Yulia Morozova; Dmitry Ryumin,,,abaw2026cvpr.txt
-7,2026,paper,From Faces to Behavior Analysis: Adaptive Multimodal Fusion for Valence-Arousal Estimation in-the-Wild,Elena Ryumina; Maxim Markitantov; Alexandr Axyonov; Dmitry Ryumin; Mikhail Dolgushin; Denis Dresvyanskiy; Alexey Karpov,,,abaw2026cvpr.txt
-7,2026,paper,Confidence-Gated Calibration for Video-based Facial Expression Recognition in-the-Wild,Andrey V. Savchenko,,,abaw2026cvpr.txt
-7,2026,paper,"Efficient Pretrained Representations for Video-based Fine-Grained Violence Detection, Action Unit Detection, and Valence-Arousal Estimation",Andrey Savchenko; Kseniia Tsypliakova,,,abaw2026cvpr.txt
-7,2026,paper,DivFusion: Divergence-Based Multimodal Fusion for Ambivalence and Hesitancy Recognition,Aislan Gabriel O. Souza; Bruno Fernandes; Leandro Honorato Silva; Agostinho Freire,,,abaw2026cvpr.txt
-7,2026,paper,A Two-Stage Dual-Modality Model for Facial Expression Recognition,Jiajun Sun; Zhe Gao,,,abaw2026cvpr.txt
-7,2026,paper,VGGT-HPE: Reframing Head Pose Estimation as Relative Pose Prediction,Vasiliki Vasileiou; Panagiotis Paraskevas Filntisis; Petros Maragos; Kostas Daniilidis,,,abaw2026cvpr.txt
-7,2026,paper,A Dual-Branch Transformer for Affective Computing: Tackling Missing Modalities and Imbalance via Safe Attention and Focal Loss,Jun Yu; Naixiang Zheng; Guoyuan Wang; Yunxiang Zhang; Lingsi Zhu; Jiaen Liang; Wei Huang; Shengping Liu,,,abaw2026cvpr.txt
-7,2026,paper,Hierarchical Granularity Alignment and State Space Modeling for Robust Multimodal AU Detection in the Wild,Jun Yu; Yunxiang Zhang; Naixiang Zheng; Lingsi Zhu; Guoyuan Wang,,,abaw2026cvpr.txt
-7,2026,paper,Anchoring Emotions in Text: Robust Multimodal Fusion for Mimicry Intensity Estimation,Lingsi Zhu; Yuefeng Zou; Yunxiang Zhang; Naixiang Zheng; Guoyuan Wang; Jun Yu; Jiaen Liang; Wei Huang; Shengping Liu; Ximin Zheng,,,abaw2026cvpr.txt
-8,2026,session,Organizers,,,,abaw2026eccv.txt
-8,2026,talk,Organizing committee,Dimitrios Kollias (organizer),Organizers,,abaw2026eccv.txt
+1,2021,paper,FSER: Deep Convolutional Neural Networks for Speech Emotion Recognition,Bonaventure F. P. Dossou; Yeno K. S. Gbenou,,,abaw2021.txt
+1,2021,paper,Prior Aided Streaming Network for Multi-task Affective Analysis,Wei Zhang; Zunhu Guo; Keyu Chen; Lincheng Li; Zhimeng Zhang; Yu Ding; Runze Wu; Tangjie Lv; Changjie Fan,,,abaw2021.txt
+1,2021,paper,Causal affect prediction model using a past facial image sequence,Geesung Oh; Euiseok Jeong; Sejoon Lim,,,abaw2021.txt
+1,2021,paper,Iterative Distillation for Better Uncertainty Estimates in Multitask Emotion Recognition,Didan Deng; Liang Wu; Bertram E. Shi,,,abaw2021.txt
+1,2021,paper,Continuous Emotion Recognition with Audio-visual Leader-follower Attentive Fusion,Su Zhang; Yi Ding; Ziquan Wei; Cuntai Guan,,,abaw2021.txt
+1,2021,paper,Evaluating the Performance of Ensemble Methods and Voting Strategies for Dense 2D Pedestrian Detection in the Wild,Aboli Marathe; Rahee Walambe; Ketan Kotecha,,,abaw2021.txt
+1,2021,paper,Noisy Annotations Robust Consensual Collaborative Affect Expression Recognition,Darshan Gera; S. Balasubramanian,,,abaw2021.txt
+1,2021,paper,Emotion Recognition With Sequential Multi-task Learning Technique,Phan Tran Dac Thinh; Hoang Manh Hung; Hyung-Jeong Yang; Soo-Hyung Kim; Guee-Sang Lee,,,abaw2021.txt
+1,2021,paper,MTMSN: Multi-Task and Multi-Modal Sequence Network for Facial Action Unit and Expression Recognition,Yue Jin; Tianqing Zheng; Chao Gao; Guoqiang Xu,,,abaw2021.txt
+1,2021,paper,A Multi-task Mean Teacher for Semi-supervised Facial Affective Behavior Analysis,Lingfeng Wang; Shisen Wang; Jin Qi; Kenji Suzuki,,,abaw2021.txt
+1,2021,paper,Emotion Recognition Based on Body and Context Fusion in the Wild,Yibo Huang; Hongqian Wen; Linbo Qing; Rulong Jin; Leiming Xiao,,,abaw2021.txt
+1,2021,paper,"Public Life in Public Space (PLPS): A multi-task, multi-group video dataset for public life research",Linbo Qing; Lindong Li; Shengyu Xu; Yibo Huang; Mei Liu; Rulong Jin; Bo Liu; Tong Niu; Hongqian Wen; Yuchen Wang; Xue Jiang; Yonghong Peng,,,abaw2021.txt
+1,2021,paper,Student Engagement Dataset,Kevin Delgado; Juan Manuel Origgi; Tania Hasanpoor; Hao Yu; Danielle Allessio; Ivon Arroyo; William Lee; Margrit Betke; Beverly P. Woolf; Sarah Adel Bargal,,,abaw2021.txt
+1,2021,paper,Multitask Multi-database Emotion Recognition,Manh-Tu Vu; Marie Beurton-Aimar; Serge Marchand,,,abaw2021.txt
+1,2021,paper,An audiovisual and contextual approach for categorical and continuous emotion recognition in-the-wild,Panagiotis Antoniadis; Ioannis Pikoulis; Panagiotis Paraskevas Filntisis; Petros Maragos,,,abaw2021.txt
+1,2021,paper,Analysing Affective Behavior in the second ABAW2 Competition,Dimitrios Kollias; Stefanos Zafeiriou,,,abaw2021.txt
+2,2022,paper,NeuralAnnot: Neural Annotator for 3D Human Mesh Training Sets,Gyeongsik Moon; Hongsuk Choi; Kyoung Mu Lee,,,abaw2022cvpr.txt
+2,2022,paper,Accurate 3D Hand Pose Estimation for Whole-Body 3D Human Mesh Estimation,Gyeongsik Moon; Hongsuk Choi; Kyoung Mu Lee,,,abaw2022cvpr.txt
+2,2022,paper,The Best of Both Worlds: Combining Model-based and Nonparametric Approaches for 3D Human Body Estimation,Zhe Wang; Jimei Yang; Charless C. Fowlkes,,,abaw2022cvpr.txt
+2,2022,paper,"ABAW: Valence-Arousal Estimation, Expression Recognition, Action Unit Detection & Multi-Task Learning Challenges",Dimitrios Kollias,,,abaw2022cvpr.txt
+2,2022,paper,Model Level Ensemble for Facial Action Unit Recognition at the 3rd ABAW Challenge,Wenqiang Jiang; Yannan Wu; Fengsheng Qiao; Liyu Meng; Yuanyuan Deng; Chuanhe Liu,,,abaw2022cvpr.txt
+2,2022,paper,Valence and Arousal Estimation based on Multimodal Temporal-Aware Features for Videos in the Wild,Liyu Meng; Yuchen Liu; Xiaolong Liu; Zhaopei Huang; Wenqiang Jiang; Tenggan Zhang; Chuanhe Liu; Qin Jin,,,abaw2022cvpr.txt
+2,2022,paper,Classification of Facial Expression In-the-Wild based on Ensemble of Multi-head Cross Attention Networks,Jae-Yeop Jeong; Yeong-Gi Hong; Daun Kim; Jin-Woo Jeong; Yuchul Jung; Sang-Ho Kim,,,abaw2022cvpr.txt
+2,2022,paper,Video-based Frame-level Facial Analysis of Affective Behavior on Mobile Devices using EfficientNets,Andrey V. Savchenko,,,abaw2022cvpr.txt
+2,2022,paper,MixAugment & Mixup: Augmentation Methods for Facial Expression Recognition,Andreas Psaroudakis; Dimitrios Kollias,,,abaw2022cvpr.txt
+2,2022,paper,Continuous Emotion Recognition using Visual-audio-linguistic Information: A Technical Report for ABAW3,Su Zhang; Ruyi An; Yi Ding; Cuntai Guan,,,abaw2022cvpr.txt
+2,2022,paper,Time-Continuous Audiovisual Fusion with Recurrence vs Attention for In-The-Wild Affect Recognition,Vincent Karas; Mani Kumar Tellamekala; Adria Mallol-Ragolta; Michel F. Valstar; Björn W. Schuller,,,abaw2022cvpr.txt
+2,2022,paper,Estimating Multiple Emotion Descriptors by Separating Description and Inference,Didan Deng; Bertram E. Shi,,,abaw2022cvpr.txt
+2,2022,paper,Bridging the Gap Between Automated and Human Facial Emotion Perception,Derek Stratton; Emily M. Hand,,,abaw2022cvpr.txt
+2,2022,paper,Coarse-to-Fine Cascaded Networks with Smooth Predicting for Video Facial Expression Recognition,Fanglei Xue; Zichang Tan; Yu Zhu; Zhongsong Ma; Guodong Guo,,,abaw2022cvpr.txt
+2,2022,paper,Long-term Action Forecasting Using Multi-headed Attention-based Variational Recurrent Neural Networks,Siyuan Brandon Loh; Debaditya Roy; Basura Fernando,,,abaw2022cvpr.txt
+2,2022,paper,Transformer-based Multimodal Information Fusion for Facial Expression Analysis,Wei Zhang; Feng Qiu; Suzhen Wang; Hao Zeng; Zhimeng Zhang; Rudong An; Bowen Ma; Yu Ding,,,abaw2022cvpr.txt
+2,2022,paper,Multi-task Learning for Human Affect Prediction with Auditory-Visual Synchronized Representation,Euiseok Jeong; Geesung Oh; Sejoon Lim,,,abaw2022cvpr.txt
+2,2022,paper,Cross Transferring Activity Recognition to Word Level Sign Language Detection,Srijith Radhakrishnan; Nikhil C. Mohan; Manisimha Varma; Jaithra Varma; Smitha N. Pai,,,abaw2022cvpr.txt
+2,2022,paper,An Attention-based Method for Multi-label Facial Action Unit Detection,Duy Le Hoai; Eunchae Lim; Eunbin Choi; Sieun Kim; Sudarshan Pant; Guee-Sang Lee; Soo-Hyung Kim; Hyung-Jeong Yang,,,abaw2022cvpr.txt
+2,2022,paper,Video-based multimodal spontaneous emotion recognition using facial expressions and physiological signals,Yassine Ouzar; Frédéric Bousefsaf; Djamaleddine Djeldjli; Choubeila Maaoui,,,abaw2022cvpr.txt
+2,2022,paper,Action unit detection by exploiting spatial-temporal and label-wise attention with transformer,Lingfeng Wang; Jin Qi; Jian Cheng; Kenji Suzuki,,,abaw2022cvpr.txt
+2,2022,paper,Three Stream Graph Attention Network using Dynamic Patch Selection for the classification of micro-expressions,Ankith Jain Rakesh Kumar; Bir Bhanu,,,abaw2022cvpr.txt
+2,2022,paper,A Joint Cross-Attention Model for Audio-Visual Fusion in Dimensional Emotion Recognition,Gnana Praveen Rajasekhar; Wheidima Carneiro de Melo; Nasib Ullah; Muhammad Haseeb Aslam; Muhammad Osama Zeeshan; Théo Denorme; Marco Pedersoli; Alessandro Lameiras Koerich; Simon Bacon; Patrick Cardinal; Eric Granger,,,abaw2022cvpr.txt
+2,2022,paper,TikTok for good: Creating a diverse emotion expression database,Saimourya Surabhi; Bhavik Shah; Peter Washington; Onur Cezmi Mutlu; Émilie Leblanc; Prathamesh Mohite; Arman Husic; Aaron Kline; Kaitlyn Dunlap; Maya McNealis; Bennett Liu; Nick Deveaux; Essam Sleiman; Dennis P. Wall,,,abaw2022cvpr.txt
+2,2022,paper,Facial Expression Classification using Fusion of Deep Neural Network in Video,Kim Ngan Phan; Hong Hai Nguyen; Van Thong Huynh; Soo-Hyung Kim,,,abaw2022cvpr.txt
+2,2022,paper,An Ensemble Approach for Facial Behavior Analysis in-the-wild Video,Hong Hai Nguyen; Van Thong Huynh; Soo-Hyung Kim,,,abaw2022cvpr.txt
+3,2022,paper,Geometric Pose Affordance: Monocular 3D Human Pose Estimation with Scene Constraints,Zhe Wang; Liyan Chen; Shaurya Rathore; Daeyun Shin; Charless C. Fowlkes,,,abaw2022eccv.txt
+3,2022,paper,Affective Behaviour Analysis Using Pretrained Model with Facial Prior,Yifan Li; Haomiao Sun; Zhaori Liu; Hu Han; Shiguang Shan,,,abaw2022eccv.txt
+3,2022,paper,Facial Affect Recognition Using Semi-supervised Learning with Adaptive Threshold,Darshan Gera; Bobbili Veerendra Raj Kumar; Badveeti Naveen Siva Kumar; S. Balasubramanian,,,abaw2022eccv.txt
+3,2022,paper,MT-EmotiEffNet for Multi-task Human Affective Behavior Analysis and Learning from Synthetic Data,Andrey V. Savchenko,,,abaw2022eccv.txt
+3,2022,paper,Ensemble of Multi-task Learning Networks for Facial Expression Recognition In-the-Wild with Learning from Synthetic Data,Jae-Yeop Jeong; Yeong-Gi Hong; Sumin Hong; Jiyeon Oh; Yuchul Jung; Sang-Ho Kim; Jin-Woo Jeong,,,abaw2022eccv.txt
+3,2022,paper,PERI: Part Aware Emotion Recognition in the Wild,Akshita Mittel; Shashank Tripathi,,,abaw2022eccv.txt
+3,2022,paper,Facial Expression Recognition with Mid-level Representation Enhancement and Graph Embedded Uncertainty Suppressing,Jie Lei; Zhao Liu; Zeyu Zou; Tong Li; Juan Xu; Shuaiwei Wang; Guoyu Yang; Zunlei Feng,,,abaw2022eccv.txt
+3,2022,paper,Deep Semantic Manipulation of Facial Videos,Girish Kumar Solanki; Anastasios Roussos,,,abaw2022eccv.txt
+3,2022,paper,BYEL: Bootstrap Your Emotion Latent,Hyungjun Lee; Hwangyu Lim; Sejoon Lim,,,abaw2022eccv.txt
+3,2022,paper,Affective Behavior Analysis Using Action Unit Relation Graph and Multi-task Cross Attention,Dang-Khanh Nguyen; Sudarshan Pant; Ngoc-Huynh Ho; Guee-Sang Lee; Soo-Hyung Kim; Hyung-Jeong Yang,,,abaw2022eccv.txt
+3,2022,paper,Multi-Task Learning Framework for Emotion Recognition In-the-Wild,Tenggan Zhang; Chuanhe Liu; Xiaolong Liu; Yuchen Liu; Liyu Meng; Lei Sun; Wenqiang Jiang; Fengyuan Zhang; Jinming Zhao; Qin Jin,,,abaw2022eccv.txt
+3,2022,paper,ABAW: Learning from Synthetic Data & Multi-task Learning Challenges,Dimitrios Kollias,,,abaw2022eccv.txt
+3,2022,paper,Two-Aspect Information Interaction Model for ABAW4 Multi-task Challenge,Haiyang Sun; Zheng Lian; Bin Liu; Jianhua Tao; Licai Sun; Cong Cai; Yu He,,,abaw2022eccv.txt
+3,2022,paper,Facial Expression Recognition In-the-Wild with Deep Pre-trained Models,Siyang Li; Yifan Xu; Huanyu Wu; Dongrui Wu; Yingjie Yin; Jiajiong Cao; Jingting Ding,,,abaw2022eccv.txt
+3,2022,session,Organizers,,,,abaw2022eccv.txt
+3,2022,talk,Organizing committee,Dimitrios Kollias (organizer); Stefanos Zafeiriou (organizer); Elnar Hajiyev (organizer); Viktoriia Sharmanska (organizer),Organizers,,abaw2022eccv.txt
+4,2023,paper,Frame Level Emotion Guided Dynamic Facial Expression Recognition with Emotion Grouping,Bokyeung Lee; Hyunuk Shin; Bonhwa Ku; Hanseok Ko,,,abaw2023.txt
+4,2023,paper,Large-Scale Facial Expression Recognition Using Dual-Domain Affect Fusion for Noisy Labels,Dexter Neo; Tsuhan Chen; Stefan Winkler,,,abaw2023.txt
+4,2023,paper,Exploring Expression-related Self-supervised Learning and Spatial Reserve Pooling for Affective Behaviour Analysis,Fanglei Xue; Yifan Sun; Yi Yang,,,abaw2023.txt
+4,2023,paper,Dynamic Noise Injection for Facial Expression Recognition In-the-Wild,Sanghwa Hong; Jin-Woo Jeong,,,abaw2023.txt
+4,2023,paper,"EmotiEffNets for Facial Processing in Video-based Valence-Arousal Prediction, Expression Classification and Action Unit Detection",Andrey V. Savchenko,,,abaw2023.txt
+4,2023,paper,ABAW5 Challenge: A Facial Affect Recognition Approach Utilizing Transformer Encoder and Audiovisual Fusion,Ziyang Zhang; Liuwei An; Zishun Cui; Ao Xu; Tengteng Dong; Yueqi Jiang; Jingyi Shi; Xin Liu; Xiao Sun; Meng Wang,,,abaw2023.txt
+4,2023,paper,Compound Expression Recognition In-the-wild with AU-assisted Meta Multi-task Learning,Ximan Li; Weihong Deng; Shan Li; Yong Li,,,abaw2023.txt
+4,2023,paper,SPECTRE: Visual Speech-Informed Perceptual 3D Facial Expression Reconstruction from Videos,Panagiotis Paraskevas Filntisis; George Retsinas; Foivos Paraperas Papantoniou; Athanasios Katsamanis; Anastasios Roussos; Petros Maragos,,,abaw2023.txt
+4,2023,paper,Leveraging TCN and Transformer for effective visual-audio fusion in continuous emotion recognition,Weiwei Zhou; Jiada Lu; Zhaolong Xiong; Weifeng Wang,,,abaw2023.txt
+4,2023,paper,Multimodal Continuous Emotion Recognition: A Technical Report for ABAW5,Su Zhang; Ziyuan Zhao; Cuntai Guan,,,abaw2023.txt
+4,2023,paper,Ensemble Spatial and Temporal Vision Transformer for Action Units Detection,Vu Ngoc Tu; Van Thong Huynh; Trong Nghia Nguyen; Soo-Hyung Kim,,,abaw2023.txt
+4,2023,paper,Multi-modal Emotion Reaction Intensity Estimation with Temporal Augmentation,Feng Qiu; Bowen Ma; Wei Zhang; Yu Ding,,,abaw2023.txt
+4,2023,paper,Local Region Perception and Relationship Learning Combined with Feature Fusion for Facial Action Unit Detection,Jun Yu; Renda Li; Zhongpeng Cai; Gongpeng Zhao; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qiang Ling; Lei Wang; Cong Wang; Luyu Qiu; Wei Zheng,,,abaw2023.txt
+4,2023,paper,Multi-modal Facial Affective Analysis based on Masked Autoencoder,Wei Zhang; Bowen Ma; Feng Qiu; Yu Ding,,,abaw2023.txt
+4,2023,paper,Exploring Large-scale Unlabeled Faces to Enhance Facial Expression Recognition,Jun Yu; Zhongpeng Cai; Renda Li; Gongpeng Zhao; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qiang Ling; Lei Wang; Cong Wang; Luyu Qiu; Wei Zheng,,,abaw2023.txt
+4,2023,paper,A Dual Branch Network for Emotional Reaction Intensity Estimation,Jun Yu; Jichao Zhu; Wangyuan Zhu; Zhongpeng Cai; Guochen Xie; Renda Li; Gongpeng Zhao; Qiang Ling; Lei Wang; Cong Wang; Luyu Qiu; Wei Zheng,,,abaw2023.txt
+4,2023,paper,Relational Edge-Node Graph Attention Network for Classification of Micro-Expressions,Ankith Jain Rakesh Kumar; Bir Bhanu,,,abaw2023.txt
+4,2023,paper,Analysis of Emotion Annotation Strength Improves Generalization in Speech Emotion Recognition Models,Joao Palotti; Gagan Narula; Lekan Raheem; Herbert Bay,,,abaw2023.txt
+4,2023,paper,Multimodal Feature Extraction and Fusion for Emotional Reaction Intensity Estimation and Expression Classification in Videos with Transformers,Jia Li; Yin Chen; Xuesong Zhang; Jiantao Nie; Ziqiang Li; Yangchen Yu; Yan Zhang; Richang Hong; Meng Wang,,,abaw2023.txt
+4,2023,paper,t-RAIN: Robust generalization under weather-aliasing label shift attacks,Aboli Marathe; Sanjana Prabhu,,,abaw2023.txt
+4,2023,paper,Multi-modal Information Fusion for Action Unit Detection in the Wild,Yuanyuan Deng; Xiaolong Liu; Liyu Meng; Wenqiang Jiang; Youqiang Dong; Chuanhe Liu,,,abaw2023.txt
+4,2023,paper,EVAEF: Ensemble Valence-Arousal Estimation Framework in the Wild,Xiaolong Liu; Lei Sun; Wenqiang Jiang; Fengyuan Zhang; Yuanyuan Deng; Zhaopei Huang; Liyu Meng; Yuchen Liu; Chuanhe Liu,,,abaw2023.txt
+4,2023,paper,Facial Expression Recognition Based on Multi-modal Features for Videos in the Wild,Chuanhe Liu; Xinjie Zhang; Xiaolong Liu; Tenggan Zhang; Liyu Meng; Yuchen Liu; Yuanyuan Deng; Wenqiang Jiang,,,abaw2023.txt
+4,2023,paper,Inferring Affective Experience from the Big Picture Metaphor: A Two-dimensional Visual Breadth Model,Song Tong; Jingyi Duan; Xuefeng Liang; Takatsune Kumada; Kaiping Peng; Ryoichi Nakashima,,,abaw2023.txt
+4,2023,paper,"ABAW: Valence-Arousal Estimation, Expression Recognition, Action Unit Detection & Emotional Reaction Intensity Estimation Challenges",Dimitrios Kollias; Panagiotis Tzirakis; Alice Baird; Alan Cowen; Stefanos Zafeiriou,,,abaw2023.txt
+4,2023,paper,Spatial-Temporal Graph-Based AU Relationship Learning for Facial Action Unit Detection,Zihan Wang; Siyang Song; Cheng Luo; Yuzhi Zhou; Shiling Wu; Weicheng Xie; Linlin Shen,,,abaw2023.txt
+4,2023,paper,Unmasking Your Expression: Expression-Conditioned GAN for Masked Face Inpainting,Sridhar Sola; Darshan Gera,,,abaw2023.txt
+4,2023,paper,TempT: Temporal consistency for Test-time adaptation,Onur Cezmi Mutlu; Mohammadmahdi Honarmand; Saimourya Surabhi; Dennis P. Wall,,,abaw2023.txt
+4,2023,paper,A Unified Approach to Facial Affect Analysis: the MAE-Face Visual Representation,Bowen Ma; Wei Zhang; Feng Qiu; Yu Ding,,,abaw2023.txt
+4,2023,paper,Integrating Holistic and Local Information to Estimate Emotional Reaction Intensity,Yini Fang; Liang Wu; Frederic Jumelle; Bertram E. Shi,,,abaw2023.txt
+5,2024,paper,The 6th Affective Behavior Analysis in-the-wild (ABAW) Competition,Dimitrios Kollias; Panagiotis Tzirakis; Alan Cowen; Stefanos Zafeiriou; Irene Kotsia; Alice Baird; Chris Gagne; Chunchang Shao; Guanyu Hu,,,abaw2024cvpr.txt
+5,2024,paper,Unsupervised Multi-Person 3D Human Pose Estimation From 2D Poses Alone,Peter Hardy; Hansung Kim,,,abaw2024cvpr.txt
+5,2024,paper,Multi-Task Multi-Modal Self-Supervised Learning for Facial Expression Recognition,Marah Halawa; Florian Blume; Pia Bideau; Martin Maier; Rasha Abdel Rahman; Olaf Hellwich,,,abaw2024cvpr.txt
+5,2024,paper,Purposeful Regularization with Reinforcement Learning for Facial Expression Recognition In-the-Wild,SangHwa Hong,,,abaw2024cvpr.txt
+5,2024,paper,Joint Multimodal Transformer for Emotion Recognition in the Wild,Paul Waligora; Muhammad Haseeb Aslam; Muhammad Osama Zeeshan; Soufiane Belharbi; Alessandro Lameiras Koerich; Marco Pedersoli; Simon Bacon; Eric Granger,,,abaw2024cvpr.txt
+5,2024,paper,CMOSE: Comprehensive Multi-Modality Online Student Engagement Dataset with High-Quality Labels,Chi-Hsuan Wu; Shih-Yang Liu; Xijie Huang; Xingbo Wang; Rong Zhang; Luca Minciullo; Wong Kai Yiu; Kenny Kwan; Kwang-Ting Cheng,,,abaw2024cvpr.txt
+5,2024,paper,3D Human Pose Estimation with Occlusions: Introducing BlendMimic3D Dataset and GCN Refinement,Filipa Lino; Carlos Santiago; Manuel Marques,,,abaw2024cvpr.txt
+5,2024,paper,Unimodal Multi-Task Fusion for Emotional Mimicry Intensity Prediction,Tobias Hallmen; Fabian Deuser; Norbert Oswald; Elisabeth André,,,abaw2024cvpr.txt
+5,2024,paper,Enhancing Emotion Recognition with Pre-trained Masked Autoencoders and Sequential Learning,Weiwei Zhou; Jiada Lu; Chenkun Ling; Weifeng Wang; Shaowei Liu,,,abaw2024cvpr.txt
+5,2024,paper,MMA-DFER: MultiModal Adaptation of unimodal models for Dynamic Facial Expression Recognition in-the-wild,Kateryna Chumachenko; Alexandros Iosifidis; Moncef Gabbouj,,,abaw2024cvpr.txt
+5,2024,paper,CAGE: Circumplex Affect Guided Expression Inference,Niklas Wagner; Felix Mätzler; Samed Rouven Vossberg; Helen Schneider; Svetlana Pavlitska; Johann Marius Zöllner,,,abaw2024cvpr.txt
+5,2024,paper,Video Representation Learning for Conversational Facial Expression Recognition Guided by Multiple View Reconstruction,Valeriya Strizhkova; Laura M. Ferrari; Hadi Kachmar; Antitza Dantcheva; François Brémond,,,abaw2024cvpr.txt
+5,2024,paper,Leveraging Pre-trained Multi-task Deep Models for Trustworthy Facial Analysis in Affective Behaviour Analysis in-the-Wild,Andrey V. Savchenko,,,abaw2024cvpr.txt
+5,2024,paper,Drone-HAT: Hybrid Attention Transformer for Complex Action Recognition in Drone Surveillance Videos,Mustaqeem Khan; Jamil Ahmad; Abdulmotaleb El Saddik; Wail Gueaieb; Giulia De Masi; Fakhri Karray,,,abaw2024cvpr.txt
+5,2024,paper,TCCT-Net: Two-Stream Network Architecture for Fast and Efficient Engagement Estimation via Behavioral Feature Signals,Alexander Vedernikov; Puneet Kumar; Haoyu Chen; Tapio Seppänen; Xiaobai Li,,,abaw2024cvpr.txt
+5,2024,paper,Learning Transferable Compound Expressions from Masked AutoEncoder Pretraining,Feng Qiu; Heming Du; Wei Zhang; Chen Liu; Lincheng Li; Tianchen Guo; Xin Yu,,,abaw2024cvpr.txt
+5,2024,paper,Language-guided Multi-modal Emotional Mimicry Intensity Estimation,Feng Qiu; Wei Zhang; Chen Liu; Lincheng Li; Heming Du; Tianchen Guo; Xin Yu,,,abaw2024cvpr.txt
+5,2024,paper,Zero-Shot Audio-Visual Compound Expression Recognition Method based on Emotion Probability Fusion,Elena Ryumina; Maxim Markitantov; Dmitry Ryumin; Heysem Kaya; Alexey Karpov,,,abaw2024cvpr.txt
+5,2024,paper,An Effective Ensemble Learning Framework for Affective Behaviour Analysis,Wei Zhang; Feng Qiu; Chen Liu; Lincheng Li; Heming Du; Tianchen Guo; Xin Yu,,,abaw2024cvpr.txt
+5,2024,paper,Multi-modal Arousal and Valence Estimation under Noisy Conditions,Denis Dresvyanskiy; Maxim Markitantov; Jiawei Yu; Heysem Kaya; Alexey Karpov,,,abaw2024cvpr.txt
+5,2024,paper,Emotic Masked Autoencoder on Dual-views with Attention Fusion for Facial Expression Recognition,Xuan-Bach Nguyen; Hoang-Thien Nguyen; Thanh-Huy Nguyen; Nhu-Tai Do; Quang Vinh Dinh,,,abaw2024cvpr.txt
+5,2024,paper,REFA: Real-time Egocentric Facial Animations for Virtual Reality,Qiang Zhang; Tong Xiao; Haroun Habeeb; Larissa Laich; Sofien Bouaziz; Patrick Snape; Wenjing Zhang; Matthew Cioffi; Peizhao Zhang; Pavel Pidlypenskyi; Winnie Lin; Luming Ma; Mengjiao Wang; Kunpeng Li; Chengjiang Long; Steven Song; Martin Prazák; Alexander Sjoholm; Ajinkya Deogade; Jaebong Lee; Julio Delgado Mangas; Amaury Aubel,,,abaw2024cvpr.txt
+5,2024,paper,Recursive Joint Cross-Modal Attention for Multimodal Fusion in Dimensional Emotion Recognition,Gnana Praveen Rajasekhar; Jahangir Alam,,,abaw2024cvpr.txt
+5,2024,paper,AUD-TGN: Advancing Action Unit Detection with Temporal Convolution and GPT-2 in Wild Audiovisual Contexts,Jun Yu; Zerui Zhang; Zhihong Wei; Gongpeng Zhao; Zhongpeng Cai; Yongqi Wang; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
+5,2024,paper,Uncovering Hidden Emotions with Adaptive Multi-Attention Graph Networks,Ankith Jain Rakesh Kumar; Bir Bhanu,,,abaw2024cvpr.txt
+5,2024,paper,Evaluating the Effectiveness of Video Anomaly Detection in the Wild Online Learning and Inference for Real-world Deployment,Shanle Yao; Ghazal Alinezhad Noghre; Armin Danesh Pazho; Hamed Tabkhi,,,abaw2024cvpr.txt
+5,2024,paper,Unravelling Robustness of Deep Face Recognition Networks Against Illicit Drug Abuse Images,Hruturaj Dhake; Akshay Agarwal,,,abaw2024cvpr.txt
+5,2024,paper,EmotiEffNet and Temporal Convolutional Networks in Video-based Facial Expression Recognition and Action Unit Detection,Andrey V. Savchenko; Anna P. Sidorova,,,abaw2024cvpr.txt
+5,2024,paper,Emotion Recognition Using Transformers with Random Masking,Seongjae Min; Junseok Yang; Sejoon Lim,,,abaw2024cvpr.txt
+5,2024,paper,Efficient Feature Extraction and Late Fusion Strategy for Audiovisual Emotional Mimicry Intensity Estimation,Jun Yu; Wangyuan Zhu; Jichao Zhu; Zhongpeng Cai; Gongpeng Zhao; Zerui Zhang; Guochen Xie; Zhihong Wei; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
+5,2024,paper,Multi Model Ensemble for Compound Expression Recognition,Jun Yu; Jichao Zhu; Wangyuan Zhu; Zhongpeng Cai; Gongpeng Zhao; Zhihong Wei; Guochen Xie; Zerui Zhang; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
+5,2024,paper,Exploring Facial Expression Recognition through Semi-Supervised Pre-training and Temporal Modeling,Jun Yu; Zhihong Wei; Zhongpeng Cai; Gongpeng Zhao; Zerui Zhang; Yongqi Wang; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
+5,2024,paper,"CUE-Net: Violence Detection Video Analytics with Spatial Cropping, Enhanced UniformerV2 and Modified Efficient Additive Attention",Damith Chamalke Senadeera; Xiaoyun Yang; Dimitrios Kollias; Gregory G. Slabaugh,,,abaw2024cvpr.txt
+5,2024,paper,Advanced Facial Analysis in Multi-Modal Data with Cascaded Cross-Attention based Transformer,Jun-Hwa Kim; Namho Kim; Minsoo Hong; Chee Sun Won,,,abaw2024cvpr.txt
+5,2024,paper,Improving Valence-Arousal Estimation with Spatiotemporal Relationship Learning and Multimodal Fusion,Jun Yu; Gongpeng Zhao; Yongqi Wang; Zhihong Wei; Zerui Zhang; Zhongpeng Cai; Guochen Xie; Jichao Zhu; Wangyuan Zhu; Shuoping Yang; Yang Zheng; Qingsong Liu; Jiaen Liang,,,abaw2024cvpr.txt
+6,2024,paper,MMA-MRNNet: Harnessing Multiple Models of Affect and Dynamic Masked RNN for Precise Facial Expression Intensity Estimation,Dimitrios Kollias; Andreas Psaroudakis; Anastasios Arsenos; Paraskevi Theofilou; Chunchang Shao; Guanyu Hu; Ioannis Patras,,,abaw2024eccv.txt
+6,2024,paper,ToddlerAct: A Toddler Action Recognition Dataset for Gross Motor Development Assessment,Hsiang-Wei Huang; Jiacheng Sun; Cheng-Yen Yang; Zhongyu Jiang; Li-Yu Huang; Jenq-Neng Hwang; Yu-Ching Yeh,,,abaw2024eccv.txt
+6,2024,paper,7th ABAW Competition: Multi-task Learning and Compound Expression Recognition,Dimitrios Kollias; Stefanos Zafeiriou; Irene Kotsia; Abhinav Dhall; Shreya Ghosh; Chunchang Shao; Guanyu Hu,,,abaw2024eccv.txt
+6,2024,paper,Are Visual-Language Models Effective in Action Recognition? A Comparative Study,Mahmoud Ali; Di Yang; François Brémond,,,abaw2024eccv.txt
+6,2024,paper,Textualized and Feature-Based Models for Compound Multimodal Emotion Recognition in the Wild,Nicolas Richet; Soufiane Belharbi; Muhammad Haseeb Aslam; Meike Emilie Schadt; Manuela González-González; Gustave Cortal; Alessandro Lameiras Koerich; Marco Pedersoli; Alain Finkel; Simon Bacon; Eric Granger,,,abaw2024eccv.txt
+6,2024,paper,Gr-IoU: Ground-Intersection over Union for Robust Multi-object Tracking with 3D Geometric Constraints,Keisuke Toida; Naoki Kato; Osamu Segawa; Takeshi Nakamura; Kazuhiro Hotta,,,abaw2024eccv.txt
+6,2024,paper,Single Image 3D Human Pose Estimation Using Sequential Joint Group Generation,Szymon Lisowski; Peter Hardy; Hansung Kim,,,abaw2024eccv.txt
+6,2024,paper,MVP: Multimodal Emotion Recognition Based on Video and Physiological Signals,Valeriya Strizhkova; Hadi Kachmar; Hava Chaptoukaev; Raphael Kalandadze; Natia Kukhilava; Tatia Tsmindashvili; Nibras Abo Alzahab; Maria A. Zuluaga; Michal Balazia; Antitza Dantcheva; François Brémond; Laura M. Ferrari,,,abaw2024eccv.txt
+6,2024,paper,Facial Expression-Enhanced TTS: Combining Face Representation and Emotion Intensity for Adaptive Speech,Yunji Chu; Yunseob Shim; Unsang Park,,,abaw2024eccv.txt
+6,2024,paper,Massively Multi-person 3D Human Motion Forecasting with Scene Context,Felix B. Müller; Julian Tanke; Juergen Gall,,,abaw2024eccv.txt
+6,2024,paper,TalkinNeRF: Animatable Neural Fields for Full-Body Talking Humans,Aggelina Chatziagapi; Bindita Chaudhuri; Amit Kumar; Rakesh Ranjan; Dimitris Samaras; Nikolaos Sarafianos,,,abaw2024eccv.txt
+6,2024,paper,Improving Face Generation Quality and Prompt Following with Synthetic Captions,Michail Tarasiou; Stylianos Moschoglou; Jiankang Deng; Stefanos Zafeiriou,,,abaw2024eccv.txt
+6,2024,paper,Tracking Virtual Meetings in the Wild: Re-identification in Multi-participant Virtual Meetings,Oriel Perl; Ido Leshem; Uria Franko; Yuval Goldman,,,abaw2024eccv.txt
+6,2024,paper,rPPG-SysDiaGAN: Systolic-Diastolic Feature Localization in rPPG Using Generative Adversarial Network with Multi-domain Discriminator,Banafsheh Adami; Nima Karimian,,,abaw2024eccv.txt
+6,2024,paper,MST-KD: Multiple Specialized Teachers Knowledge Distillation for Fair Face Recognition,Eduarda Caldeira; Jaime S. Cardoso; Ana Filipa Sequeira; Pedro C. Neto,,,abaw2024eccv.txt
+6,2024,paper,Predicting Emotions in Interpersonal Interaction Videos: I Know What You Feel,Hajer Guerdelli; Claudio Ferrari; Stefano Berretti; Walid Barhoumi; Alberto Del Bimbo,,,abaw2024eccv.txt
+6,2024,paper,Multi-task Affective Behaviour Analysis Based on MT-EmotiNet Models,Andrey V. Savchenko,,,abaw2024eccv.txt
+6,2024,paper,Smoothing Predictions of Multi-task EmotiNet Models for Compound Facial Expression Recognition,Andrey V. Savchenko,,,abaw2024eccv.txt
+6,2024,paper,ABAW7 Challenge: A Facial Affect Recognition Approach Based on Transformer Encoder and Multilayer Perceptron,Xuxiong Liu; Kang Shen; Jun Yao; Boyan Wang; Yu Wang; Yujie Guan; Xin Liu; Gengchen Li; Liuwei An; Zishun Cui; Minrui Liu; Xiao Sun; Weijie Feng,,,abaw2024eccv.txt
+6,2024,paper,Compound Expression Recognition via Curriculum Learning,Chen Liu; Feng Qiu; Wei Zhang; Lincheng Li; Dadong Wang; Xin Yu,,,abaw2024eccv.txt
+6,2024,paper,Boundary Matching and Refinement Network with Cross-Modal Contrastive Learning for Temporal Moment Localization,Jinyoung Moon; Muah Seol; Jonghee Kim,,,abaw2024eccv.txt
+6,2024,paper,Enhancing Facial Expression Recognition Through Dual-Direction Attention Mixed Feature Networks: Application to 7th ABAW Challenge,Josep Cabacas-Maso; Elena Ortega-Beltrán; Ismael Benito-Altamirano; Carles Ventura,,,abaw2024eccv.txt
+6,2024,paper,Introducing Gating and Context Into Temporal Action Detection,Aglind Reka; Diana Laura Borza; Dominick Reilly; Michal Balazia; François Brémond,,,abaw2024eccv.txt
+6,2024,paper,Better Spanish Emotion Recognition In-the-Wild: Bringing Attention to Deep Spectrum Voice Analysis,Elena Ortega-Beltrán; Josep Cabacas-Maso; Ismael Benito-Altamirano; Carles Ventura,,,abaw2024eccv.txt
+6,2024,paper,Monitoring Viewer Attention During Online Ads,Mina Bishay; Graham Page; Waleed Emad; Mohammad Mavadati,,,abaw2024eccv.txt
+6,2024,paper,Affective Behaviour Analysis via Progressive Learning,Chen Liu; Wei Zhang; Feng Qiu; Lincheng Li; Dadong Wang; Xin Yu,,,abaw2024eccv.txt
+6,2024,paper,Are We Friends? End-to-End Prediction of Child Rapport in Guided Play,Marc Fraile; Giovanna Varni; Joakim Lindblad; Natasa Sladoje; Ginevra Castellano,,,abaw2024eccv.txt
+6,2024,paper,Affective Behavior Analysis Using Task-Adaptive and AU-Assisted Graph,Xiaodong Li; Wenchao Du; Hongyu Yang,,,abaw2024eccv.txt
+6,2024,paper,Ig3D: Integrating 3D Face Representations in Facial Expression Inference,Lu Dong; Xiao Wang; Srirangaraj Setlur; Venu Govindaraju; Ifeoma Nwogu,,,abaw2024eccv.txt
+6,2024,session,Organizers,,,,abaw2024eccv.txt
+6,2024,talk,Organizing committee,Dimitrios Kollias (organizer); Stefanos Zafeiriou (organizer); Irene Kotsia (organizer); Abhinav Dhall (organizer); Shreya Ghosh (organizer); Chunchang Shao (organizer); Guanyu Hu (organizer),Organizers,,abaw2024eccv.txt
+7,2025,paper,Learning Pose-aware Representations in Vision Transformers for Understanding Activities of Daily Living,Dominick Reilly; Srijita Das; Srijan Das,,,abaw2025cvpr.txt
+7,2025,paper,Decoupling Identity Confounders for Enhanced Facial Expression Recognition: An Information-Theoretic Approach,Mohd Aquib; Nishchal K. Verma; M. Jaleel Akhtar,,,abaw2025cvpr.txt
+7,2025,paper,Leveraging Synthetic Adult Datasets for Unsupervised Infant Pose Estimation,Sarosij Bose; Hannah Dela Cruz; Arindam Dutta; Elena Kokkoni; Konstantinos Karydis; Amit K. Roy-Chowdhury,,,abaw2025cvpr.txt
+7,2025,paper,Advancements in Affective and Behavior Analysis: The 8th ABAW Workshop and Competition,Dimitrios Kollias; Panagiotis Tzirakis; Alan Cowen; Stefanos Zafeiriou; Irene Kotsia; Eric Granger; Marco Pedersoli; Simon Bacon; Alice Baird; Chris Gagne; Chunchang Shao; Guanyu Hu; Soufiane Belharbi; Muhammad Haseeb Aslam,,,abaw2025cvpr.txt
+7,2025,paper,Face Reconstruction from Face Embeddings using Adapter to a Face Foundation Model,Hatef Otroshi Shahreza; Anjith George; Sébastien Marcel,,,abaw2025cvpr.txt
+7,2025,paper,"DAF: Distillation, Augmentation and Filtering based Framework for Efficient Smartphone Human Activity Recognition",Ujjal Kr Dutta; Guan-Ming Su,,,abaw2025cvpr.txt
+7,2025,paper,Is Multi-Person Gait Recognition Feasible under Mutual Occlusion? A Human Model Regression-based Approach,Ziruo Li; Chi Xu; Xiang Li; Shuqiong Wu; Yasushi Yagi,,,abaw2025cvpr.txt
+7,2025,paper,Advancing Facial Age Progression for Occluded Faces,Ankit Birla; Akshay Agarwal,,,abaw2025cvpr.txt
+7,2025,paper,VRU-CIPI: Crossing Intention Prediction at Intersections for Improving Vulnerable Road Users Safety,Ahmed S. Abdelrahman; Mohamed A. Abdel-Aty; Quoc Dai Tran,,,abaw2025cvpr.txt
+7,2025,paper,EmoVLM-KD: Fusing Distilled Expertise with Vision-Language Models for Visual Emotion Analysis,SangEun Lee; Yubeen Lee; Eunil Park,,,abaw2025cvpr.txt
+7,2025,paper,V-NAW: Video-based Noise-aware Adaptive Weighting for Facial Expression Recognition,JunGyu Lee; Kunyoung Lee; Haesol Park; Ig-Jae Kim; Gi Pyo Nam,,,abaw2025cvpr.txt
+7,2025,paper,Mamba-VA: A Mamba-based Approach for Continuous Emotion Recognition in Valence-Arousal Space,Yuheng Liang; Zheyu Wang; Feng Liu; Mingzhou Liu; Yu Yao,,,abaw2025cvpr.txt
+7,2025,paper,Datasets for Valence and Arousal Inference: A Survey,Helen Schneider; Svetlana Pavlitska; Helen Gremmelmaier; Johann Marius Zöllner,,,abaw2025cvpr.txt
+7,2025,paper,Enhancing Facial Expression Recognition with LSTM through Dual-Direction Attention Mixed Feature Networks and CLIP,Josep Cabacas-Maso; Elena Ortega-Beltrán; Ismael Benito-Altamirano; Carles Ventura,,,abaw2025cvpr.txt
+7,2025,paper,Read My Ears! Horse Ear Movement Detection for Equine Affective State Assessment,João Alves; Pia Haubro Andersen; Rikke Gade,,,abaw2025cvpr.txt
+7,2025,paper,Multimodal Emotion Prediction in Interpersonal Videos Integrating Facial and Speech Cues,Hajer Guerdelli; Claudio Ferrari; Stefano Berretti; Alberto Del Bimbo,,,abaw2025cvpr.txt
+7,2025,paper,MMDrive: Multi-modal Remote Physiological Signal Measurement Dataset for Driver Status Monitoring,Jiho Choi; Sang Jun Lee,,,abaw2025cvpr.txt
+7,2025,paper,Interactive Multimodal Framework with Temporal Modeling for Emotion Recognition,Jun Yu; Yongqi Wang; Lei Wang; Yang Zheng; Shengfan Xu,,,abaw2025cvpr.txt
+7,2025,paper,Cross-Modal Facial Expression Recognition with Global Channel-Spatial Attention: Modal Enhancement and Proportional Criterion Fusion,Jun Yu; Yang Zheng; Lei Wang; Yongqi Wang; Shengfan Xu,,,abaw2025cvpr.txt
+7,2025,paper,Semantic Matters: Multimodal Features for Affective Analysis,Tobias Hallmen; Robin-Nico Kampa; Fabian Deuser; Norbert Oswald; Elisabeth André,,,abaw2025cvpr.txt
+7,2025,paper,Towards Robust Multimodal AU Detection: STN-Enhanced Visual Encoding and Audio-Visual Spatial-Temporal Alignment,Jun Yu; Yunxiang Zhang; Fengzhao Sun; Leilei Wang; Renjie Lu; Lingsi Zhu; Xilong Lu; Yang Zheng; Yongqi Wang,,,abaw2025cvpr.txt
+7,2025,paper,Dual-Stage Cross-Modal Network with Dynamic Feature Fusion for Emotional Mimicry Intensity Estimation,Jun Yu; Lingsi Zhu; Yanjun Chi; Yunxiang Zhang; Yang Zhen; Yongqi Wang; Xilong Lu,,,abaw2025cvpr.txt
+7,2025,paper,"United we stand, Divided we fall: Handling Weak Complementarity for Audio-Visual Emotion Recognition in Valence-Arousal Space",Gnana Praveen Rajasekhar; Jahangir Alam; Eric Charton,,,abaw2025cvpr.txt
+7,2025,paper,Shopformer: Transformer-Based Framework for Detecting Shoplifting via Human Pose,Narges Rashvand; Ghazal Alinezhad Noghre; Armin Danesh Pazho; Babak Rahimi Ardabili; Hamed Tabkhi,,,abaw2025cvpr.txt
+7,2025,paper,Neighbor-Based Feature and Index Enhancement for Person Re-Identification,Chao Yuan; Tianyi Zhang; Guanglin Niu,,,abaw2025cvpr.txt
+7,2025,paper,Robust Stage-Wise LVLM Adaptation: Multi-Phase Prompt Lora Fine-tuning for Compound Expression Recognition,Xilong Lu; Jun Yu; Yunxiang Zhang; Lingsi Zhu; Yang Zheng; Yongqi Wang; Qiang Ling,,,abaw2025cvpr.txt
+7,2025,paper,Leveraging Lightweight Facial Models and Textual Modality in Audio-visual Emotional Understanding in-the-Wild,Andrey V. Savchenko; Lyudmila V. Savchenko,,,abaw2025cvpr.txt
+7,2025,paper,MAVEN: Multi-modal Attention for Valence-Arousal Emotion Network,Vrushank Ahire; Kunal Shah; Mudasir Nazir Khan; Nikhil Pakhale; Lownish Rai Sookha; Mudasir Ahmad Ganaie; Abhinav Dhall,,,abaw2025cvpr.txt
+7,2025,paper,Selective Test-time Domain Adaptation Using Fisher Information for Robust Facial Expression Recognition In-the-wild,Mohammadmahdi Honarmand; Onur Cezmi Mutlu; Parnian Azizian; Saimourya Surabhi; Dennis P. Wall,,,abaw2025cvpr.txt
+7,2025,paper,Safe-Construct: Redefining Construction Safety Violation Recognition as 3D Multi-View Engagement Task,Aviral Chharia; Tianyu Ren; Tomotake Furuhata; Kenji Shimada,,,abaw2025cvpr.txt
+8,2025,paper,From Emotions to Violence: Multimodal Fine-Grained Behavior Analysis at the 9th ABAW,Dimitrios Kollias; Stefanos Zafeiriou; Irene Kotsia; Gregory G. Slabaugh; Damith Chamalke Senadeera; Jianian Zheng; Kaushal K. K. Yadav; Chunchang Shao; Guanyu Hu,,,abaw2025iccv.txt
+8,2025,paper,On the Use of Hierarchical Vision Foundation Models for Low-Cost Human Mesh Recovery and Pose Estimation,Shuhei Tarashima; Yushan Wang; Norio Tagawa,,,abaw2025iccv.txt
+8,2025,paper,Valeo Near-Field: A Novel Dataset for Pedestrian Intent Detection,Antonyo Musabini; Rachid Benmokhtar; Xavier Perrotton; Jagdish Bhanushali; Victor Galizzi; Bertrand Luvison,,,abaw2025iccv.txt
+8,2025,paper,Sweating the Stress: GSR Insights into Cognitive Load and Distraction,Santiago Clemente; Layla Varghese; Valentina Nino; Maria Valero,,,abaw2025iccv.txt
+8,2025,paper,A Multimodal Dataset of Viewer Responses to Japanese Manzai Comedy,Kazuki Kawamura; Kengo Nakai; Jun Rekimoto,,,abaw2025iccv.txt
+8,2025,paper,DEAP DIVE: Dataset Investigation with Vision Transformers for EEG Evaluation,Annemarie Hoffsornmer; Helen Schneider; Svetlana Pavlitska; Johann Marius Zöllner,,,abaw2025iccv.txt
+8,2025,paper,Dynamic Temporal Gating Networks for Cross-Modal Valence-Arousal Estimation,Yubeen Lee; Sangeun Lee; Chaewon Park; Junyeop Cha; Eunil Park,,,abaw2025iccv.txt
+8,2025,paper,Zero-Shot Multimodal Compound Expression Recognition Approach Using Off-the-Shelf Large Visual-Language Models,Elena Ryumina; Maxim Markitantov; Alexandr Axyonov; Dmitry Ryumin; Mikhail Dolgushin; Alexey Karpov,,,abaw2025iccv.txt
+8,2025,paper,Face Video Steganography for Privacy-Protection Automatic Depression Assessment,Xinyi Ni; Zijian Wu; Lu Liu; Siyang Song,,,abaw2025iccv.txt
+8,2025,paper,VelocityNet: Real-Time Crowd Anomaly Detection via Person-Specific Velocity Analysis,Fatimah Alghamdi; Omar Alharbi; Abdullah Aldwyish; Raied Aljadaany; Muhammad Kamran J. Khan; Huda AlAmri,,,abaw2025iccv.txt
+8,2025,paper,Multi-Task Learning for Joint Action and Gesture Recognition,Konstantinos Spathis; Nikolaos Kardaris; Petros Maragos,,,abaw2025iccv.txt
+8,2025,paper,Experimental Evaluation of the Impact of Robot Path Shape and Speed on Human Affective States in a Hallway-Passing Scenario,Benjamin Greenberg; Michael Grossi; Sai Likhith Karri; Jingang Yi; Jacob Feldman; Karin Stromswold,,,abaw2025iccv.txt
+8,2025,paper,Aligning Multimodal Data for Fine-Grained Video Understanding via Cross-Attentive Recurrent Fusion,Nam-Ho Kim; Jun-Hwa Kim,,,abaw2025iccv.txt
+8,2025,session,Organizers,,,,abaw2025iccv.txt
+8,2025,talk,Organizing committee,Dimitrios Kollias (organizer); Stefanos Zafeiriou (organizer); Irene Kotsia (organizer); Gregory G. Slabaugh (organizer),Organizers,,abaw2025iccv.txt
+9,2026,paper,SenBen: Sensitive Scene Graphs for Explainable Content Moderation,Fatih Cagatay Akyon; Alptekin Temizel,,,abaw2026cvpr.txt
+9,2026,paper,Dimensional Distribution Emotion State: Leveraging Valence and Arousal as a Common Embedding Space for Visual Emotion Analysis,Emile Bergeron; Tadagbé Dhossou; Sébastien Tremblay; Jean-François Lalonde,,,abaw2026cvpr.txt
+9,2026,paper,Multimodal Expression Recognition Via Bi-directional Cross-Attention and Temporal Modeling,Junhyeong Byeon; Jeongyeol Kim; Sejoon Lim,,,abaw2026cvpr.txt
+9,2026,paper,Two-Stage Multimodal Framework for Emotion Mimicry Intensity Prediction,Dinithi Dissanayake; Shaveen Silva; Ovindu Atukorala; Prasanth Sasikumar; Suranga Nanayakkara,,,abaw2026cvpr.txt
+9,2026,paper,Deconfounding Demographic Bias Estimation in Facial Expression Recognition,Iván Ferre; Roberto Valle; José M. Buenaposada; Luis Baumela,,,abaw2026cvpr.txt
+9,2026,paper,MTLLFM: Multimodal-Temporal Laughter Localization: UR-FUNNY-Temporal and SMILE-Temporal Benchmarks with an Adaptive Multimodal Fusion Model,Eyal Hanania; Nadav Kirsch; Daniel Arkushin; Jonathan Benvenisti; Amos Bercovich; Elie Zemmour; Sahar Froim,,,abaw2026cvpr.txt
+9,2026,paper,Beyond the Fold: Quantifying Split-Level Noise and the Case for Leave-One-Dataset-Out AU Evaluation,Saurabh Hinduja; Gurmeet Kaur; Maneesh Bilalpur; Jeffrey F. Cohn; Shaun Canavan,,,abaw2026cvpr.txt
+9,2026,paper,Multimodal Emotion Regression with Multi-Objective Optimization and VAD-Aware Audio Modeling for the 10th ABAW EMI Track,Jiawen Huang; Chenxi Huang; Zhuofan Wen; Hailiang Yao; Shun Chen; Longjiang Yang; Cong Yu; Fengyu Zhang; Ran Liu; Bin Liu,,,abaw2026cvpr.txt
+9,2026,paper,Distance-Aware Soft Prompt Guidance for Multimodal Valence-Arousal Estimation,Byeongjin Jung; Chanyeong Park; Sejoon Lim,,,abaw2026cvpr.txt
+9,2026,paper,From Affect to Complex Behavior: Advancing Multimodal Human-Centered AI at the 10th ABAW Workshop & Competition,Dimitrios Kollias; Panagiotis Tzirakis; Alan Cowen; Stefanos Zafeiriou; Irene Kotsia; Eric Granger; Marco Pedersoli; Simon Bacon; Jens Madsen; Soufiane Belharbi; Muhammad Haseeb Aslam; Chunchang Shao; Guanyu Hu,,,abaw2026cvpr.txt
+9,2026,paper,SAGE: Stage-Adaptive Guided Reliability Modeling for Continuous Valence-Arousal Estimation,Yubeen Lee; SangEun Lee; Junyeop Cha; Eunil Park,,,abaw2026cvpr.txt
+9,2026,paper,MuPPet: Multi-person 2D-to-3D Pose Lifting,Thomas Markhorst; Zhi-Yi Lin; Jouh Yeong Chew; Jan Van Gemert; Xucong Zhang,,,abaw2026cvpr.txt
+9,2026,paper,Topology-Guided Test-Time Adaptation via Persistent Homology: From Affective Behavior Analysis to Autonomous Driving,Onur Cezmi Mutlu; Mohammadmahdi Honarmand; Parnian Azizian; Saimourya Surabhi; Dennis P. Wall,,,abaw2026cvpr.txt
+9,2026,paper,Trust What You Fuse: Reliability-Aware Cross-Attention for Multimodal Physiological Stress Assessment in the Wild,Kaveti Pavan Kumar; Nagarajan Ganapathy,,,abaw2026cvpr.txt
+9,2026,paper,SBF: Augmenting Skeleton for Effective Video-based Human Action Recognition,Zhuoxuan Peng; Yiyi Ding; Yang Lin; S.-H. Gary Chan,,,abaw2026cvpr.txt
+9,2026,paper,BROTHER: Behavioral Recognition Optimized Through Heterogeneous Ensemble Regularization for Ambivalence and Hesitancy,Alexandre Pereira; Pablo Barros; Bruno Fernandes,,,abaw2026cvpr.txt
+9,2026,paper,Beyond the Mean: Modelling Annotation Distributions in Continuous Affect Prediction,Kosmas Pinitas; Ilias Maglogiannis,,,abaw2026cvpr.txt
+9,2026,paper,LaScA: Language-Conditioned Scalable Modelling of Affective Dynamics,Kosmas Pinitas; Ilias Maglogiannis,,,abaw2026cvpr.txt
+9,2026,paper,From Frames to Events: Rethinking Evaluation in Human-Centric Video Anomaly Detection,Narges Rashvand; Shanle Yao; Armin Danesh Pazho; Babak Rahimi Ardabili; Hamed Tabkhi,,,abaw2026cvpr.txt
+9,2026,paper,Pose2Lang3D: Distilling 3D Reasoning from 2D Skeletons via Language Supervision,Sai Bhargav Rongali; Kenji Okuma,,,abaw2026cvpr.txt
+9,2026,paper,Ensemble-based Prototype-Augmented Multimodal Fusion for Ambivalence/Hesitancy Recognition,Elena Ryumina; Alexandr Axyonov; Dmitry Sysoev; Timur Abdulkadirov; Kirill Almetov; Yulia Morozova; Dmitry Ryumin,,,abaw2026cvpr.txt
+9,2026,paper,From Faces to Behavior Analysis: Adaptive Multimodal Fusion for Valence-Arousal Estimation in-the-Wild,Elena Ryumina; Maxim Markitantov; Alexandr Axyonov; Dmitry Ryumin; Mikhail Dolgushin; Denis Dresvyanskiy; Alexey Karpov,,,abaw2026cvpr.txt
+9,2026,paper,Confidence-Gated Calibration for Video-based Facial Expression Recognition in-the-Wild,Andrey V. Savchenko,,,abaw2026cvpr.txt
+9,2026,paper,"Efficient Pretrained Representations for Video-based Fine-Grained Violence Detection, Action Unit Detection, and Valence-Arousal Estimation",Andrey Savchenko; Kseniia Tsypliakova,,,abaw2026cvpr.txt
+9,2026,paper,DivFusion: Divergence-Based Multimodal Fusion for Ambivalence and Hesitancy Recognition,Aislan Gabriel O. Souza; Bruno Fernandes; Leandro Honorato Silva; Agostinho Freire,,,abaw2026cvpr.txt
+9,2026,paper,A Two-Stage Dual-Modality Model for Facial Expression Recognition,Jiajun Sun; Zhe Gao,,,abaw2026cvpr.txt
+9,2026,paper,VGGT-HPE: Reframing Head Pose Estimation as Relative Pose Prediction,Vasiliki Vasileiou; Panagiotis Paraskevas Filntisis; Petros Maragos; Kostas Daniilidis,,,abaw2026cvpr.txt
+9,2026,paper,A Dual-Branch Transformer for Affective Computing: Tackling Missing Modalities and Imbalance via Safe Attention and Focal Loss,Jun Yu; Naixiang Zheng; Guoyuan Wang; Yunxiang Zhang; Lingsi Zhu; Jiaen Liang; Wei Huang; Shengping Liu,,,abaw2026cvpr.txt
+9,2026,paper,Hierarchical Granularity Alignment and State Space Modeling for Robust Multimodal AU Detection in the Wild,Jun Yu; Yunxiang Zhang; Naixiang Zheng; Lingsi Zhu; Guoyuan Wang,,,abaw2026cvpr.txt
+9,2026,paper,Anchoring Emotions in Text: Robust Multimodal Fusion for Mimicry Intensity Estimation,Lingsi Zhu; Yuefeng Zou; Yunxiang Zhang; Naixiang Zheng; Guoyuan Wang; Jun Yu; Jiaen Liang; Wei Huang; Shengping Liu; Ximin Zheng,,,abaw2026cvpr.txt
+10,2026,session,Organizers,,,,abaw2026eccv.txt
+10,2026,talk,Organizing committee,Dimitrios Kollias (organizer),Organizers,,abaw2026eccv.txt

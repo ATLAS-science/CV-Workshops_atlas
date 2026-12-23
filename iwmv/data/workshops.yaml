@@ -11,5 +11,6 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2010, dates: "June 13-18, 2010", place: "San Francisco, CA, USA", web: "https://dblp.org/db/conf/cvpr/", program: "iwmv2010.txt", checked: true, host: cvpr}
-- {n: 2, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W3", program: "iwmv2013.txt", checked: true, host: cvpr}
-- {n: 3, year: 2014, dates: "June 23-28, 2014", place: "Columbus, OH, USA", web: "https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W3", program: "iwmv2014.txt", checked: true, host: cvpr}
+- {n: 2, year: 2011, dates: "November 6-13, 2011", place: "Barcelona, Spain", web: "https://dblp.org/db/conf/iccv/", program: "iwmv2011.txt", checked: true, host: iccv}
+- {n: 3, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W3", program: "iwmv2013.txt", checked: true, host: cvpr}
+- {n: 4, year: 2014, dates: "June 23-28, 2014", place: "Columbus, OH, USA", web: "https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W3", program: "iwmv2014.txt", checked: true, host: cvpr}

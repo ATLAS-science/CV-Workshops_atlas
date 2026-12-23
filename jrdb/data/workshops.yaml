@@ -10,6 +10,8 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/JRDB", program: "jrdb2021.txt", checked: true, host: cvpr}
-- {n: 2, year: 2022, dates: "October 23-27, 2022", place: "Tel Aviv, Israel", web: "https://link.springer.com/book/10.1007/978-3-031-25075-0", program: "jrdb2022.txt", checked: true, host: eccv}
-- {n: 3, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/JRDB", program: "jrdb2024.txt", checked: true, host: cvpr}
+- {n: 1, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf", program: "jrdb2019.txt", checked: true, host: iccv}
+- {n: 2, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/JRDB", program: "jrdb2021.txt", checked: true, host: cvpr}
+- {n: 3, year: 2022, dates: "October 23-27, 2022", place: "Tel Aviv, Israel", web: "https://link.springer.com/book/10.1007/978-3-031-25075-0", program: "jrdb2022.txt", checked: true, host: eccv}
+- {n: 4, year: 2023, dates: "October 1-6, 2023", place: "Paris, France", web: "https://openaccess.thecvf.com/ICCV2023_workshops/JRDB", program: "jrdb2023.txt", checked: true, host: iccv}
+- {n: 5, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/JRDB", program: "jrdb2024.txt", checked: true, host: cvpr}

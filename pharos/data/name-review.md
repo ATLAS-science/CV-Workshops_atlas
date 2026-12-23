@@ -21,7 +21,10 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Stefanos D. Kollias (2024) / Stefanos Kollias (2026)
+- Jun Hu (2024) / Jun Hu (2025)
+- Stefanos D. Kollias (2021, 2024, 2025) / Stefanos Kollias (2025, 2026)
 - M. Berk Sahin (2026) / M. Berk Sahin (2026)
 - Paraskevi K. Tzouveli (2024) / Paraskevi Tzouveli (2026)
 - Jia Wu (2026) / Jialin Wu (2026)
+- Qianni Zhang (2025) / Qianru Zhang (2026)
+- Weicun Zhang (2021) / Weiyi Zhang (2024)

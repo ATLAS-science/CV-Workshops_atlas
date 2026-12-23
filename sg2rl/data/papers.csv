@@ -1,7 +1,22 @@
 edition,year,kind,title,people,session,track,programme
-1,2024,paper,FloCoDe: Unbiased Dynamic Scene Graph Generation with Temporal Consistency and Correlation Debiasing,Anant Khandelwal,,,sg2rl2024.txt
-1,2024,paper,VideoSAGE: Video Summarization with Graph Representation Learning,Jose M. Rojas Chaves; Subarna Tripathi,,,sg2rl2024.txt
-1,2024,paper,EgoSG: Learning 3D Scene Graphs from Egocentric RGB-D Sequences,Chaoyi Zhang; Xitong Yang; Ji Hou; Kris Kitani; Weidong Cai; Fu-Jen Chu,,,sg2rl2024.txt
-1,2024,paper,Efflex: Efficient and Flexible Pipeline for Spatio-Temporal Trajectory Graph Modeling and Representation Learning,Ming Cheng; Ziyi Zhou; Bowen Zhang; Ziyu Wang; Jiaqi Gan; Ziang Ren; Weiqi Feng; Yi Lyu; Hefan Zhang; Xingjian Diao,,,sg2rl2024.txt
-1,2024,paper,Segment Anything Model for Road Network Graph Extraction,Congrui Hetang; Haoru Xue; Cindy X. Le; Tianwei Yue; Wenping Wang; Yihui He,,,sg2rl2024.txt
-1,2024,paper,A Review and Efficient Implementation of Scene Graph Generation Metrics,Julian Lorenz; Robin Schön; Katja Ludwig; Rainer Lienhart,,,sg2rl2024.txt
+1,2023,paper,Polygon Detection for Room Layout Estimation using Heterogeneous Graphs and Wireframes,David Gillsjö; Gabrielle Flood; Kalle Åström,,,sg2rl2023.txt
+1,2023,paper,Fine-Grained is Too Coarse: A Novel Data-Centric Approach for Efficient Scene Graph Generation,Maëlic Neau; Paulo E. Santos; Anne-Gwenn Bosser; Cédric Buche,,,sg2rl2023.txt
+1,2023,paper,Knowledge Informed Sequential Scene Graph Verification Using VQA,Dao Thauvin; Stéphane Herbin,,,sg2rl2023.txt
+1,2023,paper,DeepCut: Unsupervised Segmentation using Graph Neural Networks Clustering,Amit Aflalo; Shai Bagon; Tamar Kashti; Yonina C. Eldar,,,sg2rl2023.txt
+1,2023,paper,nuScenes Knowledge Graph - A comprehensive semantic representation of traffic scenes for trajectory prediction,Leon Mlodzian; Zhigang Sun; Hendrik Berkemeyer; Sebastian Monka; Zixu Wang; Stefan Dietze; Lavdim Halilaj; Juergen Luettin,,,sg2rl2023.txt
+1,2023,paper,Relational Prior Knowledge Graphs for Detection and Instance Segmentation,Osman Ülger; Yu Wang; Ysbrand Galama; Sezer Karaoglu; Theo Gevers; Martin R. Oswald,,,sg2rl2023.txt
+1,2023,paper,Haystack: A Panoptic Scene Graph Dataset to Evaluate Rare Predicate Classes,Julian Lorenz; Florian Barthel; Daniel Kienzle; Rainer Lienhart,,,sg2rl2023.txt
+1,2023,paper,Exploring the Road Graph in Trajectory Forecasting for Autonomous Driving,Rémy Sun; Diane Lingrand; Frédéric Precioso,,,sg2rl2023.txt
+1,2023,paper,Dynamic Scene Graph Representation for Surgical Video,Felix Holm; Ghazal Ghazaei; Tobias Czempiel; Ege Özsoy; Stefan Saur; Nassir Navab,,,sg2rl2023.txt
+1,2023,paper,SceneGenie: Scene Graph Guided Diffusion Models for Image Synthesis,Azade Farshad; Yousef Yeganeh; Yu Chi; Chengzhi Shen; Björn Ommer; Nassir Navab,,,sg2rl2023.txt
+2,2024,paper,FloCoDe: Unbiased Dynamic Scene Graph Generation with Temporal Consistency and Correlation Debiasing,Anant Khandelwal,,,sg2rl2024.txt
+2,2024,paper,VideoSAGE: Video Summarization with Graph Representation Learning,Jose M. Rojas Chaves; Subarna Tripathi,,,sg2rl2024.txt
+2,2024,paper,EgoSG: Learning 3D Scene Graphs from Egocentric RGB-D Sequences,Chaoyi Zhang; Xitong Yang; Ji Hou; Kris Kitani; Weidong Cai; Fu-Jen Chu,,,sg2rl2024.txt
+2,2024,paper,Efflex: Efficient and Flexible Pipeline for Spatio-Temporal Trajectory Graph Modeling and Representation Learning,Ming Cheng; Ziyi Zhou; Bowen Zhang; Ziyu Wang; Jiaqi Gan; Ziang Ren; Weiqi Feng; Yi Lyu; Hefan Zhang; Xingjian Diao,,,sg2rl2024.txt
+2,2024,paper,Segment Anything Model for Road Network Graph Extraction,Congrui Hetang; Haoru Xue; Cindy X. Le; Tianwei Yue; Wenping Wang; Yihui He,,,sg2rl2024.txt
+2,2024,paper,A Review and Efficient Implementation of Scene Graph Generation Metrics,Julian Lorenz; Robin Schön; Katja Ludwig; Rainer Lienhart,,,sg2rl2024.txt
+3,2025,paper,CoPa-SG: Dense Scene Graphs with Parametric and Proto-Relations,Julian Lorenz; Mrunmai Phatak; Robin Schön; Katja Ludwig; Nico Hörmann; Annemarie Friedrich; Rainer Lienhart,,,sg2rl2025.txt
+3,2025,paper,Measuring Image-Relation Alignment: Reference-Free Evaluation of VLMs and Synthetic Pre-Training for Open-Vocabulary Scene Graph Generation,Maëlic Neau; Zoe Falomir; Cédric Buche; Akihiro Sugimoto,,,sg2rl2025.txt
+3,2025,paper,Long-Form Reasoning for Keystep Recognition Using Graph Neural Networks,Julia Lee Romero; Kyle Min; Subarna Tripathi; Morteza Karimzadeh,,,sg2rl2025.txt
+3,2025,session,Organizers,,,,sg2rl2025.txt
+3,2025,talk,Organizing committee,Azade Farshad (organizer); Maëlic Neau (organizer); Iro Armeni (organizer); Federico Tombari (organizer); Ehsan Adeli (organizer); Nassir Navab (organizer),Organizers,,sg2rl2025.txt

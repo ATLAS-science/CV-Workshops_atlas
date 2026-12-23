@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2007,
+   "dates": "October 14-20, 2007",
+   "place": "Rio de Janeiro, Brazil",
+   "web": "https://dblp.org/db/conf/iccv/",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2010,
    "dates": "September 5-11, 2010",
    "place": "Heraklion, Crete, Greece",
@@ -27,6 +36,18 @@
    "aliases": [],
    "dblp": [
     "98/3451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-michael-frahm-dblpbjxgabb",
+   "name": "Jan-Michael Frahm",
+   "aliases": [],
+   "dblp": [
+    "19/6011"
    ],
    "orcid": "",
    "affiliations": [],
@@ -70,11 +91,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:andrew-y-ng-dblpnxandrewyng",
+   "name": "Andrew Y. Ng",
+   "aliases": [],
+   "dblp": [
+    "n/AndrewYNg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:andre-stork-dblpcexgdab",
    "name": "André Stork",
    "aliases": [],
    "dblp": [
     "24/6301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arnold-irschara-dblpjgxfbbd",
+   "name": "Arnold Irschara",
+   "aliases": [],
+   "dblp": [
+    "96/5113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashutosh-saxena-dblpicxgbij",
+   "name": "Ashutosh Saxena",
+   "aliases": [],
+   "dblp": [
+    "82/6189"
    ],
    "orcid": "",
    "affiliations": [],
@@ -99,6 +156,30 @@
    "aliases": [],
    "dblp": [
     "07/1261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-zach-dblpjdxeice",
+   "name": "Christopher Zach",
+   "aliases": [],
+   "dblp": [
+    "93/4824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-g-aliaga-dblpaxdanielgaliaga",
+   "name": "Daniel G. Aliaga",
+   "aliases": [],
+   "dblp": [
+    "a/DanielGAliaga"
    ],
    "orcid": "",
    "affiliations": [],
@@ -178,11 +259,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jan-hendrik-hosang-dblpcaxefb",
-   "name": "Jan Hendrik Hosang",
+   "id": "name:horst-bischof-dblpgjxdhjd",
+   "name": "Horst Bischof",
    "aliases": [],
    "dblp": [
-    "20/451"
+    "69/3793"
    ],
    "orcid": "",
    "affiliations": [],
@@ -190,11 +271,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jan-michael-frahm-dblpbjxgabb",
-   "name": "Jan-Michael Frahm",
+   "id": "name:ioannis-stamos-dblpedxbjaf",
+   "name": "Ioannis Stamos",
    "aliases": [],
    "dblp": [
-    "19/6011"
+    "43/1905"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-hendrik-hosang-dblpcaxefb",
+   "name": "Jan Hendrik Hosang",
+   "aliases": [],
+   "dblp": [
+    "20/451"
    ],
    "orcid": "",
    "affiliations": [],
@@ -214,11 +307,71 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ji-zhang-dblpigxbjfd",
+   "name": "Ji Zhang",
+   "aliases": [],
+   "dblp": [
+    "86/1953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:leif-kobbelt-dblpkxleifkobbelt",
    "name": "Leif Kobbelt",
    "aliases": [],
    "dblp": [
     "k/LeifKobbelt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lingyun-liu-dblphgxdhcg",
+   "name": "Lingyun Liu",
+   "aliases": [],
+   "dblp": [
+    "76/3726"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-wang-dblpejxdiaaybd",
+   "name": "Lu Wang",
+   "aliases": [],
+   "dblp": [
+    "49/3800-13"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+   "name": "Marc Pollefeys",
+   "aliases": [],
+   "dblp": [
+    "p/MarcPollefeys"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marci-meingast-dblpdexb",
+   "name": "Marci Meingast",
+   "aliases": [],
+   "dblp": [
+    "34/1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -298,11 +451,59 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:min-sun-dblpgcxchfa",
+   "name": "Min Sun",
+   "aliases": [],
+   "dblp": [
+    "62/2750"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mireille-boutin-dblpdcxggfc",
+   "name": "Mireille Boutin",
+   "aliases": [],
+   "dblp": [
+    "32/6652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nassir-navab-dblpnxnassirnavab",
    "name": "Nassir Navab",
    "aliases": [],
    "dblp": [
     "n/NassirNavab"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-merrell-dblpbdxbgef",
+   "name": "Paul Merrell",
+   "aliases": [],
+   "dblp": [
+    "13/1645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippos-mordohai-dblpbaxgbi",
+   "name": "Philippos Mordohai",
+   "aliases": [],
+   "dblp": [
+    "10/618"
    ],
    "orcid": "",
    "affiliations": [],
@@ -346,6 +547,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:shankar-sastry-dblpsxshankarsastry",
+   "name": "Shankar Sastry",
+   "aliases": [],
+   "dblp": [
+    "s/ShankarSastry"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:siome-goldenstein-dblpgxsiomegoldenstein",
    "name": "Siome Goldenstein",
    "aliases": [],
@@ -363,6 +576,30 @@
    "aliases": [],
    "dblp": [
     "76/20"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:songhwai-oh-dblpbhxdbhd",
+   "name": "Songhwai Oh",
+   "aliases": [],
+   "dblp": [
+    "17/3173"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-k-gehrig-dblpbhxgjaa",
+   "name": "Stefan K. Gehrig",
+   "aliases": [],
+   "dblp": [
+    "17/6900"
    ],
    "orcid": "",
    "affiliations": [],
@@ -411,6 +648,30 @@
    "aliases": [],
    "dblp": [
     "c/TsuhanChen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulrich-neumann-dblpfcxeijh",
+   "name": "Ulrich Neumann",
+   "aliases": [],
+   "dblp": [
+    "52/4897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:uwe-franke-dblpfgxcaif",
+   "name": "Uwe Franke",
+   "aliases": [],
+   "dblp": [
+    "56/2085"
    ],
    "orcid": "",
    "affiliations": [],
@@ -468,8 +729,180 @@
  ],
  "items": [
   {
-   "id": "vrml2010:000",
+   "id": "vrml2007:000",
    "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Improving Stereo Sub-Pixel Accuracy for Long Range Stereo",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-k-gehrig-dblpbhxgjaa",
+     "as_printed": "Stefan K. Gehrig"
+    },
+    {
+     "id": "name:uwe-franke-dblpfgxcaif",
+     "as_printed": "Uwe Franke"
+    }
+   ]
+  },
+  {
+   "id": "vrml2007:001",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Semiautomatic registration between ground-level panoramas and an orthorectified aerial image for building modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lu-wang-dblpejxdiaaybd",
+     "as_printed": "Lu Wang"
+    },
+    {
+     "id": "name:suya-you-dblpjixdefb",
+     "as_printed": "Suya You"
+    },
+    {
+     "id": "name:ulrich-neumann-dblpfcxeijh",
+     "as_printed": "Ulrich Neumann"
+    }
+   ]
+  },
+  {
+   "id": "vrml2007:002",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Automatic Camera Network Localization using Object Image Tracks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marci-meingast-dblpdexb",
+     "as_printed": "Marci Meingast"
+    },
+    {
+     "id": "name:songhwai-oh-dblpbhxdbhd",
+     "as_printed": "Songhwai Oh"
+    },
+    {
+     "id": "name:shankar-sastry-dblpsxshankarsastry",
+     "as_printed": "Shankar Sastry"
+    }
+   ]
+  },
+  {
+   "id": "vrml2007:003",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "A systematic approach for 2D-image to 3D-range registration in urban environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lingyun-liu-dblphgxdhcg",
+     "as_printed": "Lingyun Liu"
+    },
+    {
+     "id": "name:ioannis-stamos-dblpedxbjaf",
+     "as_printed": "Ioannis Stamos"
+    }
+   ]
+  },
+  {
+   "id": "vrml2007:004",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Towards Wiki-based Dense City Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arnold-irschara-dblpjgxfbbd",
+     "as_printed": "Arnold Irschara"
+    },
+    {
+     "id": "name:christopher-zach-dblpjdxeice",
+     "as_printed": "Christopher Zach"
+    },
+    {
+     "id": "name:horst-bischof-dblpgjxdhjd",
+     "as_printed": "Horst Bischof"
+    }
+   ]
+  },
+  {
+   "id": "vrml2007:005",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Simplifying the Reconstruction of 3D Models using Parameter Elimination",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-g-aliaga-dblpaxdanielgaliaga",
+     "as_printed": "Daniel G. Aliaga"
+    },
+    {
+     "id": "name:ji-zhang-dblpigxbjfd",
+     "as_printed": "Ji Zhang"
+    },
+    {
+     "id": "name:mireille-boutin-dblpdcxggfc",
+     "as_printed": "Mireille Boutin"
+    }
+   ]
+  },
+  {
+   "id": "vrml2007:006",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Evaluation of Large Scale Scene Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:paul-merrell-dblpbdxbgef",
+     "as_printed": "Paul Merrell"
+    },
+    {
+     "id": "name:philippos-mordohai-dblpbaxgbi",
+     "as_printed": "Philippos Mordohai"
+    },
+    {
+     "id": "name:jan-michael-frahm-dblpbjxgabb",
+     "as_printed": "Jan-Michael Frahm"
+    },
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys"
+    }
+   ]
+  },
+  {
+   "id": "vrml2007:007",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "3-D Reconstruction from Sparse Views using Monocular Vision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ashutosh-saxena-dblpicxgbij",
+     "as_printed": "Ashutosh Saxena"
+    },
+    {
+     "id": "name:min-sun-dblpgcxchfa",
+     "as_printed": "Min Sun"
+    },
+    {
+     "id": "name:andrew-y-ng-dblpnxandrewyng",
+     "as_printed": "Andrew Y. Ng"
+    }
+   ]
+  },
+  {
+   "id": "vrml2010:000",
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "3D Modelling of Static Environments Using Multiple Spherical Stereo",
@@ -487,7 +920,7 @@
   },
   {
    "id": "vrml2010:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Hallucination-Free Multi-View Stereo",
@@ -505,7 +938,7 @@
   },
   {
    "id": "vrml2010:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Removing the Example from Example-Based Photometric Stereo",
@@ -531,7 +964,7 @@
   },
   {
    "id": "vrml2010:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "iModel: Interactive Co-segmentation for Object of Interest 3D Modeling",
@@ -557,7 +990,7 @@
   },
   {
    "id": "vrml2010:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Automatic Registration of Large-Scale Multi-sensor Datasets",
@@ -575,7 +1008,7 @@
   },
   {
    "id": "vrml2010:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Region Graphs for Organizing Image Collections",
@@ -601,7 +1034,7 @@
   },
   {
    "id": "vrml2010:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Automatic Registration of Oblique Aerial Images with Cadastral Maps",
@@ -619,7 +1052,7 @@
   },
   {
    "id": "vrml2010:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "A Multi-stage Linear Approach to Structure from Motion",
@@ -641,7 +1074,7 @@
   },
   {
    "id": "vrml2010:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Relative Bundle Adjustment Based on Trifocal Constraints",
@@ -663,7 +1096,7 @@
   },
   {
    "id": "vrml2010:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Accurate Single Image Multi-modal Camera Pose Estimation",
@@ -685,7 +1118,7 @@
   },
   {
    "id": "vrml2010:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "An Evaluation of Two Automatic Landmark Building Discovery Algorithms for City Reconstruction",
@@ -707,7 +1140,7 @@
   },
   {
    "id": "vrml2010:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "paper",
    "title": "Vanishing Point Detection by Segment Clustering on the Projective Space",
@@ -729,7 +1162,7 @@
   },
   {
    "id": "vrml2010:012",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "session",
    "title": "Organizers",
@@ -738,7 +1171,7 @@
   },
   {
    "id": "vrml2010:013",
-   "edition": 1,
+   "edition": 2,
    "year": 2010,
    "kind": "talk",
    "title": "Organizing committee",

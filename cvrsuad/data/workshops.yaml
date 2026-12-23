@@ -11,5 +11,8 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2014, dates: "September 6-12, 2014", place: "Zurich, Switzerland", web: "https://link.springer.com/book/10.1007/978-3-319-16181-5", program: "cvrsuad2014.txt", checked: true, host: eccv}
-- {n: 2, year: 2016, dates: "October 11-14, 2016", place: "Amsterdam, The Netherlands", web: "https://link.springer.com/book/10.1007/978-3-319-48881-3", program: "cvrsuad2016.txt", checked: true, host: eccv}
-- {n: 3, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11009-3", program: "cvrsuad2018.txt", checked: true, host: eccv}
+- {n: 2, year: 2015, dates: "December 7-13, 2015", place: "Santiago, Chile", web: "https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W8", program: "cvrsuad2015.txt", checked: true, host: iccv}
+- {n: 3, year: 2016, dates: "October 11-14, 2016", place: "Amsterdam, The Netherlands", web: "https://link.springer.com/book/10.1007/978-3-319-48881-3", program: "cvrsuad2016.txt", checked: true, host: eccv}
+- {n: 4, year: 2017, dates: "October 22-29, 2017", place: "Venice, Italy", web: "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W3", program: "cvrsuad2017.txt", checked: true, host: iccv}
+- {n: 5, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11009-3", program: "cvrsuad2018.txt", checked: true, host: eccv}
+- {n: 6, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_CVRSUAD", program: "cvrsuad2019.txt", checked: true, host: iccv}

@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2013,
+   "dates": "December 1-8, 2013",
+   "place": "Sydney, Australia",
+   "web": "https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W14",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2014,
    "dates": "September 6-12, 2014",
    "place": "Zurich, Switzerland",
@@ -21,6 +30,54 @@
   }
  ],
  "people": [
+  {
+   "id": "name:do-hang-nga-dblpiexbahhb",
+   "name": "Do Hang Nga",
+   "aliases": [],
+   "dblp": [
+    "84/10771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keiji-yanai-dblpgaxceba",
+   "name": "Keiji Yanai",
+   "aliases": [],
+   "dblp": [
+    "60/2410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:o-v-ramana-murthy-dblpacxffbi",
+   "name": "O. V. Ramana Murthy",
+   "aliases": [],
+   "dblp": [
+    "02/5518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roland-goecke-dblpgxrolandgocke",
+   "name": "Roland Goecke",
+   "aliases": [],
+   "dblp": [
+    "g/RolandGocke"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:amir-roshan-zamir-dblphgxigba",
    "name": "Amir Roshan Zamir",
@@ -108,8 +165,44 @@
  ],
  "items": [
   {
-   "id": "thumos2014:000",
+   "id": "thumos2013:000",
    "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Ordered Trajectories for Large Scale Human Action Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:o-v-ramana-murthy-dblpacxffbi",
+     "as_printed": "O. V. Ramana Murthy"
+    },
+    {
+     "id": "name:roland-goecke-dblpgxrolandgocke",
+     "as_printed": "Roland Goecke"
+    }
+   ]
+  },
+  {
+   "id": "thumos2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Spatio-temporal Feature Based on Triangulation of Dense SURF",
+   "session": "",
+   "people": [
+    {
+     "id": "name:do-hang-nga-dblpiexbahhb",
+     "as_printed": "Do Hang Nga"
+    },
+    {
+     "id": "name:keiji-yanai-dblpgaxceba",
+     "as_printed": "Keiji Yanai"
+    }
+   ]
+  },
+  {
+   "id": "thumos2014:000",
+   "edition": 2,
    "year": 2014,
    "kind": "session",
    "title": "Organizers",
@@ -118,7 +211,7 @@
   },
   {
    "id": "thumos2014:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2014,
    "kind": "talk",
    "title": "Organizing committee",

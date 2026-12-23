@@ -18,14 +18,23 @@
    "web": "https://link.springer.com/book/10.1007/978-3-030-11018-5",
    "programme": true,
    "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "October 27 - November 2, 2019",
+   "place": "Seoul, South Korea",
+   "web": "https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
   {
    "id": "name:apostol-natsev-dblpbaxecgh",
-   "name": "Apostol (Paul) Natsev",
+   "name": "Apostol Natsev",
    "aliases": [
-    "Apostol Natsev"
+    "Apostol (Paul) Natsev"
    ],
    "dblp": [
     "10/4267"
@@ -65,6 +74,18 @@
    "aliases": [],
    "dblp": [
     "57/3775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walter-reade-dblpcdexcchd",
+   "name": "Walter Reade",
+   "aliases": [],
+   "dblp": [
+    "234/2273"
    ],
    "orcid": "",
    "affiliations": [],
@@ -684,18 +705,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:walter-reade-dblpcdexcchd",
-   "name": "Walter Reade",
-   "aliases": [],
-   "dblp": [
-    "234/2273"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:xiang-wu-dblpibxgahhye",
    "name": "Xiang Wu",
    "aliases": [],
@@ -778,6 +787,160 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balakrishnan-varadarajan-dblpaixhech",
+   "name": "Balakrishnan Varadarajan",
+   "aliases": [],
+   "dblp": [
+    "08/7427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+   "name": "Cordelia Schmid",
+   "aliases": [],
+   "dblp": [
+    "s/CordeliaSchmid"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-ross-dblpgixcbhb",
+   "name": "David Ross",
+   "aliases": [],
+   "dblp": [
+    "68/2171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hanhan-li-dblpcbhxbiic",
+   "name": "Hanhan Li",
+   "aliases": [],
+   "dblp": [
+    "217/1882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:javier-snaider-dblpdexjija",
+   "name": "Javier Snaider",
+   "aliases": [],
+   "dblp": [
+    "34/9890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joe-yue-hei-ng-dblpbgaxihic",
+   "name": "Joe Yue-Hei Ng",
+   "aliases": [],
+   "dblp": [
+    "160/8782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julia-elliott-dblpcjgxecji",
+   "name": "Julia Elliott",
+   "aliases": [],
+   "dblp": [
+    "296/4298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ke-chen",
+   "name": "Ke Chen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nisarg-kothari-dblpbbhxfcee",
+   "name": "Nisarg Kothari",
+   "aliases": [],
+   "dblp": [
+    "117/5244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sobhan-naderi-parizi-dblpddxghgf",
+   "name": "Sobhan Naderi Parizi",
+   "aliases": [],
+   "dblp": [
+    "33/6765"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sudheendra-vijayanarasimhan-dblpaaxbjdj",
+   "name": "Sudheendra Vijayanarasimhan",
+   "aliases": [],
+   "dblp": [
+    "00/1939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yexin-wang-dblpfbxcaeh",
+   "name": "Yexin Wang",
+   "aliases": [],
+   "dblp": [
+    "51/2047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zheng-xu-dblpidxcfdfyc",
+   "name": "Zheng Xu",
+   "aliases": [],
+   "dblp": [
+    "83/2535-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1208,6 +1371,115 @@
     {
      "id": "name:george-toderici-dblpghxfce",
      "as_printed": "George Toderici",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "yt8m2019:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "yt8m2019:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:joonseok-lee-dblphhxbdbj",
+     "as_printed": "Joonseok Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:apostol-natsev-dblpbaxecgh",
+     "as_printed": "Apostol Natsev",
+     "role": "organizer"
+    },
+    {
+     "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+     "as_printed": "Cordelia Schmid",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rahul-sukthankar-dblpfhxdhhf",
+     "as_printed": "Rahul Sukthankar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:george-toderici-dblpghxfce",
+     "as_printed": "George Toderici",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ke-chen",
+     "as_printed": "Ke Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:julia-elliott-dblpcjgxecji",
+     "as_printed": "Julia Elliott",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nisarg-kothari-dblpbbhxfcee",
+     "as_printed": "Nisarg Kothari",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hanhan-li-dblpcbhxbiic",
+     "as_printed": "Hanhan Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joe-yue-hei-ng-dblpbgaxihic",
+     "as_printed": "Joe Yue-Hei Ng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sobhan-naderi-parizi-dblpddxghgf",
+     "as_printed": "Sobhan Naderi Parizi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:walter-reade-dblpcdexcchd",
+     "as_printed": "Walter Reade",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-ross-dblpgixcbhb",
+     "as_printed": "David Ross",
+     "role": "organizer"
+    },
+    {
+     "id": "name:javier-snaider-dblpdexjija",
+     "as_printed": "Javier Snaider",
+     "role": "organizer"
+    },
+    {
+     "id": "name:balakrishnan-varadarajan-dblpaixhech",
+     "as_printed": "Balakrishnan Varadarajan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sudheendra-vijayanarasimhan-dblpaaxbjdj",
+     "as_printed": "Sudheendra Vijayanarasimhan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yexin-wang-dblpfbxcaeh",
+     "as_printed": "Yexin Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zheng-xu-dblpidxcfdfyc",
+     "as_printed": "Zheng Xu",
      "role": "organizer"
     }
    ]

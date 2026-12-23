@@ -10,14 +10,14 @@ site: https://atlas-science.github.io/CV-Workshops_atlas/vs/
 intro: >-
   Every circle is a person who took part in Visual Surveillance, the IEEE International Workshop on Visual Surveillance.
   It is about watching places with cameras.
-  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2007) and ECCV, the European Conference on Computer Vision (2014), and has its own organizers and programme committee.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2007) and ICCV, the IEEE/CVF International Conference on Computer Vision (2009, 2011) and ECCV, the European Conference on Computer Vision (2014), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   The papers come from dblp, which gives every author an id of their own.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than CVPR and ECCV.
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than CVPR and ICCV and ECCV.
 talks_note: >-
   Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

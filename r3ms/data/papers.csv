@@ -1,11 +1,25 @@
 edition,year,kind,title,people,session,track,programme
-1,2018,paper,The Second Workshop on 3D Reconstruction Meets Semantics: Challenge Results Discussion,Radim Tylecek; Torsten Sattler; Hoang-An Le; Thomas Brox; Marc Pollefeys; Robert B. Fisher; Theo Gevers,,,r3ms2018.txt
-1,2018,paper,A Deeper Look at 3D Shape Classifiers,Jong-Chyi Su; Matheus Gadelha; Rui Wang; Subhransu Maji,,,r3ms2018.txt
-1,2018,paper,3D-PSRNet: Part Segmented 3D Point Cloud Reconstruction from a Single Image,Priyanka Mandikal; Navaneet K. L.; R. Venkatesh Babu,,,r3ms2018.txt
-1,2018,paper,Exploiting Multi-layer Features Using a CNN-RNN Approach for RGB-D Object Recognition,Ali Caglayan; Ahmet Burak Can,,,r3ms2018.txt
-1,2018,paper,Temporally Consistent Depth Estimation in Videos with Recurrent Architectures,Denis Tananaev; Huizhong Zhou; Benjamin Ummenhofer; Thomas Brox,,,r3ms2018.txt
-1,2018,paper,End-to-End 6-DoF Object Pose Estimation Through Differentiable Rasterization,Andrea Palazzi; Luca Bergamini; Simone Calderara; Rita Cucchiara,,,r3ms2018.txt
-1,2018,paper,YOLO3D: End-to-End Real-Time 3D Oriented Object Bounding Box Detection from LiDAR Point Cloud,Waleed Ali; Sherif Abdelkarim; Mahmoud Zidan; Mohamed Zahran; Ahmad El Sallab,,,r3ms2018.txt
-1,2018,paper,Increasing the Robustness of CNN-Based Human Body Segmentation in Range Images by Modeling Sensor-Specific Artifacts,Lama Seoud; Jonathan Boisvert; Marc-Antoine Drouin; Michel Picard; Guy Godin,,,r3ms2018.txt
-1,2018,session,Organizers,,,,r3ms2018.txt
-1,2018,talk,Organizing committee,Radim Tylecek (organizer); Torsten Sattler (organizer); Thomas Brox (organizer); Marc Pollefeys (organizer); Robert B. Fisher (organizer); Theo Gevers (organizer),Organizers,,r3ms2018.txt
+1,2017,paper,Long-Term 3D Localization and Pose from Semantic Labellings,Carl Toft; Carl Olsson; Fredrik Kahl,,,r3ms2017.txt
+1,2017,paper,SkiMap++: Real-Time Mapping and Object Recognition for Robotics,Daniele De Gregorio; Tommaso Cavallari; Luigi Di Stefano,,,r3ms2017.txt
+1,2017,paper,SnapNet-R: Consistent 3D Multi-view Semantic Labeling for Robotics,Joris Guerry; Alexandre Boulch; Bertrand Le Saux; Julien Moras; Aurélien Plyer; David Filliat,,,r3ms2017.txt
+1,2017,paper,3D Object Reconstruction from a Single Depth View with Adversarial Learning,Bo Yang; Hongkai Wen; Sen Wang; Ronald Clark; Andrew Markham; Niki Trigoni,,,r3ms2017.txt
+1,2017,paper,Deep Learning Anthropomorphic 3D Point Clouds from a Single Depth Map Camera Viewpoint,Nolan Lunscher; John S. Zelek,,,r3ms2017.txt
+1,2017,paper,Deep Learning for Confidence Information in Stereo and ToF Data Fusion,Gianluca Agresti; Ludovico Minto; Giulio Marin; Pietro Zanuttigh,,,r3ms2017.txt
+1,2017,paper,Multi-view Stereo with Single-View Semantic Mesh Refinement,Andrea Romanoni; Marco Ciccone; Francesco Visin; Matteo Matteucci,,,r3ms2017.txt
+1,2017,paper,Exploring Spatial Context for 3D Semantic Segmentation of Point Clouds,Francis Engelmann; Theodora Kontogianni; Alexander Hermans; Bastian Leibe,,,r3ms2017.txt
+1,2017,session,Talks and panels,,,,r3ms2017.txt
+1,2017,invited,Invited talk,Jitendra Malik,Talks and panels,,r3ms2017.txt
+1,2017,invited,Invited talk,Stefan Leutenegger,Talks and panels,,r3ms2017.txt
+1,2017,invited,Invited talk,Raquel Urtasun,Talks and panels,,r3ms2017.txt
+1,2017,session,Organizers,,,,r3ms2017.txt
+1,2017,talk,Organizing committee,Torsten Sattler (organizer); Thomas Brox (organizer); Marc Pollefeys (organizer); Robert B. Fisher (organizer); Radim Tylecek (organizer),Organizers,,r3ms2017.txt
+2,2018,paper,The Second Workshop on 3D Reconstruction Meets Semantics: Challenge Results Discussion,Radim Tylecek; Torsten Sattler; Hoang-An Le; Thomas Brox; Marc Pollefeys; Robert B. Fisher; Theo Gevers,,,r3ms2018.txt
+2,2018,paper,A Deeper Look at 3D Shape Classifiers,Jong-Chyi Su; Matheus Gadelha; Rui Wang; Subhransu Maji,,,r3ms2018.txt
+2,2018,paper,3D-PSRNet: Part Segmented 3D Point Cloud Reconstruction from a Single Image,Priyanka Mandikal; Navaneet K. L.; R. Venkatesh Babu,,,r3ms2018.txt
+2,2018,paper,Exploiting Multi-layer Features Using a CNN-RNN Approach for RGB-D Object Recognition,Ali Caglayan; Ahmet Burak Can,,,r3ms2018.txt
+2,2018,paper,Temporally Consistent Depth Estimation in Videos with Recurrent Architectures,Denis Tananaev; Huizhong Zhou; Benjamin Ummenhofer; Thomas Brox,,,r3ms2018.txt
+2,2018,paper,End-to-End 6-DoF Object Pose Estimation Through Differentiable Rasterization,Andrea Palazzi; Luca Bergamini; Simone Calderara; Rita Cucchiara,,,r3ms2018.txt
+2,2018,paper,YOLO3D: End-to-End Real-Time 3D Oriented Object Bounding Box Detection from LiDAR Point Cloud,Waleed Ali; Sherif Abdelkarim; Mahmoud Zidan; Mohamed Zahran; Ahmad El Sallab,,,r3ms2018.txt
+2,2018,paper,Increasing the Robustness of CNN-Based Human Body Segmentation in Range Images by Modeling Sensor-Specific Artifacts,Lama Seoud; Jonathan Boisvert; Marc-Antoine Drouin; Michel Picard; Guy Godin,,,r3ms2018.txt
+2,2018,session,Organizers,,,,r3ms2018.txt
+2,2018,talk,Organizing committee,Radim Tylecek (organizer); Torsten Sattler (organizer); Thomas Brox (organizer); Marc Pollefeys (organizer); Robert B. Fisher (organizer); Theo Gevers (organizer),Organizers,,r3ms2018.txt

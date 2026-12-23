@@ -1,0 +1,22 @@
+# EVW 2009, held with ICCV 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An embedded AER dynamic vision sensor for low-latency pole balancing | Jörg Conradt {Jörg Conradt Dblpgjxdfbf}; Raphael Berner {Raphael Berner Dblpbixgbdd}; Matthew Cook {Matthew Cook Dblpcixecadyb}; Tobi Delbruck {Tobi Delbruck Dblpdxtobidelbruck}
+A very fast census-based stereo matching implementation on a graphics processing unit | Michael Weber {Michael Weber Dblpacxecei}; Martin Humenberger {Martin Humenberger Dblpfdxciha}; Wilfried Kubinger {Wilfried Kubinger Dblpeixcaci}
+Real-time accurate stereo with bitwise fast voting on CUDA | Ke Zhang {Ke Zhang Dblpcaxebfcybc}; Jiangbo Lu {Jiangbo Lu Dblphhxggjh}; Gauthier Lafruit {Gauthier Lafruit Dblphjxfigh}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Geodesic tree-based dynamic programming for fast stereo reconstruction | Chin-Hong Sin {Chin-Hong Sin Dblpcdgxaihf}; Chia-Ming Cheng {Chia-Ming Cheng Dblphhxfcdg}; Shang-Hong Lai {Shang-Hong Lai Dblpchxghj}; Shan-Yung Yang {Shan-Yung Yang Dblpcdgxaihg}
+Efficient keypoint matching for robot vision using GPUs | Michael Schweitzer {Michael Schweitzer Dblpecxijda}; Hans-Joachim Wuensche {Hans-Joachim Wuensche Dblpbaxhif}
+Probabilistic model of error in fixed-point arithmetic Gaussian pyramid | Antoine Méler {Antoine Méler Dblpadxijdj}; John A. Ruiz-Hernandez {John A. Ruiz-Hernandez Dblpddxfege}; James L. Crowley {James L. Crowley Dblpfaxdcij}
+Efficient systolic architecture and power modeling for finite ridgelet transform | Abdul Naser Sazish {Abdul Naser Sazish Dblpibxjech}; Shrutisagar Chandrasekaran {Shrutisagar Chandrasekaran Dblpaaxbia}; Abbes Amira {Abbes Amira Dblpaxabbesamira}
+MCMC-based feature-guided particle filtering for tracking moving objects from a moving platform | Chung-Ching Lin {Chung-Ching Lin Dblpdhxigbg}; Wayne H. Wolf {Wayne H. Wolf Dblpdhgxgfgg}
+Flexible clustering in networks of smart cameras | Bernhard Dieber {Bernhard Dieber Dblpajxbaeha}; Bernhard Rinner {Bernhard Rinner Dblpbixdcig}; Nikolaus Viertl {Nikolaus Viertl Dblpbbjxigde}
+A self-calibration method for smart video cameras | Georg Nebehay {Georg Nebehay Dblpbcjxeafg}; Roman P. Pflugfelder {Roman P. Pflugfelder Dblpdfxcidg}
+Towards complex visual surveillance algorithms on smart cameras | Oliver Sidla {Oliver Sidla Dblpjhxfeha}; Norbert Brändle {Norbert Brändle Dblpfcxdbaa}; Wanda Benesova {Wanda Benesova Dblpfgxgcaf}; Marcin Rosner {Marcin Rosner Dblpbbjxihad}; Yuriy Lypetskyy {Yuriy Lypetskyy Dblpehxfdge}
+Fast image segmentation and texture feature extraction for image retrieval | Tse-Wei Chen {Tse-Wei Chen Dblpbdxfffiyb}; Yi-Ling Chen {Yi-Ling Chen Dblphcxdhgcyi}; Shao-Yi Chien {Shao-Yi Chien Dblpjjxehhd}
+Parallel algorithms to a parallel hardware: Designing vision algorithms for a GPU | Jun-Sik Kim {Jun-Sik Kim Dblpbfxfichyb}; Myung Hwangbo {Myung Hwangbo Dblpbdxfdia}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+GPU-based non-parametric background subtraction for a practical surveillance system | David Schreiber {David Schreiber Dblpgjxfdc}; Michael Rauter {Michael Rauter Dblpbbhxicgc}
+An FPGA-based stream processor for embedded real-time vision with Convolutional Networks | Clément Farabet {Clément Farabet Dblpgjxibcb}; Cyril Poulet {Cyril Poulet Dblpihxibcb}; Yann LeCun {Yann LeCun Dblplxyannlecun}
+Realtime affine-photometric KLT feature tracker on GPU in CUDA framework | Jun-Sik Kim {Jun-Sik Kim Dblpbfxfichyb}; Myung Hwangbo {Myung Hwangbo Dblpbdxfdia}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Hardware architecture for high-accuracy real-time pedestrian detection with CoHOG features | Masayuki Hiromoto {Masayuki Hiromoto Dblpgexbfba}; Ryusuke Miyamoto {Ryusuke Miyamoto Dblpgdxfhia}
+Parallel implementation of pedestrian tracking using multiple cues on GPGPU | Hiroki Sugano {Hiroki Sugano Dblpebxedab}; Ryusuke Miyamoto {Ryusuke Miyamoto Dblpgdxfhia}

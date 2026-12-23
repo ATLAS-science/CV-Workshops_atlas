@@ -1,13 +1,20 @@
 edition,year,kind,title,people,session,track,programme
-1,2021,paper,Know Your Surroundings: Panoramic Multi-Object Tracking by Multimodality Collaboration,Yuhang He; Wentao Yu; Jie Han; Xing Wei; Xiaopeng Hong; Yihong Gong,,,jrdb2021.txt
-1,2021,paper,Learning To Detect Phone-Related Pedestrian Distracted Behaviors With Synthetic Data,Emre Hatay; Jin Ma; Huiming Sun; Jianwu Fang; Zhiqiang Gao; Hongkai Yu,,,jrdb2021.txt
-2,2022,paper,Robustness of Embodied Point Navigation Agents,Frano Rajic,,,jrdb2022.txt
-2,2022,session,Organizers,,,,jrdb2022.txt
-2,2022,talk,Organizing committee,Hamid Rezatofighi (organizer); Edward Vendrow (organizer); Ian Reid (organizer); Silvio Savarese (organizer),Organizers,,jrdb2022.txt
-3,2024,paper,InViG: Benchmarking Open-Ended Interactive Visual Grounding with 500K Dialogues,Hanbo Zhang; Jie Xu; Yuchen Mo; Tao Kong,,,jrdb2024.txt
-3,2024,paper,Must Unsupervised Continual Learning Relies on Previous Information?,Haoyang Cheng; Haitao Wen; Heqian Qiu; Lanxiao Wang; Minjian Zhang; Hongliang Li,,,jrdb2024.txt
-3,2024,paper,HumanFormer: Human-centric Prompting Multi-modal Perception Transformer for Referring Crowd Detection,Heqian Qiu; Lanxiao Wang; Taijin Zhao; Fanman Meng; Hongliang Li,,,jrdb2024.txt
-3,2024,paper,GM-DETR: Generalized Muiltispectral DEtection TRansformer with Efficient Fusion Encoder for Visible-Infrared Detection,Yiming Xiao; Fanman Meng; Qingbo Wu; Linfeng Xu; Mingzhou He; Hongliang Li,,,jrdb2024.txt
-3,2024,paper,Pre-trained Bidirectional Dynamic Memory Network For Long Video Question Answering,Jinmeng Wu; Pengcheng Shu; Hanyu Hong; Lei Ma; Ying Zhu; Lei Wang,,,jrdb2024.txt
-3,2024,paper,DSTCFuse: A Method based on Dual-cycled Cross-awareness of Structure Tensor for Semantic Segmentation via Infrared and Visible Image Fusion,Xuan Li; Rongfu Chen; Jie Wang; Lei Ma; Li Cheng; Haiwen Yuan,,,jrdb2024.txt
-3,2024,paper,Is Our Continual Learner Reliable? Investigating Its Decision Attribution Stability through SHAP Value Consistency,Yusong Cai; Shimou Ling; Liang Zhang; Lili Pan; Hongliang Li,,,jrdb2024.txt
+1,2019,session,Organizers,,,,jrdb2019.txt
+1,2019,talk,Organizing committee,Hamid Rezatofighi (organizer); Roberto Martín-Martín (organizer); Ian Reid (organizer); Silvio Savarese (organizer),Organizers,,jrdb2019.txt
+2,2021,paper,Know Your Surroundings: Panoramic Multi-Object Tracking by Multimodality Collaboration,Yuhang He; Wentao Yu; Jie Han; Xing Wei; Xiaopeng Hong; Yihong Gong,,,jrdb2021.txt
+2,2021,paper,Learning To Detect Phone-Related Pedestrian Distracted Behaviors With Synthetic Data,Emre Hatay; Jin Ma; Huiming Sun; Jianwu Fang; Zhiqiang Gao; Hongkai Yu,,,jrdb2021.txt
+3,2022,paper,Robustness of Embodied Point Navigation Agents,Frano Rajic,,,jrdb2022.txt
+3,2022,session,Organizers,,,,jrdb2022.txt
+3,2022,talk,Organizing committee,Hamid Rezatofighi (organizer); Edward Vendrow (organizer); Ian Reid (organizer); Silvio Savarese (organizer),Organizers,,jrdb2022.txt
+4,2023,paper,SegDA: Maximum Separable Segment Mask with Pseudo Labels for Domain Adaptive Semantic Segmentation,Anant Khandelwal,,,jrdb2023.txt
+4,2023,paper,Cross-Dimensional Refined Learning for Real-Time 3D Visual Perception from Monocular Video,Ziyang Hong; C. Patrick Yue,,,jrdb2023.txt
+4,2023,paper,A Lightweight Skeleton-Based 3D-CNN for Real-Time Fall Detection and Action Recognition,Nadhira Noor; In Kyu Park,,,jrdb2023.txt
+4,2023,paper,A Dual Perspective of Human Motion Analysis - 3D Pose Estimation and 2D Trajectory Prediction,Mayssa Zaier; Hazem Wannous; Hassen Drira; Jacques Boonaert,,,jrdb2023.txt
+4,2023,paper,THÖR-Magni: Comparative Analysis of Deep Learning Models for Role-conditioned Human Mtion Prediction,Tiago Rodrigues de Almeida; Andrey Rudenko; Tim Schreiter; Yufei Zhu; Eduardo Gutiérrez-Maestro; Lucas Morillo-Méndez; Tomasz Piotr Kucner; Óscar Martínez Mozos; Martin Magnusson; Luigi Palmieri; Kai O. Arras; Achim J. Lilienthal,,,jrdb2023.txt
+5,2024,paper,InViG: Benchmarking Open-Ended Interactive Visual Grounding with 500K Dialogues,Hanbo Zhang; Jie Xu; Yuchen Mo; Tao Kong,,,jrdb2024.txt
+5,2024,paper,Must Unsupervised Continual Learning Relies on Previous Information?,Haoyang Cheng; Haitao Wen; Heqian Qiu; Lanxiao Wang; Minjian Zhang; Hongliang Li,,,jrdb2024.txt
+5,2024,paper,HumanFormer: Human-centric Prompting Multi-modal Perception Transformer for Referring Crowd Detection,Heqian Qiu; Lanxiao Wang; Taijin Zhao; Fanman Meng; Hongliang Li,,,jrdb2024.txt
+5,2024,paper,GM-DETR: Generalized Muiltispectral DEtection TRansformer with Efficient Fusion Encoder for Visible-Infrared Detection,Yiming Xiao; Fanman Meng; Qingbo Wu; Linfeng Xu; Mingzhou He; Hongliang Li,,,jrdb2024.txt
+5,2024,paper,Pre-trained Bidirectional Dynamic Memory Network For Long Video Question Answering,Jinmeng Wu; Pengcheng Shu; Hanyu Hong; Lei Ma; Ying Zhu; Lei Wang,,,jrdb2024.txt
+5,2024,paper,DSTCFuse: A Method based on Dual-cycled Cross-awareness of Structure Tensor for Semantic Segmentation via Infrared and Visible Image Fusion,Xuan Li; Rongfu Chen; Jie Wang; Lei Ma; Li Cheng; Haiwen Yuan,,,jrdb2024.txt
+5,2024,paper,Is Our Continual Learner Reliable? Investigating Its Decision Attribution Stability through SHAP Value Consistency,Yusong Cai; Shimou Ling; Liang Zhang; Lili Pan; Hongliang Li,,,jrdb2024.txt

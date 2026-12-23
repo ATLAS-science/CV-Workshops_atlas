@@ -1,8 +1,23 @@
 edition,year,kind,title,people,session,track,programme
-1,2012,paper,A Virtual Environment Tool for Benchmarking Face Analysis Systems,Mauricio Correa; Javier Ruiz-del-Solar; Rodrigo Verschae,,,befit2012.txt
-1,2012,paper,An Open Source Framework for Standardized Comparisons of Face Recognition Algorithms,Manuel Günther; Roy Wallace; Sébastien Marcel,,,befit2012.txt
-1,2012,paper,Adaptive Registration for Occlusion Robust 3D Face Recognition,Nese Alyüz; Berk Gökberk; Lale Akarun,,,befit2012.txt
-1,2012,paper,Robust and Computationally Efficient Face Detection Using Gaussian Derivative Features of Higher Orders,John A. Ruiz-Hernandez; James L. Crowley; Claudine Combe; Augustin Lux; Matti Pietikäinen,,,befit2012.txt
-1,2012,paper,Multi-view Facial Expression Recognition Analysis with Generic Sparse Coding Feature,Usman Tariq; Jianchao Yang; Thomas S. Huang,,,befit2012.txt
-1,2012,session,Organizers,,,,befit2012.txt
-1,2012,talk,Organizing committee,Hazim Kemal Ekenel (organizer); Gang Hua (organizer); Shiguang Shan (organizer),Organizers,,befit2012.txt
+1,2011,paper,Facial action unit detection using kernel partial least squares,Tobias Gehrig; Hazim Kemal Ekenel,,,befit2011.txt
+1,2011,paper,3D Twins and Expression Challenge,Vipin Vijayan; Kevin W. Bowyer; Patrick J. Flynn,,,befit2011.txt
+1,2011,paper,"Static facial expression analysis in tough conditions: Data, evaluation protocol and benchmark",Abhinav Dhall; Roland Goecke; Simon Lucey; Tom Gedeon,,,befit2011.txt
+1,2011,paper,UMB-DB: A database of partially occluded 3D faces,Alessandro Colombo; Claudio Cusano; Raimondo Schettini,,,befit2011.txt
+1,2011,paper,A face biometric benchmarking review and characterisation,Sandra Mau; Farhad Dadgostar; Ian Cullinan; Abbas Bigdeli; Brian C. Lovell,,,befit2011.txt
+1,2011,paper,High-resolution comprehensive 3-D dynamic database for facial articulation analysis,Bogdan J. Matuszewski; Wei Quan; Lik-Kwan Shark,,,befit2011.txt
+1,2011,paper,Manifold based Sparse Representation for robust expression recognition without neutral subtraction,Raymond W. Ptucha; Grigorios Tsagkatakis; Andreas E. Savakis,,,befit2011.txt
+1,2011,paper,"Annotated Facial Landmarks in the Wild: A large-scale, real-world database for facial landmark localization",Martin Köstinger; Paul Wohlhart; Peter M. Roth; Horst Bischof,,,befit2011.txt
+1,2011,paper,Single- and cross- database benchmarks for gender classification under unconstrained settings,Pablo Dago-Casas; Daniel González-Jiménez; Long Long Yu; José Luis Alba-Castro,,,befit2011.txt
+1,2011,paper,Evaluation of face recognition system in heterogeneous environments (visible vs NIR),Debaditya Goswami; Chi-Ho Chan; David Windridge; Josef Kittler,,,befit2011.txt
+1,2011,paper,High quality facial expression recognition in video streams using shape related information only,László A. Jeni; Dániel Takács; András Lörincz,,,befit2011.txt
+1,2011,paper,VADANA: A dense dataset for facial image analysis,Gowri Somanath; M. V. Rohith; Chandra Kambhamettu,,,befit2011.txt
+1,2011,paper,Face detection using SURF cascade,Jianguo Li; Tao Wang; Yimin Zhang,,,befit2011.txt
+1,2011,paper,Criteria and metrics for thresholded AU detection,Jeffrey M. Girard; Jeffrey F. Cohn,,,befit2011.txt
+1,2011,paper,Object representation based on gabor wave vector binning: An application to human head pose detection,Mohamed Dahmane; Jean Meunier,,,befit2011.txt
+2,2012,paper,A Virtual Environment Tool for Benchmarking Face Analysis Systems,Mauricio Correa; Javier Ruiz-del-Solar; Rodrigo Verschae,,,befit2012.txt
+2,2012,paper,An Open Source Framework for Standardized Comparisons of Face Recognition Algorithms,Manuel Günther; Roy Wallace; Sébastien Marcel,,,befit2012.txt
+2,2012,paper,Adaptive Registration for Occlusion Robust 3D Face Recognition,Nese Alyüz; Berk Gökberk; Lale Akarun,,,befit2012.txt
+2,2012,paper,Robust and Computationally Efficient Face Detection Using Gaussian Derivative Features of Higher Orders,John A. Ruiz-Hernandez; James L. Crowley; Claudine Combe; Augustin Lux; Matti Pietikäinen,,,befit2012.txt
+2,2012,paper,Multi-view Facial Expression Recognition Analysis with Generic Sparse Coding Feature,Usman Tariq; Jianchao Yang; Thomas S. Huang,,,befit2012.txt
+2,2012,session,Organizers,,,,befit2012.txt
+2,2012,talk,Organizing committee,Hazim Kemal Ekenel (organizer); Gang Hua (organizer); Shiguang Shan (organizer),Organizers,,befit2012.txt

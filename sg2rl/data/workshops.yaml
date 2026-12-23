@@ -10,4 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/SG2RL", program: "sg2rl2024.txt", checked: true, host: cvpr}
+- {n: 1, year: 2023, dates: "October 1-6, 2023", place: "Paris, France", web: "https://openaccess.thecvf.com/ICCV2023_workshops/SG2RL", program: "sg2rl2023.txt", checked: true, host: iccv}
+- {n: 2, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/SG2RL", program: "sg2rl2024.txt", checked: true, host: cvpr}
+- {n: 3, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025_workshops/SG2RL", program: "sg2rl2025.txt", checked: true, host: iccv}

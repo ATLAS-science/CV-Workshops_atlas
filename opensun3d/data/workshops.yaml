@@ -10,8 +10,10 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/OpenSUN3D", program: "opensun3d2024cvpr.txt", checked: true, host: cvpr}
-- {n: 2, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-91989-3", program: "opensun3d2024eccv.txt", checked: true, host: eccv}
-- {n: 3, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/OpenSUN3D", program: "opensun3d2025.txt", checked: true, host: cvpr}
-- {n: 4, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/OpenSUN3D", program: "opensun3d2026cvpr.txt", checked: true, host: cvpr}
-- {n: 5, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3035", program: "opensun3d2026eccv.txt", checked: true, host: eccv}
+- {n: 1, year: 2023, dates: "October 1-6, 2023", place: "Paris, France", web: "https://openaccess.thecvf.com/ICCV2023_workshops/OpenSUN3D", program: "opensun3d2023.txt", checked: true, host: iccv}
+- {n: 2, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/OpenSUN3D", program: "opensun3d2024cvpr.txt", checked: true, host: cvpr}
+- {n: 3, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-91989-3", program: "opensun3d2024eccv.txt", checked: true, host: eccv}
+- {n: 4, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/OpenSUN3D", program: "opensun3d2025cvpr.txt", checked: true, host: cvpr}
+- {n: 5, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025_workshops/OpenSUN3D", program: "opensun3d2025iccv.txt", checked: true, host: iccv}
+- {n: 6, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/OpenSUN3D", program: "opensun3d2026cvpr.txt", checked: true, host: cvpr}
+- {n: 7, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3035", program: "opensun3d2026eccv.txt", checked: true, host: eccv}

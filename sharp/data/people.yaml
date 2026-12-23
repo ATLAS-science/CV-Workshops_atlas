@@ -10,13 +10,35 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmet-serdar-karadeniz-dblpcfgxfacg, dblp: "256/5026"}
   - {id: name:alexandre-saint-dblpcbexjdbi, dblp: "214/9318"}
   - {id: name:anis-kacem-dblpbbgxihji, dblp: "116/8798"}
   - {id: name:bjorn-ottersten-dblpefxcjad, dblp: "45/2903"}
   - {id: name:david-fofi-dblphexeddc, dblp: "74/4332"}
+  - {id: name:dimitrios-mallis-dblpbgixddgf, dblp: "168/3365"}
   - {id: name:djamila-aouada-dblpcaxhihc, dblp: "20/7872"}
+  - {id: name:elona-dupont-dblpdcgxiffj, dblp: "326/8559"}
+  - {id: name:fatemeh-karimi-nejadasl-dblpbiixabdd, dblp: "188/0133"}
   - {id: name:gerard-pons-moll-dblpggxigfc, dblp: "66/8652"}
+  - {id: name:gianluca-berardi-dblpdahxiigc, dblp: "307/8862"}
   - {id: name:gleb-gusev-dblpbbhxjbed, dblp: "117/9143"}
+  - {id: name:hedi-tabia-dblpggxigbf, dblp: "66/8615"}
   - {id: name:julian-chibane-dblpcgaxabdd, dblp: "260/0133"}
   - {id: name:konstantinos-papadopoulos-dblpcexccifyc, dblp: "24/2285-2"}
   - {id: name:kseniya-cherenkova-dblpccfxehbf, dblp: "225/4715"}
+  - {id: name:leonardo-gigli-dblpccgxcgaf, dblp: "226/2605"}
+  - {id: name:martin-r-oswald-dblpdhxhchc, dblp: "37/7272"}
+  - {id: name:mitsuteru-sakamoto-dblpbdxbaiji, dblp: "13/10898"}
+  - {id: name:mohamed-dhia-elhak-besbes-dblpceixgehj, dblp: "248/6479"}
+  - {id: name:mohammad-sadil-khan-dblpdffxffac, dblp: "355/5502"}
+  - {id: name:mouna-fradi-dblpdafxbifi, dblp: "305/1858"}
+  - {id: name:pierre-onghena-dblpdcjxbaja, dblp: "329/1090"}
+  - {id: name:santiago-velasco-forero-dblpjcxigbg, dblp: "92/8616"}
+  - {id: name:sk-aziz-ali-dblpbjbxegjc, dblp: "191/4692"}
+  - {id: name:takayuki-shinohara-dblpbegxcejg, dblp: "146/2496"}
+  - {id: name:theo-gevers-dblpbcxggaa, dblp: "12/6600"}
+  - {id: name:toshiaki-satoh-dblphaxceaa, dblp: "70/2400"}
+  - {id: name:weijie-wei-dblpbhjxfdbiyb, dblp: "179/5318-1"}
+  - {id: name:yonghe-li-dblpcgaxebbh, dblp: "260/4117"}
+  - {id: name:yulia-gryaditskaya-dblpbghxbbdd, dblp: "167/1133"}
+  - {id: name:zahra-vahidi-ferdousi-dblpcchxfddg, dblp: "227/5336"}

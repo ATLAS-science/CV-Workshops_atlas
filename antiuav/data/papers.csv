@@ -3,19 +3,24 @@ edition,year,kind,title,people,session,track,programme
 1,2020,paper,Real-time Tracking with Stabilized Frame,Zixuan Wang; Zhicheng Zhao; Fei Su,,,antiuav2020.txt
 1,2020,paper,Effect of Annotation Errors on Drone Detection with YOLOv3,Aybora Koksal; Kutalmis Gokalp Ince; A. Aydin Alatan,,,antiuav2020.txt
 1,2020,paper,A Real-time Robust Approach for Tracking UAVs in Infrared Videos,Han Wu; Weiqiang Li; Wanqi Li; Guizhong Liu,,,antiuav2020.txt
-2,2023,paper,Motion Matters: Difference-based Multi-scale Learning for Infrared UAV Detection,Ruian He; Shili Zhou; Ri Cheng; Yuqi Sun; Weimin Tan; Bo Yan,,,antiuav2023.txt
-2,2023,paper,A Real-time and Lightweight Method for Tiny Airborne Object Detection,Yanyi Lyu; Zhunga Liu; Huandong Li; Dongxiu Guo; Yimin Fu,,,antiuav2023.txt
-2,2023,paper,A Global-Local Tracking Framework Driven by Both Motion and Appearance for Infrared Anti-UAV,Yifan Li; Dian Yuan; Meng Sun; Hongyu Wang; Xiaotao Liu; Jing Liu,,,antiuav2023.txt
-2,2023,paper,A Unified Transformer-based Tracker for Anti-UAV Tracking,Qianjin Yu; Yinchao Ma; Jianfeng He; Dawei Yang; Tianzhu Zhang,,,antiuav2023.txt
-2,2023,paper,Strong Detector with Simple Tracker,Zongheng Tang; Yulu Gao; Zizheng Xun; Fengguang Peng; Yifan Sun; Si Liu; Bo Li,,,antiuav2023.txt
-2,2023,paper,Video Tiny-Object Detection Guided by the Spatial-Temporal Motion Information,Xin Yang; Gang Wang; Weiming Hu; Jin Gao; Shubo Lin; Liang Li; Kai Gao; Yizheng Wang,,,antiuav2023.txt
-3,2025,paper,Strong Baseline: Multi-UAV Tracking via YOLOv12 with BoT-SORT-ReID,Yu-Hsi Chen,,,antiuav2025.txt
-3,2025,paper,PPTracker: Tracking UAV Swarms with Prior Prompt,Haolin Qin; Tianhao Li; Tingfa Xu; Jingxuan Xu; Yuqiang Fang; Jianan Li,,,antiuav2025.txt
-3,2025,paper,The Power of Augmentations in IR Object Detection,Ihsan Emre Üstün; Cevahir Çigla,,,antiuav2025.txt
-3,2025,paper,Dist-Tracker: A Small Object-aware Detector and Tracker for UAV Tracking,Wenzhen Wang; Jing Fu; Jiayi Song; Kaiyu Li; Hui Qiao; Jiang Liu; Hao Sun; Xiangyong Cao,,,antiuav2025.txt
-3,2025,paper,Enhancing Few-Shot Class-Incremental Learning via Frozen Feature Augmentation,Shimou Ling; Shengkai Gan; Caoxin Wang; Lili Pan; Hongliang Li,,,antiuav2025.txt
-3,2025,paper,StrongSiamTracker: A Siamese Tracker with Dynamic Global Detection for Robust Anti-UAV Tracking,Xiaolong Cui; Liu Wan; Lingqi Kong; Jimin Li; Chaojie Zhang; Ruohan Zhao; Panlong Wu; Shan He,,,antiuav2025.txt
-3,2025,paper,A Simple Detector with Frame Dynamics is a Strong Tracker,Chenxu Peng; Chenxu Wang; Minrui Zou; Danyang Li; Zhengpeng Yang; Yimian Dai; Ming-Ming Cheng; Xiang Li,,,antiuav2025.txt
-3,2025,paper,DLST: Dual-Template Co-Evolution Learning for Robust Long-Term Drone Tracking in Dynamic Environments,Jiahao Zhang; Yixin Wei; Jinli Zhang; Zongli Jiang; Peiwen Yu; Yufei Ma; Runan Jin,,,antiuav2025.txt
-3,2025,paper,Detection and Localization of Drones and UAVs Using Sound and Vision,Erik Tegler; Max Modig; Per Skarin; Kalle Åström; Magnus Oskarsson; Gabrielle Flood,,,antiuav2025.txt
-3,2025,paper,"Securing the Skies: A Comprehensive Survey on Anti-UAV Methods, Benchmarking, and Future Directions",Yifei Dong; Fengyi Wu; Sanjian Zhang; Guangyu Chen; Yuzhi Hu; Masumi Yano; Jingdong Sun; Siyu Huang; Feng Liu; Qi Dai; Zhi-Qi Cheng,,,antiuav2025.txt
+2,2021,paper,SiamSTA: Spatio-Temporal Attention based Siamese Tracker for Tracking UAVs,Bo Huang; Junjie Chen; Tingfa Xu; Ying Wang; Shenwang Jiang; Yuncheng Wang; Lei Wang; Jianan Li,,,antiuav2021.txt
+2,2021,paper,A Unified Approach for Tracking UAVs in Infrared,Jinjian Zhao; Xiaohan Zhang; Pengyu Zhang,,,antiuav2021.txt
+2,2021,paper,Unmanned Aerial Vehicle Visual Detection and Tracking using Deep Neural Networks: A Performance Benchmark,Brian K. S. Isaac-Medina; Matt Poyser; Daniel Organisciak; Chris G. Willcocks; Toby P. Breckon; Hubert P. H. Shum,,,antiuav2021.txt
+2,2021,paper,Semi-Automatic Annotation For Visual Object Tracking,Kutalmis Gokalp Ince; Aybora Koksal; Arda Fazla; A. Aydin Alatan,,,antiuav2021.txt
+2,2021,paper,A Real-time Anti-distractor Infrared UAV Tracker with Channel Feature Refinement Module,Houzhang Fang; Xiaolin Wang; Zikai Liao; Yi Chang; Luxin Yan,,,antiuav2021.txt
+3,2023,paper,Motion Matters: Difference-based Multi-scale Learning for Infrared UAV Detection,Ruian He; Shili Zhou; Ri Cheng; Yuqi Sun; Weimin Tan; Bo Yan,,,antiuav2023.txt
+3,2023,paper,A Real-time and Lightweight Method for Tiny Airborne Object Detection,Yanyi Lyu; Zhunga Liu; Huandong Li; Dongxiu Guo; Yimin Fu,,,antiuav2023.txt
+3,2023,paper,A Global-Local Tracking Framework Driven by Both Motion and Appearance for Infrared Anti-UAV,Yifan Li; Dian Yuan; Meng Sun; Hongyu Wang; Xiaotao Liu; Jing Liu,,,antiuav2023.txt
+3,2023,paper,A Unified Transformer-based Tracker for Anti-UAV Tracking,Qianjin Yu; Yinchao Ma; Jianfeng He; Dawei Yang; Tianzhu Zhang,,,antiuav2023.txt
+3,2023,paper,Strong Detector with Simple Tracker,Zongheng Tang; Yulu Gao; Zizheng Xun; Fengguang Peng; Yifan Sun; Si Liu; Bo Li,,,antiuav2023.txt
+3,2023,paper,Video Tiny-Object Detection Guided by the Spatial-Temporal Motion Information,Xin Yang; Gang Wang; Weiming Hu; Jin Gao; Shubo Lin; Liang Li; Kai Gao; Yizheng Wang,,,antiuav2023.txt
+4,2025,paper,Strong Baseline: Multi-UAV Tracking via YOLOv12 with BoT-SORT-ReID,Yu-Hsi Chen,,,antiuav2025.txt
+4,2025,paper,PPTracker: Tracking UAV Swarms with Prior Prompt,Haolin Qin; Tianhao Li; Tingfa Xu; Jingxuan Xu; Yuqiang Fang; Jianan Li,,,antiuav2025.txt
+4,2025,paper,The Power of Augmentations in IR Object Detection,Ihsan Emre Üstün; Cevahir Çigla,,,antiuav2025.txt
+4,2025,paper,Dist-Tracker: A Small Object-aware Detector and Tracker for UAV Tracking,Wenzhen Wang; Jing Fu; Jiayi Song; Kaiyu Li; Hui Qiao; Jiang Liu; Hao Sun; Xiangyong Cao,,,antiuav2025.txt
+4,2025,paper,Enhancing Few-Shot Class-Incremental Learning via Frozen Feature Augmentation,Shimou Ling; Shengkai Gan; Caoxin Wang; Lili Pan; Hongliang Li,,,antiuav2025.txt
+4,2025,paper,StrongSiamTracker: A Siamese Tracker with Dynamic Global Detection for Robust Anti-UAV Tracking,Xiaolong Cui; Liu Wan; Lingqi Kong; Jimin Li; Chaojie Zhang; Ruohan Zhao; Panlong Wu; Shan He,,,antiuav2025.txt
+4,2025,paper,A Simple Detector with Frame Dynamics is a Strong Tracker,Chenxu Peng; Chenxu Wang; Minrui Zou; Danyang Li; Zhengpeng Yang; Yimian Dai; Ming-Ming Cheng; Xiang Li,,,antiuav2025.txt
+4,2025,paper,DLST: Dual-Template Co-Evolution Learning for Robust Long-Term Drone Tracking in Dynamic Environments,Jiahao Zhang; Yixin Wei; Jinli Zhang; Zongli Jiang; Peiwen Yu; Yufei Ma; Runan Jin,,,antiuav2025.txt
+4,2025,paper,Detection and Localization of Drones and UAVs Using Sound and Vision,Erik Tegler; Max Modig; Per Skarin; Kalle Åström; Magnus Oskarsson; Gabrielle Flood,,,antiuav2025.txt
+4,2025,paper,"Securing the Skies: A Comprehensive Survey on Anti-UAV Methods, Benchmarking, and Future Directions",Yifei Dong; Fengyi Wu; Sanjian Zhang; Guangyu Chen; Yuzhi Hu; Masumi Yano; Jingdong Sun; Siyu Huang; Feng Liu; Qi Dai; Zhi-Qi Cheng,,,antiuav2025.txt

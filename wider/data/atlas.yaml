@@ -10,14 +10,15 @@ site: https://atlas-science.github.io/CV-Workshops_atlas/wider/
 intro: >-
   Every circle is a person who took part in WIDER, the WIDER Face and Person Challenge Workshop.
   It is about finding faces and people in crowded pictures.
-  It was held together with ECCV, the European Conference on Computer Vision (2018), and has its own organizers and programme committee.
+  It was held together with ECCV, the European Conference on Computer Vision (2018) and ICCV, the IEEE/CVF International Conference on Computer Vision (2019), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
-  The papers come from dblp, which gives every author an id of their own.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV.
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV and ICCV.
 talks_note: >-
   Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

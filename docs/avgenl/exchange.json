@@ -21,6 +21,15 @@
   },
   {
    "n": 2,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://iccv.thecvf.com/virtual/2025/events/workshop",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 3,
    "year": 2026,
    "dates": "September 8-12, 2026",
    "place": "Malmö, Sweden",
@@ -269,10 +278,46 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:ming-hsuan-yang-dblphjxdhbb",
+   "name": "Ming-Hsuan Yang",
+   "aliases": [],
+   "dblp": [
+    "79/3711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:shiqi-yang",
    "name": "Shiqi Yang",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shiqi-yang-dblphixifabyc",
+   "name": "Shiqi Yang",
+   "aliases": [],
+   "dblp": [
+    "78/8501-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shoukang-hu-dblpccgxbigf",
+   "name": "Shoukang Hu",
+   "aliases": [],
+   "dblp": [
+    "226/1865"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -291,10 +336,46 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:stavros-petridis-dblpfhxcehe",
+   "name": "Stavros Petridis",
+   "aliases": [],
+   "dblp": [
+    "57/2474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tae-hyun-oh-dblpbbjxbefa",
+   "name": "Tae-Hyun Oh",
+   "aliases": [],
+   "dblp": [
+    "119/1450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:tao-hu",
    "name": "Tao Hu",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vicky-kalogeiton-dblpbfhxiddi",
+   "name": "Vicky Kalogeiton",
+   "aliases": [],
+   "dblp": [
+    "157/8338"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -341,6 +422,18 @@
    "name": "Zhixiang Wang",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhixiang-wang-dblpbdexdhddyb",
+   "name": "Zhixiang Wang",
+   "aliases": [],
+   "dblp": [
+    "134/3733-1"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -536,8 +629,67 @@
    ]
   },
   {
-   "id": "avgenl2026:000",
+   "id": "avgenl2025:000",
    "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "avgenl2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:shiqi-yang-dblphixifabyc",
+     "as_printed": "Shiqi Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhixiang-wang-dblpbdexdhddyb",
+     "as_printed": "Zhixiang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rodrigo-mira-dblpcjbxdibj",
+     "as_printed": "Rodrigo Mira",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shoukang-hu-dblpccgxbigf",
+     "as_printed": "Shoukang Hu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vicky-kalogeiton-dblpbfhxiddi",
+     "as_printed": "Vicky Kalogeiton",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stavros-petridis-dblpfhxcehe",
+     "as_printed": "Stavros Petridis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tae-hyun-oh-dblpbbjxbefa",
+     "as_printed": "Tae-Hyun Oh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ming-hsuan-yang-dblphjxdhbb",
+     "as_printed": "Ming-Hsuan Yang",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "avgenl2026:000",
+   "edition": 3,
    "year": 2026,
    "kind": "session",
    "title": "Organizers",
@@ -546,7 +698,7 @@
   },
   {
    "id": "avgenl2026:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2026,
    "kind": "talk",
    "title": "Organizing committee",

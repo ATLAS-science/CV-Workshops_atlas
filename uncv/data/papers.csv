@@ -5,22 +5,37 @@ edition,year,kind,title,people,session,track,programme
 1,2022,paper,Uncertainty Quantification Using Query-Based Object Detectors,Meet P. Vadera; Colin Samplawski; Benjamin M. Marlin,,,uncv2022.txt
 1,2022,session,Organizers,,,,uncv2022.txt
 1,2022,talk,Organizing committee,Andrea Pilzer (organizer); Martin Trapp (organizer); Arno Solin (organizer); Yingzhen Li (organizer); Neill D. F. Campbell (organizer),Organizers,,uncv2022.txt
-2,2024,paper,Reliable Probabilistic Human Trajectory Prediction for Autonomous Applications,Manuel Hetzel; Hannes Reichert; Konrad Doll; Bernhard Sick,,,uncv2024.txt
-2,2024,paper,Calibration of Network Confidence for Unsupervised Domain Adaptation Using Estimated Accuracy,Coby Penso; Jacob Goldberger,,,uncv2024.txt
-2,2024,paper,Logit Disagreement: OoD Detection with Bayesian Neural Networks,Kevin Raina,,,uncv2024.txt
-2,2024,paper,Can Your Generative Model Detect Out-of-Distribution Covariate Shift?,Christiaan G. A. Viviers; M. M. Amaan Valiuddin; Francisco Caetano; Lemar Abdi; Lena Filatova; Peter H. N. de With; Fons van der Sommen,,,uncv2024.txt
-2,2024,paper,Multi-label Out-of-Distribution Detection via Evidential Learning,Eduardo Aguilar; Bogdan Raducanu; Petia Radeva,,,uncv2024.txt
-2,2024,paper,UTrack: Multi-object Tracking with Uncertain Detections,Edgardo Solano-Carrillo; Felix Sattler; Antje Alex; Alexander Klein; Bruno Pereira Costa; Ángel Bueno Rodríguez; Jannis Stoppe,,,uncv2024.txt
-2,2024,paper,TAG: Text Prompt Augmentation for Zero-Shot Out-of-Distribution Detection,Xixi Liu; Christopher Zach,,,uncv2024.txt
-2,2024,paper,Sanity Checks for Explanation Uncertainty,Matias Valdenegro-Toro; Mihir Mulye,,,uncv2024.txt
-2,2024,paper,Sources of Uncertainty in 3D Scene Reconstruction,Marcus Klasson; Riccardo Mereu; Juho Kannala; Arno Solin,,,uncv2024.txt
-2,2024,paper,The BRAVO Semantic Segmentation Challenge Results in UNCV2024,Tuan-Hung Vu; Eduardo Valle; Andrei Bursuc; Tommie Kerssies; Daan de Geus; Gijs Dubbelman; Long Qian; Bingke Zhu; Yingying Chen; Ming Tang; Jinqiao Wang; Tomás Vojír; Jan Sochman; Jirí Matas; Michael Smith; Frank P. Ferrie; Shamik Basu; Christos Sakaridis; Luc Van Gool,,,uncv2024.txt
-2,2024,session,Organizers,,,,uncv2024.txt
-2,2024,talk,Organizing committee,Andrea Pilzer (organizer); Gianni Franchi (organizer); Andrei Bursuc (organizer); Arno Solin (organizer); Martin Trapp (organizer); Rui Li (organizer); Marcus Klasson (organizer); Gaëtan Brison (organizer); Angela Yao (organizer); Ivor Simpson (organizer); Neill D. F. Campbell (organizer),Organizers,,uncv2024.txt
-3,2025,paper,Improving Optical Flow and Stereo Depth Estimation by Leveraging Uncertainty-Based Learning Difficulties,Jisoo Jeong; Hong Cai; Jamie Menjay Lin; Fatih Porikli,,,uncv2025.txt
-3,2025,paper,D-Feat Occlusions: Diffusion Features for Robustness to Partial Visual Occlusions in Object Recognition,Rupayan Mallick; Sibo Dong; Nataniel Ruiz; Sarah Adel Bargal,,,uncv2025.txt
-3,2025,paper,WQLCP: Weighted Adaptive Conformal Prediction for Robust Uncertainty Quantification Under Distribution Shifts,Shadi Alijani; Homayoun Najjaran,,,uncv2025.txt
-3,2025,paper,The Surprising Utility of Group Partitioning in Improving Conformal Prediction of Visual Classifiers under Distributional Shifts,Kowshik Thopalli; Vivek Sivaraman Narayanaswamy; Jayaraman J. Thiagarajan,,,uncv2025.txt
-3,2025,paper,Uncertainty Quantification for Gradient-based Explanations in Neural Networks,Mihir Mulye; Matias Valdenegro-Toro,,,uncv2025.txt
-4,2026,session,Organizers,,,,uncv2026.txt
-4,2026,talk,Organizing committee,Andrea Pilzer (organizer),Organizers,,uncv2026.txt
+2,2023,paper,Far Away in the Deep Space: Dense Nearest-Neighbor-Based Out-of-Distribution Detection,Silvio Galesso; Max Argus; Thomas Brox,,,uncv2023.txt
+2,2023,paper,Gaussian Latent Representations for Uncertainty Estimation using Mahalanobis Distance in Deep Classifiers,Aishwarya Venkataramanan; Assia Benbihi; Martin Laviale; Cédric Pradalier,,,uncv2023.txt
+2,2023,paper,Probabilistic MIMO U-Net: Efficient and Accurate Uncertainty Estimation for Pixel-wise Regression,Anton Baumann; Thomas Roßberg; Michael Schmitt,,,uncv2023.txt
+2,2023,paper,Calibrated Out-of-Distribution Detection with a Generic Representation,Tomás Vojír; Jan Sochman; Rahaf Aljundi; Jirí Matas,,,uncv2023.txt
+2,2023,paper,DELO: Deep Evidential LiDAR Odometry using Partial Optimal Transport,Sk Aziz Ali; Djamila Aouada; Gerd Reis; Didier Stricker,,,uncv2023.txt
+2,2023,paper,Dual-level Interaction for Domain Adaptive Semantic Segmentation,Dongyu Yao; Boheng Li,,,uncv2023.txt
+2,2023,paper,UncLe-SLAM: Uncertainty Learning for Dense Neural SLAM,Erik Sandström; Kevin Ta; Luc Van Gool; Martin R. Oswald,,,uncv2023.txt
+2,2023,paper,Distance Matters For Improving Performance Estimation Under Covariate Shift,Mélanie Roschewitz; Ben Glocker,,,uncv2023.txt
+2,2023,paper,Identifying Out-of-Domain Objects with Dirichlet Deep Neural Networks,Ahmed Hammam; Frank Bonarens; Seyed Eghbal Ghobadi; Christoph Stiller,,,uncv2023.txt
+2,2023,paper,A Simple and Explainable Method for Uncertainty Estimation using Attribute Prototype Networks,Claudius Zelenka; Andrea Göhring; Daniyal Kazempour; Maximilian Hünemörder; Lars Schmarje; Peer Kröger,,,uncv2023.txt
+2,2023,paper,Biased Class disagreement: detection of out of distribution instances by using differently biased semantic segmentation models,Roberto Alcover-Couso; Juan C. SanMiguel; Marcos Escudero-Viñolo,,,uncv2023.txt
+2,2023,paper,Exploring Inlier and Outlier Specification for Improved Medical OOD Detection,Vivek Sivaraman Narayanaswamy; Yamen Mubarka; Rushil Anirudh; Deepta Rajan; Jayaraman J. Thiagarajan,,,uncv2023.txt
+2,2023,paper,Adversarial Attacks Against Uncertainty Quantification,Emanuele Ledda; Daniele Angioni; Giorgio Piras; Giorgio Fumera; Battista Biggio; Fabio Roli,,,uncv2023.txt
+2,2023,paper,Unsupervised Confidence Approximation: Trustworthy Learning from Noisy Labelled Data,Navid Rabbani; Adrien Bartoli,,,uncv2023.txt
+2,2023,paper,The Robust Semantic Segmentation UNCV2023 Challenge Results,Xuanlong Yu; Yi Zuo; Zitao Wang; Xiaowen Zhang; Jiaxuan Zhao; Yuting Yang; Licheng Jiao; Rui Peng; Xinyi Wang; Junpei Zhang; Kexin Zhang; Fang Liu; Roberto Alcover-Couso; Juan C. SanMiguel; Marcos Escudero-Viñolo; Hanlin Tian; Kenta Matsui; Tianhao Wang; Fahmy Adan; Zhitong Gao; Xuming He; Quentin Bouniot; Hossein Moghaddam; Shyam Nandan Rai; Fabio Cermelli; Carlo Masone; Andrea Pilzer; Elisa Ricci; Andrei Bursuc; Arno Solin; Martin Trapp; Rui Li; Angela Yao; Wenlong Chen; Ivor Simpson; Neill D. F. Campbell; Gianni Franchi,,,uncv2023.txt
+3,2024,paper,Reliable Probabilistic Human Trajectory Prediction for Autonomous Applications,Manuel Hetzel; Hannes Reichert; Konrad Doll; Bernhard Sick,,,uncv2024.txt
+3,2024,paper,Calibration of Network Confidence for Unsupervised Domain Adaptation Using Estimated Accuracy,Coby Penso; Jacob Goldberger,,,uncv2024.txt
+3,2024,paper,Logit Disagreement: OoD Detection with Bayesian Neural Networks,Kevin Raina,,,uncv2024.txt
+3,2024,paper,Can Your Generative Model Detect Out-of-Distribution Covariate Shift?,Christiaan G. A. Viviers; M. M. Amaan Valiuddin; Francisco Caetano; Lemar Abdi; Lena Filatova; Peter H. N. de With; Fons van der Sommen,,,uncv2024.txt
+3,2024,paper,Multi-label Out-of-Distribution Detection via Evidential Learning,Eduardo Aguilar; Bogdan Raducanu; Petia Radeva,,,uncv2024.txt
+3,2024,paper,UTrack: Multi-object Tracking with Uncertain Detections,Edgardo Solano-Carrillo; Felix Sattler; Antje Alex; Alexander Klein; Bruno Pereira Costa; Ángel Bueno Rodríguez; Jannis Stoppe,,,uncv2024.txt
+3,2024,paper,TAG: Text Prompt Augmentation for Zero-Shot Out-of-Distribution Detection,Xixi Liu; Christopher Zach,,,uncv2024.txt
+3,2024,paper,Sanity Checks for Explanation Uncertainty,Matias Valdenegro-Toro; Mihir Mulye,,,uncv2024.txt
+3,2024,paper,Sources of Uncertainty in 3D Scene Reconstruction,Marcus Klasson; Riccardo Mereu; Juho Kannala; Arno Solin,,,uncv2024.txt
+3,2024,paper,The BRAVO Semantic Segmentation Challenge Results in UNCV2024,Tuan-Hung Vu; Eduardo Valle; Andrei Bursuc; Tommie Kerssies; Daan de Geus; Gijs Dubbelman; Long Qian; Bingke Zhu; Yingying Chen; Ming Tang; Jinqiao Wang; Tomás Vojír; Jan Sochman; Jirí Matas; Michael Smith; Frank P. Ferrie; Shamik Basu; Christos Sakaridis; Luc Van Gool,,,uncv2024.txt
+3,2024,session,Organizers,,,,uncv2024.txt
+3,2024,talk,Organizing committee,Andrea Pilzer (organizer); Gianni Franchi (organizer); Andrei Bursuc (organizer); Arno Solin (organizer); Martin Trapp (organizer); Rui Li (organizer); Marcus Klasson (organizer); Gaëtan Brison (organizer); Angela Yao (organizer); Ivor Simpson (organizer); Neill D. F. Campbell (organizer),Organizers,,uncv2024.txt
+4,2025,paper,Improving Optical Flow and Stereo Depth Estimation by Leveraging Uncertainty-Based Learning Difficulties,Jisoo Jeong; Hong Cai; Jamie Menjay Lin; Fatih Porikli,,,uncv2025.txt
+4,2025,paper,D-Feat Occlusions: Diffusion Features for Robustness to Partial Visual Occlusions in Object Recognition,Rupayan Mallick; Sibo Dong; Nataniel Ruiz; Sarah Adel Bargal,,,uncv2025.txt
+4,2025,paper,WQLCP: Weighted Adaptive Conformal Prediction for Robust Uncertainty Quantification Under Distribution Shifts,Shadi Alijani; Homayoun Najjaran,,,uncv2025.txt
+4,2025,paper,The Surprising Utility of Group Partitioning in Improving Conformal Prediction of Visual Classifiers under Distributional Shifts,Kowshik Thopalli; Vivek Sivaraman Narayanaswamy; Jayaraman J. Thiagarajan,,,uncv2025.txt
+4,2025,paper,Uncertainty Quantification for Gradient-based Explanations in Neural Networks,Mihir Mulye; Matias Valdenegro-Toro,,,uncv2025.txt
+5,2026,session,Organizers,,,,uncv2026.txt
+5,2026,talk,Organizing committee,Andrea Pilzer (organizer),Organizers,,uncv2026.txt

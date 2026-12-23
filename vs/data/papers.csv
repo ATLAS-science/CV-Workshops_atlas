@@ -23,16 +23,90 @@ edition,year,kind,title,people,session,track,programme
 1,2007,paper,Progressive Learning for Interactive Surveillance Scenes Retrieval,Jérôme Meessen; Xavier Desurmont; Jean-François Delaigle; Christophe De Vleeschouwer; Benoît Macq,,,vs2007.txt
 1,2007,paper,OVVV: Using Virtual Worlds to Design and Evaluate Surveillance Systems,Geoffrey R. Taylor; Andrew J. Chosak; Paul C. Brewer,,,vs2007.txt
 1,2007,paper,Multiple-View Face Tracking For Modeling and Analysis Based On Non-Cooperative Video Imagery,Scott Von Duhn; Lijun Yin; Myung Jin Ko; Terry Hung,,,vs2007.txt
-2,2014,paper,Learning Action Primitives for Multi-level Video Event Understanding,Tian Lan; Lei Chen; Zhiwei Deng; Guang-Tong Zhou; Greg Mori,,,vs2014.txt
-2,2014,paper,Learning Skeleton Stream Patterns with Slow Feature Analysis for Action Recognition,Yanhu Shan; Zhang Zhang; Kaiqi Huang,,,vs2014.txt
-2,2014,paper,A Novel Visual Word Co-occurrence Model for Person Re-identification,Ziming Zhang; Yuting Chen; Venkatesh Saligrama,,,vs2014.txt
-2,2014,paper,Joint Learning for Attribute-Consistent Person Re-Identification,Sameh Khamis; Cheng-Hao Kuo; Vivek K. Singh; Vinay D. Shet; Larry S. Davis,,,vs2014.txt
-2,2014,paper,Person Re-identification by Discriminatively Selecting Parts and Features,Amran Bhuiyan; Alessandro Perina; Vittorio Murino,,,vs2014.txt
-2,2014,paper,Calibration Methodology for Distant Surveillance Cameras,Peter Gemeiner; Branislav Micusík; Roman P. Pflugfelder,,,vs2014.txt
-2,2014,paper,Improving Global Multi-target Tracking with Local Updates,Anton Milan; Rikke Gade; Anthony R. Dick; Thomas B. Moeslund; Ian D. Reid,,,vs2014.txt
-2,2014,paper,Saliency Weighted Features for Person Re-identification,Niki Martinel; Christian Micheloni; Gian Luca Foresti,,,vs2014.txt
-2,2014,paper,Regularized Bayesian Metric Learning for Person Re-identification,Venice Erin Liong; Jiwen Lu; Yongxin Ge,,,vs2014.txt
-2,2014,paper,Investigating Open-World Person Re-identification Using a Drone,Ryan Layne; Timothy M. Hospedales; Shaogang Gong,,,vs2014.txt
-2,2014,paper,The HDA+ Data Set for Research on Fully Automated Re-identification Systems,Dario Figueira; Matteo Taiana; Athira M. Nambiar; Jacinto C. Nascimento; Alexandre Bernardino,,,vs2014.txt
-2,2014,session,Organizers,,,,vs2014.txt
-2,2014,talk,Organizing committee,Shaogang Gong (organizer); Steve Maybank (organizer); James Orwell (organizer); Marco Cristani (organizer); Kaiqi Huang (organizer); Shuicheng Yan (organizer),Organizers,,vs2014.txt
+2,2009,paper,Boosting Associated Pairing Comparison Features for pedestrian detection,Genquan Duan; Chang Huang; Haizhou Ai; Shihong Lao,,,vs2009.txt
+2,2009,paper,Multi-object tracking via species based particle swarm optimization,Xiaoqin Zhang; Weiming Hu; Wei Li; Wei Qu; Stephen J. Maybank,,,vs2009.txt
+2,2009,paper,Tracker trees for unusual event detection,Fabian Nater; Helmut Grabner; Tobias Jaeggli; Luc Van Gool,,,vs2009.txt
+2,2009,paper,Scale invariant 3D multi-person tracking using a base set of bundle adjusted visual landmarks,Alberto Del Bimbo; Giuseppe Lisanti; Federico Pernici,,,vs2009.txt
+2,2009,paper,Detection and tracking of objects with direct integration of perception and expectation,Kai Jüngling; Michael Arens,,,vs2009.txt
+2,2009,paper,A Simple and efficient saliency detector for background subtraction,Esa Rahtu; Janne Heikkilä,,,vs2009.txt
+2,2009,paper,Spatio-temporal nonparametric background modeling and subtraction,Raviteja Vemulapalli; R. Aravind,,,vs2009.txt
+2,2009,paper,Pyramidal Statistics of Oriented Filtering for robust pedestrian detection,Min Li; Zhaoxiang Zhang; Kaiqi Huang; Tieniu Tan,,,vs2009.txt
+2,2009,paper,Efficient tracking of many objects in structured environments,Nathan Jacobs; Michael Dixon; Scott Satkin; Robert Pless,,,vs2009.txt
+2,2009,paper,Object detection by joint features based on two-stage boosting,Tomokazu Mitsui; Hironobu Fujiyoshi,,,vs2009.txt
+2,2009,paper,Multi-class multi-instance boosting for part-based human detection,Yu-Ting Chen; Chu-Song Chen; Yi-Ping Hung; Kuang-Yu Chang,,,vs2009.txt
+2,2009,paper,Human segmentation by fusing visible-light and thermal imaginary,Jian Zhao; Sen-Ching S. Cheung,,,vs2009.txt
+2,2009,paper,Active Shape Model and linear predictors for face association refinement,David Hurych; Tomás Svoboda; Jana Trojanová; Yadhunandan U. S,,,vs2009.txt
+2,2009,paper,Accurate camera calibration using iterative refinement of control points,Ankur Datta; Jun-Sik Kim; Takeo Kanade,,,vs2009.txt
+2,2009,paper,A particle swarm optimization approach for multi-objects tracking in crowded scene,Myo Thida; Paolo Remagnino; How-Lung Eng,,,vs2009.txt
+2,2009,paper,Combining low-level segmentation with relational classification,Alexander Bachmann; Irina Lulcheva,,,vs2009.txt
+2,2009,paper,Active background modeling: Actors on a stage,Raphael Sznitman; Henry Lin; Manaswi Gupta; Gregory D. Hager,,,vs2009.txt
+2,2009,paper,Modelling pedestrian trajectory patterns with Gaussian processes,David A. Ellis; Eric Sommerlade; Ian D. Reid,,,vs2009.txt
+2,2009,paper,Full body image feature representations for gender profiling,Matthew Collins; Jianguo Zhang; Paul Miller; Hongbin Wang,,,vs2009.txt
+2,2009,paper,Hunting Nessie - Real-time abnormality detection from webcams,Michael D. Breitenstein; Helmut Grabner; Luc Van Gool,,,vs2009.txt
+2,2009,paper,Multitarget tracking with a corner-based particle filter,Alessio Dore; Andrea Beoldo; Carlo S. Regazzoni,,,vs2009.txt
+2,2009,paper,A simplified error model for height estimation using a single camera,P. Viswanath; Ioannis A. Kakadiaris; Shishir K. Shah,,,vs2009.txt
+2,2009,paper,A portable geo-aware visual surveillance system for vehicles,Geoffrey Taylor; Atul Kanaujia; Krishnan Ramnath; Niels Haering,,,vs2009.txt
+2,2009,paper,Using location and motion statistics for the localization of moving objects in multiple camera surveillance videos,László Havasi; Zoltán Szlávik,,,vs2009.txt
+2,2009,paper,What are they doing? : Collective activity classification using spatio-temporal relationship among people,Wongun Choi; Khuram Shahid; Silvio Savarese,,,vs2009.txt
+2,2009,paper,"Accurate fusion of robot, camera and wireless sensors for surveillance applications",Andrew Gilbert; John Illingworth; Richard Bowden; Jesús Capitán; Luis Merino,,,vs2009.txt
+2,2009,paper,People detection and tracking using the Explorative Particle Filtering,Jamal Saboune; Robert Laganière,,,vs2009.txt
+2,2009,paper,Cell-based object tracking method for 3D shape reconstruction using multi-viewpoint active cameras,Tatsuhisa Yamaguchi; Shohei Nobuhara; Takashi Matsuyama,,,vs2009.txt
+2,2009,paper,Automatic configuration of spectral dimensionality reduction methods for 3D human pose estimation,Michal Lewandowski; Dimitrios Makris; Jean-Christophe Nebel,,,vs2009.txt
+2,2009,paper,Simultaneous video synchronization and rare event detection via Cross-Entropy Monte Carlo optimization,Junseok Kwon; Kyoung Mu Lee,,,vs2009.txt
+2,2009,paper,On-the-fly global activity prediction and anomaly detection,Jian Li; Shaogang Gong; Tao Xiang,,,vs2009.txt
+2,2009,paper,Topic models for scene analysis and abnormality detection,Jagannadan Varadarajan; Jean-Marc Odobez,,,vs2009.txt
+3,2011,paper,The eleventh IEEE international workshop on visual surveillance,James Orwell; Stephen J. Maybank; Kaiqi Huang,,,vs2011.txt
+3,2011,paper,Robust object tracking with boosted discriminative model via graph embedding,Wei Li; Xiaoqin Zhang; Wenhan Luo; Weiming Hu; Haibin Ling; Ou Wu,,,vs2011.txt
+3,2011,paper,Detection-based multi-human tracking using a CRF model,Alexandre Heili; Cheng Chen; Jean-Marc Odobez,,,vs2011.txt
+3,2011,paper,Tensor-based covariance matrices for object tracking,Peihua Li; Qi Sun,,,vs2011.txt
+3,2011,paper,Multi-camera multi-object tracking by robust hough-based homography projections,Sabine Sternig; Thomas Mauthner; Arnold Irschara; Peter M. Roth; Horst Bischof,,,vs2011.txt
+3,2011,paper,Camera auto-calibration using pedestrians and zebra-crossings,Michael Hödlmoser; Branislav Micusík; Martin Kampel,,,vs2011.txt
+3,2011,paper,Approximate techniques in solving optimal camera placement problems,Jian Zhao; David Haws; Ruriko Yoshida; Sen-Ching S. Cheung,,,vs2011.txt
+3,2011,paper,Appearance-based head pose estimation with scene-specific adaptation,Isarun Chamveha; Yusuke Sugano; Daisuke Sugimura; Teera Siriteerakul; Takahiro Okabe; Yoichi Sato; Akihiro Sugimoto,,,vs2011.txt
+3,2011,paper,Multiple person re-identification using part based spatio-temporal color appearance model,Apurva Bedagkar-Gala; Shishir K. Shah,,,vs2011.txt
+3,2011,paper,A discriminative key pose sequence model for recognizing human interactions,Arash Vahdat; Bo Gao; Mani Ranjbar; Greg Mori,,,vs2011.txt
+3,2011,paper,Transferring activities: Updating human behavior analysis,Fabian Nater; Tatiana Tommasi; Helmut Grabner; Luc Van Gool; Barbara Caputo,,,vs2011.txt
+3,2011,paper,Spatially adaptive illumination modeling for background subtraction,Jithendra K. Paruchuri; Edwin P. Sathiyamoorthy; Sen-Ching S. Cheung; Chung-Hao Chen,,,vs2011.txt
+3,2011,paper,Multi-scale multi-feature codebook-based background subtraction,Andrei Zaharescu; Michael Jamieson,,,vs2011.txt
+3,2011,paper,Automatic surveillance video matting using a shape prior,Ting Yu; Xiaoming Liu; Sernam Lim; Nils Krahnstoever; Peter H. Tu,,,vs2011.txt
+3,2011,paper,Self-adaptive Gaussian mixture model for urban traffic monitoring system,Zezhi Chen; Tim Ellis,,,vs2011.txt
+3,2011,paper,Efficient pedestrian detection with group lasso,Luca Zini; Francesca Odone,,,vs2011.txt
+3,2011,paper,Relational HOG feature with wild-card for object detection,Yuji Yamauchi; Chika Matsushima; Takayoshi Yamashita; Hironobu Fujiyoshi,,,vs2011.txt
+3,2011,paper,Person detection in surveillance environment with HoGG: Gabor filters and Histogram of Oriented Gradient,Daniela Moctezuma; Cristina Conde; Isaac Martín de Diego; Enrique Cabello,,,vs2011.txt
+3,2011,paper,Improving object localization using macrofeature layout selection,Woonhyun Nam; Bohyung Han; Joon Hee Han,,,vs2011.txt
+3,2011,paper,Eigenshape kernel based mean shift for human tracking,Chunmei Liu; Changbo Hu; J. K. Aggarwal,,,vs2011.txt
+3,2011,paper,Multi-view people surveillance using 3D information,Davide Baltieri; Roberto Vezzani; Rita Cucchiara; Ákos Utasi; Csaba Benedek; Tamás Szirányi,,,vs2011.txt
+3,2011,paper,Branch and bound global optima search for tracking a single object in a network of non-overlapping cameras,Cristina Picus; Roman P. Pflugfelder; Branislav Micusík,,,vs2011.txt
+3,2011,paper,Efficient framework for extended visual object tracking,Mauricio Soto Alvarez; Lucio Marcenaro; Carlo S. Regazzoni,,,vs2011.txt
+3,2011,paper,An analytical formulation of global occlusion reasoning for multi-target tracking,Anton Andriyenko; Stefan Roth; Konrad Schindler,,,vs2011.txt
+3,2011,paper,Tracking visual and infrared objects using joint Riemannian manifold appearance and affine shape modeling,Zulfiqar Hassan Khan; Irene Yu-Hua Gu,,,vs2011.txt
+3,2011,paper,Globally optimal target tracking in real time using max-flow network,Tae Eun Choe; Zeeshan Rasheed; Geoffrey Taylor; Niels Haering,,,vs2011.txt
+3,2011,paper,Robust object tracking via online learning of adaptive appearance manifold,Jianwei Ding; Yongzhen Huang; Kaiqi Huang; Tieniu Tan,,,vs2011.txt
+3,2011,paper,Flexible tracklet association for complex scenarios using a Markov Logic Network,Valerie Leung; Stéphane Herbin,,,vs2011.txt
+3,2011,paper,Re-identification of pedestrians with variable occlusion and scale,Simi Wang; Michal Lewandowski; James Annesley; James Orwell,,,vs2011.txt
+3,2011,paper,Human gait characteristics from unconstrained walks and viewpoints,Frédéric Jean; Robert Bergevin; Alexandra Branzan Albu,,,vs2011.txt
+3,2011,paper,Full-motion recovery from multiple video cameras applied to face tracking and recognition,Josh Harguess; Changbo Hu; J. K. Aggarwal,,,vs2011.txt
+3,2011,paper,An X-T slice based method for action recognition,Yanhu Shan; Shiquan Wang; Zhang Zhang; Kaiqi Huang,,,vs2011.txt
+3,2011,paper,A group sparsity-driven approach to 3-D action recognition,Serhan Cosar; Müjdat Çetin,,,vs2011.txt
+3,2011,paper,Unsupervised workflow discovery in industrial environments,Fabian Nater; Helmut Grabner; Luc Van Gool,,,vs2011.txt
+3,2011,paper,Self-calibrating 3D context for retrieving people with luggage,Johannes Schels; Joerg Liebelt; Rainer Lienhart,,,vs2011.txt
+3,2011,paper,Video-based traffic queue length estimation,Antonio Albiol; Alberto Albiol; José Manuel Mossi,,,vs2011.txt
+3,2011,paper,Multi-cue learning and visualization of unusual events,René Schuster; Samuel Schulter; Georg Poier; Martin Hirzer; Josef A. Birchbauer; Peter M. Roth; Horst Bischof; Martin Winter; Peter Schallauer,,,vs2011.txt
+3,2011,paper,Slice matching for accurate spatio-temporal alignment,Georgios D. Evangelidis; Ferran Diego; Joan Serrat; Antonio M. López,,,vs2011.txt
+3,2011,paper,A surveillance video analysis and storage scheme for scalable synopsis browsing,Shizheng Wang; Jianwei Yang; Yanyun Zhao; Anni Cai; Stan Z. Li,,,vs2011.txt
+3,2011,paper,Operator attention based video surveillance,Ulas Vural; Yusuf Sinan Akgul,,,vs2011.txt
+3,2011,paper,Semantic video event search for surveillance video,Tae Eun Choe; Mun Wai Lee; Feng Guo; Geoffrey Taylor; Li Yu; Niels Haering,,,vs2011.txt
+3,2011,paper,Reversible video stream anonymization for video surveillance systems based on pixels relocation and watermarking,Janusz Cichowski; Andrzej Czyzewski,,,vs2011.txt
+4,2014,paper,Learning Action Primitives for Multi-level Video Event Understanding,Tian Lan; Lei Chen; Zhiwei Deng; Guang-Tong Zhou; Greg Mori,,,vs2014.txt
+4,2014,paper,Learning Skeleton Stream Patterns with Slow Feature Analysis for Action Recognition,Yanhu Shan; Zhang Zhang; Kaiqi Huang,,,vs2014.txt
+4,2014,paper,A Novel Visual Word Co-occurrence Model for Person Re-identification,Ziming Zhang; Yu-Ting Chen; Venkatesh Saligrama,,,vs2014.txt
+4,2014,paper,Joint Learning for Attribute-Consistent Person Re-Identification,Sameh Khamis; Cheng-Hao Kuo; Vivek K. Singh; Vinay D. Shet; Larry S. Davis,,,vs2014.txt
+4,2014,paper,Person Re-identification by Discriminatively Selecting Parts and Features,Amran Bhuiyan; Alessandro Perina; Vittorio Murino,,,vs2014.txt
+4,2014,paper,Calibration Methodology for Distant Surveillance Cameras,Peter Gemeiner; Branislav Micusík; Roman P. Pflugfelder,,,vs2014.txt
+4,2014,paper,Improving Global Multi-target Tracking with Local Updates,Anton Milan; Rikke Gade; Anthony R. Dick; Thomas B. Moeslund; Ian D. Reid,,,vs2014.txt
+4,2014,paper,Saliency Weighted Features for Person Re-identification,Niki Martinel; Christian Micheloni; Gian Luca Foresti,,,vs2014.txt
+4,2014,paper,Regularized Bayesian Metric Learning for Person Re-identification,Venice Erin Liong; Jiwen Lu; Yongxin Ge,,,vs2014.txt
+4,2014,paper,Investigating Open-World Person Re-identification Using a Drone,Ryan Layne; Timothy M. Hospedales; Shaogang Gong,,,vs2014.txt
+4,2014,paper,The HDA+ Data Set for Research on Fully Automated Re-identification Systems,Dario Figueira; Matteo Taiana; Athira M. Nambiar; Jacinto C. Nascimento; Alexandre Bernardino,,,vs2014.txt
+4,2014,session,Organizers,,,,vs2014.txt
+4,2014,talk,Organizing committee,Shaogang Gong (organizer); Stephen J. Maybank (organizer); James Orwell (organizer); Marco Cristani (organizer); Kaiqi Huang (organizer); Shuicheng Yan (organizer),Organizers,,vs2014.txt

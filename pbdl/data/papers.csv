@@ -1,10 +1,38 @@
 edition,year,kind,title,people,session,track,programme
-1,2024,paper,Gain-first or Exposure-first: Benchmark for Better Low-light Video Photography and Enhancement,Haiyang Jiang; Zhihang Zhong; Yinqiang Zheng,,,pbdl2024.txt
-1,2024,paper,Point-Supervised Semantic Segmentation of Natural Scenes via Hyperspectral Imaging,Tianqi Ren; Qiu Shen; Ying Fu; Shaodi You,,,pbdl2024.txt
-1,2024,paper,Computational Spectral Imaging with Unified Encoding Model and Beyond,Xinyuan Liu; Lingen Li; Lin Zhu; Lizhi Wang,,,pbdl2024.txt
-1,2024,paper,ViTKD: Feature-based Knowledge Distillation for Vision Transformers,Zhendong Yang; Zhe Li; Ailing Zeng; Zexian Li; Chun Yuan; Yu Li,,,pbdl2024.txt
-1,2024,paper,Generalized Foggy-Scene Semantic Segmentation by Frequency Decoupling,Qi Bi; Shaodi You; Theo Gevers,,,pbdl2024.txt
-1,2024,paper,Generating Material-Aware 3D Models from Sparse Views,Shi Mao; Chenming Wu; Ran Yi; Zhelun Shen; Liangjun Zhang; Wolfgang Heidrich,,,pbdl2024.txt
-1,2024,paper,Physics Based Camera Privacy: Lens and Network Co-Design to the Rescue,Marius Dufraisse; Marcela Carvalho; Pauline Trouvé-Peloux; Frédéric Champagnat,,,pbdl2024.txt
-1,2024,paper,Imaging Signal Recovery Using Neural Network Priors Under Uncertain Forward Model Parameters,Xiwen Chen; Wenhui Zhu; Peijie Qiu; Abolfazl Razi,,,pbdl2024.txt
-1,2024,paper,GPT4Motion: Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning,Jiaxi Lv; Yi Huang; Mingfu Yan; Jiancheng Huang; Jianzhuang Liu; Yifan Liu; Yafei Wen; Xiaoxin Chen; Shifeng Chen,,,pbdl2024.txt
+1,2017,paper,In Defense of Shallow Learned Spectral Reconstruction from RGB Images,Jiqing Wu; Jonas Aeschbacher; Radu Timofte,,,pbdl2017.txt
+1,2017,paper,Adversarial Networks for Spatial Context-Aware Spectral Image Reconstruction from RGB,Aitor Alvarez-Gila; Joost van de Weijer; Estíbaliz Garrote,,,pbdl2017.txt
+1,2017,paper,Photo-Realistic Simulation of Road Scene for Data-Driven Methods in Bad Weather,Kunming Li; Yu Li; Shaodi You; Nick Barnes,,,pbdl2017.txt
+1,2017,paper,Deep Photometric Stereo Network,Hiroaki Santo; Masaki Samejima; Yusuke Sugano; Boxin Shi; Yasuyuki Matsushita,,,pbdl2017.txt
+1,2017,paper,Hierarchical Feature Degradation Based Blind Image Quality Assessment,Jinjian Wu; Jichen Zeng; Yongxu Liu; Guangming Shi; Weisi Lin,,,pbdl2017.txt
+1,2017,paper,HSCNN: CNN-Based Hyperspectral Image Recovery from Spectrally Undersampled Projections,Zhiwei Xiong; Zhan Shi; Huiqun Li; Lizhi Wang; Dong Liu; Feng Wu,,,pbdl2017.txt
+1,2017,paper,PVNN: A Neural Network Library for Photometric Vision,Ye Yu; William A. P. Smith,,,pbdl2017.txt
+1,2017,session,Talks and panels,,,,pbdl2017.txt
+1,2017,invited,Invited talk,Katsushi Ikeuchi,Talks and panels,,pbdl2017.txt
+1,2017,invited,Invited talk,Manmohan Chandraker,Talks and panels,,pbdl2017.txt
+1,2017,session,Organizers,,,,pbdl2017.txt
+1,2017,talk,Organizing committee,Yu Li (organizer); Ying Fu (organizer); Shaodi You (organizer); Boxin Shi (organizer); Robby T. Tan (organizer),Organizers,,pbdl2017.txt
+2,2019,paper,Single Image Intrinsic Decomposition with Discriminative Feature Encoding,Zongji Wang; Feng Lu,,,pbdl2019.txt
+2,2019,paper,Event-Driven Video Frame Synthesis,Zihao W. Wang; Weixin Jiang; Kuan He; Boxin Shi; Aggelos K. Katsaggelos; Oliver Cossairt,,,pbdl2019.txt
+2,2019,paper,Multi-Level and Multi-Scale Spatial and Spectral Fusion CNN for Hyperspectral Image Super-Resolution,Xian-Hua Han; Yinqiang Zheng; Yen-Wei Chen,,,pbdl2019.txt
+2,2019,paper,Learning From Synthetic Photorealistic Raindrop for Single Image Raindrop Removal,Zhixiang Hao; Shaodi You; Yu Li; Kunming Li; Feng Lu,,,pbdl2019.txt
+2,2019,paper,Multispectral Reconstruction From Reference Objects in the Scene,Nirit Nussbaum Hoffer; Tomer Michaeli,,,pbdl2019.txt
+2,2019,session,Organizers,,,,pbdl2019.txt
+2,2019,talk,Organizing committee,Yu Li (organizer); Ying Fu (organizer); Shaodi You (organizer); Yinqiang Zheng (organizer); Feng Lu (organizer); Boxin Shi (organizer); Robby T. Tan (organizer),Organizers,,pbdl2019.txt
+3,2021,paper,Weakly-supervised Semantic Segmentation in Cityscape via Hyperspectral Image,Yuxing Huang; Qiu Shen; Ying Fu; Shaodi You,,,pbdl2021.txt
+3,2021,paper,Multi-Level Adaptive Separable Convolution for Large-Motion Video Frame Interpolation,Ruth Wijma; Shaodi You; Yu Li,,,pbdl2021.txt
+3,2021,paper,Precise Forecasting of Sky Images Using Spatial Warping,Leron K. Julian; Aswin C. Sankaranarayanan,,,pbdl2021.txt
+3,2021,paper,Enforcing Temporal Consistency in Video Depth Estimation,Siyuan Li; Yue Luo; Ye Zhu; Xun Zhao; Yu Li; Ying Shan,,,pbdl2021.txt
+3,2021,paper,DeLiEve-Net: Deblurring Low-light Images with Light Streaks and Local Events,Chu Zhou; Minggui Teng; Jin Han; Chao Xu; Boxin Shi,,,pbdl2021.txt
+3,2021,paper,Efficient light transport acquisition by coded illumination and robust photometric stereo by dual photography using deep neural network,Takafumi Iwaguchi; Hiroshi Kawasaki,,,pbdl2021.txt
+3,2021,paper,Deep Single Fisheye Image Camera Calibration for Over 180-degree Projection of Field of View,Nobuhiko Wakai; Takayoshi Yamashita,,,pbdl2021.txt
+3,2021,paper,HyperMixNet: Hyperspectral Image Reconstruction with Deep Mixed Network from a Snapshot Measurement,Yorimoto Kohei; Xian-Hua Han,,,pbdl2021.txt
+3,2021,paper,Generative Models for Multi-Illumination Color Constancy,Partha Das; Yang Liu; Sezer Karaoglu; Theo Gevers,,,pbdl2021.txt
+4,2024,paper,Gain-first or Exposure-first: Benchmark for Better Low-light Video Photography and Enhancement,Haiyang Jiang; Zhihang Zhong; Yinqiang Zheng,,,pbdl2024.txt
+4,2024,paper,Point-Supervised Semantic Segmentation of Natural Scenes via Hyperspectral Imaging,Tianqi Ren; Qiu Shen; Ying Fu; Shaodi You,,,pbdl2024.txt
+4,2024,paper,Computational Spectral Imaging with Unified Encoding Model and Beyond,Xinyuan Liu; Lingen Li; Lin Zhu; Lizhi Wang,,,pbdl2024.txt
+4,2024,paper,ViTKD: Feature-based Knowledge Distillation for Vision Transformers,Zhendong Yang; Zhe Li; Ailing Zeng; Zexian Li; Chun Yuan; Yu Li,,,pbdl2024.txt
+4,2024,paper,Generalized Foggy-Scene Semantic Segmentation by Frequency Decoupling,Qi Bi; Shaodi You; Theo Gevers,,,pbdl2024.txt
+4,2024,paper,Generating Material-Aware 3D Models from Sparse Views,Shi Mao; Chenming Wu; Ran Yi; Zhelun Shen; Liangjun Zhang; Wolfgang Heidrich,,,pbdl2024.txt
+4,2024,paper,Physics Based Camera Privacy: Lens and Network Co-Design to the Rescue,Marius Dufraisse; Marcela Carvalho; Pauline Trouvé-Peloux; Frédéric Champagnat,,,pbdl2024.txt
+4,2024,paper,Imaging Signal Recovery Using Neural Network Priors Under Uncertain Forward Model Parameters,Xiwen Chen; Wenhui Zhu; Peijie Qiu; Abolfazl Razi,,,pbdl2024.txt
+4,2024,paper,GPT4Motion: Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning,Jiaxi Lv; Yi Huang; Mingfu Yan; Jiancheng Huang; Jianzhuang Liu; Yifan Liu; Yafei Wen; Xiaoxin Chen; Shifeng Chen,,,pbdl2024.txt

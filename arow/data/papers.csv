@@ -15,18 +15,46 @@ edition,year,kind,title,people,session,track,programme
 1,2020,paper,Adversarial Attack on Deepfake Detection Using RL Based Texture Patches,Steven Lawrence Fernandes; Sumit Kumar Jha,,,arow2020.txt
 1,2020,session,Organizers,,,,arow2020.txt
 1,2020,talk,Organizing committee,Adam Kortylewski (organizer); Cihang Xie (organizer); Song Bai (organizer); Zhaowei Cai (organizer); Yingwei Li (organizer); Andrei Barbu (organizer); Wieland Brendel (organizer); Nuno Vasconcelos (organizer); Andrea Vedaldi (organizer); Philip H. S. Torr (organizer); Rama Chellappa (organizer); Alan Yuille (organizer),Organizers,,arow2020.txt
-2,2022,paper,TransPatch: A Transformer-based Generator for Accelerating Transferable Patch Generation in Adversarial Attacks Against Object Detection Models,Jinghao Wang; Chenling Cui; Xuejun Wen; Jie Shi,,,arow2022.txt
-2,2022,paper,Feature-Level Augmentation to Improve Robustness of Deep Neural Networks to Affine Transformations,Adrian Sandru; Mariana-Iuliana Georgescu; Radu Tudor Ionescu,,,arow2022.txt
-2,2022,paper,Benchmarking Robustness Beyond lp Norm Adversaries,Akshay Agarwal; Nalini K. Ratha; Mayank Vatsa; Richa Singh,,,arow2022.txt
-2,2022,paper,Masked Faces with Faced Masks,Jiayi Zhu; Qing Guo; Felix Juefei-Xu; Yihao Huang; Yang Liu; Geguang Pu,,,arow2022.txt
-2,2022,paper,Adversarially Robust Panoptic Segmentation (ARPaS) Benchmark,Laura Alexandra Daza; Jordi Pont-Tuset; Pablo Arbeláez,,,arow2022.txt
-2,2022,paper,BadDet: Backdoor Attacks on Object Detection,Shih-Han Chan; Yinpeng Dong; Jun Zhu; Xiaolu Zhang; Jun Zhou,,,arow2022.txt
-2,2022,paper,"Universal, Transferable Adversarial Perturbations for Visual Object Trackers",Krishna Kanth Nakka; Mathieu Salzmann,,,arow2022.txt
-2,2022,paper,"Why Is the Video Analytics Accuracy Fluctuating, and What Can We Do About It?",Sibendu Paul; Kunal Rao; Giuseppe Coviello; Murugan Sankaradas; Oliver Po; Y. Charlie Hu; Srimat Chakradhar,,,arow2022.txt
-2,2022,paper,SkeleVision: Towards Adversarial Resiliency of Person Tracking with Multi-Task Learning,Nilaksh Das; Sheng-Yun Peng; Duen Horng Chau,,,arow2022.txt
-2,2022,paper,Unrestricted Black-Box Adversarial Attack Using GAN with Limited Queries,Dongbin Na; Sangwoo Ji; Jong Kim,,,arow2022.txt
-2,2022,paper,Truth-Table Net: A New Convolutional Architecture Encodable by Design into SAT Formulas,Adrien Benamira; Thomas Peyrin; Bryan Hooi Kuen-Yew,,,arow2022.txt
-2,2022,paper,Attribution-Based Confidence Metric for Detection of Adversarial Attacks on Breast Histopathological Images,Steven Lawrence Fernandes; Senka Krivic; Poonam Sharma; Sumit Kumar Jha,,,arow2022.txt
-2,2022,paper,Improving Adversarial Robustness by Penalizing Natural Accuracy,Kshitij Chandna,,,arow2022.txt
-2,2022,session,Organizers,,,,arow2022.txt
-2,2022,talk,Organizing committee,Angtian Wang (organizer); Yutong Bai (organizer); Adam Kortylewski (organizer); Cihang Xie (organizer); Alan Yuille (organizer); Xinyun Chen (organizer); Judy Hoffman (organizer); Wieland Brendel (organizer); Matthias Hein (organizer); Hang Su (organizer); Dawn Song (organizer); Jun Zhu (organizer); Philippe Burlina (organizer); Rama Chellappa (organizer); Yinpeng Dong (organizer); Yingwei Li (organizer); Ju He (organizer); Alexander Robey (organizer),Organizers,,arow2022.txt
+2,2021,paper,On the Effect of Pruning on Adversarial Robustness,Artur Jordão; Hélio Pedrini,,,arow2021.txt
+2,2021,paper,Trojan Signatures in DNN Weights,Greg Fields; Mohammad Samragh; Mojan Javaheripi; Farinaz Koushanfar; Tara Javidi,,,arow2021.txt
+2,2021,paper,Impact of Colour on Robustness of Deep Neural Networks,Kanjar De; Marius Pedersen,,,arow2021.txt
+2,2021,paper,Evasion Attack STeganography: Turning Vulnerability Of Machine Learning To Adversarial Attacks Into A Real-world Application,Salah Ghamizi; Maxime Cordy; Mike Papadakis; Yves Le Traon,,,arow2021.txt
+2,2021,paper,Can Targeted Adversarial Examples Transfer When the Source and Target Models Have No Label Space Overlap?,Nathan Inkawhich; Kevin J. Liang; Jingyang Zhang; Huanrui Yang; Hai Li; Yiran Chen,,,arow2021.txt
+2,2021,paper,Encouraging Intra-Class Diversity Through a Reverse Contrastive Loss for Single-Source Domain Generalization,Thomas Duboudin; Emmanuel Dellandréa; Corentin Abgrall; Gilles Hénaff; Liming Chen,,,arow2021.txt
+2,2021,paper,A Hierarchical Assessment of Adversarial Severity,Guillaume Jeanneret; Juan C. Pérez; Pablo Arbeláez,,,arow2021.txt
+2,2021,paper,Detecting and Segmenting Adversarial Graphics Patterns from Images,Xiangyu Qu; Stanley H. Chan,,,arow2021.txt
+2,2021,paper,Enhancing Adversarial Robustness via Test-time Transformation Ensembling,Juan C. Pérez; Motasem Alfarra; Guillaume Jeanneret; Laura Rueda; Ali K. Thabet; Bernard Ghanem; Pablo Arbeláez,,,arow2021.txt
+2,2021,paper,Optical Adversarial Attack,Abhiram Gnanasambandam; Alex M. Sherman; Stanley H. Chan,,,arow2021.txt
+2,2021,paper,Countering Adversarial Examples: Combining Input Transformation and Noisy Training,Cheng Zhang; Pan Gao,,,arow2021.txt
+2,2021,paper,Patch Attack Invariance: How Sensitive are Patch Attacks to 3D Pose?,Max Lennon; Nathan Drenkow; Philippe Burlina,,,arow2021.txt
+2,2021,paper,Can Optical Trojans Assist Adversarial Perturbations?,Adith Boloor; Tong Wu; Patrick Naughton; Ayan Chakrabarti; Xuan Zhang; Yevgeniy Vorobeychik,,,arow2021.txt
+2,2021,paper,Towards Category and Domain Alignment: Category-Invariant Feature Enhancement for Adversarial Domain Adaptation,Yuan Wu; Diana Inkpen; Ahmed El-Roby,,,arow2021.txt
+2,2021,paper,AdvFoolGen: Creating Persistent Troubles for Deep Classifiers,Yuzhen Ding; Nupur Thakur; Baoxin Li,,,arow2021.txt
+2,2021,paper,On Adversarial Robustness: A Neural Architecture Search perspective,Chaitanya Devaguptapu; Devansh Agarwal; Gaurav Mittal; Pulkit Gopalani; Vineeth N. Balasubramanian,,,arow2021.txt
+3,2022,paper,TransPatch: A Transformer-based Generator for Accelerating Transferable Patch Generation in Adversarial Attacks Against Object Detection Models,Jinghao Wang; Chenling Cui; Xuejun Wen; Jie Shi,,,arow2022.txt
+3,2022,paper,Feature-Level Augmentation to Improve Robustness of Deep Neural Networks to Affine Transformations,Adrian Sandru; Mariana-Iuliana Georgescu; Radu Tudor Ionescu,,,arow2022.txt
+3,2022,paper,Benchmarking Robustness Beyond lp Norm Adversaries,Akshay Agarwal; Nalini K. Ratha; Mayank Vatsa; Richa Singh,,,arow2022.txt
+3,2022,paper,Masked Faces with Faced Masks,Jiayi Zhu; Qing Guo; Felix Juefei-Xu; Yihao Huang; Yang Liu; Geguang Pu,,,arow2022.txt
+3,2022,paper,Adversarially Robust Panoptic Segmentation (ARPaS) Benchmark,Laura Alexandra Daza; Jordi Pont-Tuset; Pablo Arbeláez,,,arow2022.txt
+3,2022,paper,BadDet: Backdoor Attacks on Object Detection,Shih-Han Chan; Yinpeng Dong; Jun Zhu; Xiaolu Zhang; Jun Zhou,,,arow2022.txt
+3,2022,paper,"Universal, Transferable Adversarial Perturbations for Visual Object Trackers",Krishna Kanth Nakka; Mathieu Salzmann,,,arow2022.txt
+3,2022,paper,"Why Is the Video Analytics Accuracy Fluctuating, and What Can We Do About It?",Sibendu Paul; Kunal Rao; Giuseppe Coviello; Murugan Sankaradas; Oliver Po; Y. Charlie Hu; Srimat Chakradhar,,,arow2022.txt
+3,2022,paper,SkeleVision: Towards Adversarial Resiliency of Person Tracking with Multi-Task Learning,Nilaksh Das; Sheng-Yun Peng; Duen Horng Chau,,,arow2022.txt
+3,2022,paper,Unrestricted Black-Box Adversarial Attack Using GAN with Limited Queries,Dongbin Na; Sangwoo Ji; Jong Kim,,,arow2022.txt
+3,2022,paper,Truth-Table Net: A New Convolutional Architecture Encodable by Design into SAT Formulas,Adrien Benamira; Thomas Peyrin; Bryan Hooi Kuen-Yew,,,arow2022.txt
+3,2022,paper,Attribution-Based Confidence Metric for Detection of Adversarial Attacks on Breast Histopathological Images,Steven Lawrence Fernandes; Senka Krivic; Poonam Sharma; Sumit Kumar Jha,,,arow2022.txt
+3,2022,paper,Improving Adversarial Robustness by Penalizing Natural Accuracy,Kshitij Chandna,,,arow2022.txt
+3,2022,session,Organizers,,,,arow2022.txt
+3,2022,talk,Organizing committee,Angtian Wang (organizer); Yutong Bai (organizer); Adam Kortylewski (organizer); Cihang Xie (organizer); Alan Yuille (organizer); Xinyun Chen (organizer); Judy Hoffman (organizer); Wieland Brendel (organizer); Matthias Hein (organizer); Hang Su (organizer); Dawn Song (organizer); Jun Zhu (organizer); Philippe Burlina (organizer); Rama Chellappa (organizer); Yinpeng Dong (organizer); Yingwei Li (organizer); Ju He (organizer); Alexander Robey (organizer),Organizers,,arow2022.txt
+4,2023,paper,Adversarial Examples with Specular Highlights,Vanshika Vats; Koteswar Rao Jerripothula,,,arow2023.txt
+4,2023,paper,IPCert: Provably Robust Intellectual Property Protection for Machine Learning,Zhengyuan Jiang; Minghong Fang; Neil Zhenqiang Gong,,,arow2023.txt
+4,2023,paper,Fair Robust Active Learning by Joint Inconsistency,Tsung-Han Wu; Hung-Ting Su; Shang-Tse Chen; Winston H. Hsu,,,arow2023.txt
+4,2023,paper,Classification robustness to common optical aberrations,Patrick Müller; Alexander Braun; Margret Keuper,,,arow2023.txt
+4,2023,paper,Defense-Prefix for Preventing Typographic Attacks on CLIP,Hiroki Azuma; Yusuke Matsui,,,arow2023.txt
+4,2023,paper,Semantically Enhanced Scene Captions with Physical and Weather Condition Changes,Hidetomo Sakaino,,,arow2023.txt
+4,2023,paper,PRAT: PRofiling Adversarial aTtacks,Rahul Ambati; Naveed Akhtar; Ajmal Mian; Yogesh S. Rawat,,,arow2023.txt
+4,2023,paper,On the Adversarial Robustness of Multi-Modal Foundation Models,Christian Schlarmann; Matthias Hein,,,arow2023.txt
+4,2023,paper,Black-Box Attacks on Image Activity Prediction and its Natural Language Explanations,Alina Elena Baia; Valentina Poggioni; Andrea Cavallaro,,,arow2023.txt
+4,2023,paper,OMG-Attack: Self-Supervised On-Manifold Generation of Transferable Evasion Attacks,Ofir Bar Tal; Adi Haviv; Amit H. Bermano,,,arow2023.txt
+4,2023,paper,On the unreasonable vulnerability of transformers for image restoration - and an easy fix,Shashank Agnihotri; Kanchana Vaishnavi Gandikota; Julia Grabinski; Paramanand Chandramouli; Margret Keuper,,,arow2023.txt
+4,2023,paper,Targeted Adversarial Attacks on Generalizable Neural Radiance Fields,András Horváth; Csaba Mate Józsa,,,arow2023.txt

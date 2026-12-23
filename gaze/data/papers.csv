@@ -1,28 +1,35 @@
 edition,year,kind,title,people,session,track,programme
-1,2021,paper,GOO: A Dataset for Gaze Object Prediction in Retail Environments,Henri Tomas; Marcus Reyes; Raimarc S. Dionido; Mark Ty; Jonric Mirando; Joel Casimiro; Rowel Atienza; Richard Guinto,,,gaze2021.txt
-1,2021,paper,PupilTAN: A Few-Shot Adversarial Pupil Localizer,Nikolaos Poulopoulos; Emmanouil Z. Psarakis; Dimitrios I. Kosmopoulos,,,gaze2021.txt
-1,2021,paper,Appearance-Based Gaze Estimation Using Attention and Difference Mechanism,L. R. D. Murthy; Pradipta Biswas,,,gaze2021.txt
-1,2021,paper,Visual Focus of Attention Estimation in 3D Scene With an Arbitrary Number of Targets,Rémy Siegfried; Jean-Marc Odobez,,,gaze2021.txt
-2,2022,paper,Learning-by-Novel-View-Synthesis for Full-Face Appearance-Based 3D Gaze Estimation,Jiawei Qin; Takuru Shimoyama; Yusuke Sugano,,,gaze2022.txt
-2,2022,paper,Self-Attention with Convolution and Deconvolution for Efficient Eye Gaze Estimation from a Full Face Image,Jun O. Oh; Hyung Jin Chang; Sang-Il Choi,,,gaze2022.txt
-2,2022,paper,Unsupervised Multi-View Gaze Representation Learning,John Gideon; Shan Su; Simon Stent,,,gaze2022.txt
-2,2022,paper,ScanpathNet: A Recurrent Mixture Density Network for Scanpath Prediction,Ryan Anthony Jalova de Belen; Tomasz Bednarz; Arcot Sowmya,,,gaze2022.txt
-2,2022,paper,One-Stage Object Referring with Gaze Estimation,Jianhang Chen; Xu Zhang; Yue Wu; Shalini Ghosh; Pradeep Natarajan; Shih-Fu Chang; Jan P. Allebach,,,gaze2022.txt
-2,2022,paper,Characterizing Target-absent Human Attention,Yupei Chen; Zhibo Yang; Souradeep Chakraborty; Sounak Mondal; Seoyoung Ahn; Dimitris Samaras; Minh Hoai; Gregory J. Zelinsky,,,gaze2022.txt
-2,2022,paper,A Modular Multimodal Architecture for Gaze Target Prediction: Application to Privacy-Sensitive Settings,Anshul Gupta; Samy Tafasca; Jean-Marc Odobez,,,gaze2022.txt
-3,2023,paper,Multimodal Integration of Human-Like Attention in Visual Question Answering,Ekta Sood; Fabian Kögel; Philipp Müller; Dominike Thomas; Mihai Bâce; Andreas Bulling,,,gaze2023.txt
-3,2023,paper,Kappa Angle Regression with Ocular Counter-Rolling Awareness for Gaze Estimation,Shiwei Jin; Ji Dai; Truong Nguyen,,,gaze2023.txt
-3,2023,paper,GazeCaps: Gaze Estimation with Self-Attention-Routed Capsules,Hengfei Wang; Jun O. Oh; Hyung Jin Chang; Jin Hee Na; Minwoo Tae; Zhongqun Zhang; Sang-Il Choi,,,gaze2023.txt
-3,2023,paper,Where are they looking in the 3D space?,Nora Horanyi; Linfang Zheng; Eunji Chong; Ales Leonardis; Hyung Jin Chang,,,gaze2023.txt
-3,2023,paper,EFE: End-to-end Frame-to-Gaze Estimation,Haldun Balim; Seonwook Park; Xi Wang; Xucong Zhang; Otmar Hilliges,,,gaze2023.txt
-4,2024,paper,Spatio-Temporal Attention and Gaussian Processes for Personalized Video Gaze Estimation,Swati Jindal; Mohit Yadav; Roberto Manduchi,,,gaze2024.txt
-4,2024,paper,Exploring the Zero-Shot Capabilities of Vision-Language Models for Improving Gaze Following,Anshul Gupta; Pierre Vuillecard; Arya Farkhondeh; Jean-Marc Odobez,,,gaze2024.txt
-4,2024,paper,Gaze Scanpath Transformer: Predicting Visual Search Target by Spatiotemporal Semantic Modeling of Gaze Scanpath,Takumi Nishiyasu; Yoichi Sato,,,gaze2024.txt
-4,2024,paper,GESCAM : A Dataset and Method on Gaze Estimation for Classroom Attention Measurement,Athul M. Mathew; Arshad Ali Khan; Thariq Khalid; Riad Souissi,,,gaze2024.txt
-5,2026,paper,FlowScan: Self-Supervised Features and Flow Matching Regularization for Gaze Scanpath Prediction,Brahan Aklilu; Ofir Itzhak Shahar; Ohad Ben-Shahar,,,gaze2026.txt
-5,2026,paper,"RayGazeFM: Geometry-Grounded Foundation Adapters for Unified 3D Gaze, Point-of-Regard, and Gaze Target Estimation",Murari Ambati,,,gaze2026.txt
-5,2026,paper,Learning Ego-Exo Visual Representations for Conversational Gaze Estimation,Anshul Gupta; Yijun Qian; Ruohan Gao; Ishwarya Ananthabhotla; Jean-Marc Odobez; Vamsi Krishna Ithapu; Calvin Murdock,,,gaze2026.txt
-5,2026,paper,Learning to Look: CLIP-Guided Dual-Crop Fusion for Head Position-Invariant Gaze Estimation,Sourav Lakhotia; Chaviti Vasantha Lakshmi; Aratrik Chattopadhyay,,,gaze2026.txt
-5,2026,paper,How Much Future Helps? A Controlled Study of Future-Privileged Supervision for Causal Egocentric Gaze Estimation,Jia Li; Wenjie Zhao; Fnu Atisri; Sanskriti Aripineni; Shijian Deng; Jon E Froehlich; Yuhang Zhao; Yapeng Tian,,,gaze2026.txt
-5,2026,paper,End-to-End Shared Attention Estimation via Group Detection with Feedback Refinement,Chihiro Nakatani; Norimichi Ukita; Jean-Marc Odobez,,,gaze2026.txt
-5,2026,paper,SIGN: A Statistically-Informed Gaze Network for Gaze Time Prediction and Inference,Jianping Ye; Michel Wedel,,,gaze2026.txt
+1,2019,paper,A Generalized and Robust Method Towards Practical Gaze Estimation on Smart Phone,Tianchu Guo; Yongchao Liu; Hui Zhang; Xiabing Liu; Youngjun Kwak; ByungIn Yoo; Jae-Joon Han; Changkyu Choi,,,gaze2019.txt
+1,2019,paper,Learning to Personalize in Appearance-Based Gaze Tracking,Erik Lindén; Jonas Sjöstrand; Alexandre Proutière,,,gaze2019.txt
+1,2019,paper,On-Device Few-Shot Personalization for Real-Time Gaze Estimation,Junfeng He; Khoi Pham; Nachiappan Valliappan; Pingmei Xu; Chase Roberts; Dmitry Lagun; Vidhya Navalpakkam,,,gaze2019.txt
+1,2019,paper,RT-BENE: A Dataset and Baselines for Real-Time Blink Estimation in Natural Environments,Kévin Cortacero; Tobias Fischer; Yiannis Demiris,,,gaze2019.txt
+1,2019,paper,SalGaze: Personalizing Gaze Estimation using Visual Saliency,Zhuoqing Chang; J. Matías Di Martino; Qiang Qiu; Steven Espinosa; Guillermo Sapiro,,,gaze2019.txt
+1,2019,session,Organizers,,,,gaze2019.txt
+1,2019,talk,Organizing committee,Hyung Jin Chang (organizer); Seonwook Park (organizer); Xucong Zhang (organizer); Otmar Hilliges (organizer); Ales Leonardis (organizer),Organizers,,gaze2019.txt
+2,2021,paper,GOO: A Dataset for Gaze Object Prediction in Retail Environments,Henri Tomas; Marcus Reyes; Raimarc S. Dionido; Mark Ty; Jonric Mirando; Joel Casimiro; Rowel Atienza; Richard Guinto,,,gaze2021.txt
+2,2021,paper,PupilTAN: A Few-Shot Adversarial Pupil Localizer,Nikolaos Poulopoulos; Emmanouil Z. Psarakis; Dimitrios I. Kosmopoulos,,,gaze2021.txt
+2,2021,paper,Appearance-Based Gaze Estimation Using Attention and Difference Mechanism,L. R. D. Murthy; Pradipta Biswas,,,gaze2021.txt
+2,2021,paper,Visual Focus of Attention Estimation in 3D Scene With an Arbitrary Number of Targets,Rémy Siegfried; Jean-Marc Odobez,,,gaze2021.txt
+3,2022,paper,Learning-by-Novel-View-Synthesis for Full-Face Appearance-Based 3D Gaze Estimation,Jiawei Qin; Takuru Shimoyama; Yusuke Sugano,,,gaze2022.txt
+3,2022,paper,Self-Attention with Convolution and Deconvolution for Efficient Eye Gaze Estimation from a Full Face Image,Jun O. Oh; Hyung Jin Chang; Sang-Il Choi,,,gaze2022.txt
+3,2022,paper,Unsupervised Multi-View Gaze Representation Learning,John Gideon; Shan Su; Simon Stent,,,gaze2022.txt
+3,2022,paper,ScanpathNet: A Recurrent Mixture Density Network for Scanpath Prediction,Ryan Anthony Jalova de Belen; Tomasz Bednarz; Arcot Sowmya,,,gaze2022.txt
+3,2022,paper,One-Stage Object Referring with Gaze Estimation,Jianhang Chen; Xu Zhang; Yue Wu; Shalini Ghosh; Pradeep Natarajan; Shih-Fu Chang; Jan P. Allebach,,,gaze2022.txt
+3,2022,paper,Characterizing Target-absent Human Attention,Yupei Chen; Zhibo Yang; Souradeep Chakraborty; Sounak Mondal; Seoyoung Ahn; Dimitris Samaras; Minh Hoai; Gregory J. Zelinsky,,,gaze2022.txt
+3,2022,paper,A Modular Multimodal Architecture for Gaze Target Prediction: Application to Privacy-Sensitive Settings,Anshul Gupta; Samy Tafasca; Jean-Marc Odobez,,,gaze2022.txt
+4,2023,paper,Multimodal Integration of Human-Like Attention in Visual Question Answering,Ekta Sood; Fabian Kögel; Philipp Müller; Dominike Thomas; Mihai Bâce; Andreas Bulling,,,gaze2023.txt
+4,2023,paper,Kappa Angle Regression with Ocular Counter-Rolling Awareness for Gaze Estimation,Shiwei Jin; Ji Dai; Truong Nguyen,,,gaze2023.txt
+4,2023,paper,GazeCaps: Gaze Estimation with Self-Attention-Routed Capsules,Hengfei Wang; Jun O. Oh; Hyung Jin Chang; Jin Hee Na; Minwoo Tae; Zhongqun Zhang; Sang-Il Choi,,,gaze2023.txt
+4,2023,paper,Where are they looking in the 3D space?,Nora Horanyi; Linfang Zheng; Eunji Chong; Ales Leonardis; Hyung Jin Chang,,,gaze2023.txt
+4,2023,paper,EFE: End-to-end Frame-to-Gaze Estimation,Haldun Balim; Seonwook Park; Xi Wang; Xucong Zhang; Otmar Hilliges,,,gaze2023.txt
+5,2024,paper,Spatio-Temporal Attention and Gaussian Processes for Personalized Video Gaze Estimation,Swati Jindal; Mohit Yadav; Roberto Manduchi,,,gaze2024.txt
+5,2024,paper,Exploring the Zero-Shot Capabilities of Vision-Language Models for Improving Gaze Following,Anshul Gupta; Pierre Vuillecard; Arya Farkhondeh; Jean-Marc Odobez,,,gaze2024.txt
+5,2024,paper,Gaze Scanpath Transformer: Predicting Visual Search Target by Spatiotemporal Semantic Modeling of Gaze Scanpath,Takumi Nishiyasu; Yoichi Sato,,,gaze2024.txt
+5,2024,paper,GESCAM : A Dataset and Method on Gaze Estimation for Classroom Attention Measurement,Athul M. Mathew; Arshad Ali Khan; Thariq Khalid; Riad Souissi,,,gaze2024.txt
+6,2026,paper,FlowScan: Self-Supervised Features and Flow Matching Regularization for Gaze Scanpath Prediction,Brahan Aklilu; Ofir Itzhak Shahar; Ohad Ben-Shahar,,,gaze2026.txt
+6,2026,paper,"RayGazeFM: Geometry-Grounded Foundation Adapters for Unified 3D Gaze, Point-of-Regard, and Gaze Target Estimation",Murari Ambati,,,gaze2026.txt
+6,2026,paper,Learning Ego-Exo Visual Representations for Conversational Gaze Estimation,Anshul Gupta; Yijun Qian; Ruohan Gao; Ishwarya Ananthabhotla; Jean-Marc Odobez; Vamsi Krishna Ithapu; Calvin Murdock,,,gaze2026.txt
+6,2026,paper,Learning to Look: CLIP-Guided Dual-Crop Fusion for Head Position-Invariant Gaze Estimation,Sourav Lakhotia; Chaviti Vasantha Lakshmi; Aratrik Chattopadhyay,,,gaze2026.txt
+6,2026,paper,How Much Future Helps? A Controlled Study of Future-Privileged Supervision for Causal Egocentric Gaze Estimation,Jia Li; Wenjie Zhao; Fnu Atisri; Sanskriti Aripineni; Shijian Deng; Jon E Froehlich; Yuhang Zhao; Yapeng Tian,,,gaze2026.txt
+6,2026,paper,End-to-End Shared Attention Estimation via Group Detection with Feedback Refinement,Chihiro Nakatani; Norimichi Ukita; Jean-Marc Odobez,,,gaze2026.txt
+6,2026,paper,SIGN: A Statistically-Informed Gaze Network for Gaze Time Prediction and Inference,Jianping Ye; Michel Wedel,,,gaze2026.txt

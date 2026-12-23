@@ -1,18 +1,27 @@
 edition,year,kind,title,people,session,track,programme
-1,2024,paper,AffordanceLLM: Grounding Affordance from Vision Language Models,Shengyi Qian; Weifeng Chen; Min Bai; Xiong Zhou; Zhuowen Tu; Li Erran Li,,,opensun3d2024cvpr.txt
-1,2024,paper,Zero-Shot Dual-Path Integration Framework for Open-Vocabulary 3D Instance Segmentation,Tri Ton; Ji Woo Hong; SooHwan Eom; Jun Yeop Shim; Junyeong Kim; Chang D. Yoo,,,opensun3d2024cvpr.txt
-2,2024,paper,Space3D-Bench: Spatial 3D Question Answering Benchmark,Emilia Szymanska; Mihai Dusmanu; Jan-Willem Buurlage; Mahdi Rad; Marc Pollefeys,,,opensun3d2024eccv.txt
-2,2024,session,Organizers,,,,opensun3d2024eccv.txt
-2,2024,talk,Organizing committee,Francis Engelmann (organizer); Ayca Takmaz (organizer); Alex Delitzas (organizer); Elisabetta Fedele (organizer); Johanna Wald (organizer); Katerina Adam (organizer); Jonas Schult (organizer); Zuria Bauer (organizer); Or Litany (organizer); Federico Tombari (organizer); Marc Pollefeys (organizer); Leonidas Guibas (organizer),Organizers,,opensun3d2024eccv.txt
-3,2025,paper,Enforcing View-Consistency in Class-Agnostic 3D Segmentation Fields,Corentin Dumery; Aoxiang Fan; Ren Li; Nicolas Talabot; Pascal Fua,,,opensun3d2025.txt
-3,2025,paper,DCSEG: Decoupled 3D Open-Set Segmentation using Gaussian Splatting,Luis Wiedmann; Luca Wiehe; Dávid Rozenberszki,,,opensun3d2025.txt
-3,2025,paper,Segment Any Primitive: Zero-Shot 3D Primitive Segmentation from Point Cloud,Yushan Bai; Shaohu Wang; Rongtao Xu; Yuchuang Tong; Chaoran Xu; Zhengtao Zhang,,,opensun3d2025.txt
-3,2025,paper,ForesightNav: Learning Scene Imagination for Efficient Exploration,Hardik Shah; Jiaxu Xing; Nico Messikommer; Boyang Sun; Marc Pollefeys; Davide Scaramuzza,,,opensun3d2025.txt
-3,2025,paper,OpenSplat3D: Open-Vocabulary 3D Instance Segmentation using Gaussian Splatting,Jens Piekenbrinck; Christian Schmidt; Alexander Hermans; Narunas Vaskevicius; Timm Linder; Bastian Leibe,,,opensun3d2025.txt
-3,2025,paper,HAECcity: Open-Vocabulary Scene Understanding of City-Scale Point Clouds with Superpoint Graph Clustering,Alexander Rusnak; Frédéric Kaplan,,,opensun3d2025.txt
-4,2026,paper,AViON4D: Audio-Visual Open-Vocabulary 4D Egocentric Scene Understanding,Irene Ballester; Pedro Hermosilla; Wei Lin; James R. Glass; M. Jehanzeb Mirza; Martin Kampel,,,opensun3d2026cvpr.txt
-4,2026,paper,EdgeSplats: Robust 3D Edge Reconstruction for In-The-Wild Data,Benjamin Canini; Richard Bowden; Yi-Zhe Song,,,opensun3d2026cvpr.txt
-4,2026,paper,"A Cookbook of 3D Vision: Data, Learning Paradigms, and Application",Hongyang Du; Zongxia Li; Dawei Liu; Runhao Li; Haoyuan Song; Qingyu Zhang; Yubo Wang; Jingcheng Ni; Shihang Gui; Congchao Dong; Tao Hu,,,opensun3d2026cvpr.txt
-4,2026,paper,Efficient Structure-Guided 3D Physical Property Reasoning,Hongbo Lan; Zhenlin An; Haoyu Li; Vaibhav Singh; Longfei Shangguan,,,opensun3d2026cvpr.txt
-5,2026,session,Organizers,,,,opensun3d2026eccv.txt
-5,2026,talk,Organizing committee,Francis Engelmann (organizer),Organizers,,opensun3d2026eccv.txt
+1,2023,paper,CLIP goes 3D: Leveraging Prompt Tuning for Language Grounded 3D Recognition,Deepti Hegde; Jeya Maria Jose Valanarasu; Vishal M. Patel,,,opensun3d2023.txt
+1,2023,paper,Learning to Prompt CLIP for Monocular Depth Estimation: Exploring the Limits of Human Language,Dylan Auty; Krystian Mikolajczyk,,,opensun3d2023.txt
+1,2023,paper,CLIP-FO3D: Learning Free Open-world 3D Scene Representations from 2D Dense CLIP,Junbo Zhang; Runpei Dong; Kaisheng Ma,,,opensun3d2023.txt
+1,2023,paper,The Change You Want to See (Now in 3D),Ragav Sachdeva; Andrew Zisserman,,,opensun3d2023.txt
+1,2023,paper,Dynamic Texts From UAV Perspective Natural Images,Hidetomo Sakaino,,,opensun3d2023.txt
+2,2024,paper,AffordanceLLM: Grounding Affordance from Vision Language Models,Shengyi Qian; Weifeng Chen; Min Bai; Xiong Zhou; Zhuowen Tu; Li Erran Li,,,opensun3d2024cvpr.txt
+2,2024,paper,Zero-Shot Dual-Path Integration Framework for Open-Vocabulary 3D Instance Segmentation,Tri Ton; Ji Woo Hong; SooHwan Eom; Jun Yeop Shim; Junyeong Kim; Chang D. Yoo,,,opensun3d2024cvpr.txt
+3,2024,paper,Space3D-Bench: Spatial 3D Question Answering Benchmark,Emilia Szymanska; Mihai Dusmanu; Jan-Willem Buurlage; Mahdi Rad; Marc Pollefeys,,,opensun3d2024eccv.txt
+3,2024,session,Organizers,,,,opensun3d2024eccv.txt
+3,2024,talk,Organizing committee,Francis Engelmann (organizer); Ayca Takmaz (organizer); Alex Delitzas (organizer); Elisabetta Fedele (organizer); Johanna Wald (organizer); Katerina Adam (organizer); Jonas Schult (organizer); Zuria Bauer (organizer); Or Litany (organizer); Federico Tombari (organizer); Marc Pollefeys (organizer); Leonidas Guibas (organizer),Organizers,,opensun3d2024eccv.txt
+4,2025,paper,Enforcing View-Consistency in Class-Agnostic 3D Segmentation Fields,Corentin Dumery; Aoxiang Fan; Ren Li; Nicolas Talabot; Pascal Fua,,,opensun3d2025cvpr.txt
+4,2025,paper,DCSEG: Decoupled 3D Open-Set Segmentation using Gaussian Splatting,Luis Wiedmann; Luca Wiehe; Dávid Rozenberszki,,,opensun3d2025cvpr.txt
+4,2025,paper,Segment Any Primitive: Zero-Shot 3D Primitive Segmentation from Point Cloud,Yushan Bai; Shaohu Wang; Rongtao Xu; Yuchuang Tong; Chaoran Xu; Zhengtao Zhang,,,opensun3d2025cvpr.txt
+4,2025,paper,ForesightNav: Learning Scene Imagination for Efficient Exploration,Hardik Shah; Jiaxu Xing; Nico Messikommer; Boyang Sun; Marc Pollefeys; Davide Scaramuzza,,,opensun3d2025cvpr.txt
+4,2025,paper,OpenSplat3D: Open-Vocabulary 3D Instance Segmentation using Gaussian Splatting,Jens Piekenbrinck; Christian Schmidt; Alexander Hermans; Narunas Vaskevicius; Timm Linder; Bastian Leibe,,,opensun3d2025cvpr.txt
+4,2025,paper,HAECcity: Open-Vocabulary Scene Understanding of City-Scale Point Clouds with Superpoint Graph Clustering,Alexander Rusnak; Frédéric Kaplan,,,opensun3d2025cvpr.txt
+5,2025,paper,Open-Ended 3D Point Cloud Instance Segmentation,Phuc Nguyen; Minh Luu; Anh Tran; Cuong Pham; Khoi Nguyen,,,opensun3d2025iccv.txt
+5,2025,paper,Sparse Multiview Open-Vocabulary 3D Detection,Olivier Moliner; Viktor Larsson; Kalle Åström,,,opensun3d2025iccv.txt
+5,2025,session,Organizers,,,,opensun3d2025iccv.txt
+5,2025,talk,Organizing committee,Francis Engelmann (organizer); Ayca Takmaz (organizer); Alex Delitzas (organizer); Elisabetta Fedele (organizer); Anna-Maria Halacheva (organizer); Katerina Adam (organizer); Yang Miao (organizer); Jan-Nico Zaech (organizer); Zuria Bauer (organizer); Johanna Wald (organizer); Danda Pani Paudel (organizer); Or Litany (organizer); Federico Tombari (organizer); Marc Pollefeys (organizer); Leonidas Guibas (organizer),Organizers,,opensun3d2025iccv.txt
+6,2026,paper,AViON4D: Audio-Visual Open-Vocabulary 4D Egocentric Scene Understanding,Irene Ballester; Pedro Hermosilla; Wei Lin; James R. Glass; M. Jehanzeb Mirza; Martin Kampel,,,opensun3d2026cvpr.txt
+6,2026,paper,EdgeSplats: Robust 3D Edge Reconstruction for In-The-Wild Data,Benjamin Canini; Richard Bowden; Yi-Zhe Song,,,opensun3d2026cvpr.txt
+6,2026,paper,"A Cookbook of 3D Vision: Data, Learning Paradigms, and Application",Hongyang Du; Zongxia Li; Dawei Liu; Runhao Li; Haoyuan Song; Qingyu Zhang; Yubo Wang; Jingcheng Ni; Shihang Gui; Congchao Dong; Tao Hu,,,opensun3d2026cvpr.txt
+6,2026,paper,Efficient Structure-Guided 3D Physical Property Reasoning,Hongbo Lan; Zhenlin An; Haoyu Li; Vaibhav Singh; Longfei Shangguan,,,opensun3d2026cvpr.txt
+7,2026,session,Organizers,,,,opensun3d2026eccv.txt
+7,2026,talk,Organizing committee,Francis Engelmann (organizer),Organizers,,opensun3d2026eccv.txt

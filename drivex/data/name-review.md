@@ -21,3 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Max Peter Ronecker (2026) / Max Ronecker (2025)
+- Jiaming Zhang (2026) / Jiajie Zhang (2025)

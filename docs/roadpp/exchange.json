@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2023,
+   "dates": "October 1-6, 2023",
+   "place": "Paris, France",
+   "web": "https://openaccess.thecvf.com/ICCV2023_workshops/ROAD++",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2024,
    "dates": "September 29-October 4, 2024",
    "place": "Milan, Italy",
@@ -22,11 +31,47 @@
  ],
  "people": [
   {
+   "id": "name:andrew-bradley-dblpjfxbiab",
+   "name": "Andrew Bradley",
+   "aliases": [],
+   "dblp": [
+    "95/1801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bilal-hassan-dblpbhfxacgc",
    "name": "Bilal Hassan",
    "aliases": [],
    "dblp": [
     "175/0262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-cuzzolin-dblpgaxcjbj",
+   "name": "Fabio Cuzzolin",
+   "aliases": [],
+   "dblp": [
+    "60/2919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:izzeddin-teeti-dblpdajxhdhg",
+   "name": "Izzeddin Teeti",
+   "aliases": [],
+   "dblp": [
+    "309/7376"
    ],
    "orcid": "",
    "affiliations": [],
@@ -106,6 +151,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:apoorv-singh-dblpdccxjcgh",
+   "name": "Apoorv Singh",
+   "aliases": [],
+   "dblp": [
+    "322/9267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:attilio-fiandrotti-dblpfhxfcce",
    "name": "Attilio Fiandrotti",
    "aliases": [],
@@ -130,11 +187,71 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:biplab-banerjee-dblpihxjfhb",
+   "name": "Biplab Banerjee",
+   "aliases": [],
+   "dblp": [
+    "87/9571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristina-gonzalez-dblpcaaxfgjh",
+   "name": "Cristina González",
+   "aliases": [],
+   "dblp": [
+    "200/5697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:d-alex-quistberg-dblpdffxedhf",
+   "name": "D. Alex Quistberg",
+   "aliases": [],
+   "dblp": [
+    "355/4375"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:da-li-dblpedxeiaeyi",
+   "name": "Da Li",
+   "aliases": [],
+   "dblp": [
+    "43/4804-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:davide-abbondandolo-dblpeagxeiie",
    "name": "Davide Abbondandolo",
    "aliases": [],
    "dblp": [
     "406/4884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donny-pasos-dblpdffxeehg",
+   "name": "Donny Pasos",
+   "aliases": [],
+   "dblp": [
+    "355/4476"
    ],
    "orcid": "",
    "affiliations": [],
@@ -178,6 +295,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:felipe-escallon-dblpdffxefci",
+   "name": "Felipe Escallón",
+   "aliases": [],
+   "dblp": [
+    "355/4528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:florent-bartoccioni-dblpdabxiafg",
    "name": "Florent Bartoccioni",
    "aliases": [],
@@ -214,6 +343,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hao-cheng-dblpajxfbfiyi",
+   "name": "Hao Cheng",
+   "aliases": [],
+   "dblp": [
+    "09/5158-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:hazem-elrefaei-dblpeagxfafa",
    "name": "Hazem Elrefaei",
    "aliases": [],
@@ -238,11 +379,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hikaru-hagura-dblpdfbxgidh",
+   "name": "Hikaru Hagura",
+   "aliases": [],
+   "dblp": [
+    "351/6837"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jianhua-xuan-dblphhxgjdh",
    "name": "Jianhua Xuan",
    "aliases": [],
    "dblp": [
     "77/6937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-pinzon-dblpdeexjjfeyc",
+   "name": "José Pinzón",
+   "aliases": [],
+   "dblp": [
+    "344/9954-2"
    ],
    "orcid": "",
    "affiliations": [],
@@ -262,6 +427,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:laura-baldovino-chiquillo-dblpdffxegea",
+   "name": "Laura Baldovino-Chiquillo",
+   "aliases": [],
+   "dblp": [
+    "355/4640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:marco-grangetto-dblphhxcafi",
    "name": "Marco Grangetto",
    "aliases": [],
@@ -274,11 +451,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:maria-wilches-mogollon-dblpdffxegfj",
+   "name": "Maria Wilches-Mogollón",
+   "aliases": [],
+   "dblp": [
+    "355/4659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:matthieu-cord-dblpgixdbbh",
    "name": "Matthieu Cord",
    "aliases": [],
    "dblp": [
     "68/3117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mengmeng-liu-dblpijxbbej",
+   "name": "Mengmeng Liu",
+   "aliases": [],
+   "dblp": [
+    "89/1149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-ying-yang-dblpcexhghb",
+   "name": "Michael Ying Yang",
+   "aliases": [],
+   "dblp": [
+    "24/7671"
    ],
    "orcid": "",
    "affiliations": [],
@@ -346,6 +559,66 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:nicole-ramirez-dblpdffxecij",
+   "name": "Nicole Ramírez",
+   "aliases": [],
+   "dblp": [
+    "355/4289"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-ayobi-dblpdadxghbj",
+   "name": "Nicolás Ayobi",
+   "aliases": [],
+   "dblp": [
+    "303/6719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nobline-yoo-dblpchjxghfa",
+   "name": "Nobline Yoo",
+   "aliases": [],
+   "dblp": [
+    "279/6750"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-l-sarmiento-dblpbfjxbbac",
+   "name": "Olga L. Sarmiento",
+   "aliases": [],
+   "dblp": [
+    "159/1102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-russakovsky-dblpfcxgiid",
+   "name": "Olga Russakovsky",
+   "aliases": [],
+   "dblp": [
+    "52/6883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:oriane-simeoni-dblpcagxgajb",
    "name": "Oriane Siméoni",
    "aliases": [],
@@ -363,6 +636,18 @@
    "aliases": [],
    "dblp": [
     "276/0072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pablo-arbelaez-dblpebxgdj",
+   "name": "Pablo Arbeláez",
+   "aliases": [],
+   "dblp": [
+    "41/639"
    ],
    "orcid": "",
    "affiliations": [],
@@ -399,6 +684,18 @@
    "aliases": [],
    "dblp": [
     "61/5462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rongali-sai-bhargav-dblpdfexhcef",
+   "name": "Rongali Sai Bhargav",
+   "aliases": [],
+   "dblp": [
+    "354/7245"
    ],
    "orcid": "",
    "affiliations": [],
@@ -454,6 +751,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:shintaro-ono-dblpcdxgjif",
+   "name": "Shintaro Ono",
+   "aliases": [],
+   "dblp": [
+    "23/6985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:spyros-gidaris-dblpbgdxcdbc",
    "name": "Spyros Gidaris",
    "aliases": [],
@@ -490,6 +799,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:taichi-miyabashira-dblpdgexicbf",
+   "name": "Taichi Miyabashira",
+   "aliases": [],
+   "dblp": [
+    "364/8215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:tengfei-zhang-dblpgexfhdhye",
    "name": "Tengfei Zhang",
    "aliases": [],
@@ -507,6 +828,18 @@
    "aliases": [],
    "dblp": [
     "150/4239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-singh-dblphdxffhf",
+   "name": "Vivek Singh",
+   "aliases": [],
+   "dblp": [
+    "73/5575"
    ],
    "orcid": "",
    "affiliations": [],
@@ -538,6 +871,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yukiko-kawai-dblpidxfjda",
+   "name": "Yukiko Kawai",
+   "aliases": [],
+   "dblp": [
+    "83/5930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:eloi-zablocki-dblpcaexchjb",
    "name": "Éloi Zablocki",
    "aliases": [],
@@ -548,18 +893,6 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
-  },
-  {
-   "id": "name:andrew-bradley-dblpjfxbiab",
-   "name": "Andrew Bradley",
-   "aliases": [],
-   "dblp": [
-    "95/1801"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
   },
   {
    "id": "name:chi-hsi-kung-dblpdajxcdbi",
@@ -586,35 +919,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:fabio-cuzzolin-dblpgaxcjbj",
-   "name": "Fabio Cuzzolin",
-   "aliases": [],
-   "dblp": [
-    "60/2919"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:gurkirt-singh-dblpbffxddab",
    "name": "Gurkirt Singh",
    "aliases": [],
    "dblp": [
     "155/3301"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:izzeddin-teeti-dblpdajxhdhg",
-   "name": "Izzeddin Teeti",
-   "aliases": [],
-   "dblp": [
-    "309/7376"
    ],
    "orcid": "",
    "affiliations": [],
@@ -704,8 +1013,180 @@
  ],
  "items": [
   {
-   "id": "roadpp2024:000",
+   "id": "roadpp2023:000",
    "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "STRIDE: Street View-based Environmental Feature Detection and Pedestrian Collision Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cristina-gonzalez-dblpcaaxfgjh",
+     "as_printed": "Cristina González"
+    },
+    {
+     "id": "name:nicolas-ayobi-dblpdadxghbj",
+     "as_printed": "Nicolás Ayobi"
+    },
+    {
+     "id": "name:felipe-escallon-dblpdffxefci",
+     "as_printed": "Felipe Escallón"
+    },
+    {
+     "id": "name:laura-baldovino-chiquillo-dblpdffxegea",
+     "as_printed": "Laura Baldovino-Chiquillo"
+    },
+    {
+     "id": "name:maria-wilches-mogollon-dblpdffxegfj",
+     "as_printed": "Maria Wilches-Mogollón"
+    },
+    {
+     "id": "name:donny-pasos-dblpdffxeehg",
+     "as_printed": "Donny Pasos"
+    },
+    {
+     "id": "name:nicole-ramirez-dblpdffxecij",
+     "as_printed": "Nicole Ramírez"
+    },
+    {
+     "id": "name:jose-pinzon-dblpdeexjjfeyc",
+     "as_printed": "José Pinzón"
+    },
+    {
+     "id": "name:olga-l-sarmiento-dblpbfjxbbac",
+     "as_printed": "Olga L. Sarmiento"
+    },
+    {
+     "id": "name:d-alex-quistberg-dblpdffxedhf",
+     "as_printed": "D. Alex Quistberg"
+    },
+    {
+     "id": "name:pablo-arbelaez-dblpebxgdj",
+     "as_printed": "Pablo Arbeláez"
+    }
+   ]
+  },
+  {
+   "id": "roadpp2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Surround-View Vision-based 3D Detection for Autonomous Driving: A Survey",
+   "session": "",
+   "people": [
+    {
+     "id": "name:apoorv-singh-dblpdccxjcgh",
+     "as_printed": "Apoorv Singh"
+    }
+   ]
+  },
+  {
+   "id": "roadpp2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Tracing the Influence of Predecessors on Trajectory Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mengmeng-liu-dblpijxbbej",
+     "as_printed": "Mengmeng Liu"
+    },
+    {
+     "id": "name:hao-cheng-dblpajxfbfiyi",
+     "as_printed": "Hao Cheng"
+    },
+    {
+     "id": "name:michael-ying-yang-dblpcexhghb",
+     "as_printed": "Michael Ying Yang"
+    }
+   ]
+  },
+  {
+   "id": "roadpp2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Traffic Mirror Detection and Annotation Methods from Street Images of Open Data for Preventing Accidents at Intersections by Alert",
+   "session": "",
+   "people": [
+    {
+     "id": "name:da-li-dblpedxeiaeyi",
+     "as_printed": "Da Li"
+    },
+    {
+     "id": "name:hikaru-hagura-dblpdfbxgidh",
+     "as_printed": "Hikaru Hagura"
+    },
+    {
+     "id": "name:taichi-miyabashira-dblpdgexicbf",
+     "as_printed": "Taichi Miyabashira"
+    },
+    {
+     "id": "name:yukiko-kawai-dblpidxfjda",
+     "as_printed": "Yukiko Kawai"
+    },
+    {
+     "id": "name:shintaro-ono-dblpcdxgjif",
+     "as_printed": "Shintaro Ono"
+    }
+   ]
+  },
+  {
+   "id": "roadpp2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Efficient, Self-Supervised Human Pose Estimation with Inductive Prior Tuning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nobline-yoo-dblpchjxghfa",
+     "as_printed": "Nobline Yoo"
+    },
+    {
+     "id": "name:olga-russakovsky-dblpfcxgiid",
+     "as_printed": "Olga Russakovsky"
+    }
+   ]
+  },
+  {
+   "id": "roadpp2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Temporal DINO: A Self-supervised Video Strategy to Enhance Action Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:izzeddin-teeti-dblpdajxhdhg",
+     "as_printed": "Izzeddin Teeti"
+    },
+    {
+     "id": "name:rongali-sai-bhargav-dblpdfexhcef",
+     "as_printed": "Rongali Sai Bhargav"
+    },
+    {
+     "id": "name:vivek-singh-dblphdxffhf",
+     "as_printed": "Vivek Singh"
+    },
+    {
+     "id": "name:andrew-bradley-dblpjfxbiab",
+     "as_printed": "Andrew Bradley"
+    },
+    {
+     "id": "name:biplab-banerjee-dblpihxjfhb",
+     "as_printed": "Biplab Banerjee"
+    },
+    {
+     "id": "name:fabio-cuzzolin-dblpgaxcjbj",
+     "as_printed": "Fabio Cuzzolin"
+    }
+   ]
+  },
+  {
+   "id": "roadpp2024:000",
+   "edition": 2,
    "year": 2024,
    "kind": "paper",
    "title": "Valeo4Cast: A Modular Approach to End-to-End Forecasting",
@@ -771,7 +1252,7 @@
   },
   {
    "id": "roadpp2024:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2024,
    "kind": "paper",
    "title": "AA-SGAN: Adversarially Augmented Social GAN with Synthetic Data",
@@ -797,7 +1278,7 @@
   },
   {
    "id": "roadpp2024:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2024,
    "kind": "paper",
    "title": "Autonomous Drone-Person Tracking and Following in Uniform Appearance Scenarios",
@@ -843,7 +1324,7 @@
   },
   {
    "id": "roadpp2024:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2024,
    "kind": "paper",
    "title": "Continual Reinforcement Learning with Implicit Generative Replay for Autonomous Driving",
@@ -873,7 +1354,7 @@
   },
   {
    "id": "roadpp2024:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2024,
    "kind": "paper",
    "title": "Self-supervised Road Accident Anticipation with Non-decreasing Danger",
@@ -907,7 +1388,7 @@
   },
   {
    "id": "roadpp2024:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2024,
    "kind": "paper",
    "title": "3D Object Detection and Tracking Refinement with Ensemble Methods and Spatiotemporal Filtering",
@@ -941,7 +1422,7 @@
   },
   {
    "id": "roadpp2024:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2024,
    "kind": "session",
    "title": "Organizers",
@@ -950,7 +1431,7 @@
   },
   {
    "id": "roadpp2024:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2024,
    "kind": "talk",
    "title": "Organizing committee",

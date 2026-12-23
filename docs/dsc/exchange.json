@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2021,
+   "dates": "October 10-17, 2021",
+   "place": "online (planned in Montreal, Canada)",
+   "web": "https://openaccess.thecvf.com/ICCV2021_workshops/DSC",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2022,
    "dates": "October 23-27, 2022",
    "place": "Tel Aviv, Israel",
@@ -34,6 +43,54 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:niki-martinel-dblpfgxbabaf",
+   "name": "Niki Martinel",
+   "aliases": [],
+   "dblp": [
+    "56/10105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gian-luca-foresti-dblpjdxffcc",
+   "name": "Gian Luca Foresti",
+   "aliases": [],
+   "dblp": [
+    "93/5522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-conci-dblpdcxdgfc",
+   "name": "Nicola Conci",
+   "aliases": [],
+   "dblp": [
+    "32/3652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaibhav-bansal-dblpcbbxhcdb",
+   "name": "Vaibhav Bansal",
+   "aliases": [],
+   "dblp": [
+    "211/7231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ehsan-adeli-dblpjdxcjeb",
    "name": "Ehsan Adeli",
    "aliases": [],
@@ -46,11 +103,35 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:niki-martinel-dblpfgxbabaf",
-   "name": "Niki Martinel",
+   "id": "name:rita-pucci-dblpbhhxefdc",
+   "name": "Rita Pucci",
    "aliases": [],
    "dblp": [
-    "56/10105"
+    "177/4532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abbas-omidi-dblpdahxicic",
+   "name": "Abbas Omidi",
+   "aliases": [],
+   "dblp": [
+    "307/8282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aida-mohammadshahi-dblpdahxiied",
+   "name": "Aida Mohammadshahi",
+   "aliases": [],
+   "dblp": [
+    "307/8843"
    ],
    "orcid": "",
    "affiliations": [],
@@ -82,11 +163,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alessandro-avi-dblpdahxjcdd",
+   "name": "Alessandro Avi",
+   "aliases": [],
+   "dblp": [
+    "307/9233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alessio-xompero-dblpbgixihee",
    "name": "Alessio Xompero",
    "aliases": [],
    "dblp": [
     "168/8744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amirhossein-heydarian-dblpdahxiihd",
+   "name": "Amirhossein Heydarian",
+   "aliases": [],
+   "dblp": [
+    "307/8873"
    ],
    "orcid": "",
    "affiliations": [],
@@ -106,6 +211,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:asad-munir-dblpcahxcfdf",
+   "name": "Asad Munir",
+   "aliases": [],
+   "dblp": [
+    "207/2535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:athanasios-psaltis-dblpbibxhhad",
    "name": "Athanasios Psaltis",
    "aliases": [],
@@ -118,11 +235,71 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:bart-goossens-dblpfgxchd",
+   "name": "Bart Goossens",
+   "aliases": [],
+   "dblp": [
+    "56/273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:behnam-asghari-beirami-dblpdahxihbj",
+   "name": "Behnam Asghari Beirami",
+   "aliases": [],
+   "dblp": [
+    "307/8719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bogdan-kwolek-dblpgcxgiab",
+   "name": "Bogdan Kwolek",
+   "aliases": [],
+   "dblp": [
+    "62/6801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:charalampos-z-patrikakis-dblpiixciei",
    "name": "Charalampos Z. Patrikakis",
    "aliases": [],
    "dblp": [
     "88/2848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengjin-lyu-dblpcabxghde",
+   "name": "Chengjin Lyu",
+   "aliases": [],
+   "dblp": [
+    "201/6734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-brunelli-dblpadxdbff",
+   "name": "Davide Brunelli",
+   "aliases": [],
+   "dblp": [
+    "03/3155"
    ],
    "orcid": "",
    "affiliations": [],
@@ -154,11 +331,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:gian-luca-foresti-dblpjdxffcc",
-   "name": "Gian Luca Foresti",
+   "id": "name:farzan-haddadi-dblpcixgfhj",
+   "name": "Farzan Haddadi",
    "aliases": [],
    "dblp": [
-    "93/5522"
+    "28/6579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giulia-martinelli-dblpdahxjbgd",
+   "name": "Giulia Martinelli",
+   "aliases": [],
+   "dblp": [
+    "307/9163"
    ],
    "orcid": "",
    "affiliations": [],
@@ -226,6 +415,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:leonardo-taccari-dblpjjxbacfh",
+   "name": "Leonardo Taccari",
+   "aliases": [],
+   "dblp": [
+    "99/10257"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:liliana-lo-presti-dblpbcxcgff",
    "name": "Liliana Lo Presti",
    "aliases": [],
@@ -274,6 +475,66 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mateusz-majcher-dblpcfjxffdh",
+   "name": "Mateusz Majcher",
+   "aliases": [],
+   "dblp": [
+    "259/5537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matteo-nardello-dblpcbcxjeeh",
+   "name": "Matteo Nardello",
+   "aliases": [],
+   "dblp": [
+    "212/9447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matteo-zuccatti-dblpdahxjcgg",
+   "name": "Matteo Zuccatti",
+   "aliases": [],
+   "dblp": [
+    "307/9266"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niccolo-bisagno-dblpcahxgcfb",
+   "name": "Niccolò Bisagno",
+   "aliases": [],
+   "dblp": [
+    "207/6251"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-garau-dblpbicxhbei",
+   "name": "Nicola Garau",
+   "aliases": [],
+   "dblp": [
+    "182/7148"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:oussama-ennaffi-dblpdchxgiaj",
    "name": "Oussama Ennaffi",
    "aliases": [],
@@ -310,11 +571,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:piotr-brodka-dblpebxhdhg",
+   "name": "Piotr Bródka",
+   "aliases": [],
+   "dblp": [
+    "41/7376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:praveen-kumar-rajendran-dblpbggxfddi",
    "name": "Praveen Kumar Rajendran",
    "aliases": [],
    "dblp": [
     "166/5338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qingxiang-wang-dblpfixdidd",
+   "name": "Qingxiang Wang",
+   "aliases": [],
+   "dblp": [
+    "58/3833"
    ],
    "orcid": "",
    "affiliations": [],
@@ -430,11 +715,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:vaibhav-bansal-dblpcbbxhcdb",
-   "name": "Vaibhav Bansal",
+   "id": "name:wilfried-philips-dblphhxgeic",
+   "name": "Wilfried Philips",
    "aliases": [],
    "dblp": [
-    "211/7231"
+    "77/6482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanting-zhang-dblpcbaxejafyb",
+   "name": "Yanting Zhang",
+   "aliases": [],
+   "dblp": [
+    "210/4905-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -514,18 +811,6 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:rita-pucci-dblpbhhxefdc",
-   "name": "Rita Pucci",
-   "aliases": [],
-   "dblp": [
-    "177/4532"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:yue-gao-dblpddxdajjyc",
    "name": "Yue Gao",
    "aliases": [],
@@ -540,8 +825,222 @@
  ],
  "items": [
   {
-   "id": "dsc2022:000",
+   "id": "dsc2021:000",
    "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "PanopTOP: a framework for generating viewpoint-invariant human pose estimation datasets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicola-garau-dblpbicxhbei",
+     "as_printed": "Nicola Garau"
+    },
+    {
+     "id": "name:giulia-martinelli-dblpdahxjbgd",
+     "as_printed": "Giulia Martinelli"
+    },
+    {
+     "id": "name:piotr-brodka-dblpebxhdhg",
+     "as_printed": "Piotr Bródka"
+    },
+    {
+     "id": "name:niccolo-bisagno-dblpcahxgcfb",
+     "as_printed": "Niccolò Bisagno"
+    },
+    {
+     "id": "name:nicola-conci-dblpdcxdgfc",
+     "as_printed": "Nicola Conci"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Deep Quaternion Pose Proposals for 6D Object Pose Tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mateusz-majcher-dblpcfjxffdh",
+     "as_printed": "Mateusz Majcher"
+    },
+    {
+     "id": "name:bogdan-kwolek-dblpgcxgiab",
+     "as_printed": "Bogdan Kwolek"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Pedestrian Tracking through Coordinated Mining of Multiple Moving Cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yanting-zhang-dblpcbaxejafyb",
+     "as_printed": "Yanting Zhang"
+    },
+    {
+     "id": "name:qingxiang-wang-dblpfixdidd",
+     "as_printed": "Qingxiang Wang"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "An Embedded Deep Learning-based Package for Traffic Law Enforcement",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abbas-omidi-dblpdahxicic",
+     "as_printed": "Abbas Omidi"
+    },
+    {
+     "id": "name:amirhossein-heydarian-dblpdahxiihd",
+     "as_printed": "Amirhossein Heydarian"
+    },
+    {
+     "id": "name:aida-mohammadshahi-dblpdahxiied",
+     "as_printed": "Aida Mohammadshahi"
+    },
+    {
+     "id": "name:behnam-asghari-beirami-dblpdahxihbj",
+     "as_printed": "Behnam Asghari Beirami"
+    },
+    {
+     "id": "name:farzan-haddadi-dblpcixgfhj",
+     "as_printed": "Farzan Haddadi"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Self-Attention Agreement Among Capsules",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rita-pucci-dblpbhhxefdc",
+     "as_printed": "Rita Pucci"
+    },
+    {
+     "id": "name:christian-micheloni-dblpcixdi",
+     "as_printed": "Christian Micheloni"
+    },
+    {
+     "id": "name:niki-martinel-dblpfgxbabaf",
+     "as_printed": "Niki Martinel"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Resolution based Feature Distillation for Cross Resolution Person Re-Identification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:asad-munir-dblpcahxcfdf",
+     "as_printed": "Asad Munir"
+    },
+    {
+     "id": "name:chengjin-lyu-dblpcabxghde",
+     "as_printed": "Chengjin Lyu"
+    },
+    {
+     "id": "name:bart-goossens-dblpfgxchd",
+     "as_printed": "Bart Goossens"
+    },
+    {
+     "id": "name:wilfried-philips-dblphhxgeic",
+     "as_printed": "Wilfried Philips"
+    },
+    {
+     "id": "name:christian-micheloni-dblpcixdi",
+     "as_printed": "Christian Micheloni"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Domain-based semi-supervised learning: exploiting label invariance in unlabeled data from distributed cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leonardo-taccari-dblpjjxbacfh",
+     "as_printed": "Leonardo Taccari"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Where Did I See It? Object Instance Re-Identification with Attention",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vaibhav-bansal-dblpcbbxhcdb",
+     "as_printed": "Vaibhav Bansal"
+    },
+    {
+     "id": "name:gian-luca-foresti-dblpjdxffcc",
+     "as_printed": "Gian Luca Foresti"
+    },
+    {
+     "id": "name:niki-martinel-dblpfgxbabaf",
+     "as_printed": "Niki Martinel"
+    }
+   ]
+  },
+  {
+   "id": "dsc2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Infrared dataset generation for people detection through superimposition of different camera sensors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alessandro-avi-dblpdahxjcdd",
+     "as_printed": "Alessandro Avi"
+    },
+    {
+     "id": "name:matteo-zuccatti-dblpdahxjcgg",
+     "as_printed": "Matteo Zuccatti"
+    },
+    {
+     "id": "name:matteo-nardello-dblpcbcxjeeh",
+     "as_printed": "Matteo Nardello"
+    },
+    {
+     "id": "name:nicola-conci-dblpdcxdgfc",
+     "as_printed": "Nicola Conci"
+    },
+    {
+     "id": "name:davide-brunelli-dblpadxdbff",
+     "as_printed": "Davide Brunelli"
+    }
+   ]
+  },
+  {
+   "id": "dsc2022:000",
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "CounTr: An End-to-End Transformer Approach for Crowd Counting and Density Estimation",
@@ -571,7 +1070,7 @@
   },
   {
    "id": "dsc2022:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "On the Design of Privacy-Aware Cameras: A Study on Deep Neural Networks",
@@ -597,7 +1096,7 @@
   },
   {
    "id": "dsc2022:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "RelMobNet: End-to-End Relative Camera Pose Estimation Using a Robust Two-Stage Training",
@@ -623,7 +1122,7 @@
   },
   {
    "id": "dsc2022:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Cross-Camera View-Overlap Recognition",
@@ -641,7 +1140,7 @@
   },
   {
    "id": "dsc2022:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Activity Monitoring Made Easier by Smart 360-degree Cameras",
@@ -663,7 +1162,7 @@
   },
   {
    "id": "dsc2022:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Seeing Objects in Dark with Continual Contrastive Learning",
@@ -677,7 +1176,7 @@
   },
   {
    "id": "dsc2022:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Towards Energy-Efficient Hyperspectral Image Processing Inside Camera Pixels",
@@ -707,7 +1206,7 @@
   },
   {
    "id": "dsc2022:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Identifying Auxiliary or Adversarial Tasks Using Necessary Condition Analysis for Adversarial Multi-task Video Understanding",
@@ -741,7 +1240,7 @@
   },
   {
    "id": "dsc2022:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Deep Multi-modal Representation Schemes for Federated 3D Human Action Recognition",
@@ -763,7 +1262,7 @@
   },
   {
    "id": "dsc2022:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "paper",
    "title": "Spatio-Temporal Attention for Cloth-Changing ReID in Videos",
@@ -789,7 +1288,7 @@
   },
   {
    "id": "dsc2022:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "session",
    "title": "Organizers",
@@ -798,7 +1297,7 @@
   },
   {
    "id": "dsc2022:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2022,
    "kind": "talk",
    "title": "Organizing committee",

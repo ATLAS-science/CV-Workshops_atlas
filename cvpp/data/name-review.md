@@ -21,4 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Andrew P. French (2014) / Andrew French (2024)
+- Andrew P. French (2014, 2017, 2023, 2025) / Andrew French (2024, 2025)
+- Zane K. J. Hartley (2023, 2025) / Zane Hartley (2025)

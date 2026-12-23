@@ -5,25 +5,42 @@ edition,year,kind,title,people,session,track,programme
 1,2022,paper,Consistency Regularization for Domain Adaptation,Kian Boon Koh; Basura Fernando,,,oodcv2022.txt
 1,2022,session,Organizers,,,,oodcv2022.txt
 1,2022,talk,Organizing committee,Adam Kortylewski (organizer); Bingchen Zhao (organizer); Jiahao Wang (organizer); Shaozuo Yu (organizer); Siwei Yang (organizer); Dan Hendrycks (organizer); Oliver Zendel (organizer); Dawn Song (organizer); Alan Yuille (organizer),Organizers,,oodcv2022.txt
-2,2024,paper,Aligning Vision Language Models with Contrastive Learning,Kenan E. Ak; Jay Mohta; Dimitris Dimitriadis; Saurav Manchanda; Yan Xu; Mingwei Shen,,,oodcv2024.txt
-2,2024,paper,Open-Set Object Detection: Towards Unified Problem Formulation and Benchmarking,Hejer Ammar; Nikita Kiselov; Guillaume Lapouge; Romaric Audigier,,,oodcv2024.txt
-2,2024,paper,Open-Vocabulary Object Detectors: Robustness Challenges Under Distribution Shifts,Prakash Chandra Chhipa; Kanjar De; Meenakshi Subhash Chippa; Rajkumar Saini; Marcus Liwicki,,,oodcv2024.txt
-2,2024,paper,SOOD-ImageNet: A Large-Scale Dataset for Semantic Out-of-Distribution Image Classification and Semantic Segmentation,Alberto Bacchin; Davide Allegro; Stefano Ghidoni; Emanuele Menegatti,,,oodcv2024.txt
-2,2024,paper,Online Stochastic Optimization for Data with Temporal Dependencies,Shivang Patel; Ram J. Zaveri; Samuel Chambers; Zaigham A. Randhawa; Gianfranco Doretto,,,oodcv2024.txt
-2,2024,paper,A Lost Opportunity for Vision-Language Models: A Comparative Study of Online Test-Time Adaptation for Vision-Language Models,Mario Döbler; Robert A. Marsden; Tobias Raichle; Bin Yang,,,oodcv2024.txt
-2,2024,paper,OSSA: Unsupervised One-Shot Style Adaptation,Robin Gerster; Holger Caesar; Matthias Rapp; Alexander Wolpert; Michael Teutsch,,,oodcv2024.txt
-2,2024,paper,ZoDi: Zero-Shot Domain Adaptation with Diffusion-Based Image Transfer,Hiroki Azuma; Yusuke Matsui; Atsuto Maki,,,oodcv2024.txt
-2,2024,paper,Open-Set Plankton Recognition,Joona Kareinen; Annaliina Skyttä; Tuomas Eerola; Kaisa Kraft; Lasse Lensu; Sanna Suikkanen; Maiju Lehtiniemi; Heikki Kälviäinen,,,oodcv2024.txt
-2,2024,paper,Do Vision Foundation Models Enhance Domain Generalization in Medical Image Segmentation?,Kerem Cekmeceli; Meva Himmetoglu; Güney Isik Tombak; Anna Susmelj; Ertunc Erdil; Ender Konukoglu,,,oodcv2024.txt
-2,2024,paper,On the Potential of Open-Vocabulary Models for Object Detection in Unusual Street Scenes,Sadia Ilyas; Ido Freeman; Matthias Rottmann,,,oodcv2024.txt
-2,2024,paper,Source-Free Domain Adaptation for YOLO Object Detection,Simon Varailhon; Masih Aminbeidokhti; Marco Pedersoli; Eric Granger,,,oodcv2024.txt
-2,2024,paper,Task-Specific Adaptation of Segmentation Foundation Model via Prompt Learning,Hyung-Il Kim; Kimin Yun; Jun-Seok Yun; Yuseok Bae,,,oodcv2024.txt
-2,2024,paper,Utilizing Class-Agnostic Point-to-Box Regressors as Object Proposal Generators,Gulin Tufekci Dogan; Ramazan Gokberk Cinbis; Ilkay Ulusoy,,,oodcv2024.txt
-2,2024,paper,Introducing a Class-Aware Metric for Monocular Depth Estimation: An Automotive Perspective,Tim Bader; Leon Eisemann; Adrian Pogorzelski; Namrata Jangid; Attila-Balazs Kis,,,oodcv2024.txt
-2,2024,paper,Improving Generalization in Visual Reasoning via Self-ensemble,Tien-Huy Nguyen; Quang-Khai Tran; Anh-Tuan Quang-Hoang,,,oodcv2024.txt
-2,2024,paper,BelHouse3D: A Benchmark Dataset for Assessing Occlusion Robustness in 3D Point Cloud Semantic Segmentation,Umamaheswaran Raman Kumar; Abdur Razzaq Fayjie; Jurgen Hannaert; Patrick Vandewalle,,,oodcv2024.txt
-2,2024,paper,Image Translation with Kernel Prediction Networks for Semantic Segmentation,Cristina Mata; Michael S. Ryoo; Henrik Turbell,,,oodcv2024.txt
-2,2024,paper,Robust Fine-Tuning and Adaptation of Zero-Shot Models via Adaptive Weight-Space Ensembling,Mario Döbler; Michael Feil; Robert A. Marsden; Bin Yang,,,oodcv2024.txt
-2,2024,paper,Robustness to Spurious Correlation: A Comprehensive Review,Mohammadjavad Maheronnaghsh; Taha Akbari Alvanagh,,,oodcv2024.txt
-2,2024,session,Organizers,,,,oodcv2024.txt
-2,2024,talk,Organizing committee,Bingchen Zhao (organizer); Wufei Ma (organizer); Artur Jesslen (organizer); Jiahao Wang (organizer); Siwei Yang (organizer); Sagar Vaze (organizer); Haoqin Tu (organizer); Zijun Wang (organizer); Xinyu Yang (organizer); Huaxiu Yao (organizer); Cihang Xie (organizer); Oliver Zendel (organizer); Kai Han (organizer); Alan Yuille (organizer); Adam Kortylewski (organizer),Organizers,,oodcv2024.txt
+2,2023,paper,Confusing Large Models by Confusing Small Models,Vítor Albiero; Raghav Mehta; Ivan Evtimov; Samuel J. Bell; Levent Sagun; Aram Markosyan,,,oodcv2023.txt
+2,2023,paper,Misalignment-Free Relation Aggregation for Multi-Source-Free Domain Adaptation,Hao-Wei Yeh; Qier Meng; Tatsuya Harada,,,oodcv2023.txt
+2,2023,paper,Consistency Regularization for Generalizable Source-free Domain Adaptation,Longxiang Tang; Kai Li; Chunming He; Yulun Zhang; Xiu Li,,,oodcv2023.txt
+2,2023,paper,Unsupervised Camouflaged Object Segmentation as Domain Adaptation,Yi Zhang; Chengyi Wu,,,oodcv2023.txt
+2,2023,paper,Class-aware Memory Guided Unbiased Weighting for Universal Domain Adaptive Object Detection,Qinghai Lang; Zhenwei He; Xiaowei Fu; Lei Zhang,,,oodcv2023.txt
+2,2023,paper,AD-CLIP: Adapting Domains in Prompt Space Using CLIP,Mainak Singha; Harsh Pal; Ankit Jha; Biplab Banerjee,,,oodcv2023.txt
+2,2023,paper,Raising the Bar on the Evaluation of Out-of-Distribution Detection,Jishnu Mukhoti; Tsung-Yu Lin; Bor-Chun Chen; Ashish Shah; Philip H. S. Torr; Puneet K. Dokania; Ser-Nam Lim,,,oodcv2023.txt
+2,2023,paper,A Re-Parameterized Vision Transformer (ReVT) for Domain-Generalized Semantic Segmentation,Jan-Aike Termöhlen; Timo Bartels; Tim Fingscheidt,,,oodcv2023.txt
+2,2023,paper,LORD: Leveraging Open-Set Recognition with Unknown Data,Tobias Koch; Christian Riess; Thomas Köhler,,,oodcv2023.txt
+2,2023,paper,Masking Strategies for Background Bias Removal in Computer Vision Models,Ananthu Aniraj; Cássio F. Dantas; Dino Ienco; Diego Marcos,,,oodcv2023.txt
+2,2023,paper,"Assessing the Impact of Diversity on the Resilience of Deep Learning Ensembles: A Comparative Study on Model Architecture, Output, Activation, and Attribution",Rafael Rosales; Pablo Munoz; Michael Paulitsch,,,oodcv2023.txt
+2,2023,paper,DatasetEquity: Are All Samples Created Equal? In The Quest For Equity Within Datasets,Shubham Shrivastava; Xianling Zhang; Sushruth Nagesh; Armin Parchami,,,oodcv2023.txt
+2,2023,paper,Benchmarking Image Classifiers for Physical Out-of-Distribution Examples Detection,Ojaswee; Akshay Agarwal; Nalini K. Ratha,,,oodcv2023.txt
+2,2023,paper,Gradient Estimation for Unseen Domain Risk Minimization with Pre-Trained Models,Byounggyu Lew; Donghyun Son; Buru Chang,,,oodcv2023.txt
+2,2023,paper,Leveraging Visual Attention for out-of-distribution Detection,Luca Cultrera; Lorenzo Seidenari; Alberto Del Bimbo,,,oodcv2023.txt
+2,2023,paper,SC2GAN: Rethinking Entanglement by Self-correcting Correlated GAN Space,Zikun Chen; Han Zhao; Parham Aarabi; Ruowei Jiang,,,oodcv2023.txt
+2,2023,paper,Can Self-Supervised Representation Learning Methods Withstand Distribution Shifts and Corruptions?,Prakash Chandra Chhipa; Johan Rodahl Holmgren; Kanjar De; Rajkumar Saini; Marcus Liwicki,,,oodcv2023.txt
+3,2024,paper,Aligning Vision Language Models with Contrastive Learning,Kenan E. Ak; Jay Mohta; Dimitris Dimitriadis; Saurav Manchanda; Yan Xu; Mingwei Shen,,,oodcv2024.txt
+3,2024,paper,Open-Set Object Detection: Towards Unified Problem Formulation and Benchmarking,Hejer Ammar; Nikita Kiselov; Guillaume Lapouge; Romaric Audigier,,,oodcv2024.txt
+3,2024,paper,Open-Vocabulary Object Detectors: Robustness Challenges Under Distribution Shifts,Prakash Chandra Chhipa; Kanjar De; Meenakshi Subhash Chippa; Rajkumar Saini; Marcus Liwicki,,,oodcv2024.txt
+3,2024,paper,SOOD-ImageNet: A Large-Scale Dataset for Semantic Out-of-Distribution Image Classification and Semantic Segmentation,Alberto Bacchin; Davide Allegro; Stefano Ghidoni; Emanuele Menegatti,,,oodcv2024.txt
+3,2024,paper,Online Stochastic Optimization for Data with Temporal Dependencies,Shivang Patel; Ram J. Zaveri; Samuel Chambers; Zaigham A. Randhawa; Gianfranco Doretto,,,oodcv2024.txt
+3,2024,paper,A Lost Opportunity for Vision-Language Models: A Comparative Study of Online Test-Time Adaptation for Vision-Language Models,Mario Döbler; Robert A. Marsden; Tobias Raichle; Bin Yang,,,oodcv2024.txt
+3,2024,paper,OSSA: Unsupervised One-Shot Style Adaptation,Robin Gerster; Holger Caesar; Matthias Rapp; Alexander Wolpert; Michael Teutsch,,,oodcv2024.txt
+3,2024,paper,ZoDi: Zero-Shot Domain Adaptation with Diffusion-Based Image Transfer,Hiroki Azuma; Yusuke Matsui; Atsuto Maki,,,oodcv2024.txt
+3,2024,paper,Open-Set Plankton Recognition,Joona Kareinen; Annaliina Skyttä; Tuomas Eerola; Kaisa Kraft; Lasse Lensu; Sanna Suikkanen; Maiju Lehtiniemi; Heikki Kälviäinen,,,oodcv2024.txt
+3,2024,paper,Do Vision Foundation Models Enhance Domain Generalization in Medical Image Segmentation?,Kerem Cekmeceli; Meva Himmetoglu; Güney Isik Tombak; Anna Susmelj; Ertunc Erdil; Ender Konukoglu,,,oodcv2024.txt
+3,2024,paper,On the Potential of Open-Vocabulary Models for Object Detection in Unusual Street Scenes,Sadia Ilyas; Ido Freeman; Matthias Rottmann,,,oodcv2024.txt
+3,2024,paper,Source-Free Domain Adaptation for YOLO Object Detection,Simon Varailhon; Masih Aminbeidokhti; Marco Pedersoli; Eric Granger,,,oodcv2024.txt
+3,2024,paper,Task-Specific Adaptation of Segmentation Foundation Model via Prompt Learning,Hyung-Il Kim; Kimin Yun; Jun-Seok Yun; Yuseok Bae,,,oodcv2024.txt
+3,2024,paper,Utilizing Class-Agnostic Point-to-Box Regressors as Object Proposal Generators,Gulin Tufekci Dogan; Ramazan Gokberk Cinbis; Ilkay Ulusoy,,,oodcv2024.txt
+3,2024,paper,Introducing a Class-Aware Metric for Monocular Depth Estimation: An Automotive Perspective,Tim Bader; Leon Eisemann; Adrian Pogorzelski; Namrata Jangid; Attila-Balazs Kis,,,oodcv2024.txt
+3,2024,paper,Improving Generalization in Visual Reasoning via Self-ensemble,Tien-Huy Nguyen; Quang-Khai Tran; Anh-Tuan Quang-Hoang,,,oodcv2024.txt
+3,2024,paper,BelHouse3D: A Benchmark Dataset for Assessing Occlusion Robustness in 3D Point Cloud Semantic Segmentation,Umamaheswaran Raman Kumar; Abdur Razzaq Fayjie; Jurgen Hannaert; Patrick Vandewalle,,,oodcv2024.txt
+3,2024,paper,Image Translation with Kernel Prediction Networks for Semantic Segmentation,Cristina Mata; Michael S. Ryoo; Henrik Turbell,,,oodcv2024.txt
+3,2024,paper,Robust Fine-Tuning and Adaptation of Zero-Shot Models via Adaptive Weight-Space Ensembling,Mario Döbler; Michael Feil; Robert A. Marsden; Bin Yang,,,oodcv2024.txt
+3,2024,paper,Robustness to Spurious Correlation: A Comprehensive Review,Mohammadjavad Maheronnaghsh; Taha Akbari Alvanagh,,,oodcv2024.txt
+3,2024,session,Organizers,,,,oodcv2024.txt
+3,2024,talk,Organizing committee,Bingchen Zhao (organizer); Wufei Ma (organizer); Artur Jesslen (organizer); Jiahao Wang (organizer); Siwei Yang (organizer); Sagar Vaze (organizer); Haoqin Tu (organizer); Zijun Wang (organizer); Xinyu Yang (organizer); Huaxiu Yao (organizer); Cihang Xie (organizer); Oliver Zendel (organizer); Kai Han (organizer); Alan Yuille (organizer); Adam Kortylewski (organizer),Organizers,,oodcv2024.txt

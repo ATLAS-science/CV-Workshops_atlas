@@ -21,3 +21,4 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- José M. Álvarez (2012, 2013) / Jose M. Alvarez (2013)

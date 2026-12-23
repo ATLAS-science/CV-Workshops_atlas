@@ -5,26 +5,73 @@ edition,year,kind,title,people,session,track,programme
 1,2014,paper,Good Edgels to Track: Beating the Aperture Problem with Epipolar Geometry,Tommaso Piccini; Mikael Persson; Klas Nordberg; Michael Felsberg; Rudolf Mester,,,cvrsuad2014.txt
 1,2014,session,Organizers,,,,cvrsuad2014.txt
 1,2014,talk,Organizing committee,Bart Nabbe (organizer); Raquel Urtasun (organizer); Mathieu Salzmann (organizer); Lars Petersson (organizer); Jose Alvarez (organizer); Fatih Porikli (organizer); Gary Overett (organizer); Nick Barnes (organizer),Organizers,,cvrsuad2014.txt
-2,2016,paper,Real-Time Semantic Segmentation with Label Propagation,Rasha Sheikh; Martin Garbade; Juergen Gall,,,cvrsuad2016.txt
-2,2016,paper,Monocular Visual-IMU Odometry: A Comparative Evaluation of the Detector-Descriptor Based Methods,Xingshuai Dong; Xinghui Dong; Junyu Dong,,,cvrsuad2016.txt
-2,2016,paper,Road Segmentation for Classification of Road Weather Conditions,Emilio J. Almazan; Yiming Qian; James H. Elder,,,cvrsuad2016.txt
-2,2016,paper,Recognizing Text-Based Traffic Guide Panels with Cascaded Localization Network,Xuejian Rong; Chucai Yi; Yingli Tian,,,cvrsuad2016.txt
-2,2016,paper,The Automatic Blind Spot Camera: A Vision-Based Active Alarm System,Kristof Van Beeck; Toon Goedemé,,,cvrsuad2016.txt
-2,2016,paper,Extracting Driving Behavior: Global Metric Localization from Dashcam Videos in the Wild,Shao-Pin Chang; Jui-Ting Chien; Fu-En Wang; Shang-Da Yang; Hwann-Tzong Chen; Min Sun,,,cvrsuad2016.txt
-2,2016,paper,From On-Road to Off: Transfer Learning Within a Deep Convolutional Neural Network for Segmentation and Classification of Off-Road Scenes,Christopher J. Holder; Toby P. Breckon; Wei Xiong,,,cvrsuad2016.txt
-2,2016,paper,Joint Optical Flow and Temporally Consistent Semantic Segmentation,Junhwa Hur; Stefan Roth,,,cvrsuad2016.txt
-2,2016,paper,Fusing Convolutional Neural Networks with a Restoration Network for Increasing Accuracy and Stability,Hamed H. Aghdam; Elnaz Jahani Heravi; Domenec Puig,,,cvrsuad2016.txt
-2,2016,paper,Global Scale Integral Volumes,Sounak Bhattacharya; Lixin Fan; Pouria Babahajiani; Moncef Gabbouj,,,cvrsuad2016.txt
-2,2016,paper,Aerial Scene Understanding Using Deep Wavelet Scattering Network and Conditional Random Field,Sandeep Nadella; Amarjot Singh; S. N. Omkar,,,cvrsuad2016.txt
-2,2016,session,Organizers,,,,cvrsuad2016.txt
-2,2016,talk,Organizing committee,Jose Alvarez (organizer); Mathieu Salzmann (organizer); Lars Petersson (organizer); Fredrik Kahl (organizer); Bart Nabbe (organizer),Organizers,,cvrsuad2016.txt
-3,2018,paper,Semantic Segmentation of Fisheye Images,Gregor Blott; Masato Takami; Christian Heipke,,,cvrsuad2018.txt
-3,2018,paper,Complex-YOLO: An Euler-Region-Proposal for Real-Time 3D Object Detection on Point Clouds,Martin Simon; Stefan Milz; Karl Amende; Horst-Michael Gross,,,cvrsuad2018.txt
-3,2018,paper,It's Not All About Size: On the Role of Data Properties in Pedestrian Detection,Amir Rasouli; Iuliia Kotseruba; John K. Tsotsos,,,cvrsuad2018.txt
-3,2018,paper,Real-Time Point Cloud Alignment for Vehicle Localization in a High Resolution 3D Map,Balázs Nagy; Csaba Benedek,,,cvrsuad2018.txt
-3,2018,paper,Exploiting Single Image Depth Prediction for Mono-stixel Estimation,Fabian Brickwedde; Steffen Abraham; Rudolf Mester,,,cvrsuad2018.txt
-3,2018,paper,EL-GAN: Embedding Loss Driven Generative Adversarial Networks for Lane Detection,Mohsen Ghafoorian; Cedric Nugteren; Nóra Baka; Olaf Booij; Michael Hofmann,,,cvrsuad2018.txt
-3,2018,paper,Scale Drift Correction of Camera Geo-Localization Using Geo-Tagged Images,Kazuya Iwami; Satoshi Ikehata; Kiyoharu Aizawa,,,cvrsuad2018.txt
-3,2018,paper,Distant Vehicle Detection: How Well Can Region Proposal Networks Cope with Tiny Objects at Low Resolution?,Ann-Katrin Fattal; Michelle Karg; Christian Scharfenberger; Jürgen Adamy,,,cvrsuad2018.txt
-3,2018,session,Organizers,,,,cvrsuad2018.txt
-3,2018,talk,Organizing committee,Mathieu Salzmann (organizer); Jose Alvarez (organizer); Lars Petersson (organizer); Fredrik Kahl (organizer); Bart Nabbe (organizer),Organizers,,cvrsuad2018.txt
+2,2015,paper,Position Interpolation Using Feature Point Scale for Decimeter Visual Localization,David Wong; Daisuke Deguchi; Ichiro Ide; Hiroshi Murase,,,cvrsuad2015.txt
+2,2015,paper,Direct Visual Localisation and Calibration for Road Vehicles in Changing City Environments,Geoffrey Pascoe; William P. Maddern; Paul Newman,,,cvrsuad2015.txt
+2,2015,paper,The Statistics of Driving Sequences - And What We Can Learn from Them,Henry Bradler; Birthe Anne Wiegand; Rudolf Mester,,,cvrsuad2015.txt
+2,2015,paper,Latent Hierarchical Part Based Models for Road Scene Understanding,Suhas Kashetty Venkateshkumar; Muralikrishna Sridhar; Patrick Ott,,,cvrsuad2015.txt
+2,2015,paper,Semantic Mapping of Large-Scale Outdoor Scenes for Autonomous Off-Road Driving,Fernando Bernuy; Javier Ruiz-del-Solar,,,cvrsuad2015.txt
+2,2015,paper,Sequential Score Adaptation with Extreme Value Theory for Robust Railway Track Inspection,Xavier Gibert; Vishal M. Patel; Rama Chellappa,,,cvrsuad2015.txt
+2,2015,paper,Goal-Directed Pedestrian Prediction,Eike Rehder; Horst Kloeden,,,cvrsuad2015.txt
+3,2016,paper,Real-Time Semantic Segmentation with Label Propagation,Rasha Sheikh; Martin Garbade; Juergen Gall,,,cvrsuad2016.txt
+3,2016,paper,Monocular Visual-IMU Odometry: A Comparative Evaluation of the Detector-Descriptor Based Methods,Xingshuai Dong; Xinghui Dong; Junyu Dong,,,cvrsuad2016.txt
+3,2016,paper,Road Segmentation for Classification of Road Weather Conditions,Emilio J. Almazan; Yiming Qian; James H. Elder,,,cvrsuad2016.txt
+3,2016,paper,Recognizing Text-Based Traffic Guide Panels with Cascaded Localization Network,Xuejian Rong; Chucai Yi; Yingli Tian,,,cvrsuad2016.txt
+3,2016,paper,The Automatic Blind Spot Camera: A Vision-Based Active Alarm System,Kristof Van Beeck; Toon Goedemé,,,cvrsuad2016.txt
+3,2016,paper,Extracting Driving Behavior: Global Metric Localization from Dashcam Videos in the Wild,Shao-Pin Chang; Jui-Ting Chien; Fu-En Wang; Shang-Da Yang; Hwann-Tzong Chen; Min Sun,,,cvrsuad2016.txt
+3,2016,paper,From On-Road to Off: Transfer Learning Within a Deep Convolutional Neural Network for Segmentation and Classification of Off-Road Scenes,Christopher J. Holder; Toby P. Breckon; Wei Xiong,,,cvrsuad2016.txt
+3,2016,paper,Joint Optical Flow and Temporally Consistent Semantic Segmentation,Junhwa Hur; Stefan Roth,,,cvrsuad2016.txt
+3,2016,paper,Fusing Convolutional Neural Networks with a Restoration Network for Increasing Accuracy and Stability,Hamed Habibi Aghdam; Elnaz Jahani Heravi; Domenec Puig,,,cvrsuad2016.txt
+3,2016,paper,Global Scale Integral Volumes,Sounak Bhattacharya; Lixin Fan; Pouria Babahajiani; Moncef Gabbouj,,,cvrsuad2016.txt
+3,2016,paper,Aerial Scene Understanding Using Deep Wavelet Scattering Network and Conditional Random Field,Sandeep Nadella; Amarjot Singh; S. N. Omkar,,,cvrsuad2016.txt
+3,2016,session,Organizers,,,,cvrsuad2016.txt
+3,2016,talk,Organizing committee,Jose Alvarez (organizer); Mathieu Salzmann (organizer); Lars Petersson (organizer); Fredrik Kahl (organizer); Bart Nabbe (organizer),Organizers,,cvrsuad2016.txt
+4,2017,paper,Fusing Geometry and Appearance for Road Segmentation,Gong Cheng; Yiming Qian; James H. Elder,,,cvrsuad2017.txt
+4,2017,paper,Distantly Supervised Road Segmentation,Satoshi Tsutsui; Shunta Saito; Tommi Kerola,,,cvrsuad2017.txt
+4,2017,paper,Detecting Nonexistent Pedestrians,Jui-Ting Chien; Chia-Jung Chou; Ding-Jie Chen; Hwann-Tzong Chen,,,cvrsuad2017.txt
+4,2017,paper,Improving a Real-Time Object Detector with Compact Temporal Information,Martin Ahrnbom; Morten Borno Jensen; Kalle Åström; Mikael G. Nilsson; Håkan Ardö; Thomas B. Moeslund,,,cvrsuad2017.txt
+4,2017,paper,Real-Time Category-Based and General Obstacle Detection for Autonomous Driving,Noa Garnett; Shai Silberstein; Shaul Oron; Ethan Fetaya; Uri Verner; Ariel Ayash; Vlad Goldner; Rafi Cohen; Kobi Horn; Dan Levi,,,cvrsuad2017.txt
+4,2017,paper,Are They Going to Cross? A Benchmark Dataset and Baseline for Pedestrian Crosswalk Behavior,Amir Rasouli; Iuliia Kotseruba; John K. Tsotsos,,,cvrsuad2017.txt
+4,2017,paper,Going Deeper: Autonomous Steering with Neural Memory Networks,Tharindu Fernando; Simon Denman; Sridha Sridharan; Clinton Fookes,,,cvrsuad2017.txt
+4,2017,paper,Fast Vehicle Detector for Autonomous Driving,Che-Tsung Lin; Patrisia Sherryl Santoso; Shu-Ping Chen; Hung-Jin Lin; Shang-Hong Lai,,,cvrsuad2017.txt
+4,2017,paper,Large Scale Labelled Video Data Augmentation for Semantic Segmentation in Driving Scenarios,Ignas Budvytis; Patrick Sauer; Thomas Roddick; Kesar Breen; Roberto Cipolla,,,cvrsuad2017.txt
+4,2017,paper,Ladder-Style DenseNets for Semantic Segmentation of Large Natural Images,Josip Krapac; Ivan Kreso; Sinisa Segvic,,,cvrsuad2017.txt
+4,2017,paper,Risky Region Localization with Point Supervision,Kazuki Kozuka; Juan Carlos Niebles,,,cvrsuad2017.txt
+4,2017,paper,HyKo: A Spectral Dataset for Scene Understanding,Christian Winkens; Florian Sattler; Veronika Adams; Dietrich Paulus,,,cvrsuad2017.txt
+4,2017,paper,Eliminating the Observer Effect: Shadow Removal in Orthomosaics of the Road Network,Supannee Tanathong; William A. P. Smith; Stephen Remde,,,cvrsuad2017.txt
+4,2017,session,Talks and panels,,,,cvrsuad2017.txt
+4,2017,invited,Direct Methods for 3D Reconstruction & Visual SLAM With Applications to Autonomous Systems,Daniel Cremers,Talks and panels,,cvrsuad2017.txt
+4,2017,invited,Invited talk,Erik Rosen,Talks and panels,,cvrsuad2017.txt
+4,2017,invited,Towards a Comprehensive Super-Pixel Representation of Traffic Scene Images,Uwe Franke,Talks and panels,,cvrsuad2017.txt
+4,2017,invited,Invited talk,Raquel Urtasun,Talks and panels,,cvrsuad2017.txt
+4,2017,invited,Training Models for Road Scene Understanding With Automated Ground Truth,Dan Levi,Talks and panels,,cvrsuad2017.txt
+4,2017,session,Organizers,,,,cvrsuad2017.txt
+4,2017,talk,Organizing committee,Fredrik Kahl (organizer); Bart Nabbe (organizer); Mathieu Salzmann (organizer); Lars Petersson (organizer); Jose Alvarez (organizer),Organizers,,cvrsuad2017.txt
+5,2018,paper,Semantic Segmentation of Fisheye Images,Gregor Blott; Masato Takami; Christian Heipke,,,cvrsuad2018.txt
+5,2018,paper,Complex-YOLO: An Euler-Region-Proposal for Real-Time 3D Object Detection on Point Clouds,Martin Simon; Stefan Milz; Karl Amende; Horst-Michael Gross,,,cvrsuad2018.txt
+5,2018,paper,It's Not All About Size: On the Role of Data Properties in Pedestrian Detection,Amir Rasouli; Iuliia Kotseruba; John K. Tsotsos,,,cvrsuad2018.txt
+5,2018,paper,Real-Time Point Cloud Alignment for Vehicle Localization in a High Resolution 3D Map,Balázs Nagy; Csaba Benedek,,,cvrsuad2018.txt
+5,2018,paper,Exploiting Single Image Depth Prediction for Mono-stixel Estimation,Fabian Brickwedde; Steffen Abraham; Rudolf Mester,,,cvrsuad2018.txt
+5,2018,paper,EL-GAN: Embedding Loss Driven Generative Adversarial Networks for Lane Detection,Mohsen Ghafoorian; Cedric Nugteren; Nora Baka; Olaf Booij; Michael Hofmann,,,cvrsuad2018.txt
+5,2018,paper,Scale Drift Correction of Camera Geo-Localization Using Geo-Tagged Images,Kazuya Iwami; Satoshi Ikehata; Kiyoharu Aizawa,,,cvrsuad2018.txt
+5,2018,paper,Distant Vehicle Detection: How Well Can Region Proposal Networks Cope with Tiny Objects at Low Resolution?,Ann-Katrin Fattal; Michelle Karg; Christian Scharfenberger; Jürgen Adamy,,,cvrsuad2018.txt
+5,2018,session,Organizers,,,,cvrsuad2018.txt
+5,2018,talk,Organizing committee,Mathieu Salzmann (organizer); Jose Alvarez (organizer); Lars Petersson (organizer); Fredrik Kahl (organizer); Bart Nabbe (organizer),Organizers,,cvrsuad2018.txt
+6,2019,paper,Estimation of Absolute Scale in Monocular SLAM Using Synthetic Data,Danila Rukhovich; Daniel Mouritzen; Ralf Kaestner; Martin Rufli; Alexander Velizhev,,,cvrsuad2019.txt
+6,2019,paper,Short-Term Prediction and Multi-Camera Fusion on Semantic Grids,Lukas Hoyer; Patrick Kesper; Anna Khoreva; Volker Fischer,,,cvrsuad2019.txt
+6,2019,paper,Probabilistic Vehicle Reconstruction Using a Multi-Task CNN,Max Coenen; Franz Rottensteiner,,,cvrsuad2019.txt
+6,2019,paper,Unsupervised Labeled Lane Markers Using Maps,Karsten Behrendt; Ryan Soussan,,,cvrsuad2019.txt
+6,2019,paper,Boxy Vehicle Detection in Large Images,Karsten Behrendt,,,cvrsuad2019.txt
+6,2019,paper,ShelfNet for Fast Semantic Segmentation,Juntang Zhuang; Junlin Yang; Lin Gu; Nicha C. Dvornek,,,cvrsuad2019.txt
+6,2019,paper,Monocular 3D Object Detection with Pseudo-LiDAR Point Cloud,Xinshuo Weng; Kris Kitani,,,cvrsuad2019.txt
+6,2019,paper,Road Scene Understanding by Occupancy Grid Learning from Sparse Radar Clusters using Semantic Segmentation,Liat Sless; Bat El Shlomo; Gilad Cohen; Shaul Oron,,,cvrsuad2019.txt
+6,2019,paper,Reverse and Boundary Attention Network for Road Segmentation,Jee-Young Sun; Seung-Wook Kim; Sang-Won Lee; Ye-Won Kim; Sung-Jea Ko,,,cvrsuad2019.txt
+6,2019,paper,Small Obstacle Avoidance Based on RGB-D Semantic Segmentation,Minjie Hua; Yibing Nan; Shiguo Lian,,,cvrsuad2019.txt
+6,2019,paper,Robust Absolute and Relative Pose Estimation of a Central Camera System from 2D-3D Line Correspondences,Hichem Abdellali; Robert Frohlich; Zoltan Kato,,,cvrsuad2019.txt
+6,2019,paper,End-to-end Lane Detection through Differentiable Least-Squares Fitting,Wouter Van Gansbeke; Bert De Brabandere; Davy Neven; Marc Proesmans; Luc Van Gool,,,cvrsuad2019.txt
+6,2019,paper,Temporal Coherence for Active Learning in Videos,Javad Zolfaghari Bengar; Abel Gonzalez-Garcia; Gabriel Villalonga; Bogdan Raducanu; Hamed Habibi Aghdam; Mikhail G. Mozerov; Antonio M. López; Joost van de Weijer,,,cvrsuad2019.txt
+6,2019,paper,Vehicle Detection With Automotive Radar Using Deep Learning on Range-Azimuth-Doppler Tensors,Bence Major; Daniel Fontijne; Amin Ansari; Ravi Teja Sukhavasi; Radhika Gowaiker; Michael Hamilton; Sean Lee; Slawomir K. Grzechnik; Sundar Subramanian,,,cvrsuad2019.txt
+6,2019,paper,Exploiting Temporality for Semi-Supervised Video Segmentation,Radu Sibechi; Olaf Booij; Nora Baka; Peter Bloem,,,cvrsuad2019.txt
+6,2019,paper,LU-Net: An Efficient Network for 3D LiDAR Point Cloud Semantic Segmentation Based on End-to-End-Learned 3D Features and U-Net,Pierre Biasutti; Vincent Lepetit; Jean-François Aujol; Mathieu Brédif; Aurélie Bugeau,,,cvrsuad2019.txt
+6,2019,paper,I Bet You Are Wrong: Gambling Adversarial Networks for Structured Semantic Segmentation,Laurens Samson; Nanne van Noord; Olaf Booij; Michael Hofmann; Efstratios Gavves; Mohsen Ghafoorian,,,cvrsuad2019.txt
+6,2019,session,Organizers,,,,cvrsuad2019.txt
+6,2019,talk,Organizing committee,Mathieu Salzmann (organizer); Jose Alvarez (organizer); Lars Petersson (organizer); Fredrik Kahl (organizer); Bart Nabbe (organizer); Lukas Neumann (organizer); Andrea Vedaldi (organizer); Andrew Zisserman (organizer); Bernt Schiele (organizer),Organizers,,cvrsuad2019.txt

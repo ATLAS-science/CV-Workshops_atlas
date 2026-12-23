@@ -20,9 +20,17 @@ edition,year,kind,title,people,session,track,programme
 1,2024,paper,Towards Multi-view Consistent Style Transfer with One-Step Diffusion via Vision Conditioning,Yushen Zuo; Jun Xiao; Kin-Chung Chan; Rongkang Dong; Cuixin Yang; Zongqi He; Hao Xie; Kin-Man Lam,,,ai4va2024.txt
 1,2024,session,Organizers,,,,ai4va2024.txt
 1,2024,talk,Organizing committee,Deblina Bhattacharjee (organizer); Bahar Aydemir (organizer); Bingchen Zhao (organizer); Tong Zhang (organizer); Peter Gronquist (organizer); Mathieu Salzmann (organizer); Adam Kortylewski (organizer); Sabine Süsstrunk (organizer),Organizers,,ai4va2024.txt
-2,2026,paper,Attention-Enhanced Multi-ControlNet for Artist-Aligned Manga Background Generation,Louis King; Deblina Bhattacharjee,,,ai4va2026cvpr.txt
-2,2026,paper,Enhancing Spatial Understanding in Vision-Language Segmentation via Diffusion-Based Pipelines,Filippo Santiano; Zejun Zhang; Deblina Bhattacharjee,,,ai4va2026cvpr.txt
-2,2026,paper,Conversational Inquiry vs. Explanatory Narration: How AI Mediation Shapes Viewer Engagement with Art,Blessin Varkey; Shrayon Bose; Akash Mohan; Kalipatnapu Karthikeya Sarma; Vikram Jamwal; Anil Sharma,,,ai4va2026cvpr.txt
-2,2026,paper,Form and Void: Entangled Composition through an Autonomous AI Agent,Shiwen Wang; Jian Yang; Xu Wang; Xincan Wang; Weiming Dong,,,ai4va2026cvpr.txt
-3,2026,session,Organizers,,,,ai4va2026eccv.txt
-3,2026,talk,Organizing committee,Deblina Bhattacharjee (organizer),Organizers,,ai4va2026eccv.txt
+2,2025,paper,WP-CLIP: Leveraging CLIP to Predict Wölfflin's Principles in Visual Art,Abhijay Ghildyal; Li-Yun Wang; Feng Liu,,,ai4va2025.txt
+2,2025,paper,VQArt-Bench: A Semantically Rich VQA Benchmark for Art and Cultural Heritage,Andrea Alfarano; Lorenzo Venturoli; Dario Negueruela del Castillo,,,ai4va2025.txt
+2,2025,paper,Leveraging Diffusion Models for Stylization Using Multiple Style Images,Dan Ruta; Abdelaziz Djelouah; Raphael Ortiz; Christopher Schroers,,,ai4va2025.txt
+2,2025,paper,Composite Reflections,Abhishek Dangeti; Pavan Gajula; Vikram Jamwal,,,ai4va2025.txt
+2,2025,paper,Controllable Single-Shot Animation Blending with Temporal Conditioning,Eleni Tselepi; Spyridon Thermos; Gerasimos Potamianos,,,ai4va2025.txt
+2,2025,paper,Enhancing Artwork Style Clustering via Neural Representation Re-Alignment,Abhishek Dangeti; Pavan Gajula; Vikram Jamwal; Vivek Srivastava,,,ai4va2025.txt
+2,2025,session,Organizers,,,,ai4va2025.txt
+2,2025,talk,Organizing committee,Deblina Bhattacharjee (organizer); Bingchen Zhao (organizer); Rahul Raja (organizer),Organizers,,ai4va2025.txt
+3,2026,paper,Attention-Enhanced Multi-ControlNet for Artist-Aligned Manga Background Generation,Louis King; Deblina Bhattacharjee,,,ai4va2026cvpr.txt
+3,2026,paper,Enhancing Spatial Understanding in Vision-Language Segmentation via Diffusion-Based Pipelines,Filippo Santiano; Zejun Zhang; Deblina Bhattacharjee,,,ai4va2026cvpr.txt
+3,2026,paper,Conversational Inquiry vs. Explanatory Narration: How AI Mediation Shapes Viewer Engagement with Art,Blessin Varkey; Shrayon Bose; Akash Mohan; Kalipatnapu Karthikeya Sarma; Vikram Jamwal; Anil Sharma,,,ai4va2026cvpr.txt
+3,2026,paper,Form and Void: Entangled Composition through an Autonomous AI Agent,Shiwen Wang; Jian Yang; Xu Wang; Xincan Wang; Weiming Dong,,,ai4va2026cvpr.txt
+4,2026,session,Organizers,,,,ai4va2026eccv.txt
+4,2026,talk,Organizing committee,Deblina Bhattacharjee (organizer),Organizers,,ai4va2026eccv.txt

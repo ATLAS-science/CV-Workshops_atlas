@@ -21,6 +21,15 @@
   },
   {
    "n": 2,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/AI4VA",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 3,
    "year": 2026,
    "dates": "June 3-7, 2026",
    "place": "Denver, CO, USA",
@@ -29,7 +38,7 @@
    "host": "cvpr"
   },
   {
-   "n": 3,
+   "n": 4,
    "year": 2026,
    "dates": "September 8-12, 2026",
    "place": "Malmö, Sweden",
@@ -40,11 +49,35 @@
  ],
  "people": [
   {
+   "id": "name:vikram-jamwal-dblpdaxcaga",
+   "name": "Vikram Jamwal",
+   "aliases": [],
+   "dblp": [
+    "30/2060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:deblina-bhattacharjee-dblpbiaxidjj",
    "name": "Deblina Bhattacharjee",
    "aliases": [],
    "dblp": [
     "180/8399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-dangeti-dblpdihxdfef",
+   "name": "Abhishek Dangeti",
+   "aliases": [],
+   "dblp": [
+    "387/3545"
    ],
    "orcid": "",
    "affiliations": [],
@@ -64,11 +97,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:vikram-jamwal-dblpdaxcaga",
-   "name": "Vikram Jamwal",
+   "id": "name:pavan-gajula-dblpdihxddjb",
+   "name": "Pavan Gajula",
    "aliases": [],
    "dblp": [
-    "30/2060"
+    "387/3391"
    ],
    "orcid": "",
    "affiliations": [],
@@ -138,6 +171,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:abdelaziz-djelouah-dblpbbjxbehd",
+   "name": "Abdelaziz Djelouah",
+   "aliases": [],
+   "dblp": [
+    "119/1473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhijay-ghildyal-dblpdcfxehdj",
+   "name": "Abhijay Ghildyal",
+   "aliases": [],
+   "dblp": [
+    "325/4739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ahmed-hussein-dblpgaxgdfe",
    "name": "Ahmed Hussein",
    "aliases": [],
@@ -179,6 +236,18 @@
    "aliases": [],
    "dblp": [
     "304/8924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-alfarano-dblpdfhxacec",
+   "name": "Andrea Alfarano",
+   "aliases": [],
+   "dblp": [
+    "357/0242"
    ],
    "orcid": "",
    "affiliations": [],
@@ -318,6 +387,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:christopher-schroers-dblpbbhxfjab",
+   "name": "Christopher Schroers",
+   "aliases": [],
+   "dblp": [
+    "117/5901"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:chun-hsiao-yeh-dblpcadxdcbd",
    "name": "Chun-Hsiao Yeh",
    "aliases": [],
@@ -354,11 +435,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:dan-ruta-dblpccdxggag",
+   "name": "Dan Ruta",
+   "aliases": [],
+   "dblp": [
+    "223/6606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:daquan-zhou-dblpceexjgcd",
    "name": "Daquan Zhou",
    "aliases": [],
    "dblp": [
     "244/9623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dario-negueruela-del-castillo-dblpdeixjfic",
+   "name": "Dario Negueruela del Castillo",
+   "aliases": [],
+   "dblp": [
+    "348/9582"
    ],
    "orcid": "",
    "affiliations": [],
@@ -402,6 +507,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:eleni-tselepi-dblpdfdxhcce",
+   "name": "Eleni Tselepi",
+   "aliases": [],
+   "dblp": [
+    "353/7224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:emanuele-vivoli-dblpdchxdfbb",
    "name": "Emanuele Vivoli",
    "aliases": [],
@@ -419,6 +536,18 @@
    "aliases": [],
    "dblp": [
     "306/6721"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-liu-dblphhxbdbiybf",
+   "name": "Feng Liu",
+   "aliases": [],
+   "dblp": [
+    "77/1318-15"
    ],
    "orcid": "",
    "affiliations": [],
@@ -465,6 +594,18 @@
    "aliases": [],
    "dblp": [
     "325/1693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerasimos-potamianos-dblphixcfbg",
+   "name": "Gerasimos Potamianos",
+   "aliases": [],
+   "dblp": [
+    "78/2516"
    ],
    "orcid": "",
    "affiliations": [],
@@ -722,11 +863,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:li-yun-wang-dblpfhxjgjg",
+   "name": "Li-Yun Wang",
+   "aliases": [],
+   "dblp": [
+    "57/9696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:lifu-tu-dblpbhgxfcia",
    "name": "Lifu Tu",
    "aliases": [],
    "dblp": [
     "176/5280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lorenzo-venturoli-dblpecixigfi",
+   "name": "Lorenzo Venturoli",
+   "aliases": [],
+   "dblp": [
+    "428/8658"
    ],
    "orcid": "",
    "affiliations": [],
@@ -972,6 +1137,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:raphael-ortiz-dblpbbhxeiaj",
+   "name": "Raphael Ortiz",
+   "aliases": [],
+   "dblp": [
+    "117/4809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:richard-strong-bowen-dblpdhxfcfc",
    "name": "Richard Strong Bowen",
    "aliases": [],
@@ -1138,6 +1315,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:spyridon-thermos-dblpbibxhgia",
+   "name": "Spyridon Thermos",
+   "aliases": [],
+   "dblp": [
+    "181/7680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:syed-sadaf-ali-dblpcdaxcaia",
    "name": "Syed Sadaf Ali",
    "aliases": [],
@@ -1215,6 +1404,18 @@
    "aliases": [],
    "dblp": [
     "326/8240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-srivastava-dblpiixdgca",
+   "name": "Vivek Srivastava",
+   "aliases": [],
+   "dblp": [
+    "88/3620"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1472,6 +1673,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:bingchen-zhao-dblpbcaxdgac",
+   "name": "Bingchen Zhao",
+   "aliases": [],
+   "dblp": [
+    "120/3602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:adam-kortylewski-dblpbgbxahhc",
    "name": "Adam Kortylewski",
    "aliases": [],
@@ -1484,11 +1697,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:bingchen-zhao-dblpbcaxdgac",
-   "name": "Bingchen Zhao",
+   "id": "name:rahul-raja-dblpdhbxfbai",
+   "name": "Rahul Raja",
    "aliases": [],
    "dblp": [
-    "120/3602"
+    "371/5108"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2179,8 +2392,182 @@
    ]
   },
   {
-   "id": "ai4va2026:000",
+   "id": "ai4va2025:000",
    "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "WP-CLIP: Leveraging CLIP to Predict Wölfflin's Principles in Visual Art",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhijay-ghildyal-dblpdcfxehdj",
+     "as_printed": "Abhijay Ghildyal"
+    },
+    {
+     "id": "name:li-yun-wang-dblpfhxjgjg",
+     "as_printed": "Li-Yun Wang"
+    },
+    {
+     "id": "name:feng-liu-dblphhxbdbiybf",
+     "as_printed": "Feng Liu"
+    }
+   ]
+  },
+  {
+   "id": "ai4va2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "VQArt-Bench: A Semantically Rich VQA Benchmark for Art and Cultural Heritage",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrea-alfarano-dblpdfhxacec",
+     "as_printed": "Andrea Alfarano"
+    },
+    {
+     "id": "name:lorenzo-venturoli-dblpecixigfi",
+     "as_printed": "Lorenzo Venturoli"
+    },
+    {
+     "id": "name:dario-negueruela-del-castillo-dblpdeixjfic",
+     "as_printed": "Dario Negueruela del Castillo"
+    }
+   ]
+  },
+  {
+   "id": "ai4va2025:002",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Leveraging Diffusion Models for Stylization Using Multiple Style Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dan-ruta-dblpccdxggag",
+     "as_printed": "Dan Ruta"
+    },
+    {
+     "id": "name:abdelaziz-djelouah-dblpbbjxbehd",
+     "as_printed": "Abdelaziz Djelouah"
+    },
+    {
+     "id": "name:raphael-ortiz-dblpbbhxeiaj",
+     "as_printed": "Raphael Ortiz"
+    },
+    {
+     "id": "name:christopher-schroers-dblpbbhxfjab",
+     "as_printed": "Christopher Schroers"
+    }
+   ]
+  },
+  {
+   "id": "ai4va2025:003",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Composite Reflections",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhishek-dangeti-dblpdihxdfef",
+     "as_printed": "Abhishek Dangeti"
+    },
+    {
+     "id": "name:pavan-gajula-dblpdihxddjb",
+     "as_printed": "Pavan Gajula"
+    },
+    {
+     "id": "name:vikram-jamwal-dblpdaxcaga",
+     "as_printed": "Vikram Jamwal"
+    }
+   ]
+  },
+  {
+   "id": "ai4va2025:004",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Controllable Single-Shot Animation Blending with Temporal Conditioning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eleni-tselepi-dblpdfdxhcce",
+     "as_printed": "Eleni Tselepi"
+    },
+    {
+     "id": "name:spyridon-thermos-dblpbibxhgia",
+     "as_printed": "Spyridon Thermos"
+    },
+    {
+     "id": "name:gerasimos-potamianos-dblphixcfbg",
+     "as_printed": "Gerasimos Potamianos"
+    }
+   ]
+  },
+  {
+   "id": "ai4va2025:005",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Enhancing Artwork Style Clustering via Neural Representation Re-Alignment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhishek-dangeti-dblpdihxdfef",
+     "as_printed": "Abhishek Dangeti"
+    },
+    {
+     "id": "name:pavan-gajula-dblpdihxddjb",
+     "as_printed": "Pavan Gajula"
+    },
+    {
+     "id": "name:vikram-jamwal-dblpdaxcaga",
+     "as_printed": "Vikram Jamwal"
+    },
+    {
+     "id": "name:vivek-srivastava-dblpiixdgca",
+     "as_printed": "Vivek Srivastava"
+    }
+   ]
+  },
+  {
+   "id": "ai4va2025:006",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ai4va2025:007",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:deblina-bhattacharjee-dblpbiaxidjj",
+     "as_printed": "Deblina Bhattacharjee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bingchen-zhao-dblpbcaxdgac",
+     "as_printed": "Bingchen Zhao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rahul-raja-dblpdhbxfbai",
+     "as_printed": "Rahul Raja",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ai4va2026:000",
+   "edition": 3,
    "year": 2026,
    "kind": "paper",
    "title": "Attention-Enhanced Multi-ControlNet for Artist-Aligned Manga Background Generation",
@@ -2198,7 +2585,7 @@
   },
   {
    "id": "ai4va2026:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2026,
    "kind": "paper",
    "title": "Enhancing Spatial Understanding in Vision-Language Segmentation via Diffusion-Based Pipelines",
@@ -2220,7 +2607,7 @@
   },
   {
    "id": "ai4va2026:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2026,
    "kind": "paper",
    "title": "Conversational Inquiry vs. Explanatory Narration: How AI Mediation Shapes Viewer Engagement with Art",
@@ -2254,7 +2641,7 @@
   },
   {
    "id": "ai4va2026:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2026,
    "kind": "paper",
    "title": "Form and Void: Entangled Composition through an Autonomous AI Agent",
@@ -2284,7 +2671,7 @@
   },
   {
    "id": "ai4va2026b:000",
-   "edition": 3,
+   "edition": 4,
    "year": 2026,
    "kind": "session",
    "title": "Organizers",
@@ -2293,7 +2680,7 @@
   },
   {
    "id": "ai4va2026b:001",
-   "edition": 3,
+   "edition": 4,
    "year": 2026,
    "kind": "talk",
    "title": "Organizing committee",

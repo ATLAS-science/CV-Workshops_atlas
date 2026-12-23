@@ -10,7 +10,10 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akshay-gadi-patil-dblpbhjxcdcd, dblp: "179/2323"}
+  - {id: name:cherry-zhao-dblpdhhxdjjh, dblp: "377/3997"}
   - {id: name:curtis-wigington-dblpcagxgcig, dblp: "206/6286"}
+  - {id: name:daichi-haraguchi-dblpcfhxdcfj, dblp: "257/3259"}
   - {id: name:hao-wang-dblpbibxcibc, dblp: "181/2812"}
   - {id: name:heliang-zheng-dblpcaixecca, dblp: "208/4220"}
   - {id: name:jianbo-wang-dblpgbxddh, dblp: "61/337"}
@@ -23,10 +26,16 @@ info:
   - {id: name:puneet-mathur-dblpbeixdhji, dblp: "148/3798"}
   - {id: name:rajiv-jain-dblpjfxbcd, dblp: "95/123"}
   - {id: name:sanket-biswas-dblpccixiefd, dblp: "228/8453"}
+  - {id: name:seiichi-uchida-dblpahxcdib, dblp: "07/2381"}
   - {id: name:shohei-tanaka-dblpffxjcic, dblp: "55/9282"}
+  - {id: name:takahiro-shirakawa-dblpfixfijc, dblp: "58/5892"}
+  - {id: name:takuto-narumoto-dblpdijxgjea, dblp: "389/6940"}
+  - {id: name:tomoyuki-suzuki-dblpbcfxiddg, dblp: "125/8336"}
   - {id: name:tong-sun-dblpjjxfaiiyf, dblp: "99/5088-5"}
   - {id: name:toshihiko-yamasaki-dblpibxiib, dblp: "81/881"}
   - {id: name:vlad-i-morariu-dblpchxgghb, dblp: "27/6671"}
   - {id: name:wataru-shimoda-dblpbggxgahb, dblp: "166/6071"}
   - {id: name:yoshitaka-ushiku-dblpcexiied, dblp: "24/8843"}
+  - {id: name:yugo-kubota-dblpdfgxaicd, dblp: "356/0823"}
+  - {id: name:yuhui-yuan-dblpbjaxhdgb, dblp: "190/7361"}
   - {id: name:yusuke-matsui-dblpfgxbafeayb, dblp: "56/10540-1"}

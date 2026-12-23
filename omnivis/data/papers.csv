@@ -20,3 +20,53 @@ edition,year,kind,title,people,session,track,programme
 1,2003,paper,Wide Field of View Head Mounted Display for Tele-presence with An Omnidirectional Image Sensor,Hajime Nagahara; Yasushi Yagi; Masahiko Yachida,,,omnivis2003.txt
 1,2003,paper,Omnidirectional Distributed Vision System for a Team of Heterogeneous Robots,Emanuele Menegatti; Alberto Scarpa; Dario Massarin; Enrico Ros; Enrico Pagello,,,omnivis2003.txt
 1,2003,paper,A WearableCamera System for Pointing Gesture Recognition and Detecting Indicated Objects,Tomohiro Mashita; Yoshio Iwai; Masahiko Yachida,,,omnivis2003.txt
+2,2007,paper,Discrete camera calibration from the information distance between pixel streams,Etienne Grossmann; Francesco Orabona; José António Gaspar,,,omnivis2007.txt
+2,2007,paper,Two Minimal Problems for Cameras with Radial Distortion,Zuzana Kukelova; Tomás Pajdla,,,omnivis2007.txt
+2,2007,paper,Estimation of the Epipole using Optical Flow at Antipodal Points,John Lim; Nick Barnes,,,omnivis2007.txt
+2,2007,paper,Single-Image Calibration of Off-Axis Catadioptric Cameras Using Lines,Vincenzo Caglioti; Pierluigi Taddei; Giacomo Boracchi; Simone Gasparini; Alessandro Giusti,,,omnivis2007.txt
+2,2007,paper,Non-additive Approach for Omnidirectional Image Gradient Estimation,Florence Jacquey; Frédéric Comby; Olivier Strauss,,,omnivis2007.txt
+2,2007,paper,Omnidirectional Cameras as Backing-Up Aid,Tobias Ehlgen; Markus Thorn; Markus Glaser,,,omnivis2007.txt
+2,2007,paper,Methods for space line localization from single catadioptric images: new proposals and comparisons,Vincenzo Caglioti; Simone Gasparini; Pierluigi Taddei,,,omnivis2007.txt
+2,2007,paper,A new Omnidirectional Stereovision Sensor,El Mustapha Mouaddib; Gilles Dequen; Laure Devendeville,,,omnivis2007.txt
+2,2007,paper,Linear solution for the pose estimation of noncentral catadioptric systems,Nuno Gonçalves; Helder Araújo,,,omnivis2007.txt
+2,2007,paper,Orientation and Pose recovery from Spherical Panoramas,Florian Kangni; Robert Laganière,,,omnivis2007.txt
+2,2007,paper,Catadioptric Image-based Rendering for Mobile Robot Localization,Hynek Bakstein; Ales Leonardis,,,omnivis2007.txt
+2,2007,paper,Localizing Unordered Panoramic Images Using the Levenshtein Distance,Damien Michel; Antonis A. Argyros; Manolis I. A. Lourakis,,,omnivis2007.txt
+2,2007,paper,Performance Analysis and Validation of a Paracatadioptric Omnistereo System,Xiaojin Gong; Anbumani Subramanian; Christopher L. Wyatt; Daniel J. Stilwell,,,omnivis2007.txt
+2,2007,paper,Depth Map Regeneration via Improved Graph Cuts Using a Novel Omnidirectional Stereo Sensor,Lei He; Chuanjiang Luo; Feng Zhu; Yingming Hao; Jinjun Ou; Jing Zhou,,,omnivis2007.txt
+2,2007,paper,Learning Higher-order Transition Models in Medium-scale Camera Networks,Ryan Farrell; David S. Doermann; Larry S. Davis,,,omnivis2007.txt
+2,2007,paper,Flexible Mirror Imaging,Sujit Kuthirummal; Shree K. Nayar,,,omnivis2007.txt
+2,2007,paper,Focus in Catadioptric Imaging Systems,Rahul Swaminathan,,,omnivis2007.txt
+2,2007,paper,Position and radius of spheres from single off-axis catadioptric images,Vincenzo Caglioti; Simone Gasparini,,,omnivis2007.txt
+2,2007,paper,A Unifying Omnidirectional Camera Model and its Applications,Christian Toepfer; Tobias Ehlgen,,,omnivis2007.txt
+2,2007,paper,Rectangle Extraction in Catadioptric Images,Jean-Charles Bazin; Inso Kweon; Cédric Demonceaux; Pascal Vasseur,,,omnivis2007.txt
+2,2007,paper,Circle-Marker Detection Method for Omnidirectional Images and its Application to Robot Positioning,Yoshihiko Mochizuki; Atsushi Imiya; Akihiko Torii,,,omnivis2007.txt
+2,2007,paper,Contrast Enhancement from Multiple Panoramic Images,Irene Cheng; Anup Basu,,,omnivis2007.txt
+2,2007,paper,Radon Transform and Harmonical Analysis Using Lines for 3D Rotation Estimation without Correpondences from Omnidirectional Vision,Luis Falcón-Morales; Eduardo Bayro-Corrochano,,,omnivis2007.txt
+3,2009,paper,Projection through quadric mirrors made faster,Nuno Gonçalves; Ana Catarina Nogueira,,,omnivis2009.txt
+3,2009,paper,Direct approach to the self-calibration of omnidirectional cameras,Adan Salazar-Garibay; Ezio Malis,,,omnivis2009.txt
+3,2009,paper,'Featuring' Optical Rails: View-based robot guidance using orientation features on the sphere,David Dederscheck; Holger Friedrich; Christine Lenhart; Martin Zahn; Rudolf Mester,,,omnivis2009.txt
+3,2009,paper,Self-calibration of asynchronized camera networks,Michael Nischt; Rahul Swaminathan,,,omnivis2009.txt
+3,2009,paper,Face tracking by using omnidirectional sensor network,Yuzuko Utsumi; Yoshio Iwai; Hiroshi Ishiguro,,,omnivis2009.txt
+3,2009,paper,Building consistent local submaps with omnidirectional SLAM,Cyril Joly; Patrick Rives,,,omnivis2009.txt
+3,2009,paper,From Google Street View to 3D city models,Akihiko Torii; Michal Havlena; Tomás Pajdla,,,omnivis2009.txt
+3,2009,paper,Experiments in place recognition using gist panoramas,Ana C. Murillo; Jana Kosecká,,,omnivis2009.txt
+3,2009,paper,Krill-eye : Superposition compound eye for wide-angle imaging via GRIN lenses,Shinsaku Hiura; Ankit Mohan; Ramesh Raskar,,,omnivis2009.txt
+3,2009,paper,Image reconstruction in the gigavision camera,Feng Yang; Luciano Sbaiz; Edoardo Charbon; Sabine Süsstrunk; Martin Vetterli,,,omnivis2009.txt
+3,2009,paper,Generalized stereo for hybrid omnidirectional and perspective imaging,Huei-Yung Lin; Min-Liang Wang,,,omnivis2009.txt
+3,2009,paper,A novel non-central catadioptric auto-calibration approach,Abd El Rahman Shabayek; David Fofi; Olivier Morel,,,omnivis2009.txt
+4,2011,paper,Non-sequential structure from motion,Olof Enqvist; Fredrik Kahl; Carl Olsson,,,omnivis2011.txt
+4,2011,paper,Self-localization of mobile robot equipped with omnidirectional camera using image matching and 3D-2D edge matching,Daisuke Ishizuka; Atsushi Yamashita; Ryosuke Kawanishi; Toru Kaneko; Hajime Asama,,,omnivis2011.txt
+4,2011,paper,Indoor SLAM using a range-augmented omnidirectional vision,Eval Bladimir Bacca Cortes; Xavier Cufí Sole; Joaquim Salvi,,,omnivis2011.txt
+4,2011,paper,Calibration of radially symmetric distortion based on linearity in the calibrated image,Jun Fujiki; Hideitsu Hino; Shotaro Akaho; Noboru Murata,,,omnivis2011.txt
+4,2011,paper,3D environment measurement using binocular stereo and motion stereo by mobile robot with omnidirectional stereo camera,Shinichi Goto; Atsushi Yamashita; Ryosuke Kawanishi; Toru Kaneko; Hajime Asama,,,omnivis2011.txt
+4,2011,paper,Underwater sensing with omni-directional stereo camera,Atsushi Yamashita; Ryosuke Kawanishi; Tadashi Koketsu; Toru Kaneko; Hajime Asama,,,omnivis2011.txt
+4,2011,paper,An insect-inspired omnidirectional vision system including UV-sensitivity and polarisation,Nicole Carey; Wolfgang Stürzl,,,omnivis2011.txt
+4,2011,paper,Matching cylindrical panorama sequences using planar reprojections,Jean-Lou De Carufel; Robert Laganière,,,omnivis2011.txt
+4,2011,paper,Tracking moving objects with a catadioptric sensor using particle filter,François Rameau; Desire Sidibé; Cédric Demonceaux; David Fofi,,,omnivis2011.txt
+4,2011,paper,A spherical representation for efficient visual loop closing,Alexandre Chapoulie; Patrick Rives; David Filliat,,,omnivis2011.txt
+4,2011,paper,Adapting a real-time monocular visual SLAM from conventional to omnidirectional cameras,Daniel Gutiérrez-Gómez; Alejandro Rituerto; J. M. M. Montiel; José Jesús Guerrero,,,omnivis2011.txt
+4,2011,paper,Optimum alignment of panoramic images for stereoscopic navigation in image-based telepresence systems,Luis Enrique Gurrieri; Eric Dubois,,,omnivis2011.txt
+4,2011,paper,Scene structure recovery from a single omnidirectional image,N. D. Ozisik; Gonzalo López-Nicolás; José Jesús Guerrero,,,omnivis2011.txt
+4,2011,paper,Multiple Hypothesis Tracking in camera networks,David Miguel Antunes; Dario Figueira; David Martins de Matos; Alexandre Bernardino; José António Gaspar,,,omnivis2011.txt
+4,2011,paper,Structure from Motion using full spherical panoramic cameras,Alain Pagani; Didier Stricker,,,omnivis2011.txt

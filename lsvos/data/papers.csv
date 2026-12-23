@@ -1,9 +1,28 @@
 edition,year,kind,title,people,session,track,programme
 1,2018,session,Organizers,,,,lsvos2018.txt
 1,2018,talk,Organizing committee,Ning Xu (organizer); Linjie Yang (organizer); Yuchen Fan (organizer); Jianchao Yang (organizer); Weiyao Lin (organizer); Michael Ying Yang (organizer); Brian Price (organizer); Jiebo Luo (organizer); Thomas S. Huang (organizer),Organizers,,lsvos2018.txt
-2,2024,paper,PVUW 2024 Challenge on Complex Video Understanding: Methods and Results,Henghui Ding; Chang Liu; Yunchao Wei; Nikhila Ravi; Shuting He; Song Bai; Philip Torr; Deshui Miao; Xin Li; Zhenyu He; Yaowei Wang; Ming-Hsuan Yang; Zhensong Xu; Jiangtao Yao; Chengjing Wu; Ting Liu; Luoqi Liu; Xinyu Liu; Jing Zhang; Kexin Zhang; Yuting Yang; Licheng Jiao; Shuyuan Yang; Mingqi Gao; Jingnan Luo; Jinyu Yang; Jungong Han; Feng Zheng; Bin Cao; Yisi Zhang; Xuanxu Lin; Xingjian He; Bo Zhao; Jing Liu; Feiyu Pan; Hao Fang; Xiankai Lu,,,lsvos2024.txt
-2,2024,paper,LSVOS Challenge Report: Large-Scale Complex and Long Video Object Segmentation,Henghui Ding; Lingyi Hong; Chang Liu; Ning Xu; Linjie Yang; Yuchen Fan; Deshui Miao; Yameng Gu; Xin Li; Zhenyu He; Yaowei Wang; Ming-Hsuan Yang; Jinming Chai; Qin Ma; Junpei Zhang; Licheng Jiao; Fang Liu; Xinyu Liu; Jing Zhang; Kexin Zhang; Xu Liu; Lingling Li; Hao Fang; Feiyu Pan; Xiankai Lu; Wei Zhang; Runmin Cong; Tuyen Tran; Bin Cao; Yisi Zhang; Hanyi Wang; Xingjian He; Jing Liu,,,lsvos2024.txt
-2,2024,session,Organizers,,,,lsvos2024.txt
-2,2024,talk,Organizing committee,Lingyi Hong (organizer); Henghui Ding (organizer); Chang Liu (organizer); Ning Xu (organizer); Linjie Yang (organizer); Yuchen Fan (organizer),Organizers,,lsvos2024.txt
-3,2026,session,Organizers,,,,lsvos2026.txt
-3,2026,talk,Organizing committee,Henghui Ding (organizer),Organizers,,lsvos2026.txt
+2,2019,paper,Enhanced Memory Network for Video Segmentation,Zhishan Zhou; Lejian Ren; Pengfei Xiong; Yifei Ji; Peisen Wang; Haoqiang Fan; Si Liu,,,lsvos2019.txt
+2,2019,paper,Motion-Guided Spatial Time Attention for Video Object Segmentation,Qiang Zhou; Zilong Huang; Lichao Huang; Yongchao Gong; Han Shen; Wenyu Liu; Xinggang Wang,,,lsvos2019.txt
+2,2019,paper,Going Deeper Into Embedding Learning for Video Object Segmentation,Zongxin Yang; Peike Li; Qianyu Feng; Yunchao Wei; Yi Yang,,,lsvos2019.txt
+2,2019,paper,Towards Good Practices for Video Object Segmentation,Dongdong Yu; Kai Su; Hengkai Guo; Jian Wang; Kaihui Zhou; Yuanyuan Huang; Minghui Dong; Jie Shao; Changhu Wang,,,lsvos2019.txt
+2,2019,paper,"Exploring the Combination of PReMVOS, BoLTVOS and UnOVOST for the 2019 YouTube-VOS Challenge",Jonathon Luiten; Paul Voigtlaender; Bastian Leibe,,,lsvos2019.txt
+2,2019,paper,"Video Instance Segmentation 2019: A Winning Approach for Combined Detection, Segmentation, Classification and Tracking",Jonathon Luiten; Philip H. S. Torr; Bastian Leibe,,,lsvos2019.txt
+2,2019,paper,An Empirical Study of Detection-Based Video Instance Segmentation,Qiang Wang; Yi He; Xiaoyun Yang; Zhao Yang; Philip H. S. Torr,,,lsvos2019.txt
+2,2019,paper,Dual Embedding Learning for Video Instance Segmentation,Qianyu Feng; Zongxin Yang; Peike Li; Yunchao Wei; Yi Yang,,,lsvos2019.txt
+2,2019,paper,Temporal Feature Augmented Network for Video Instance Segmentation,Minghui Dong; Jian Wang; Yuanyuan Huang; Dongdong Yu; Kai Su; Kaihui Zhou; Jie Shao; Shiping Wen; Changhu Wang,,,lsvos2019.txt
+2,2019,paper,Spatio-Temporal Attention Network for Video Instance Segmentation,Xiaoyu Liu; Haibing Ren; Tingmeng Ye,,,lsvos2019.txt
+2,2019,session,Organizers,,,,lsvos2019.txt
+2,2019,talk,Organizing committee,Ning Xu (organizer); Linjie Yang (organizer); Yuchen Fan (organizer); Thomas S. Huang (organizer); Jianchao Yang (organizer),Organizers,,lsvos2019.txt
+3,2024,paper,PVUW 2024 Challenge on Complex Video Understanding: Methods and Results,Henghui Ding; Chang Liu; Yunchao Wei; Nikhila Ravi; Shuting He; Song Bai; Philip H. S. Torr; Deshui Miao; Xin Li; Zhenyu He; Yaowei Wang; Ming-Hsuan Yang; Zhensong Xu; Jiangtao Yao; Chengjing Wu; Ting Liu; Luoqi Liu; Xinyu Liu; Jing Zhang; Kexin Zhang; Yuting Yang; Licheng Jiao; Shuyuan Yang; Mingqi Gao; Jingnan Luo; Jinyu Yang; Jungong Han; Feng Zheng; Bin Cao; Yisi Zhang; Xuanxu Lin; Xingjian He; Bo Zhao; Jing Liu; Feiyu Pan; Hao Fang; Xiankai Lu,,,lsvos2024.txt
+3,2024,paper,LSVOS Challenge Report: Large-Scale Complex and Long Video Object Segmentation,Henghui Ding; Lingyi Hong; Chang Liu; Ning Xu; Linjie Yang; Yuchen Fan; Deshui Miao; Yameng Gu; Xin Li; Zhenyu He; Yaowei Wang; Ming-Hsuan Yang; Jinming Chai; Qin Ma; Junpei Zhang; Licheng Jiao; Fang Liu; Xinyu Liu; Jing Zhang; Kexin Zhang; Xu Liu; Lingling Li; Hao Fang; Feiyu Pan; Xiankai Lu; Wei Zhang; Runmin Cong; Tuyen Tran; Bin Cao; Yisi Zhang; Hanyi Wang; Xingjian He; Jing Liu,,,lsvos2024.txt
+3,2024,session,Organizers,,,,lsvos2024.txt
+3,2024,talk,Organizing committee,Lingyi Hong (organizer); Henghui Ding (organizer); Chang Liu (organizer); Ning Xu (organizer); Linjie Yang (organizer); Yuchen Fan (organizer),Organizers,,lsvos2024.txt
+4,2025,paper,TransFlow: Motion Knowledge Transfer from Video Diffusion Models to Video Salient Object Detection,Suhwan Cho; Minhyeok Lee; Jungho Lee; Sunghun Yang; Sangyoun Lee,,,lsvos2025.txt
+4,2025,paper,"Find First, Track Next: Decoupling Identification and Propagation in Referring Video Object Segmentation",Suhwan Cho; Seunghoon Lee; Minhyeok Lee; Jungho Lee; Sangyoun Lee,,,lsvos2025.txt
+4,2025,paper,DepthFlow: Exploiting Depth-Flow Structural Correlations for Unsupervised Video Object Segmentation,Suhwan Cho; Minhyeok Lee; Jungho Lee; Donghyeong Kim; Sangyoun Lee,,,lsvos2025.txt
+4,2025,paper,Local2Global Query Alignment for Video Instance Segmentation,Rajat Koner; Zhipeng Wang; Srinivas Parthasarathy; Chinghang Chen,,,lsvos2025.txt
+4,2025,paper,Beyond Appearance: Geometric Cues for Robust Video Instance Segmentation,Quanzhu Niu; Yikang Zhou; Shihao Chen; Tao Zhang; Shunping Ji,,,lsvos2025.txt
+4,2025,session,Organizers,,,,lsvos2025.txt
+4,2025,talk,Organizing committee,Henghui Ding (organizer); Lingyi Hong (organizer); Chang Liu (organizer); Ning Xu (organizer); Linjie Yang (organizer); Yuchen Fan (organizer),Organizers,,lsvos2025.txt
+5,2026,session,Organizers,,,,lsvos2026.txt
+5,2026,talk,Organizing committee,Henghui Ding (organizer),Organizers,,lsvos2026.txt

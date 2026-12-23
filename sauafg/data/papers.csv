@@ -1,12 +1,21 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,Behavior-Based Skill Assessment for Open Surgery from Multi-View and Egocentric Videos,Qiaomu Miao; Jonathan Price; Apostolos Tassiopoulos; Dimitris Samaras,,,sauafg2026.txt
-1,2026,paper,Combining Boundary Supervision and Segment-Level Regularization for Fine-Grained Action Segmentation,Hinako Mitsuoka; Kazuhiro Hotta,,,sauafg2026.txt
-1,2026,paper,Can Vision Language Models Judge Action Quality? An Empirical Evaluation,Miguel Monte e Freitas; Rui Henriques; Ricardo Rei; Pedro Henrique Martins,,,sauafg2026.txt
-1,2026,paper,DUAL-Pose: Efficient Dual-Branch Graph Networks for Skeleton-Based Yoga Pose Recognition,Rashi Niyas P; Hitika Tiwari; Tushar Shinde,,,sauafg2026.txt
-1,2026,paper,EgoIndAssembly: Diagnosing Fine-Grained Temporal Hand Reasoning in Vision-Language Models for Skilled Assembly,Tatsuya Sasaki,,,sauafg2026.txt
-1,2026,paper,Sports Form Anomaly Detection Using Skeleton-PatchCore,Seiya Shirai; Kazuhiro Hotta,,,sauafg2026.txt
-1,2026,paper,Efficient and Intrinsically Interpretable Spatiotemporal Transformer with Gated Fusion for Group Activity Recognition,Narthana Sivalingam; Santhirarajah Sivasthigan; Roshan Godaliyadda; Vijitha Herath; Parakrama Ekanayake,,,sauafg2026.txt
-1,2026,paper,Learning Coach's Tactics: Skill-aware Readiness Modeling for Interactive Badminton Training,Tzu-Yu Sung; Wang-Lin Tsai; Cheng-Kuan Lin; Yu-Chee Tseng,,,sauafg2026.txt
-1,2026,paper,Structured Relational Reasoning for Group Activity Assessment,Thinesh Thiyakesan Ponbagavathi; Chengzheng Yang; Alina Roitberg,,,sauafg2026.txt
-1,2026,paper,Distance-Aware Attention for Surgical Task Classification with Video Transformers,Jessica Tierney; Soumee Guha; Zheyuan Zhang; Payton Miller; Noosha Deravi; Yichuan Yan; Dimitrios Stefanidis; Scott Acton; Fiona Kolbinger,,,sauafg2026.txt
-1,2026,paper,DiagHOI: A Diagnostic Benchmark for Human-Object Interaction Detection,Lemeng Wang; Qinqian Lei; Vidhi Bakshi; Daniel Yi; Yifan Liu; Jiacheng Hou; Asher Seng Hao; Zheda Mai; Wei-Lun Chao; Robby T. Tan; Bo Wang,,,sauafg2026.txt
+1,2025,paper,Learning Robust Aligned Representations Across Multiple Visual Modalities in Human Action Recognition,David J. Lerch; Bastian Rothenburger; Zeyun Zhong; Manuel Martin; Frederik Diederichs; Rainer Stiefelhagen,,,sauafg2025.txt
+1,2025,paper,EgoOops: A Dataset for Mistake Action Detection from Egocentric Videos referring to Procedural Texts,Yuto Haneji; Taichi Nishimura; Hirotaka Kameko; Keisuke Shirai; Tomoya Yoshida; Keiya Kajimura; Koki Yamamoto; Taiyu Cui; Tomohiro Nishimoto; Shinsuke Mori,,,sauafg2025.txt
+1,2025,paper,EHWGesture - A Dataset for Multimodal Understanding of Clinical Gestures,Gianluca Amprimo; Alberto Ancilotto; Alessandro Savino; Fabio Quazzolo; Claudia Ferraris; Gabriella Olmo; Elisabetta Farella; Stefano Di Carlo,,,sauafg2025.txt
+1,2025,paper,EASG-Bench: Video Q&A Benchmark with Egocentric Action Scene Graphs,Ivan Rodin; Tz-Ying Wu; Kyle Min; Sharath Nittur Sridhar; Antonino Furnari; Subarna Tripathi; Giovanni Maria Farinella,,,sauafg2025.txt
+1,2025,paper,CricTAL: Introducing Temporal Activity Localisation Using Pose Estimation to Identify Key Phases in Cricket Batting for Downstream Action Quality Assessment,Tevin Moodley; Dustin van der Haar,,,sauafg2025.txt
+1,2025,paper,InstaPose: Scene-Aware Pose Recommendation via Vision Transformers and Diversity-Optimized Reranking,Yu Ji; I-Han Hsiao,,,sauafg2025.txt
+1,2025,paper,Assessing the Quality of Soccer Shots from Single-Camera Video with Vision-Language Models and Motion Features,Filip Noworolnik; Joanna Jaworek-Korjakowska,,,sauafg2025.txt
+1,2025,session,Organizers,,,,sauafg2025.txt
+1,2025,talk,Organizing committee,Paritosh Parmar (organizer); Angela Yao (organizer); Brendan Morris (organizer); Basura Fernando (organizer),Organizers,,sauafg2025.txt
+2,2026,paper,Behavior-Based Skill Assessment for Open Surgery from Multi-View and Egocentric Videos,Qiaomu Miao; Jonathan Price; Apostolos Tassiopoulos; Dimitris Samaras,,,sauafg2026.txt
+2,2026,paper,Combining Boundary Supervision and Segment-Level Regularization for Fine-Grained Action Segmentation,Hinako Mitsuoka; Kazuhiro Hotta,,,sauafg2026.txt
+2,2026,paper,Can Vision Language Models Judge Action Quality? An Empirical Evaluation,Miguel Monte e Freitas; Rui Henriques; Ricardo Rei; Pedro Henrique Martins,,,sauafg2026.txt
+2,2026,paper,DUAL-Pose: Efficient Dual-Branch Graph Networks for Skeleton-Based Yoga Pose Recognition,Rashi Niyas P; Hitika Tiwari; Tushar Shinde,,,sauafg2026.txt
+2,2026,paper,EgoIndAssembly: Diagnosing Fine-Grained Temporal Hand Reasoning in Vision-Language Models for Skilled Assembly,Tatsuya Sasaki,,,sauafg2026.txt
+2,2026,paper,Sports Form Anomaly Detection Using Skeleton-PatchCore,Seiya Shirai; Kazuhiro Hotta,,,sauafg2026.txt
+2,2026,paper,Efficient and Intrinsically Interpretable Spatiotemporal Transformer with Gated Fusion for Group Activity Recognition,Narthana Sivalingam; Santhirarajah Sivasthigan; Roshan Godaliyadda; Vijitha Herath; Parakrama Ekanayake,,,sauafg2026.txt
+2,2026,paper,Learning Coach's Tactics: Skill-aware Readiness Modeling for Interactive Badminton Training,Tzu-Yu Sung; Wang-Lin Tsai; Cheng-Kuan Lin; Yu-Chee Tseng,,,sauafg2026.txt
+2,2026,paper,Structured Relational Reasoning for Group Activity Assessment,Thinesh Thiyakesan Ponbagavathi; Chengzheng Yang; Alina Roitberg,,,sauafg2026.txt
+2,2026,paper,Distance-Aware Attention for Surgical Task Classification with Video Transformers,Jessica Tierney; Soumee Guha; Zheyuan Zhang; Payton Miller; Noosha Deravi; Yichuan Yan; Dimitrios Stefanidis; Scott Acton; Fiona Kolbinger,,,sauafg2026.txt
+2,2026,paper,DiagHOI: A Diagnostic Benchmark for Human-Object Interaction Detection,Lemeng Wang; Qinqian Lei; Vidhi Bakshi; Daniel Yi; Yifan Liu; Jiacheng Hou; Asher Seng Hao; Zheda Mai; Wei-Lun Chao; Robby T. Tan; Bo Wang,,,sauafg2026.txt

@@ -10,4 +10,5 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-91767-7", program: "roadpp2024.txt", checked: true, host: eccv}
+- {n: 1, year: 2023, dates: "October 1-6, 2023", place: "Paris, France", web: "https://openaccess.thecvf.com/ICCV2023_workshops/ROAD++", program: "roadpp2023.txt", checked: true, host: iccv}
+- {n: 2, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-91767-7", program: "roadpp2024.txt", checked: true, host: eccv}

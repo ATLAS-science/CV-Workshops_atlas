@@ -14,10 +14,20 @@ edition,year,kind,title,people,session,track,programme
 2,2008,paper,Entropy-based active learning for object recognition,Alex Holub; Pietro Perona; Michael C. Burl,,,olcv2008.txt
 2,2008,paper,Active sampling via tracking,Peter M. Roth; Horst Bischof,,,olcv2008.txt
 2,2008,paper,Multiple cue integration in transductive confidence machines for head pose classification,Vineeth N. Balasubramanian; Sethuraman Panchanathan; Shayok Chakraborty,,,olcv2008.txt
-3,2010,paper,Online multiple classifier boosting for object tracking,Tae-Kyun Kim; Thomas Woodley; Björn Stenger; Roberto Cipolla,,,olcv2010.txt
-3,2010,paper,"Online learning for attention, recognition, and tracking by a single developmental framework",Juyang Weng; Matthew D. Luciw,,,olcv2010.txt
-3,2010,paper,Online semi-supervised perception: Real-time learning without explicit feedback,Branislav Kveton; Matthai Philipose; Michal Valko; Ling Huang,,,olcv2010.txt
-3,2010,paper,TransientBoost: On-line boosting with transient data,Sabine Sternig; Martin Godec; Peter M. Roth; Horst Bischof,,,olcv2010.txt
-3,2010,paper,An efficient fashion-driven learning approach to model user preferences in on-line shopping scenarios,Orhan Çamoglu; Tian-Li Yu; Luca Bertelli; Diem Vu; Muralidharan V; Salih Gokturk,,,olcv2010.txt
-3,2010,paper,Online learning for parameter selection in large scale image search,M. Aly,,,olcv2010.txt
-3,2010,paper,OM-2: An online multi-class Multi-Kernel Learning algorithm Luo Jie,Francesco Orabona; Marco Fornoni; Barbara Caputo; Nicolò Cesa-Bianchi,,,olcv2010.txt
+3,2009,paper,A family of online boosting algorithms,Boris Babenko; Ming-Hsuan Yang; Serge J. Belongie,,,olcv2009.txt
+3,2009,paper,Online coordinate boosting,Raphael Pelossof; Michael Jones; Ilia Vovsha; Cynthia Rudin,,,olcv2009.txt
+3,2009,paper,On robustness of on-line boosting - a competitive study,Christian Leistner; Amir Saffari; Peter M. Roth; Horst Bischof,,,olcv2009.txt
+3,2009,paper,Inter-active learning of randomized tree ensembles for object detection,Thomas J. Fuchs; Joachim M. Buhmann,,,olcv2009.txt
+3,2009,paper,Generalized Query by Transduction for online active learning,Vineeth N. Balasubramanian; Shayok Chakraborty; Sethuraman Panchanathan,,,olcv2009.txt
+3,2009,paper,Online learning of robust facial feature trackers,Tim Sheerman-Chase; Eng-Jon Ong; Richard Bowden,,,olcv2009.txt
+3,2009,paper,On-line Random Forests,Amir Saffari; Christian Leistner; Jakob Santner; Martin Godec; Horst Bischof,,,olcv2009.txt
+3,2009,paper,Combining online and offline learning for tracking a talking face in video,Quoc Dinh Nguyen; Maurice Milgram,,,olcv2009.txt
+3,2009,paper,"Beyond semi-supervised tracking: Tracking should be as simple as detection, but not simpler than recognition",Severin Stalder; Helmut Grabner; Luc Van Gool,,,olcv2009.txt
+3,2009,paper,Online learning of robust object detectors during unstable tracking,Zdenek Kalal; Jiri Matas; Krystian Mikolajczyk,,,olcv2009.txt
+4,2010,paper,Online multiple classifier boosting for object tracking,Tae-Kyun Kim; Thomas Woodley; Björn Stenger; Roberto Cipolla,,,olcv2010.txt
+4,2010,paper,"Online learning for attention, recognition, and tracking by a single developmental framework",Juyang Weng; Matthew D. Luciw,,,olcv2010.txt
+4,2010,paper,Online semi-supervised perception: Real-time learning without explicit feedback,Branislav Kveton; Matthai Philipose; Michal Valko; Ling Huang,,,olcv2010.txt
+4,2010,paper,TransientBoost: On-line boosting with transient data,Sabine Sternig; Martin Godec; Peter M. Roth; Horst Bischof,,,olcv2010.txt
+4,2010,paper,An efficient fashion-driven learning approach to model user preferences in on-line shopping scenarios,Orhan Çamoglu; Tian-Li Yu; Luca Bertelli; Diem Vu; Muralidharan V; Salih Gokturk,,,olcv2010.txt
+4,2010,paper,Online learning for parameter selection in large scale image search,M. Aly,,,olcv2010.txt
+4,2010,paper,OM-2: An online multi-class Multi-Kernel Learning algorithm Luo Jie,Francesco Orabona; Marco Fornoni; Barbara Caputo; Nicolò Cesa-Bianchi,,,olcv2010.txt

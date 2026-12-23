@@ -1,24 +1,54 @@
 edition,year,kind,title,people,session,track,programme
-1,2012,paper,High Accuracy TOF and Stereo Sensor Fusion at Interactive Rates,Rahul Nair; Frank Lenzen; Stephan Meister; Henrik Schäfer; Christoph S. Garbe; Daniel Kondermann,,,cdc4cv2012.txt
-1,2012,paper,A Modular Framework for 2D/3D and Multi-modal Segmentation with Joint Super-Resolution,Benjamin Langmann; Klaus Hartmann; Otmar Loffeld,,,cdc4cv2012.txt
-1,2012,paper,Real-Time Plane Segmentation and Obstacle Detection of 3D Point Clouds for Indoor Scenes,Zhe Wang; Hong Liu; Yueliang Qian; Tao Xu,,,cdc4cv2012.txt
-1,2012,paper,Combining Textural and Geometrical Descriptors for Scene Recognition,Neslihan Bayramoglu; Janne Heikkilä; Matti Pietikäinen,,,cdc4cv2012.txt
-1,2012,paper,Human-Centric Indoor Environment Modeling from Depth Videos,Jiwen Lu; Gang Wang,,,cdc4cv2012.txt
-1,2012,paper,Human Daily Action Analysis with Multi-view and Color-Depth Data,Zhongwei Cheng; Lei Qin; Yituo Ye; Qingming Huang; Qi Tian,,,cdc4cv2012.txt
-1,2012,paper,Viewpoint Invariant Matching via Developable Surfaces,Bernhard Zeisl; Kevin Köser; Marc Pollefeys,,,cdc4cv2012.txt
-1,2012,paper,A Unified Energy Minimization Framework for Model Fitting in Depth,Carl Yuheng Ren; Ian D. Reid,,,cdc4cv2012.txt
-1,2012,paper,Object Recognition Robust to Imperfect Depth Data,David F. Fouhey; Alvaro Collet; Martial Hebert; Siddhartha S. Srinivasa,,,cdc4cv2012.txt
-1,2012,paper,3D Object Detection with Multiple Kinects,Wandi Susanto; Marcus Rohrbach; Bernt Schiele,,,cdc4cv2012.txt
-1,2012,paper,Locally Consistent ToF and Stereo Data Fusion,Carlo Dal Mutto; Pietro Zanuttigh; Stefano Mattoccia; Guido Maria Cortelazzo,,,cdc4cv2012.txt
-1,2012,session,Organizers,,,,cdc4cv2012.txt
-1,2012,talk,Organizing committee,Andrea Fossati (organizer); Jürgen Gall (organizer); Helmut Grabner (organizer); Xiaofeng Ren (organizer); Kurt Konolige (organizer); Seungkyu Lee (organizer); Miles Hansard (organizer),Organizers,,cdc4cv2012.txt
-2,2014,paper,Exploiting Pose Information for Gait Recognition from Depth Streams,Pratik Chattopadhyay; Shamik Sural; Jayanta Mukherjee,,,cdc4cv2014.txt
-2,2014,paper,3D Hand Pose Detection in Egocentric RGB-D Images,Grégory Rogez; Maryam Khademi; James Steven Supancic III; J. M. M. Montiel; Deva Ramanan,,,cdc4cv2014.txt
-2,2014,paper,Assessing the Suitability of the Microsoft Kinect for Calculating Person Specific Body Segment Parameters,Sean Clarkson; Jon Wheat; Ben W. Heller; Simon Choppin,,,cdc4cv2014.txt
-2,2014,paper,Visualization of Temperature Change Using RGB-D Camera and Thermal Camera,Wataru Nakagawa; Kazuki Matsumoto; François de Sorbier; Maki Sugimoto; Hideo Saito; Shuji Senda; Takashi Shibata; Akihiko Iketani,,,cdc4cv2014.txt
-2,2014,paper,SlamDunk: Affordable Real-Time RGB-D SLAM,Nicola Fioraio; Luigi Di Stefano,,,cdc4cv2014.txt
-2,2014,paper,On Calibration of a Low-Cost Time-of-Flight Camera,Alina Kuznetsova; Bodo Rosenhahn,,,cdc4cv2014.txt
-2,2014,paper,A Two-Stage Strategy for Real-Time Dense 3D Reconstruction of Large-Scale Scenes,Diego Thomas; Akihiro Sugimoto,,,cdc4cv2014.txt
-2,2014,paper,An Active Patch Model for Real World Appearance Reconstruction,Farhad Bazyari; Yorgos Tzimiropoulos,,,cdc4cv2014.txt
-2,2014,session,Organizers,,,,cdc4cv2014.txt
-2,2014,talk,Organizing committee,Andrea Fossati (organizer); Jürgen Gall (organizer); Miles Hansard (organizer),Organizers,,cdc4cv2014.txt
+1,2011,paper,The capturing of turbulent gas flows using multiple Kinects,Kai Berger; Kai Ruhl; M. Albers; Yannic Schröder; Alexander Scholz; Jan Kokemüller; Stefan Guthe; Marcus A. Magnor,,,cdc4cv2011.txt
+1,2011,paper,Spelling it out: Real-time ASL fingerspelling recognition,Nicolas Pugeault; Richard Bowden,,,cdc4cv2011.txt
+1,2011,paper,Consolidation of multiple depth maps,Irene Reisner-Kollmann; Stefan Maierhofer,,,cdc4cv2011.txt
+1,2011,paper,Humanising GrabCut: Learning to segment humans using the Kinect,Varun Gulshan; Victor S. Lempitsky; Andrew Zisserman,,,cdc4cv2011.txt
+1,2011,paper,Fast and accurate environment modeling using three-dimensional occupancy grids,Katrin Pirker; Matthias Rüther; Horst Bischof; Gerald Schweighofer,,,cdc4cv2011.txt
+1,2011,paper,A brute force approach to depth camera odometry,Jonathan Israel; Aurélien Plyer,,,cdc4cv2011.txt
+1,2011,paper,RGBD-HuDaAct: A color-depth video database for human daily activity recognition,Bingbing Ni; Gang Wang; Pierre Moulin,,,cdc4cv2011.txt
+1,2011,paper,3D with Kinect,Jan Smisek; Michal Jancosek; Tomás Pajdla,,,cdc4cv2011.txt
+1,2011,paper,Real-time RGB-D mapping and 3-D modeling on the GPU using the random ball cover data structure,Dominik Neumann; Felix Lugauer; Sebastian Bauer; Jakob Wasza; Joachim Hornegger,,,cdc4cv2011.txt
+1,2011,paper,A category-level 3-D object dataset: Putting the Kinect to work,Allison Janoch; Sergey Karayev; Yangqing Jia; Jonathan T. Barron; Mario Fritz; Kate Saenko; Trevor Darrell,,,cdc4cv2011.txt
+1,2011,paper,Multi-modal surface registration for markerless initial patient setup in radiation therapy using microsoft's Kinect sensor,Sebastian Bauer; Jakob Wasza; Sven Haase; Natalia Marosi; Joachim Hornegger,,,cdc4cv2011.txt
+1,2011,paper,Featureweighting in dynamic timewarping for gesture recognition in depth data,Miguel Reyes; Gabriel Dominguez; Sergio Escalera,,,cdc4cv2011.txt
+1,2011,paper,"Going into depth: Evaluating 2D and 3D cues for object classification on a new, large-scale object dataset",Björn Browatzki; Jan Fischer; Birgit Graf; Heinrich H. Bülthoff; Christian Wallraven,,,cdc4cv2011.txt
+1,2011,paper,Putting the pieces together: Connected Poselets for human pose estimation,Brian Holt; Eng-Jon Ong; Helen Cooper; Richard Bowden,,,cdc4cv2011.txt
+1,2011,paper,Learning shape models for monocular human pose estimation from the Microsoft Xbox Kinect,James Charles; Mark Everingham,,,cdc4cv2011.txt
+1,2011,paper,I spy with my little eye: Learning optimal filters for cross-modal stereo under projected patterns,Walon Wei-Chen Chiu; Ulf Blanke; Mario Fritz,,,cdc4cv2011.txt
+1,2011,paper,A cluster-based strategy for active learning of RGB-D object detectors,Arturo Bonnin; Ricard Borràs; Jordi Vitrià,,,cdc4cv2011.txt
+1,2011,paper,"Real-time preprocessing for dense 3-D range imaging on the GPU: Defect interpolation, bilateral temporal averaging and guided filtering",Jakob Wasza; Sebastian Bauer; Joachim Hornegger,,,cdc4cv2011.txt
+1,2011,paper,Real time hand pose estimation using depth sensors,Cem Keskin; Furkan Kiraç; Yunus Emre Kara; Lale Akarun,,,cdc4cv2011.txt
+1,2011,paper,Towards robust cross-user hand tracking and shape recognition,David Minnen; Zahoor Zafrulla,,,cdc4cv2011.txt
+2,2012,paper,High Accuracy TOF and Stereo Sensor Fusion at Interactive Rates,Rahul Nair; Frank Lenzen; Stephan Meister; Henrik Schäfer; Christoph S. Garbe; Daniel Kondermann,,,cdc4cv2012.txt
+2,2012,paper,A Modular Framework for 2D/3D and Multi-modal Segmentation with Joint Super-Resolution,Benjamin Langmann; Klaus Hartmann; Otmar Loffeld,,,cdc4cv2012.txt
+2,2012,paper,Real-Time Plane Segmentation and Obstacle Detection of 3D Point Clouds for Indoor Scenes,Zhe Wang; Hong Liu; Yueliang Qian; Tao Xu,,,cdc4cv2012.txt
+2,2012,paper,Combining Textural and Geometrical Descriptors for Scene Recognition,Neslihan Bayramoglu; Janne Heikkilä; Matti Pietikäinen,,,cdc4cv2012.txt
+2,2012,paper,Human-Centric Indoor Environment Modeling from Depth Videos,Jiwen Lu; Gang Wang,,,cdc4cv2012.txt
+2,2012,paper,Human Daily Action Analysis with Multi-view and Color-Depth Data,Zhongwei Cheng; Lei Qin; Yituo Ye; Qingming Huang; Qi Tian,,,cdc4cv2012.txt
+2,2012,paper,Viewpoint Invariant Matching via Developable Surfaces,Bernhard Zeisl; Kevin Köser; Marc Pollefeys,,,cdc4cv2012.txt
+2,2012,paper,A Unified Energy Minimization Framework for Model Fitting in Depth,Carl Yuheng Ren; Ian D. Reid,,,cdc4cv2012.txt
+2,2012,paper,Object Recognition Robust to Imperfect Depth Data,David F. Fouhey; Alvaro Collet; Martial Hebert; Siddhartha S. Srinivasa,,,cdc4cv2012.txt
+2,2012,paper,3D Object Detection with Multiple Kinects,Wandi Susanto; Marcus Rohrbach; Bernt Schiele,,,cdc4cv2012.txt
+2,2012,paper,Locally Consistent ToF and Stereo Data Fusion,Carlo Dal Mutto; Pietro Zanuttigh; Stefano Mattoccia; Guido Maria Cortelazzo,,,cdc4cv2012.txt
+2,2012,session,Organizers,,,,cdc4cv2012.txt
+2,2012,talk,Organizing committee,Andrea Fossati (organizer); Jürgen Gall (organizer); Helmut Grabner (organizer); Xiaofeng Ren (organizer); Kurt Konolige (organizer); Seungkyu Lee (organizer); Miles Hansard (organizer),Organizers,,cdc4cv2012.txt
+3,2013,paper,Saliency Cut in Stereo Images,Jianteng Peng; Jianbing Shen; Yunde Jia; Xuelong Li,,,cdc4cv2013.txt
+3,2013,paper,Depth Interpolation via Smooth Surface Segmentation Using Tangent Planes Based on the Superpixels of a Color Image,Kiyoshi Matsuo; Yoshimitsu Aoki,,,cdc4cv2013.txt
+3,2013,paper,External Mask Based Depth and Light Field Camera,Dikpal Reddy; Jiamin Bai; Ravi Ramamoorthi,,,cdc4cv2013.txt
+3,2013,paper,Asynchronous Stereo Vision for Event-Driven Dynamic Stereo Sensor Using an Adaptive Cooperative Approach,Ewa Piatkowska; Ahmed Nabil Belbachir; Margrit Gelautz,,,cdc4cv2013.txt
+3,2013,paper,Tracking an RGB-D Camera Using Points and Planes,Esra Ataer Cansizoglu; Yuichi Taguchi; Srikumar Ramalingam; Tyler W. Garaas,,,cdc4cv2013.txt
+3,2013,paper,Reliable Left Luggage Detection Using Stereo Depth and Intensity Cues,Csaba Beleznai; Peter Gemeiner; Christian Zinner,,,cdc4cv2013.txt
+3,2013,paper,Compact and Accurate 3-D Face Modeling Using an RGB-D Camera: Let's Open the Door to 3-D Video Conference,Pavan Kumar Anasosalu; Diego Thomas; Akihiro Sugimoto,,,cdc4cv2013.txt
+3,2013,paper,Automatic Detection of Emotion Valence on Faces Using Consumer Depth Cameras,Arman Savran; Ruben C. Gur; Ragini Verma,,,cdc4cv2013.txt
+3,2013,paper,Real-Time Sign Language Recognition Using a Consumer Depth Camera,Alina Kuznetsova; Laura Leal-Taixé; Bodo Rosenhahn,,,cdc4cv2013.txt
+3,2013,paper,Fusion of Skeletal and Silhouette-Based Features for Human Action Recognition with RGB-D Devices,Alexandros André Chaaraoui; José Ramón Padilla-López; Francisco Flórez-Revuelta,,,cdc4cv2013.txt
+4,2014,paper,Exploiting Pose Information for Gait Recognition from Depth Streams,Pratik Chattopadhyay; Shamik Sural; Jayanta Mukherjee,,,cdc4cv2014.txt
+4,2014,paper,3D Hand Pose Detection in Egocentric RGB-D Images,Grégory Rogez; Maryam Khademi; James Steven Supancic III; J. M. M. Montiel; Deva Ramanan,,,cdc4cv2014.txt
+4,2014,paper,Assessing the Suitability of the Microsoft Kinect for Calculating Person Specific Body Segment Parameters,Sean Clarkson; Jon Wheat; Ben W. Heller; Simon Choppin,,,cdc4cv2014.txt
+4,2014,paper,Visualization of Temperature Change Using RGB-D Camera and Thermal Camera,Wataru Nakagawa; Kazuki Matsumoto; François de Sorbier; Maki Sugimoto; Hideo Saito; Shuji Senda; Takashi Shibata; Akihiko Iketani,,,cdc4cv2014.txt
+4,2014,paper,SlamDunk: Affordable Real-Time RGB-D SLAM,Nicola Fioraio; Luigi Di Stefano,,,cdc4cv2014.txt
+4,2014,paper,On Calibration of a Low-Cost Time-of-Flight Camera,Alina Kuznetsova; Bodo Rosenhahn,,,cdc4cv2014.txt
+4,2014,paper,A Two-Stage Strategy for Real-Time Dense 3D Reconstruction of Large-Scale Scenes,Diego Thomas; Akihiro Sugimoto,,,cdc4cv2014.txt
+4,2014,paper,An Active Patch Model for Real World Appearance Reconstruction,Farhad Bazyari; Yorgos Tzimiropoulos,,,cdc4cv2014.txt
+4,2014,session,Organizers,,,,cdc4cv2014.txt
+4,2014,talk,Organizing committee,Andrea Fossati (organizer); Jürgen Gall (organizer); Miles Hansard (organizer),Organizers,,cdc4cv2014.txt

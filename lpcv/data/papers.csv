@@ -1,10 +1,25 @@
 edition,year,kind,title,people,session,track,programme
-1,2019,paper,Are You Paying Attention? Classifying Attention in Pivotal Response Treatment Videos,Corey D. C. Heath; Hemanth Venkateswara; Sethuraman Panchanathan,,,lpcv2019.txt
-1,2019,paper,Winning Solution on LPIRC-ll Competition,Alexander Goncharenko; Sergey Alyamkin; Andrey Denisov; Evgeny Terentev,,,lpcv2019.txt
-2,2020,paper,CSPNet: A New Backbone that can Enhance Learning Capability of CNN,Chien-Yao Wang; Hong-Yuan Mark Liao; Yueh-Hua Wu; Ping-Yang Chen; Jun-Wei Hsieh; I-Hau Yeh,,,lpcv2020.txt
-2,2020,paper,Enabling monocular depth perception at the very edge,Valentino Peluso; Antonio Cipolletta; Andrea Calimera; Matteo Poggi; Fabio Tosi; Filippo Aleotti; Stefano Mattoccia,,,lpcv2020.txt
-2,2020,paper,Effective Deep-Learning-Based Depth Data Analysis on Low-Power Hardware for Supporting Elderly Care,Christopher Pramerdorfer; Rainer Planinc; Martin Kampel,,,lpcv2020.txt
-2,2020,paper,Enabling Incremental Knowledge Transfer for Object Detection at the Edge,Mohammad Farhadi; Mehdi Ghasemi; Sarma B. K. Vrudhula; Yezhou Yang,,,lpcv2020.txt
-2,2020,paper,A Hardware Prototype Targeting Distributed Deep Learning for On-device Inference,Allen-Jasmin Farcas; Guihong Li; Kartikeya Bhardwaj; Radu Marculescu,,,lpcv2020.txt
-2,2020,paper,Challenges in Energy-Efficient Deep Neural Network Training with FPGA,Yudong Tao; Rui Ma; Mei-Ling Shyu; Shu-Ching Chen,,,lpcv2020.txt
-2,2020,paper,Recursive Hybrid Fusion Pyramid Network for Real-Time Small Object Detection on Embedded Devices,Ping-Yang Chen; Jun-Wei Hsieh; Chien-Yao Wang; Hong-Yuan Mark Liao,,,lpcv2020.txt
+1,2019,paper,Are You Paying Attention? Classifying Attention in Pivotal Response Treatment Videos,Corey D. C. Heath; Hemanth Venkateswara; Sethuraman Panchanathan,,,lpcv2019cvpr.txt
+1,2019,paper,Winning Solution on LPIRC-ll Competition,Alexander Goncharenko; Sergey Alyamkin; Andrey Denisov; Evgeny Terentev,,,lpcv2019cvpr.txt
+2,2019,paper,Direct Feedback Alignment Based Convolutional Neural Network Training for Low-Power Online Learning Processor,Donghyeon Han; Hoi-Jun Yoo,,,lpcv2019iccv.txt
+2,2019,paper,Efficient Single Image Super-Resolution via Hybrid Residual Feature Learning with Compact Back-Projection Network,Feiyang Zhu; Qijun Zhao,,,lpcv2019iccv.txt
+2,2019,paper,A System-Level Solution for Low-Power Object Detection,Fanrong Li; Yang Zhang; Jian Cheng; Zitao Mo; Peisong Wang; Zejian Liu; Jiayun Zhang; Gang Li; Qinghao Hu; Xiangyu He; Cong Leng,,,lpcv2019iccv.txt
+2,2019,paper,Low-Power Neural Networks for Semantic Segmentation of Satellite Images,Gaétan Bahl; Lionel Daniel; Matthieu Moretti; Florent Lafarge,,,lpcv2019iccv.txt
+2,2019,paper,Enriching Variety of Layer-Wise Learning Information by Gradient Combination,Chien-Yao Wang; Hong-Yuan Mark Liao; Ping-Yang Chen; Jun-Wei Hsieh,,,lpcv2019iccv.txt
+2,2019,paper,Real-Time Object Detection On Low Power Embedded Platforms,George Jose; Aashish Kumar; Srinivas Kruthiventi S. S; Sambuddha Saha; Harikrishna Muralidhara,,,lpcv2019iccv.txt
+2,2019,paper,512KiB RAM Is Enough! Live Camera Face Recognition DNN on MCU,Maxim Zemlyanikin; Alexander Smorkalov; Tatiana Khanova; Anna Petrovicheva; Grigory Serebryakov,,,lpcv2019iccv.txt
+2,2019,paper,Automated Multi-Stage Compression of Neural Networks,Julia Gusak; Maksym Kholyavchenko; Evgeny Ponomarev; Larisa Markeeva; Philip Blagoveschensky; Andrzej Cichocki; Ivan V. Oseledets,,,lpcv2019iccv.txt
+2,2019,paper,On-Device Image Classification with Proxyless Neural Architecture Search and Quantization-Aware Fine-Tuning,Han Cai; Tianzhe Wang; Zhanghao Wu; Kuan Wang; Ji Lin; Song Han,,,lpcv2019iccv.txt
+2,2019,session,Organizers,,,,lpcv2019iccv.txt
+2,2019,talk,Organizing committee,Alexander C. Berg (organizer); Bo Chen (organizer); Yiran Chen (organizer); Yen-Kuang Chen (organizer); Eui-Young Chung (organizer); Jaeyoun Kim (organizer); Svetlana Lazebnik (organizer); Yung-Hsiang Lu (organizer); Sungroh Yoon (organizer),Organizers,,lpcv2019iccv.txt
+3,2020,paper,CSPNet: A New Backbone that can Enhance Learning Capability of CNN,Chien-Yao Wang; Hong-Yuan Mark Liao; Yueh-Hua Wu; Ping-Yang Chen; Jun-Wei Hsieh; I-Hau Yeh,,,lpcv2020.txt
+3,2020,paper,Enabling monocular depth perception at the very edge,Valentino Peluso; Antonio Cipolletta; Andrea Calimera; Matteo Poggi; Fabio Tosi; Filippo Aleotti; Stefano Mattoccia,,,lpcv2020.txt
+3,2020,paper,Effective Deep-Learning-Based Depth Data Analysis on Low-Power Hardware for Supporting Elderly Care,Christopher Pramerdorfer; Rainer Planinc; Martin Kampel,,,lpcv2020.txt
+3,2020,paper,Enabling Incremental Knowledge Transfer for Object Detection at the Edge,Mohammad Farhadi; Mehdi Ghasemi; Sarma B. K. Vrudhula; Yezhou Yang,,,lpcv2020.txt
+3,2020,paper,A Hardware Prototype Targeting Distributed Deep Learning for On-device Inference,Allen-Jasmin Farcas; Guihong Li; Kartikeya Bhardwaj; Radu Marculescu,,,lpcv2020.txt
+3,2020,paper,Challenges in Energy-Efficient Deep Neural Network Training with FPGA,Yudong Tao; Rui Ma; Mei-Ling Shyu; Shu-Ching Chen,,,lpcv2020.txt
+3,2020,paper,Recursive Hybrid Fusion Pyramid Network for Real-Time Small Object Detection on Embedded Devices,Ping-Yang Chen; Jun-Wei Hsieh; Chien-Yao Wang; Hong-Yuan Mark Liao,,,lpcv2020.txt
+4,2021,paper,Knowledge Distillation for Low-Power Object Detection: A Simple Technique and Its Extensions for Training Compact Models Using Unlabeled Data,Amin Banitalebi-Dehkordi,,,lpcv2021.txt
+4,2021,paper,Exploring the power of lightweight YOLOv4,Chien-Yao Wang; Hong-Yuan Mark Liao; I-Hau Yeh; Yung-Yu Chuang; Youn-Long Lin,,,lpcv2021.txt
+4,2021,paper,"FOX-NAS: Fast, On-device and Explainable Neural Architecture Search",Chia-Hsiang Liu; Yu-Shin Han; Yuan-Yao Sung; Yi Lee; Hung-Yueh Chiang; Kai-Chiang Wu,,,lpcv2021.txt
+4,2021,paper,Post-training deep neural network pruning via layer-wise calibration,Ivan Lazarevich; Alexander Kozlov; Nikita Malinin,,,lpcv2021.txt

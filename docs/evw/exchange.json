@@ -48,6 +48,15 @@
   },
   {
    "n": 5,
+   "year": 2009,
+   "dates": "September 27 - October 4, 2009",
+   "place": "Kyoto, Japan",
+   "web": "https://dblp.org/db/conf/iccv/",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 6,
    "year": 2010,
    "dates": "June 13-18, 2010",
    "place": "San Francisco, CA, USA",
@@ -56,7 +65,7 @@
    "host": "cvpr"
   },
   {
-   "n": 6,
+   "n": 7,
    "year": 2011,
    "dates": "June 20-25, 2011",
    "place": "Colorado Springs, CO, USA",
@@ -65,7 +74,7 @@
    "host": "cvpr"
   },
   {
-   "n": 7,
+   "n": 8,
    "year": 2012,
    "dates": "June 16-21, 2012",
    "place": "Providence, RI, USA",
@@ -74,7 +83,7 @@
    "host": "cvpr"
   },
   {
-   "n": 8,
+   "n": 9,
    "year": 2013,
    "dates": "June 23-28, 2013",
    "place": "Portland, OR, USA",
@@ -83,7 +92,7 @@
    "host": "cvpr"
   },
   {
-   "n": 9,
+   "n": 10,
    "year": 2014,
    "dates": "June 23-28, 2014",
    "place": "Columbus, OH, USA",
@@ -92,7 +101,7 @@
    "host": "cvpr"
   },
   {
-   "n": 10,
+   "n": 11,
    "year": 2015,
    "dates": "June 7-12, 2015",
    "place": "Boston, MA, USA",
@@ -101,7 +110,7 @@
    "host": "cvpr"
   },
   {
-   "n": 11,
+   "n": 12,
    "year": 2016,
    "dates": "June 27-30, 2016",
    "place": "Las Vegas, NV, USA",
@@ -110,7 +119,7 @@
    "host": "cvpr"
   },
   {
-   "n": 12,
+   "n": 13,
    "year": 2017,
    "dates": "July 21-26, 2017",
    "place": "Honolulu, HI, USA",
@@ -119,7 +128,7 @@
    "host": "cvpr"
   },
   {
-   "n": 13,
+   "n": 14,
    "year": 2018,
    "dates": "June 18-22, 2018",
    "place": "Salt Lake City, UT, USA",
@@ -128,7 +137,7 @@
    "host": "cvpr"
   },
   {
-   "n": 14,
+   "n": 15,
    "year": 2019,
    "dates": "June 16-20, 2019",
    "place": "Long Beach, CA, USA",
@@ -137,7 +146,7 @@
    "host": "cvpr"
   },
   {
-   "n": 15,
+   "n": 16,
    "year": 2020,
    "dates": "August 23-28, 2020",
    "place": "online (planned in Glasgow, UK)",
@@ -146,7 +155,7 @@
    "host": "eccv"
   },
   {
-   "n": 16,
+   "n": 17,
    "year": 2021,
    "dates": "June 19-25, 2021",
    "place": "online",
@@ -155,7 +164,7 @@
    "host": "cvpr"
   },
   {
-   "n": 17,
+   "n": 18,
    "year": 2022,
    "dates": "June 18-24, 2022",
    "place": "New Orleans, LA, USA",
@@ -164,7 +173,7 @@
    "host": "cvpr"
   },
   {
-   "n": 18,
+   "n": 19,
    "year": 2023,
    "dates": "June 17-24, 2023",
    "place": "Vancouver, Canada",
@@ -173,7 +182,7 @@
    "host": "cvpr"
   },
   {
-   "n": 19,
+   "n": 20,
    "year": 2024,
    "dates": "June 16-22, 2024",
    "place": "Seattle, WA, USA",
@@ -182,7 +191,16 @@
    "host": "cvpr"
   },
   {
-   "n": 20,
+   "n": 21,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/EVW",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 22,
    "year": 2026,
    "dates": "June 3-7, 2026",
    "place": "Denver, CO, USA",
@@ -207,6 +225,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tse-wei-chen-dblpbdxfffiyb",
+   "name": "Tse-Wei Chen",
+   "aliases": [],
+   "dblp": [
+    "13/5558-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:kinya-osa-dblpbfgxdeib",
    "name": "Kinya Osa",
    "aliases": [],
@@ -219,11 +249,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:masami-kato-dblpffxbihj",
-   "name": "Masami Kato",
+   "id": "name:martin-humenberger-dblpfdxciha",
+   "name": "Martin Humenberger",
    "aliases": [],
    "dblp": [
-    "55/1879"
+    "53/2870"
    ],
    "orcid": "",
    "affiliations": [],
@@ -231,11 +261,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tse-wei-chen-dblpbdxfffiyb",
-   "name": "Tse-Wei Chen",
+   "id": "name:masami-kato-dblpffxbihj",
+   "name": "Masami Kato",
    "aliases": [],
    "dblp": [
-    "13/5558-1"
+    "55/1879"
    ],
    "orcid": "",
    "affiliations": [],
@@ -293,11 +323,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:martin-humenberger-dblpfdxciha",
-   "name": "Martin Humenberger",
+   "id": "name:stefano-mattoccia-dblpafxgbeh",
+   "name": "Stefano Mattoccia",
    "aliases": [],
    "dblp": [
-    "53/2870"
+    "05/6147"
    ],
    "orcid": "",
    "affiliations": [],
@@ -305,11 +335,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stefano-mattoccia-dblpafxgbeh",
-   "name": "Stefano Mattoccia",
+   "id": "name:david-schreiber-dblpgjxfdc",
+   "name": "David Schreiber",
    "aliases": [],
    "dblp": [
-    "05/6147"
+    "69/532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-rauter-dblpbbhxicgc",
+   "name": "Michael Rauter",
+   "aliases": [],
+   "dblp": [
+    "117/8262"
    ],
    "orcid": "",
    "affiliations": [],
@@ -329,11 +371,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:clemens-arth-dblpffxdji",
-   "name": "Clemens Arth",
+   "id": "name:wilfried-kubinger-dblpeixcaci",
+   "name": "Wilfried Kubinger",
    "aliases": [],
    "dblp": [
-    "55/398"
+    "48/2028"
    ],
    "orcid": "",
    "affiliations": [],
@@ -341,11 +383,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:david-schreiber-dblpgjxfdc",
-   "name": "David Schreiber",
+   "id": "name:clemens-arth-dblpffxdji",
+   "name": "Clemens Arth",
    "aliases": [],
    "dblp": [
-    "69/532"
+    "55/398"
    ],
    "orcid": "",
    "affiliations": [],
@@ -425,11 +467,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:michael-rauter-dblpbbhxicgc",
-   "name": "Michael Rauter",
+   "id": "name:masayuki-hiromoto-dblpgexbfba",
+   "name": "Masayuki Hiromoto",
    "aliases": [],
    "dblp": [
-    "117/8262"
+    "64/1510"
    ],
    "orcid": "",
    "affiliations": [],
@@ -485,11 +527,37 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:wilfried-kubinger-dblpeixcaci",
-   "name": "Wilfried Kubinger",
+   "id": "name:wayne-h-wolf-dblpdhgxgfgg",
+   "name": "Wayne H. Wolf",
+   "aliases": [
+    "Marilyn Wolf"
+   ],
+   "dblp": [
+    "376/6566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marius-leordeanu-dblpcbxfjif",
+   "name": "Marius Leordeanu",
    "aliases": [],
    "dblp": [
-    "48/2028"
+    "21/5985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:branislav-kisacanin-dblpijxdebb",
+   "name": "Branislav Kisacanin",
+   "aliases": [],
+   "dblp": [
+    "89/3411"
    ],
    "orcid": "",
    "affiliations": [],
@@ -653,18 +721,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:masayuki-hiromoto-dblpgexbfba",
-   "name": "Masayuki Hiromoto",
-   "aliases": [],
-   "dblp": [
-    "64/1510"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:michael-hofstatter-dblpiexbdha",
    "name": "Michael Hofstätter",
    "aliases": [],
@@ -751,6 +807,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ryusuke-miyamoto-dblpgdxfhia",
+   "name": "Ryusuke Miyamoto",
+   "aliases": [],
+   "dblp": [
+    "63/5780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
    "name": "Senthil Kumar Yogamani",
    "aliases": [],
@@ -799,13 +867,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:wayne-h-wolf-dblpdhgxgfgg",
-   "name": "Wayne H. Wolf",
-   "aliases": [
-    "Marilyn Wolf"
-   ],
+   "id": "name:abbes-amira-dblpaxabbesamira",
+   "name": "Abbes Amira",
+   "aliases": [],
    "dblp": [
-    "376/6566"
+    "a/AbbesAmira"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-ancilotto-dblpdadxefgg",
+   "name": "Alberto Ancilotto",
+   "aliases": [],
+   "dblp": [
+    "303/4566"
    ],
    "orcid": "",
    "affiliations": [],
@@ -885,18 +963,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:branislav-kisacanin-dblpijxdebb",
-   "name": "Branislav Kisacanin",
-   "aliases": [],
-   "dblp": [
-    "89/3411"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:brian-valentine-dblpebxhhci",
    "name": "Brian Valentine",
    "aliases": [],
@@ -969,6 +1035,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:clement-farabet-dblpgjxibcb",
+   "name": "Clément Farabet",
+   "aliases": [],
+   "dblp": [
+    "69/8121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:csaba-beleznai-dblpiixeafb",
    "name": "Csaba Beleznai",
    "aliases": [],
@@ -998,6 +1076,18 @@
    "aliases": [],
    "dblp": [
     "30/10699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elisabetta-farella-dblpcdxeegi",
+   "name": "Elisabetta Farella",
+   "aliases": [],
+   "dblp": [
+    "23/4468"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1101,6 +1191,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hiroki-sugano-dblpebxedab",
+   "name": "Hiroki Sugano",
+   "aliases": [],
+   "dblp": [
+    "41/4301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:i-burak-ozer-dblpfcxgei",
    "name": "I. Burak Özer",
    "aliases": [],
@@ -1166,6 +1268,18 @@
    "aliases": [],
    "dblp": [
     "56/6133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-sik-kim-dblpbfxfichyb",
+   "name": "Jun-Sik Kim",
+   "aliases": [],
+   "dblp": [
+    "15/5827-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1334,6 +1448,30 @@
    "aliases": [],
    "dblp": [
     "167/0722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:myung-hwangbo-dblpbdxfdia",
+   "name": "Myung Hwangbo",
+   "aliases": [],
+   "dblp": [
+    "13/5380"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:norbert-brandle-dblpfcxdbaa",
+   "name": "Norbert Brändle",
+   "aliases": [],
+   "dblp": [
+    "52/3100"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1523,6 +1661,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:takeo-kanade-dblpkxtakeokanade",
+   "name": "Takeo Kanade",
+   "aliases": [],
+   "dblp": [
+    "k/TakeoKanade"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:thambipillai-srikanthan-dblpcdxbgje",
    "name": "Thambipillai Srikanthan",
    "aliases": [],
@@ -1571,11 +1721,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yoshihiro-watanabe-dblpifxggde",
-   "name": "Yoshihiro Watanabe",
+   "id": "name:yann-lecun-dblplxyannlecun",
+   "name": "Yann LeCun",
    "aliases": [],
    "dblp": [
-    "85/6634"
+    "l/YannLeCun"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1583,11 +1733,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:marius-leordeanu-dblpcbxfjif",
-   "name": "Marius Leordeanu",
+   "id": "name:yoshihiro-watanabe-dblpifxggde",
+   "name": "Yoshihiro Watanabe",
    "aliases": [],
    "dblp": [
-    "21/5985"
+    "85/6634"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1655,11 +1805,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:abbes-amira-dblpaxabbesamira",
-   "name": "Abbes Amira",
+   "id": "name:abdul-naser-sazish-dblpibxjech",
+   "name": "Abdul Naser Sazish",
    "aliases": [],
    "dblp": [
-    "a/AbbesAmira"
+    "81/9427"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1691,6 +1841,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:adwait-chandorkar-dblpdcfxahai",
+   "name": "Adwait Chandorkar",
+   "aliases": [],
+   "dblp": [
+    "325/0708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ajinkya-d-deshmukh-dblpbjbxjjfh",
    "name": "Ajinkya D. Deshmukh",
    "aliases": [],
@@ -1708,18 +1870,6 @@
    "aliases": [],
    "dblp": [
     "190/7249"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:alberto-ancilotto-dblpdadxefgg",
-   "name": "Alberto Ancilotto",
-   "aliases": [],
-   "dblp": [
-    "303/4566"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2039,6 +2189,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:antoine-meler-dblpadxijdj",
+   "name": "Antoine Méler",
+   "aliases": [],
+   "dblp": [
+    "03/8939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:antonio-gentile-dblpbexbfch",
    "name": "Antonio Gentile",
    "aliases": [],
@@ -2140,6 +2302,18 @@
    "aliases": [],
    "dblp": [
     "359/6446"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asma-belhadi-dblpbdjxcbif",
+   "name": "Asma Belhadi",
+   "aliases": [],
+   "dblp": [
+    "139/2185"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2291,11 +2465,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:bernhard-dieber-dblpajxbaeha",
+   "name": "Bernhard Dieber",
+   "aliases": [],
+   "dblp": [
+    "09/10470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bernhard-kohn-dblphbxigeb",
    "name": "Bernhard Kohn",
    "aliases": [],
    "dblp": [
     "71/8641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-rinner-dblpbixdcig",
+   "name": "Bernhard Rinner",
+   "aliases": [],
+   "dblp": [
+    "18/3286"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2615,6 +2813,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chia-ming-cheng-dblphhxfcdg",
+   "name": "Chia-Ming Cheng",
+   "aliases": [],
+   "dblp": [
+    "77/5236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chin-hong-sin-dblpcdgxaihf",
+   "name": "Chin-Hong Sin",
+   "aliases": [],
+   "dblp": [
+    "236/0875"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ching-hung-dblpbfaxibdg",
+   "name": "Ching Hung",
+   "aliases": [],
+   "dblp": [
+    "150/8136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:chris-bailey-dblpdcxbiiiyc",
    "name": "Chris Bailey",
    "aliases": [],
@@ -2711,6 +2945,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chung-ching-lin-dblpdhxigbg",
+   "name": "Chung-Ching Lin",
+   "aliases": [],
+   "dblp": [
+    "37/8616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:chunshui-zhao-dblpbcjxfagg",
    "name": "Chunshui Zhao",
    "aliases": [],
@@ -2747,18 +2993,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:clement-farabet-dblpgjxibcb",
-   "name": "Clément Farabet",
-   "aliases": [],
-   "dblp": [
-    "69/8121"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:craig-moulder-dblpbfixficf",
    "name": "Craig Moulder",
    "aliases": [],
@@ -2776,6 +3010,18 @@
    "aliases": [],
    "dblp": [
     "172/5071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cyril-poulet-dblpihxibcb",
+   "name": "Cyril Poulet",
+   "aliases": [],
+   "dblp": [
+    "87/8121"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2812,6 +3058,18 @@
    "aliases": [],
    "dblp": [
     "59/5366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-airinei-dblpebfxbdeh",
+   "name": "Daniel Airinei",
+   "aliases": [],
+   "dblp": [
+    "415/1347"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3071,11 +3329,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:elisabetta-farella-dblpcdxeegi",
-   "name": "Elisabetta Farella",
+   "id": "name:elena-burceanu-dblpbdjxhibe",
+   "name": "Elena Burceanu",
    "aliases": [],
    "dblp": [
-    "23/4468"
+    "139/7814"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3160,6 +3418,18 @@
    "aliases": [],
    "dblp": [
     "58/2981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-viscito-dblpgcxdfbc",
+   "name": "Eric Viscito",
+   "aliases": [],
+   "dblp": [
+    "62/3512"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3515,11 +3785,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:gauthier-lafruit-dblphjxfigh",
+   "name": "Gauthier Lafruit",
+   "aliases": [],
+   "dblp": [
+    "79/5867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:gbolahan-s-adesoye-dblpcafxdjhe",
    "name": "Gbolahan S. Adesoye",
    "aliases": [],
    "dblp": [
     "205/3974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georg-nebehay-dblpbcjxeafg",
+   "name": "Georg Nebehay",
+   "aliases": [],
+   "dblp": [
+    "129/4056"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3767,6 +4061,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hans-joachim-wuensche-dblpbaxhif",
+   "name": "Hans-Joachim Wuensche",
+   "aliases": [],
+   "dblp": [
+    "10/785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:haotian-yao-dblpcfjxafhd",
    "name": "Haotian Yao",
    "aliases": [],
@@ -3779,11 +4085,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:henry-medeiros-dblpgcxigda",
-   "name": "Henry Medeiros",
+   "id": "name:hasan-tercan-dblpbdfxdbaa",
+   "name": "Hasan Tercan",
    "aliases": [],
    "dblp": [
-    "62/8630"
+    "135/3100"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3791,11 +4097,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:hiroki-sugano-dblpebxedab",
-   "name": "Hiroki Sugano",
+   "id": "name:henry-medeiros-dblpgcxigda",
+   "name": "Henry Medeiros",
    "aliases": [],
    "dblp": [
-    "41/4301"
+    "62/8630"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4007,11 +4313,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jagadeesh-sankaran-dblpbeexdfdh",
+   "name": "Jagadeesh Sankaran",
+   "aliases": [],
+   "dblp": [
+    "144/3537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:james-j-little-dblpbixccih",
    "name": "James J. Little",
    "aliases": [],
    "dblp": [
     "18/2287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-l-crowley-dblpfaxdcij",
+   "name": "James L. Crowley",
+   "aliases": [],
+   "dblp": [
+    "50/3289"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4163,6 +4493,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jiangbo-lu-dblphhxggjh",
+   "name": "Jiangbo Lu",
+   "aliases": [],
+   "dblp": [
+    "77/6697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jianguo-li-dblphaxgcdhyc",
    "name": "Jianguo Li",
    "aliases": [],
@@ -4240,6 +4582,18 @@
    "aliases": [],
    "dblp": [
     "86/4894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-a-ruiz-hernandez-dblpddxfege",
+   "name": "John A. Ruiz-Hernandez",
+   "aliases": [],
+   "dblp": [
+    "33/5464"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4379,6 +4733,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jorg-conradt-dblpgjxdfbf",
+   "name": "Jörg Conradt",
+   "aliases": [],
+   "dblp": [
+    "69/3515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:k-vijayasagar-dblpbjbxjebb",
    "name": "K. Vijayasagar",
    "aliases": [],
@@ -4432,6 +4798,18 @@
    "aliases": [],
    "dblp": [
     "89/187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ke-zhang-dblpcaxebfcybc",
+   "name": "Ke Zhang",
+   "aliases": [],
+   "dblp": [
+    "20/4152-12"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4727,6 +5105,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:luc-van-gool-dblpgbxfabh",
+   "name": "Luc Van Gool",
+   "aliases": [],
+   "dblp": [
+    "61/5017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:luca-bompani-dblpgcxgadg",
    "name": "Luca Bompani",
    "aliases": [],
@@ -4828,6 +5218,18 @@
    "aliases": [],
    "dblp": [
     "328/9647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcin-rosner-dblpbbjxihad",
+   "name": "Marcin Rosner",
+   "aliases": [],
+   "dblp": [
+    "119/8703"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5051,6 +5453,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:matthew-cook-dblpcixecadyb",
+   "name": "Matthew Cook",
+   "aliases": [],
+   "dblp": [
+    "28/4203-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:matthias-hisung-dblpbebxbcgh",
    "name": "Matthias Hisung",
    "aliases": [],
@@ -5092,6 +5506,18 @@
    "aliases": [],
    "dblp": [
     "185/3476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehdi-abbassi-dblpecixighh",
+   "name": "Mehdi Abbassi",
+   "aliases": [],
+   "dblp": [
+    "428/8677"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5183,6 +5609,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:michael-schweitzer-dblpecxijda",
+   "name": "Michael Schweitzer",
+   "aliases": [],
+   "dblp": [
+    "42/8930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-weber-dblpacxecei",
+   "name": "Michael Weber",
+   "aliases": [],
+   "dblp": [
+    "02/4248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:michal-sofka-dblpedxdjgj",
    "name": "Michal Sofka",
    "aliases": [],
@@ -5224,6 +5674,18 @@
    "aliases": [],
    "dblp": [
     "232/2419"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihai-eugen-barbu-dblpebdxhjid",
+   "name": "Mihai-Eugen Barbu",
+   "aliases": [],
+   "dblp": [
+    "413/7983"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5483,6 +5945,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:nikolaus-viertl-dblpbbjxigde",
+   "name": "Nikolaus Viertl",
+   "aliases": [],
+   "dblp": [
+    "119/8634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nils-einecke-dblpahxbdag",
    "name": "Nils Einecke",
    "aliases": [],
@@ -5555,18 +6029,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:norbert-brandle-dblpfcxdbaa",
-   "name": "Norbert Brändle",
-   "aliases": [],
-   "dblp": [
-    "52/3100"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:oleg-muratov-dblpjcxjihi",
    "name": "Oleg Muratov",
    "aliases": [],
@@ -5584,6 +6046,18 @@
    "aliases": [],
    "dblp": [
     "158/5760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-sidla-dblpjhxfeha",
+   "name": "Oliver Sidla",
+   "aliases": [],
+   "dblp": [
+    "97/5470"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6059,6 +6533,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:raphael-berner-dblpbixgbdd",
+   "name": "Raphael Berner",
+   "aliases": [],
+   "dblp": [
+    "18/6133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ratheesh-kalarot-dblpbcexciad",
    "name": "Ratheesh Kalarot",
    "aliases": [],
@@ -6203,6 +6689,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:roman-p-pflugfelder-dblpdfxcidg",
+   "name": "Roman P. Pflugfelder",
+   "aliases": [],
+   "dblp": [
+    "35/2836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ron-buck-dblpejxbc",
    "name": "Ron Buck",
    "aliases": [],
@@ -6215,11 +6713,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:rytis-verbickas-dblpcafxdijd",
-   "name": "Rytis Verbickas",
+   "id": "name:rudy-lauwereins-dblpffxfhgg",
+   "name": "Rudy Lauwereins",
    "aliases": [],
    "dblp": [
-    "205/3893"
+    "55/5766"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6227,11 +6725,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ryusuke-miyamoto-dblpgdxfhia",
-   "name": "Ryusuke Miyamoto",
+   "id": "name:rytis-verbickas-dblpcafxdijd",
+   "name": "Rytis Verbickas",
    "aliases": [],
    "dblp": [
-    "63/5780"
+    "205/3893"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6335,6 +6833,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sanmati-kamath-dblpeixgaig",
+   "name": "Sanmati Kamath",
+   "aliases": [],
+   "dblp": [
+    "48/6086"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:saurabh-farkya-dblpdccxdidd",
    "name": "Saurabh Farkya",
    "aliases": [],
@@ -6376,6 +6886,30 @@
    "aliases": [],
    "dblp": [
     "48/7416-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-mocanu-dblpebdxgijg",
+   "name": "Sebastian Mocanu",
+   "aliases": [],
+   "dblp": [
+    "413/6896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-ion-nae-dblpebdxhegh",
+   "name": "Sebastian-Ion Nae",
+   "aliases": [],
+   "dblp": [
+    "413/7467"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6467,6 +7001,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:shan-yung-yang-dblpcdgxaihg",
+   "name": "Shan-Yung Yang",
+   "aliases": [],
+   "dblp": [
+    "236/0876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shang-hong-lai-dblpchxghj",
+   "name": "Shang-Hong Lai",
+   "aliases": [],
+   "dblp": [
+    "27/679"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shao-yi-chien-dblpjjxehhd",
+   "name": "Shao-Yi Chien",
+   "aliases": [],
+   "dblp": [
+    "99/4773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:shaohua-kevin-zhou-dblpfhxji",
    "name": "Shaohua Kevin Zhou",
    "aliases": [],
@@ -6520,6 +7090,18 @@
    "aliases": [],
    "dblp": [
     "199/8324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shrutisagar-chandrasekaran-dblpaaxbia",
+   "name": "Shrutisagar Chandrasekaran",
+   "aliases": [],
+   "dblp": [
+    "00/180"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7043,6 +7625,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tihomir-knezevic-dblphdxbacde",
+   "name": "Tihomir Knezevic",
+   "aliases": [],
+   "dblp": [
+    "73/10234"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:timo-aila-dblpjfxchij",
    "name": "Timo Aila",
    "aliases": [],
@@ -7072,6 +7666,30 @@
    "aliases": [],
    "dblp": [
     "199/8630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobi-delbruck-dblpdxtobidelbruck",
+   "name": "Tobi Delbruck",
+   "aliases": [],
+   "dblp": [
+    "d/TobiDelbruck"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-meisen-dblpjjxehcg",
+   "name": "Tobias Meisen",
+   "aliases": [],
+   "dblp": [
+    "99/4726"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7204,6 +7822,18 @@
    "aliases": [],
    "dblp": [
     "36/3657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:venkata-anirudh-puligandla-dblpecixiieb",
+   "name": "Venkata Anirudh Puligandla",
+   "aliases": [],
+   "dblp": [
+    "428/8841"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7355,6 +7985,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:vladimir-ceperic-dblphdxbbeia",
+   "name": "Vladimir Ceperic",
+   "aliases": [],
+   "dblp": [
+    "73/11480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:victor-m-brea-dblpbxvmbrea",
    "name": "Víctor M. Brea",
    "aliases": [],
@@ -7372,6 +8014,18 @@
    "aliases": [],
    "dblp": [
     "37/3374"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wanda-benesova-dblpfgxgcaf",
+   "name": "Wanda Benesova",
+   "aliases": [],
+   "dblp": [
+    "56/6205"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7571,18 +8225,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yann-lecun-dblplxyannlecun",
-   "name": "Yann LeCun",
-   "aliases": [],
-   "dblp": [
-    "l/YannLeCun"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yao-lu-dblpcgxfggc",
    "name": "Yao Lu",
    "aliases": [],
@@ -7624,6 +8266,18 @@
    "aliases": [],
    "dblp": [
     "42/3481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-ling-chen-dblphcxdhgcyi",
+   "name": "Yi-Ling Chen",
+   "aliases": [],
+   "dblp": [
+    "72/3762-8"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7715,6 +8369,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:youcef-djenouri-dblpbdaxicii",
+   "name": "Youcef Djenouri",
+   "aliases": [],
+   "dblp": [
+    "130/8288"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:young-kyu-choi-dblpjaxiafd",
    "name": "Young-kyu Choi",
    "aliases": [],
@@ -7780,6 +8446,18 @@
    "aliases": [],
    "dblp": [
     "87/6284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuriy-lypetskyy-dblpehxfdge",
+   "name": "Yuriy Lypetskyy",
+   "aliases": [],
+   "dblp": [
+    "47/5364"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7912,6 +8590,18 @@
    "aliases": [],
    "dblp": [
     "164/4195-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zoran-nikolic-dblpggxjbee",
+   "name": "Zoran Nikolic",
+   "aliases": [],
+   "dblp": [
+    "66/9144"
    ],
    "orcid": "",
    "affiliations": [],
@@ -8863,8 +9553,404 @@
    ]
   },
   {
-   "id": "evw2010:000",
+   "id": "evw2009:000",
    "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "An embedded AER dynamic vision sensor for low-latency pole balancing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jorg-conradt-dblpgjxdfbf",
+     "as_printed": "Jörg Conradt"
+    },
+    {
+     "id": "name:raphael-berner-dblpbixgbdd",
+     "as_printed": "Raphael Berner"
+    },
+    {
+     "id": "name:matthew-cook-dblpcixecadyb",
+     "as_printed": "Matthew Cook"
+    },
+    {
+     "id": "name:tobi-delbruck-dblpdxtobidelbruck",
+     "as_printed": "Tobi Delbruck"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:001",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A very fast census-based stereo matching implementation on a graphics processing unit",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-weber-dblpacxecei",
+     "as_printed": "Michael Weber"
+    },
+    {
+     "id": "name:martin-humenberger-dblpfdxciha",
+     "as_printed": "Martin Humenberger"
+    },
+    {
+     "id": "name:wilfried-kubinger-dblpeixcaci",
+     "as_printed": "Wilfried Kubinger"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:002",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Real-time accurate stereo with bitwise fast voting on CUDA",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ke-zhang-dblpcaxebfcybc",
+     "as_printed": "Ke Zhang"
+    },
+    {
+     "id": "name:jiangbo-lu-dblphhxggjh",
+     "as_printed": "Jiangbo Lu"
+    },
+    {
+     "id": "name:gauthier-lafruit-dblphjxfigh",
+     "as_printed": "Gauthier Lafruit"
+    },
+    {
+     "id": "name:rudy-lauwereins-dblpffxfhgg",
+     "as_printed": "Rudy Lauwereins"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:003",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Geodesic tree-based dynamic programming for fast stereo reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chin-hong-sin-dblpcdgxaihf",
+     "as_printed": "Chin-Hong Sin"
+    },
+    {
+     "id": "name:chia-ming-cheng-dblphhxfcdg",
+     "as_printed": "Chia-Ming Cheng"
+    },
+    {
+     "id": "name:shang-hong-lai-dblpchxghj",
+     "as_printed": "Shang-Hong Lai"
+    },
+    {
+     "id": "name:shan-yung-yang-dblpcdgxaihg",
+     "as_printed": "Shan-Yung Yang"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:004",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Efficient keypoint matching for robot vision using GPUs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-schweitzer-dblpecxijda",
+     "as_printed": "Michael Schweitzer"
+    },
+    {
+     "id": "name:hans-joachim-wuensche-dblpbaxhif",
+     "as_printed": "Hans-Joachim Wuensche"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:005",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Probabilistic model of error in fixed-point arithmetic Gaussian pyramid",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antoine-meler-dblpadxijdj",
+     "as_printed": "Antoine Méler"
+    },
+    {
+     "id": "name:john-a-ruiz-hernandez-dblpddxfege",
+     "as_printed": "John A. Ruiz-Hernandez"
+    },
+    {
+     "id": "name:james-l-crowley-dblpfaxdcij",
+     "as_printed": "James L. Crowley"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:006",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Efficient systolic architecture and power modeling for finite ridgelet transform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abdul-naser-sazish-dblpibxjech",
+     "as_printed": "Abdul Naser Sazish"
+    },
+    {
+     "id": "name:shrutisagar-chandrasekaran-dblpaaxbia",
+     "as_printed": "Shrutisagar Chandrasekaran"
+    },
+    {
+     "id": "name:abbes-amira-dblpaxabbesamira",
+     "as_printed": "Abbes Amira"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:007",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "MCMC-based feature-guided particle filtering for tracking moving objects from a moving platform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chung-ching-lin-dblpdhxigbg",
+     "as_printed": "Chung-Ching Lin"
+    },
+    {
+     "id": "name:wayne-h-wolf-dblpdhgxgfgg",
+     "as_printed": "Wayne H. Wolf"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:008",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Flexible clustering in networks of smart cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernhard-dieber-dblpajxbaeha",
+     "as_printed": "Bernhard Dieber"
+    },
+    {
+     "id": "name:bernhard-rinner-dblpbixdcig",
+     "as_printed": "Bernhard Rinner"
+    },
+    {
+     "id": "name:nikolaus-viertl-dblpbbjxigde",
+     "as_printed": "Nikolaus Viertl"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:009",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A self-calibration method for smart video cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:georg-nebehay-dblpbcjxeafg",
+     "as_printed": "Georg Nebehay"
+    },
+    {
+     "id": "name:roman-p-pflugfelder-dblpdfxcidg",
+     "as_printed": "Roman P. Pflugfelder"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:010",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Towards complex visual surveillance algorithms on smart cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oliver-sidla-dblpjhxfeha",
+     "as_printed": "Oliver Sidla"
+    },
+    {
+     "id": "name:norbert-brandle-dblpfcxdbaa",
+     "as_printed": "Norbert Brändle"
+    },
+    {
+     "id": "name:wanda-benesova-dblpfgxgcaf",
+     "as_printed": "Wanda Benesova"
+    },
+    {
+     "id": "name:marcin-rosner-dblpbbjxihad",
+     "as_printed": "Marcin Rosner"
+    },
+    {
+     "id": "name:yuriy-lypetskyy-dblpehxfdge",
+     "as_printed": "Yuriy Lypetskyy"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:011",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Fast image segmentation and texture feature extraction for image retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tse-wei-chen-dblpbdxfffiyb",
+     "as_printed": "Tse-Wei Chen"
+    },
+    {
+     "id": "name:yi-ling-chen-dblphcxdhgcyi",
+     "as_printed": "Yi-Ling Chen"
+    },
+    {
+     "id": "name:shao-yi-chien-dblpjjxehhd",
+     "as_printed": "Shao-Yi Chien"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:012",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Parallel algorithms to a parallel hardware: Designing vision algorithms for a GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jun-sik-kim-dblpbfxfichyb",
+     "as_printed": "Jun-Sik Kim"
+    },
+    {
+     "id": "name:myung-hwangbo-dblpbdxfdia",
+     "as_printed": "Myung Hwangbo"
+    },
+    {
+     "id": "name:takeo-kanade-dblpkxtakeokanade",
+     "as_printed": "Takeo Kanade"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:013",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "GPU-based non-parametric background subtraction for a practical surveillance system",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-schreiber-dblpgjxfdc",
+     "as_printed": "David Schreiber"
+    },
+    {
+     "id": "name:michael-rauter-dblpbbhxicgc",
+     "as_printed": "Michael Rauter"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:014",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "An FPGA-based stream processor for embedded real-time vision with Convolutional Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:clement-farabet-dblpgjxibcb",
+     "as_printed": "Clément Farabet"
+    },
+    {
+     "id": "name:cyril-poulet-dblpihxibcb",
+     "as_printed": "Cyril Poulet"
+    },
+    {
+     "id": "name:yann-lecun-dblplxyannlecun",
+     "as_printed": "Yann LeCun"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:015",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Realtime affine-photometric KLT feature tracker on GPU in CUDA framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jun-sik-kim-dblpbfxfichyb",
+     "as_printed": "Jun-Sik Kim"
+    },
+    {
+     "id": "name:myung-hwangbo-dblpbdxfdia",
+     "as_printed": "Myung Hwangbo"
+    },
+    {
+     "id": "name:takeo-kanade-dblpkxtakeokanade",
+     "as_printed": "Takeo Kanade"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:016",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Hardware architecture for high-accuracy real-time pedestrian detection with CoHOG features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masayuki-hiromoto-dblpgexbfba",
+     "as_printed": "Masayuki Hiromoto"
+    },
+    {
+     "id": "name:ryusuke-miyamoto-dblpgdxfhia",
+     "as_printed": "Ryusuke Miyamoto"
+    }
+   ]
+  },
+  {
+   "id": "evw2009:017",
+   "edition": 5,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Parallel implementation of pedestrian tracking using multiple cues on GPGPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hiroki-sugano-dblpebxedab",
+     "as_printed": "Hiroki Sugano"
+    },
+    {
+     "id": "name:ryusuke-miyamoto-dblpgdxfhia",
+     "as_printed": "Ryusuke Miyamoto"
+    }
+   ]
+  },
+  {
+   "id": "evw2010:000",
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "GPU computing with orientation maps for extracting local invariant features",
@@ -8878,7 +9964,7 @@
   },
   {
    "id": "evw2010:001",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Comparison of FPGA and GPU implementations of real-time stereo vision",
@@ -8896,7 +9982,7 @@
   },
   {
    "id": "evw2010:002",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Efficient planar features matching for robot localization using GPU",
@@ -8918,7 +10004,7 @@
   },
   {
    "id": "evw2010:003",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Mobile photo collage",
@@ -8944,7 +10030,7 @@
   },
   {
    "id": "evw2010:004",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Indoor-outdoor detector for mobile phone cameras using gentle boosting",
@@ -8962,7 +10048,7 @@
   },
   {
    "id": "evw2010:005",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Dynamically reconfigurable architecture for real time adaptation of H264/AVC-SVC video streams",
@@ -8984,7 +10070,7 @@
   },
   {
    "id": "evw2010:006",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Binary histogram based split/merge object detection using FPGAs",
@@ -9010,7 +10096,7 @@
   },
   {
    "id": "evw2010:007",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "FPGA-based robust ellipse estimation for circular road sign detection",
@@ -9036,7 +10122,7 @@
   },
   {
    "id": "evw2010:008",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "FPGA-GPU architecture for kernel SVM pedestrian detection",
@@ -9062,7 +10148,7 @@
   },
   {
    "id": "evw2010:009",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Fast locally consistent dense stereo on multicore",
@@ -9076,7 +10162,7 @@
   },
   {
    "id": "evw2010:010",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "A census-based stereo vision algorithm using modified Semi-Global Matching and plane fitting to improve matching quality",
@@ -9098,7 +10184,7 @@
   },
   {
    "id": "evw2010:011",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Real-time Semi-Global Matching on the CPU",
@@ -9116,7 +10202,7 @@
   },
   {
    "id": "evw2010:012",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "A real-time pedestrian classification method for event-based dynamic stereo vision",
@@ -9138,7 +10224,7 @@
   },
   {
    "id": "evw2010:013",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "High-speed vision systems and projectors for real-time perception of the world",
@@ -9152,7 +10238,7 @@
   },
   {
    "id": "evw2010:014",
-   "edition": 5,
+   "edition": 6,
    "year": 2010,
    "kind": "paper",
    "title": "Mobile panoramic imaging system",
@@ -9174,7 +10260,7 @@
   },
   {
    "id": "evw2011:000",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "An optimized Silicon Retina stereo matching algorithm using time-space correlation",
@@ -9196,7 +10282,7 @@
   },
   {
    "id": "evw2011:001",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "An optimized vision library approach for embedded systems",
@@ -9226,7 +10312,7 @@
   },
   {
    "id": "evw2011:002",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Real-time license plate localisation on FPGA",
@@ -9248,7 +10334,7 @@
   },
   {
    "id": "evw2011:003",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Rapid reconstruction of small objects on mobile phones",
@@ -9278,7 +10364,7 @@
   },
   {
    "id": "evw2011:004",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "A motion based real-time foveation control loop for rapid and relevant 3D laser scanning",
@@ -9308,7 +10394,7 @@
   },
   {
    "id": "evw2011:005",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Fast boosting trees for classification, pose detection, and boundary detection on a GPU",
@@ -9330,7 +10416,7 @@
   },
   {
    "id": "evw2011:006",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "A real-time embedded solution for skew correction in banknote analysis",
@@ -9352,7 +10438,7 @@
   },
   {
    "id": "evw2011:007",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Fast block based local motion estimation for video stabilization",
@@ -9370,7 +10456,7 @@
   },
   {
    "id": "evw2011:008",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Pedestrian detection using GPU-accelerated multiple cue computation",
@@ -9392,7 +10478,7 @@
   },
   {
    "id": "evw2011:009",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Ego-motion compensated face detection on a mobile device",
@@ -9422,7 +10508,7 @@
   },
   {
    "id": "evw2011:010",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Acceleration of an improved Retinex algorithm",
@@ -9440,7 +10526,7 @@
   },
   {
    "id": "evw2011:011",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Event-driven stereo vision for fall detection",
@@ -9462,7 +10548,7 @@
   },
   {
    "id": "evw2011:012",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Energy-optimized mapping of application to smartphone platform - A case study of mobile face recognition",
@@ -9480,7 +10566,7 @@
   },
   {
    "id": "evw2011:013",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Robust airlight estimation for haze removal from a single image",
@@ -9498,7 +10584,7 @@
   },
   {
    "id": "evw2011:014",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Low-power and efficient ambient assistive care system for elders",
@@ -9520,7 +10606,7 @@
   },
   {
    "id": "evw2011:015",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Invited paper: Accelerating neuromorphic vision on FPGAs",
@@ -9546,7 +10632,7 @@
   },
   {
    "id": "evw2011:016",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "NeuFlow: A runtime reconfigurable dataflow processor for vision",
@@ -9580,7 +10666,7 @@
   },
   {
    "id": "evw2011:017",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Invited paper: Embedded face and biometric technologies for national and border security",
@@ -9602,7 +10688,7 @@
   },
   {
    "id": "evw2011:018",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "FPGA implementation of Naive Bayes classifier for visual object recognition",
@@ -9628,7 +10714,7 @@
   },
   {
    "id": "evw2011:019",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Embedded neuromorphic vision for humanoid robots",
@@ -9666,7 +10752,7 @@
   },
   {
    "id": "evw2011:020",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Near real-time Fast Bilateral Stereo on the GPU",
@@ -9688,7 +10774,7 @@
   },
   {
    "id": "evw2011:021",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Efficient reconfigurable entropy coder for embedded multi-standards video adaptation",
@@ -9714,7 +10800,7 @@
   },
   {
    "id": "evw2011:022",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Energy-efficient foreground object detection on embedded smart cameras by hardware-level operations",
@@ -9744,7 +10830,7 @@
   },
   {
    "id": "evw2011:023",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Implementation and evaluation of FAST corner detection on the massively parallel embedded processor MX-G",
@@ -9778,7 +10864,7 @@
   },
   {
    "id": "evw2011:024",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Photorealistic 3D face modeling on a smartphone",
@@ -9800,7 +10886,7 @@
   },
   {
    "id": "evw2011:025",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Stereo and IMU assisted visual odometry on an OMAP3530 for small robots",
@@ -9818,7 +10904,7 @@
   },
   {
    "id": "evw2011:026",
-   "edition": 6,
+   "edition": 7,
    "year": 2011,
    "kind": "paper",
    "title": "Invited paper: Adapting algorithms for hardware implementation",
@@ -9832,7 +10918,7 @@
   },
   {
    "id": "evw2012:000",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Single-view obstacle detection for smart back-up camera systems",
@@ -9854,7 +10940,7 @@
   },
   {
    "id": "evw2012:001",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "High-speed line-scan camera with multi-line CMOS color sensor",
@@ -9884,7 +10970,7 @@
   },
   {
    "id": "evw2012:002",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Stereo Vision embedded system for Augmented Reality",
@@ -9922,7 +11008,7 @@
   },
   {
    "id": "evw2012:003",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Feature detection and matching on an SIMD/MIMD hybrid embedded processor",
@@ -9944,7 +11030,7 @@
   },
   {
    "id": "evw2012:004",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Head-tracking virtual 3-D display for mobile devices",
@@ -9970,7 +11056,7 @@
   },
   {
    "id": "evw2012:005",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Spatiotemporal multiple persons tracking using Dynamic Vision Sensor",
@@ -9996,7 +11082,7 @@
   },
   {
    "id": "evw2012:006",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "SURF cascade face detection acceleration on Sandy Bridge processor",
@@ -10026,7 +11112,7 @@
   },
   {
    "id": "evw2012:007",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Real-time body motion analysis for dance pattern recognition",
@@ -10048,7 +11134,7 @@
   },
   {
    "id": "evw2012:008",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Embedded smart sensor for outdoor parking lot lighting control",
@@ -10074,7 +11160,7 @@
   },
   {
    "id": "evw2012:009",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Embedded fall detection with a neural network and bio-inspired stereo vision",
@@ -10108,7 +11194,7 @@
   },
   {
    "id": "evw2012:010",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "A GPU accelerated Fast Directional Chamfer Matching algorithm and a detailed comparison with a highly optimized CPU implementation",
@@ -10126,7 +11212,7 @@
   },
   {
    "id": "evw2012:011",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "Event-driven embodied system for feature extraction and object recognition in robotic applications",
@@ -10160,7 +11246,7 @@
   },
   {
    "id": "evw2012:012",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "A CPU-GPU hybrid people counting system for real-world airport scenarios using arbitrary oblique view cameras",
@@ -10178,7 +11264,7 @@
   },
   {
    "id": "evw2012:013",
-   "edition": 7,
+   "edition": 8,
    "year": 2012,
    "kind": "paper",
    "title": "The challenge of putting vision algorithms into a car",
@@ -10192,7 +11278,7 @@
   },
   {
    "id": "evw2013:000",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "GPU-SHOT: Parallel Optimization for Real-Time 3D Local Description",
@@ -10226,7 +11312,7 @@
   },
   {
    "id": "evw2013:001",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "Scalable Frame to Block Based Automatic Converter for Efficient Embedded Vision Processing",
@@ -10248,7 +11334,7 @@
   },
   {
    "id": "evw2013:002",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "An Embedded Vision Services Framework for Heterogeneous Accelerators",
@@ -10290,7 +11376,7 @@
   },
   {
    "id": "evw2013:003",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "Vision-Based Lane Analysis: Exploration of Issues and Approaches for Embedded Realization",
@@ -10308,7 +11394,7 @@
   },
   {
    "id": "evw2013:004",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "Next Generation FPGAs and SOCs - How Embedded Systems Can Profit",
@@ -10322,7 +11408,7 @@
   },
   {
    "id": "evw2013:005",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "GPU-Accelerated Human Detection Using Fast Directional Chamfer Matching",
@@ -10344,7 +11430,7 @@
   },
   {
    "id": "evw2013:006",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "Pedestrian Detection at Warp Speed: Exceeding 500 Detections per Second",
@@ -10370,7 +11456,7 @@
   },
   {
    "id": "evw2013:007",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "FPGA-Based Real-Time Pedestrian Detection on High-Resolution Images",
@@ -10400,7 +11486,7 @@
   },
   {
    "id": "evw2013:008",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "Stereo Vision Algorithms for FPGAs",
@@ -10414,7 +11500,7 @@
   },
   {
    "id": "evw2013:009",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "Efficient GPU-Based Graph Cuts for Stereo Matching",
@@ -10432,7 +11518,7 @@
   },
   {
    "id": "evw2013:010",
-   "edition": 8,
+   "edition": 9,
    "year": 2013,
    "kind": "paper",
    "title": "Ground Truth Evaluation for Event-Based Silicon Retina Stereo Data",
@@ -10462,7 +11548,7 @@
   },
   {
    "id": "evw2014:000",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "The Sightfield: Visualizing Computer Vision, and Seeing Its Capacity to \"See\"",
@@ -10476,7 +11562,7 @@
   },
   {
    "id": "evw2014:001",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "Brain-Inspired Classroom Occupancy Monitoring on a Low-Power Mobile Platform",
@@ -10498,7 +11584,7 @@
   },
   {
    "id": "evw2014:002",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "Fast LBP Face Detection on Low-Power SIMD Architectures",
@@ -10532,7 +11618,7 @@
   },
   {
    "id": "evw2014:003",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "A High-Performance Hardware Architecture for a Frameless Stereo Vision Algorithm Implemented on a FPGA Platform",
@@ -10554,7 +11640,7 @@
   },
   {
    "id": "evw2014:004",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "Towards Autonomous Navigation of Miniature UAV",
@@ -10580,7 +11666,7 @@
   },
   {
    "id": "evw2014:005",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "A Train Station Surveillance System: Challenges and Solutions",
@@ -10598,7 +11684,7 @@
   },
   {
    "id": "evw2014:006",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "Addressing System-Level Optimization with OpenVX Graphs",
@@ -10632,7 +11718,7 @@
   },
   {
    "id": "evw2014:007",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "A Compute-Efficient Algorithm for Robust Eyebrow Detection",
@@ -10658,7 +11744,7 @@
   },
   {
    "id": "evw2014:008",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "An Embedded Solution to Visual Mapping for Consumer Drones",
@@ -10688,7 +11774,7 @@
   },
   {
    "id": "evw2014:009",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "A Surround View Camera Solution for Embedded Systems",
@@ -10734,7 +11820,7 @@
   },
   {
    "id": "evw2014:010",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "FPGA-Based Fast Response Image Analysis for Autonomous or Semi-autonomous Indoor Flight",
@@ -10752,7 +11838,7 @@
   },
   {
    "id": "evw2014:011",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "Exploiting Traffic Scene Disparity Statistics for Stereo Vision",
@@ -10774,7 +11860,7 @@
   },
   {
    "id": "evw2014:012",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "A 240 G-ops/s Mobile Coprocessor for Deep Neural Networks",
@@ -10804,7 +11890,7 @@
   },
   {
    "id": "evw2014:013",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "Gesture Recognition in Ego-centric Videos Using Dense Trajectories and Hand Segmentation",
@@ -10834,7 +11920,7 @@
   },
   {
    "id": "evw2014:014",
-   "edition": 9,
+   "edition": 10,
    "year": 2014,
    "kind": "paper",
    "title": "Efficient Lane and Vehicle Detection with Integrated Synergies (ELVIS)",
@@ -10852,7 +11938,7 @@
   },
   {
    "id": "evw2015:000",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "On-board real-time tracking of pedestrians on a UAV",
@@ -10874,7 +11960,7 @@
   },
   {
    "id": "evw2015:001",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "Guidance: A visual sensing platform for robotic applications",
@@ -10908,7 +11994,7 @@
   },
   {
    "id": "evw2015:002",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "Off-the-shelf sensor integration for mono-SLAM on smart devices",
@@ -10930,7 +12016,7 @@
   },
   {
    "id": "evw2015:003",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "Retrieving gray-level information from a Binary Sensor and its application to gesture detection",
@@ -10960,7 +12046,7 @@
   },
   {
    "id": "evw2015:004",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "Recursive edge-aware filters for stereo matching",
@@ -10974,7 +12060,7 @@
   },
   {
    "id": "evw2015:005",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "A real-time high dynamic range HD video camera",
@@ -10992,7 +12078,7 @@
   },
   {
    "id": "evw2015:006",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "FPGA acceleration for feature based processing applications",
@@ -11030,7 +12116,7 @@
   },
   {
    "id": "evw2015:007",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "Locally non-rigid registration for mobile HDR photography",
@@ -11060,7 +12146,7 @@
   },
   {
    "id": "evw2015:008",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "Real-time embedded age and gender classification in unconstrained video",
@@ -11090,7 +12176,7 @@
   },
   {
    "id": "evw2015:009",
-   "edition": 10,
+   "edition": 11,
    "year": 2015,
    "kind": "paper",
    "title": "FPGA-based pedestrian detection under strong distortions",
@@ -11120,7 +12206,7 @@
   },
   {
    "id": "evw2016:000",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "A Diverse Low Cost High Performance Platform for Advanced Driver Assistance System (ADAS) Applications",
@@ -11190,7 +12276,7 @@
   },
   {
    "id": "evw2016:001",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "A Visual Attention Algorithm Designed for Coupled Oscillator Acceleration",
@@ -11216,7 +12302,7 @@
   },
   {
    "id": "evw2016:002",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "Embedded Motion Detection via Neural Response Mixture Background Modeling",
@@ -11242,7 +12328,7 @@
   },
   {
    "id": "evw2016:003",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "A Scalable High-Performance Hardware Architecture for Real-Time Stereo Vision by Semi-Global Matching",
@@ -11264,7 +12350,7 @@
   },
   {
    "id": "evw2016:004",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "Vision Based Autonomous Orientational Control for Aerial Manipulation via On-board FPGA",
@@ -11290,7 +12376,7 @@
   },
   {
    "id": "evw2016:005",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "Embedded Vision System for Atmospheric Turbulence Mitigation",
@@ -11332,7 +12418,7 @@
   },
   {
    "id": "evw2016:006",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "Approximated Prediction Strategy for Reducing Power Consumption of Convolutional Neural Network Processor",
@@ -11354,7 +12440,7 @@
   },
   {
    "id": "evw2016:007",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "Visual Monocular Obstacle Avoidance for Small Unmanned Vehicles",
@@ -11368,7 +12454,7 @@
   },
   {
    "id": "evw2016:008",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "Real-Time, Embedded Scene Invariant Crowd Counting Using Scale-Normalized Histogram of Moving Gradients (HoMG)",
@@ -11394,7 +12480,7 @@
   },
   {
    "id": "evw2016:009",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "3DCapture: 3D Reconstruction for a Smartphone",
@@ -11428,7 +12514,7 @@
   },
   {
    "id": "evw2016:010",
-   "edition": 11,
+   "edition": 12,
    "year": 2016,
    "kind": "paper",
    "title": "Embedded Computing Framework for Vision-Based Real-Time Surround Threat Analysis and Driver Assistance",
@@ -11454,7 +12540,7 @@
   },
   {
    "id": "evw2017:000",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Fast, Accurate Thin-Structure Obstacle Detection for Autonomous Mobile Robots",
@@ -11480,7 +12566,7 @@
   },
   {
    "id": "evw2017:001",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Sparse, Quantized, Full Frame CNN for Low Power Embedded Devices",
@@ -11506,7 +12592,7 @@
   },
   {
    "id": "evw2017:002",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Reconstructing Intensity Images from Binary Spatial Gradient Cameras",
@@ -11536,7 +12622,7 @@
   },
   {
    "id": "evw2017:003",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Binarized Convolutional Neural Networks with Separable Filters for Efficient Hardware Acceleration",
@@ -11574,7 +12660,7 @@
   },
   {
    "id": "evw2017:004",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Joint Mobile-Cloud Video Stabilization",
@@ -11592,7 +12678,7 @@
   },
   {
    "id": "evw2017:005",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Embedded Robust Visual Obstacle Detection on Autonomous Lawn Mowers",
@@ -11618,7 +12704,7 @@
   },
   {
    "id": "evw2017:006",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Improved Cooperative Stereo Matching for Dynamic Vision Sensors with Ground Truth Evaluation",
@@ -11644,7 +12730,7 @@
   },
   {
    "id": "evw2017:007",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Diagnostic Mechanism and Robustness of Safety Relevant Automotive Deep Convolutional Networks",
@@ -11662,7 +12748,7 @@
   },
   {
    "id": "evw2017:008",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Hand Gesture Based Region Marking for Tele-Support Using Wearables",
@@ -11696,7 +12782,7 @@
   },
   {
    "id": "evw2017:009",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Even More Confident Predictions with Deep Machine-Learning",
@@ -11718,7 +12804,7 @@
   },
   {
    "id": "evw2017:010",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Low-Complexity Global Motion Estimation for Aerial Vehicles",
@@ -11740,7 +12826,7 @@
   },
   {
    "id": "evw2017:011",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "LCDet: Low-Complexity Fully-Convolutional Neural Networks for Object Detection in Embedded Systems",
@@ -11770,7 +12856,7 @@
   },
   {
    "id": "evw2017:012",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Image-Based Visual Perception and Representation for Collision Avoidance",
@@ -11792,7 +12878,7 @@
   },
   {
    "id": "evw2017:013",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Pruning ConvNets Online for Efficient Specialist Models",
@@ -11810,7 +12896,7 @@
   },
   {
    "id": "evw2017:014",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Real-Time Driver Drowsiness Detection for Embedded System Using Model Compression of Deep Neural Networks",
@@ -11840,7 +12926,7 @@
   },
   {
    "id": "evw2017:015",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "SqueezeDet: Unified, Small, Low Power Fully Convolutional Neural Networks for Real-Time Object Detection for Autonomous Driving",
@@ -11866,7 +12952,7 @@
   },
   {
    "id": "evw2017:016",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "Training Sparse Neural Networks",
@@ -11888,7 +12974,7 @@
   },
   {
    "id": "evw2017:017",
-   "edition": 12,
+   "edition": 13,
    "year": 2017,
    "kind": "paper",
    "title": "SqueezeMap: Fast Pedestrian Detection on a Low-Power Automotive Processor Using Efficient Convolutional Neural Networks",
@@ -11922,7 +13008,7 @@
   },
   {
    "id": "evw2018:000",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "A Comparative Study of Real-Time Semantic Segmentation for Autonomous Driving",
@@ -11956,7 +13042,7 @@
   },
   {
    "id": "evw2018:001",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "Efficient Semantic Segmentation Using Gradual Grouping",
@@ -11990,7 +13076,7 @@
   },
   {
    "id": "evw2018:002",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "IFQ-Net: Integrated Fixed-Point Quantization Networks for Embedded Vision",
@@ -12024,7 +13110,7 @@
   },
   {
    "id": "evw2018:003",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "Interpolation-Based Object Detection Using Motion Vectors for Embedded Real-Time Tracking Systems",
@@ -12046,7 +13132,7 @@
   },
   {
    "id": "evw2018:004",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "Onboard Stereo Vision for Drone Pursuit or Sense and Avoid",
@@ -12068,7 +13154,7 @@
   },
   {
    "id": "evw2018:005",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "Light Field Depth Estimation on Off-the-Shelf Mobile GPU",
@@ -12090,7 +13176,7 @@
   },
   {
    "id": "evw2018:006",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "Pseudo-Labels for Supervised Learning on Dynamic Vision Sensor Data, Applied to Object Detection Under Ego-Motion",
@@ -12104,7 +13190,7 @@
   },
   {
    "id": "evw2018:007",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "GPU Based Video Object Tracking on PTZ Cameras",
@@ -12126,7 +13212,7 @@
   },
   {
    "id": "evw2018:008",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "Analysis of Efficient CNN Design Techniques for Semantic Segmentation",
@@ -12148,7 +13234,7 @@
   },
   {
    "id": "evw2018:009",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "Design of a Reconfigurable 3D Pixel-Parallel Neuromorphic Architecture for Smart Image Sensor",
@@ -12174,7 +13260,7 @@
   },
   {
    "id": "evw2018:010",
-   "edition": 13,
+   "edition": 14,
    "year": 2018,
    "kind": "paper",
    "title": "KCNN: Extremely-Efficient Hardware Keypoint Detection With a Compact Convolutional Neural Network",
@@ -12200,7 +13286,7 @@
   },
   {
    "id": "evw2019:000",
-   "edition": 14,
+   "edition": 15,
    "year": 2019,
    "kind": "paper",
    "title": "Condensation-Net: Memory-Efficient Network Architecture With Cross-Channel Pooling Layers and Virtual Feature Maps",
@@ -12242,7 +13328,7 @@
   },
   {
    "id": "evw2019:001",
-   "edition": 14,
+   "edition": 15,
    "year": 2019,
    "kind": "paper",
    "title": "Leveraging Confident Points for Accurate Depth Refinement on Embedded Systems",
@@ -12264,7 +13350,7 @@
   },
   {
    "id": "evw2019:002",
-   "edition": 14,
+   "edition": 15,
    "year": 2019,
    "kind": "paper",
    "title": "DupNet: Towards Very Tiny Quantized CNN With Improved Accuracy for Face Detection",
@@ -12302,7 +13388,7 @@
   },
   {
    "id": "evw2020:000",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "Hardware Architecture of Embedded Inference Accelerator and Analysis of Algorithms for Depthwise and Large-Kernel Convolutions",
@@ -12336,7 +13422,7 @@
   },
   {
    "id": "evw2020:001",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "SegBlocks: Towards Block-Based Adaptive Resolution Networks for Fast Segmentation",
@@ -12354,7 +13440,7 @@
   },
   {
    "id": "evw2020:002",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "Weight-Dependent Gates for Differentiable Neural Network Pruning",
@@ -12392,7 +13478,7 @@
   },
   {
    "id": "evw2020:003",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "QuantNet: Learning to Quantize by Learning Within Fully Differentiable Framework",
@@ -12430,7 +13516,7 @@
   },
   {
    "id": "evw2020:004",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "An Efficient Method for Face Quality Assessment on the Edge",
@@ -12452,7 +13538,7 @@
   },
   {
    "id": "evw2020:005",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "Efficient Approximation of Filters for High-Accuracy Binary Convolutional Neural Networks",
@@ -12474,7 +13560,7 @@
   },
   {
    "id": "evw2020:006",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "One Weight Bitwidth to Rule Them All",
@@ -12500,7 +13586,7 @@
   },
   {
    "id": "evw2020:007",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "Real-Time Detection of Multiple Targets from a Moving 360$^{\\circ }$ Panoramic Imager in the Wild",
@@ -12518,7 +13604,7 @@
   },
   {
    "id": "evw2020:008",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "Post Training Mixed-Precision Quantization Based on Key Layers Selection",
@@ -12532,7 +13618,7 @@
   },
   {
    "id": "evw2020:009",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "Subtensor Quantization for Mobilenets",
@@ -12558,7 +13644,7 @@
   },
   {
    "id": "evw2020:010",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "paper",
    "title": "Feed-Forward On-Edge Fine-Tuning Using Static Synthetic Gradient Modules",
@@ -12584,7 +13670,7 @@
   },
   {
    "id": "evw2020:011",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "session",
    "title": "Organizers",
@@ -12593,7 +13679,7 @@
   },
   {
    "id": "evw2020:012",
-   "edition": 15,
+   "edition": 16,
    "year": 2020,
    "kind": "talk",
    "title": "Organizing committee",
@@ -12623,7 +13709,7 @@
   },
   {
    "id": "evw2021:000",
-   "edition": 16,
+   "edition": 17,
    "year": 2021,
    "kind": "paper",
    "title": "CASSOD-Net: Cascaded and Separable Structures of Dilated Convolution for Embedded Vision Systems and Applications",
@@ -12665,7 +13751,7 @@
   },
   {
    "id": "evw2021:001",
-   "edition": 16,
+   "edition": 17,
    "year": 2021,
    "kind": "paper",
    "title": "Combining Weight Pruning and Knowledge Distillation for CNN Compression",
@@ -12683,7 +13769,7 @@
   },
   {
    "id": "evw2021:002",
-   "edition": 16,
+   "edition": 17,
    "year": 2021,
    "kind": "paper",
    "title": "Phase Selective Convolution",
@@ -12713,7 +13799,7 @@
   },
   {
    "id": "evw2021:003",
-   "edition": 16,
+   "edition": 17,
    "year": 2021,
    "kind": "paper",
    "title": "Automotive Radar Interference Mitigation With Unfolded Robust PCA Based on Residual Overcomplete Auto-Encoder Blocks",
@@ -12739,7 +13825,7 @@
   },
   {
    "id": "evw2021:004",
-   "edition": 16,
+   "edition": 17,
    "year": 2021,
    "kind": "paper",
    "title": "Depth Distillation: Unsupervised Metric Depth Estimation for UAVs by Finding Consensus Between Kinematics, Optical Flow and Deep Learning",
@@ -12781,7 +13867,7 @@
   },
   {
    "id": "evw2022:000",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "SymDNN: Simple & Effective Adversarial Robustness for Embedded Systems",
@@ -12803,7 +13889,7 @@
   },
   {
    "id": "evw2022:001",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "Real-time Hyper-Dimensional Reconfiguration at the Edge using Hardware Accelerators",
@@ -12857,7 +13943,7 @@
   },
   {
    "id": "evw2022:002",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "Does Interference Exist When Training a Once-For-All Network?",
@@ -12879,7 +13965,7 @@
   },
   {
    "id": "evw2022:003",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "On-Sensor Binarized Fully Convolutional Neural Network for Localisation and Coarse Segmentation",
@@ -12897,7 +13983,7 @@
   },
   {
    "id": "evw2022:004",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "Efficient Multi-Purpose Cross-Attention Based Image Alignment Block for Edge Devices",
@@ -12919,7 +14005,7 @@
   },
   {
    "id": "evw2022:005",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "ImageSig: A signature transform for ultra-lightweight image recognition",
@@ -12937,7 +14023,7 @@
   },
   {
    "id": "evw2022:006",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "MAPLE-Edge: A Runtime Latency Predictor for Edge Devices",
@@ -12963,7 +14049,7 @@
   },
   {
    "id": "evw2022:007",
-   "edition": 17,
+   "edition": 18,
    "year": 2022,
    "kind": "paper",
    "title": "Multi-Dimensional Vision Transformer Compression via Dependency Guided Gaussian Process Search",
@@ -12981,7 +14067,7 @@
   },
   {
    "id": "evw2023:000",
-   "edition": 18,
+   "edition": 19,
    "year": 2023,
    "kind": "paper",
    "title": "ES3Net: Accurate and Efficient Edge-based Self-Supervised Stereo Matching Network",
@@ -13015,7 +14101,7 @@
   },
   {
    "id": "evw2023:001",
-   "edition": 18,
+   "edition": 19,
    "year": 2023,
    "kind": "paper",
    "title": "Hardware-Aware Pruning for FPGA Deep Learning Accelerators",
@@ -13033,7 +14119,7 @@
   },
   {
    "id": "evw2023:002",
-   "edition": 18,
+   "edition": 19,
    "year": 2023,
    "kind": "paper",
    "title": "Uncertainty in Real-Time Semantic Segmentation on Embedded Systems",
@@ -13051,7 +14137,7 @@
   },
   {
    "id": "evw2023:003",
-   "edition": 18,
+   "edition": 19,
    "year": 2023,
    "kind": "paper",
    "title": "Fully-Binarized Distance Computation based On-device Few-Shot Learning for XR applications",
@@ -13085,7 +14171,7 @@
   },
   {
    "id": "evw2024:000",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Dedicated Inference Engine and Binary-Weight Neural Networks for Lightweight Instance Segmentation",
@@ -13123,7 +14209,7 @@
   },
   {
    "id": "evw2024:001",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Lightweight Maize Disease Detection through Post-Training Quantization with Similarity Preservation",
@@ -13149,7 +14235,7 @@
   },
   {
    "id": "evw2024:002",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Multi-bit, Black-box Watermarking of Deep Neural Networks in Embedded Applications",
@@ -13171,7 +14257,7 @@
   },
   {
    "id": "evw2024:003",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Pruning as a Binarization Technique",
@@ -13221,7 +14307,7 @@
   },
   {
    "id": "evw2024:004",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Neuromorphic Lip-Reading with Signed Spiking Gated Recurrent Units",
@@ -13239,7 +14325,7 @@
   },
   {
    "id": "evw2024:005",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Efficient Video Stabilization via Partial Block Phase Correlation on Edge GPUs",
@@ -13253,7 +14339,7 @@
   },
   {
    "id": "evw2024:006",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "SciFlow: Empowering Lightweight Optical Flow Models with Self-Cleaning Iterations",
@@ -13287,7 +14373,7 @@
   },
   {
    "id": "evw2024:007",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Structured Sparse Back-propagation for Lightweight On-Device Continual Learning on Microcontroller Units",
@@ -13325,7 +14411,7 @@
   },
   {
    "id": "evw2024:008",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Multi-resolution Rescored ByteTrack for Video Object Detection on Ultra-low-power Embedded Systems",
@@ -13355,7 +14441,7 @@
   },
   {
    "id": "evw2024:009",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "ED-DCFNet: an unsupervised encoder-decoder neural model for event-driven feature extraction and object tracking",
@@ -13377,7 +14463,7 @@
   },
   {
    "id": "evw2024:010",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "RAVN: Reinforcement Aided Adaptive Vector Quantization of Deep Neural Networks",
@@ -13403,7 +14489,7 @@
   },
   {
    "id": "evw2024:011",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Prune Efficiently by Soft Pruning",
@@ -13433,7 +14519,7 @@
   },
   {
    "id": "evw2024:012",
-   "edition": 19,
+   "edition": 20,
    "year": 2024,
    "kind": "paper",
    "title": "Content-aware Input Scaling and Deep Learning Computation Offloading for Low-Latency Embedded Vision",
@@ -13454,8 +14540,217 @@
    ]
   },
   {
+   "id": "evw2025:000",
+   "edition": 21,
+   "year": 2025,
+   "kind": "paper",
+   "title": "LightPrune: Latency-Aware Structured Pruning for Efficient Deep Inference on Embedded Devices",
+   "session": "",
+   "people": [
+    {
+     "id": "name:asma-belhadi-dblpbdjxcbif",
+     "as_printed": "Asma Belhadi"
+    },
+    {
+     "id": "name:youcef-djenouri-dblpbdaxicii",
+     "as_printed": "Youcef Djenouri"
+    },
+    {
+     "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+     "as_printed": "Ahmed Nabil Belbachir"
+    }
+   ]
+  },
+  {
+   "id": "evw2025:001",
+   "edition": 21,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Rethinking Backbone Design for Lightweight 3D Object Detection in LiDAR",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adwait-chandorkar-dblpdcfxahai",
+     "as_printed": "Adwait Chandorkar"
+    },
+    {
+     "id": "name:hasan-tercan-dblpbdfxdbaa",
+     "as_printed": "Hasan Tercan"
+    },
+    {
+     "id": "name:tobias-meisen-dblpjjxehcg",
+     "as_printed": "Tobias Meisen"
+    }
+   ]
+  },
+  {
+   "id": "evw2025:002",
+   "edition": 21,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Contextual Convolutions for Scalable Forward-Only Learning on Tiny Devices",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mehdi-abbassi-dblpecixighh",
+     "as_printed": "Mehdi Abbassi"
+    },
+    {
+     "id": "name:alberto-ancilotto-dblpdadxefgg",
+     "as_printed": "Alberto Ancilotto"
+    },
+    {
+     "id": "name:elisabetta-farella-dblpcdxeegi",
+     "as_printed": "Elisabetta Farella"
+    }
+   ]
+  },
+  {
+   "id": "evw2025:003",
+   "edition": 21,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Implementation of Extremely Low Power Visual Perception Algorithm on Programmable Vision Accelerator: Examples of Challenges and Solutions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sanmati-kamath-dblpeixgaig",
+     "as_printed": "Sanmati Kamath"
+    },
+    {
+     "id": "name:ching-hung-dblpbfaxibdg",
+     "as_printed": "Ching Hung"
+    },
+    {
+     "id": "name:jagadeesh-sankaran-dblpbeexdfdh",
+     "as_printed": "Jagadeesh Sankaran"
+    },
+    {
+     "id": "name:zoran-nikolic-dblpggxjbee",
+     "as_printed": "Zoran Nikolic"
+    },
+    {
+     "id": "name:eric-viscito-dblpgcxdfbc",
+     "as_printed": "Eric Viscito"
+    },
+    {
+     "id": "name:branislav-kisacanin-dblpijxdebb",
+     "as_printed": "Branislav Kisacanin"
+    }
+   ]
+  },
+  {
+   "id": "evw2025:004",
+   "edition": 21,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Scalable Optical Convolutional Neural Networks for Edge Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:venkata-anirudh-puligandla-dblpecixiieb",
+     "as_printed": "Venkata Anirudh Puligandla"
+    },
+    {
+     "id": "name:vladimir-ceperic-dblphdxbbeia",
+     "as_printed": "Vladimir Ceperic"
+    },
+    {
+     "id": "name:tihomir-knezevic-dblphdxbacde",
+     "as_printed": "Tihomir Knezevic"
+    }
+   ]
+  },
+  {
+   "id": "evw2025:005",
+   "edition": 21,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Inside Knowledge: Graph-based Path Generation with Explainable Data Augmentation and Curriculum Learning for Visual Indoor Navigation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-airinei-dblpebfxbdeh",
+     "as_printed": "Daniel Airinei"
+    },
+    {
+     "id": "name:elena-burceanu-dblpbdjxhibe",
+     "as_printed": "Elena Burceanu"
+    },
+    {
+     "id": "name:marius-leordeanu-dblpcbxfjif",
+     "as_printed": "Marius Leordeanu"
+    }
+   ]
+  },
+  {
+   "id": "evw2025:006",
+   "edition": 21,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Efficient Self-Supervised Neuro-Analytic Visual Servoing for Real-Time Quadrotor Control",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastian-mocanu-dblpebdxgijg",
+     "as_printed": "Sebastian Mocanu"
+    },
+    {
+     "id": "name:sebastian-ion-nae-dblpebdxhegh",
+     "as_printed": "Sebastian-Ion Nae"
+    },
+    {
+     "id": "name:mihai-eugen-barbu-dblpebdxhjid",
+     "as_printed": "Mihai-Eugen Barbu"
+    },
+    {
+     "id": "name:marius-leordeanu-dblpcbxfjif",
+     "as_printed": "Marius Leordeanu"
+    }
+   ]
+  },
+  {
+   "id": "evw2025:007",
+   "edition": 21,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "evw2025:008",
+   "edition": 21,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tse-wei-chen-dblpbdxfffiyb",
+     "as_printed": "Tse-Wei Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:branislav-kisacanin-dblpijxdebb",
+     "as_printed": "Branislav Kisacanin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+     "as_printed": "Ahmed Nabil Belbachir",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marius-leordeanu-dblpcbxfjif",
+     "as_printed": "Marius Leordeanu",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
    "id": "evw2026:000",
-   "edition": 20,
+   "edition": 22,
    "year": 2026,
    "kind": "paper",
    "title": "Token-Space Mask Prediction for Efficient Vision Transformer Segmentation",
@@ -13477,7 +14772,7 @@
   },
   {
    "id": "evw2026:001",
-   "edition": 20,
+   "edition": 22,
    "year": 2026,
    "kind": "paper",
    "title": "EdgeVTP: Exploration of Latency-efficient Trajectory Prediction for Edge-based Embedded Vision Applications",
@@ -13507,7 +14802,7 @@
   },
   {
    "id": "evw2026:002",
-   "edition": 20,
+   "edition": 22,
    "year": 2026,
    "kind": "paper",
    "title": "TinyDEVO: Deep Event-based Visual Odometry on Ultra-low-power Multi-core Microcontrollers",
@@ -13533,7 +14828,7 @@
   },
   {
    "id": "evw2026:003",
-   "edition": 20,
+   "edition": 22,
    "year": 2026,
    "kind": "paper",
    "title": "BlankSkip: Early-exit Object Detection onboard Nano-drones",
@@ -13567,7 +14862,7 @@
   },
   {
    "id": "evw2026:004",
-   "edition": 20,
+   "edition": 22,
    "year": 2026,
    "kind": "paper",
    "title": "Dynamic 3D CNN Pruning: Joint Frame, Channel, and Feature Adaptation for Energy Efficiency on the Edge",
@@ -13589,7 +14884,7 @@
   },
   {
    "id": "evw2026:005",
-   "edition": 20,
+   "edition": 22,
    "year": 2026,
    "kind": "paper",
    "title": "EventGuard: Sparsity-Aware In-Sensor Denoising for Frame-Based Event Vision Sensors",
@@ -13615,7 +14910,7 @@
   },
   {
    "id": "evw2026:006",
-   "edition": 20,
+   "edition": 22,
    "year": 2026,
    "kind": "paper",
    "title": "Hardware-Aware Neural Feature Extraction for Resource-Constrained Devices",

@@ -10,30 +10,68 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-bulat-dblpbifxgihi, dblp: "185/6878"}
   - {id: name:ahmet-enis-cetin-dblphexggae, dblp: "74/6604"}
   - {id: name:alexander-shekhovtsov-dblpgbxfdig, dblp: "61/5386"}
   - {id: name:anastasiia-livochka-dblpdaaxcbcj, dblp: "300/2129"}
   - {id: name:arthur-j-redfern-dblpegxecfg, dblp: "46/4256"}
+  - {id: name:atsushi-irie-dblpbeexgdaf, dblp: "144/6305"}
+  - {id: name:chaeun-lee-dblpcdgxhaja, dblp: "236/7090"}
+  - {id: name:concetto-spampinato-dblpdcxffed, dblp: "32/5543"}
   - {id: name:damien-querlioz-dblpidxbbcbd, dblp: "83/11213"}
+  - {id: name:dehua-song-dblpcbdxiggc, dblp: "213/8662"}
+  - {id: name:denis-makhov-dblpcgfxfegd, dblp: "265/5463"}
+  - {id: name:deokki-hong-dblpchexcihb, dblp: "274/2871"}
   - {id: name:diaa-badawi-dblpccgxfddd, dblp: "226/5333"}
+  - {id: name:elisabetta-farella-dblpcdxeegi, dblp: "23/4468"}
+  - {id: name:erdem-akagunduz-dblpcgxfacf, dblp: "26/5025"}
   - {id: name:eyyub-sari-dblpcdexiihh, dblp: "234/8877"}
   - {id: name:farinaz-koushanfar-dblpkxfarinazkoushanfar, dblp: "k/FarinazKoushanfar"}
+  - {id: name:francesco-paissan-dblpcegxjfib, dblp: "246/9581"}
+  - {id: name:francesco-rundo-dblpfhxfbji, dblp: "57/5198"}
+  - {id: name:gabriele-santini-dblpcjxhbc, dblp: "29/712"}
+  - {id: name:georgios-tzimiropoulos-dblpadxdchd, dblp: "03/3273"}
   - {id: name:gregoire-morin-dblpcejxfffh, dblp: "249/5557"}
+  - {id: name:haotong-qin-dblpcgcxdgcg, dblp: "262/3626"}
   - {id: name:hongyi-pan-dblpacxhidc, dblp: "02/7832"}
+  - {id: name:ioanna-ntinou-dblpcbfxejed, dblp: "215/4943"}
+  - {id: name:irina-zhelavskaya-dblpcbxbbcch, dblp: "21/11227"}
   - {id: name:jeremie-laydevant-dblpchgxgiag, dblp: "276/6806"}
+  - {id: name:jie-ye-dblphcxiidi, dblp: "72/8838"}
+  - {id: name:jiwoong-park-dblpbhbxjdag, dblp: "171/9306"}
   - {id: name:julie-grollier-dblpbejxfaah, dblp: "149/5007"}
+  - {id: name:jungwook-choi-dblpjhxebea, dblp: "97/4140"}
+  - {id: name:karim-haroun-dblpcjexbjib, dblp: "294/1981"}
   - {id: name:ke-huang-dblpeaxedifyb, dblp: "40/4385-1"}
+  - {id: name:krishna-teja-chitty-venkata-dblpceixfdbe, dblp: "248/5314"}
+  - {id: name:leo-hoshikawa-dblpdddxaffg, dblp: "333/0556"}
   - {id: name:lijun-zhu-dblpijxeaje, dblp: "89/4094"}
+  - {id: name:lucas-maisonnave-dblpeafxfacj, dblp: "405/5029"}
+  - {id: name:marcos-v-conde-dblpcfexbaaa, dblp: "254/1000"}
   - {id: name:maxence-ernoult-dblpcebxjhad, dblp: "241/9703"}
   - {id: name:mohammad-samragh-dblpbjjxihef, dblp: "199/8745"}
   - {id: name:molly-k-newquist-dblpchgxaaci, dblp: "276/0028"}
+  - {id: name:murali-emani-dblpbchxjfje, dblp: "127/9594"}
+  - {id: name:nic-lane-dblpbhcxfeci, dblp: "172/5428"}
+  - {id: name:raffaele-mineo-dblpdefxbjci, dblp: "345/1928"}
+  - {id: name:ruslan-ostapets-dblpdijxhacb, dblp: "389/7021"}
   - {id: name:ryan-razani-dblpccbxffgi, dblp: "221/5568"}
+  - {id: name:salih-atabey-dblpecixigfj, dblp: "428/8659"}
+  - {id: name:sein-park-dblpdccxabbi, dblp: "322/0118"}
   - {id: name:siam-u-hussain-dblpbfexcjfd, dblp: "154/2953"}
+  - {id: name:simone-palazzo-dblpegxbbedb, dblp: "46/11431"}
+  - {id: name:takeshi-ohashi-dblphdxfihjyc, dblp: "73/5879-2"}
   - {id: name:tianlong-chen-dblpgixbafhfyb, dblp: "68/10575-1"}
+  - {id: name:tom-pegeot-dblpdgexichg, dblp: "364/8276"}
   - {id: name:vahid-partovi-nia-dblpbhixajbc, dblp: "178/0912"}
+  - {id: name:xinhao-wang-dblpdgxdfga, dblp: "36/3560"}
   - {id: name:xinqiao-zhang-dblpbjdxiedf, dblp: "193/8435"}
   - {id: name:xu-ouyang-dblpcbbxhaji, dblp: "211/7098"}
+  - {id: name:yongseok-choi-dblpefxcdee, dblp: "45/2344"}
+  - {id: name:yongtao-wang-dblpeixehca, dblp: "48/4720"}
   - {id: name:zechun-liu-dblpbhfxcbce, dblp: "175/2124"}
   - {id: name:zhangyang-wang-dblpbbjxeacg, dblp: "119/4026"}
   - {id: name:zhenyu-zhang-dblpabxbieeybf, dblp: "01/1844-15"}
   - {id: name:zhiqiang-shen-dblpbejxfchd, dblp: "149/5273"}
+  - {id: name:zhiwei-lin-dblpjixjdaj, dblp: "98/9309"}
+  - {id: name:zhongyu-xia-dblpdcbxbfgd, dblp: "321/1563"}

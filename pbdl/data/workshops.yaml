@@ -10,4 +10,7 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/PBDL", program: "pbdl2024.txt", checked: true, host: cvpr}
+- {n: 1, year: 2017, dates: "October 22-29, 2017", place: "Venice, Italy", web: "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W9", program: "pbdl2017.txt", checked: true, host: iccv}
+- {n: 2, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_PBDL", program: "pbdl2019.txt", checked: true, host: iccv}
+- {n: 3, year: 2021, dates: "October 10-17, 2021", place: "online (planned in Montreal, Canada)", web: "https://openaccess.thecvf.com/ICCV2021_workshops/PBDL", program: "pbdl2021.txt", checked: true, host: iccv}
+- {n: 4, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/PBDL", program: "pbdl2024.txt", checked: true, host: cvpr}

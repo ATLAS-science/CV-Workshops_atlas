@@ -38,25 +38,34 @@ edition,year,kind,title,people,session,track,programme
 3,2024,paper,Optimizing Object Detection via Metric-driven Training Data Selection,Changyuan Zhou; Yumin Guo; Qinxue Lv; Ji Yuan,,,datacv2024.txt
 3,2024,paper,Collaborative Blind Image Deblurring,Thomas Eboli; Jean-Michel Morel; Gabriele Facciolo,,,datacv2024.txt
 3,2024,paper,OpenStory: A Large-Scale Open-Domain Dataset for Subject-Driven Visual Storytelling,Zilyu Ye; Jinxiu Liu; Jinjin Cao; Zhiyang Chen; Ziwei Xuan; Mingyuan Zhou; Qi Liu; Guo-Jun Qi,,,datacv2024.txt
-4,2026,paper,Which Frames Matter? Frame Selection for Training Object Detectors on Driving Videos,Vinicius Avena; João Victor D Sobrinho; Douglas Castilho; Rodrigo S. Couto; Miguel E M Campista; Luis H M. K. Costa; Andre C P L F Carvalho,,,datacv2026.txt
-4,2026,paper,"Edit, Crop, and Prompt: Training-Free Visual Question Answering via Preprocessing Pipelines for Real-World Visual Illusions",Jingwei Bao; Yunhui Deng,,,datacv2026.txt
-4,2026,paper,Gen-SIS: Generative Self-augmentation Improves Self-supervised Learning,Varun Belagali; Srikar Yellapragada; Alexandros Graikos; Saarthak Kapse; Zilinghan Li; Tarak Nath Nandi; Ravi K Madduri; Prateek Prasanna; Joel Saltz; Dimitris Samaras,,,datacv2026.txt
-4,2026,paper,Real-Wild-VLM: Prompting Large Vision-Language Models for Wildlife Recognition in Camera-Trap Videos,Yutong Deng; Qi Song; Lei Bao; Jianping Ge,,,datacv2026.txt
-4,2026,paper,"Less Detail, Better Answers: Degradation-Driven Prompting for VQA",Haoxuan Han; Weijie wang; Zeyu Zhang; Yefei He; Bohan Zhuang,,,datacv2026.txt
-4,2026,paper,Beyond Data Augmentation: Energy-Based Kuramoto Neurons for Semi-Supervised Learning,Yundi Hong; Ao Li; Xinyuan Song; Yan Zhong; Hongyang He; Victor Sanchez,,,datacv2026.txt
-4,2026,paper,VGGHeads: 3D Multi Head Alignment with a Large-Scale Synthetic Dataset,Orest Kupyn; Eugene Khvedchenya; Christian Rupprecht,,,datacv2026.txt
-4,2026,paper,Unleashing the Potential of Generative Data Augmentation for Semantic Segmentation via Intrinsic Mask Distribution Modeling,Yuqi Lin; Wenqi Shao; Shiqu Liu; Zhihong Gu; Wenxiao Wang; Xiaofei He; Kaipeng Zhang,,,datacv2026.txt
-4,2026,paper,An Approach to Enriching Surgical Video Datasets for Fine-Grained Spatial-Temporal Understanding of Vision-Language Models,Lennart Maack; Alexander Schlaefer,,,datacv2026.txt
-4,2026,paper,Enhancing Coreset Selection Via Teacher-Guided Soft Labels,Saumyaranjan Mohanty; Konda Reddy Mopuri,,,datacv2026.txt
-4,2026,paper,"IndoorCrowd: A Multi-Scene Dataset for Human Detection, Segmentation, and Tracking with an Automated Annotation Pipeline",Sebastian-Ion Nae; Radu Moldoveanu; Alexandra Ștefania Ghiță; Adina Magda Florea,,,datacv2026.txt
-4,2026,paper,When Every Label Counts: Wasserstein-Optimal Dataset Representation for Coreset Selection in Annotation-Scarce AI-Generated Image Quality Assessment,Tushar Shinde; Sreejita Roy,,,datacv2026.txt
-4,2026,paper,Analyzing Training-Free Corruption Detection for Object Detection Datasets,Christian Sieberichs; Simon Geerkens; Thomas Waschulzik; Ramesh Visvanathan; Alexander Braun,,,datacv2026.txt
-4,2026,paper,OASIS: Generating Synthetic Skin Artifacts,Elena Sizikova; Niloufar Saharkhiz; Jana G Delfino; Aldo Badano,,,datacv2026.txt
-4,2026,paper,Schema Affects Evaluation Conclusions: Metadata Context in Medical VLM Benchmarks,Daniel Vela Jarquin,,,datacv2026.txt
-4,2026,paper,BlendFusion - Scalable Synthetic Data Generation for Diffusion Model Training,Thejas Venkatesh; Suguna Varshini Velury,,,datacv2026.txt
-4,2026,paper,"Seeing the Evidence, Missing the Answer: Tool-Guided Vision-Language Models on Visual Illusions",Xuesong Wang; Harry Wang,,,datacv2026.txt
-4,2026,paper,PIVOT: Prior-Interrupting Visual Option Testing for Counterintuitive Image Understanding with Frozen VLMs,Hang Yu; Hong Sun; Xiaochen Liu; Jiahao Wen; Ruihan Wang; Shilv Cai; Haoning Alice Xi; Zhenbo Li,,,datacv2026.txt
-4,2026,paper,Illusion-Aware Visual Preprocessing and Anti-Illusion Prompting for Classic Illusion Understanding in Vision-Language Models,Junli Zha; Jiahui Wang; Xinkai Lu; Jinbo Wang,,,datacv2026.txt
-4,2026,paper,A Two-Stage ICL Pipeline for Robust Visual Illusion Understanding,Yiming Zhang; Xiongkuo Min; Guangtao Zhai,,,datacv2026.txt
-4,2026,paper,FG-PersonX: A Scalable Synthetic Dataset for Fine-Grained Person Re-Identification,Ruotian Zhang; Xiangteng He,,,datacv2026.txt
-4,2026,paper,4KLSDB: A Large-Scale Dataset for 4K Image Restoration and Text-to-Image Generation,Zihao Zhu; Kuan-Ru Huang; ZhaoMing Xu; Renjie Li; Bo Wu; Ruizheng Bai; Mingyang Wu; Sayak Paul; Zhengzhong Tu,,,datacv2026.txt
+4,2025,paper,LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning,Kaihong Wang; Donghyun Kim; Margrit Betke,,,datacv2025.txt
+4,2025,paper,"Synthetic Hands Meet Legacy Data: A Synthetic Dataset for Structured, Controllable, and Multimodal Evaluation",Menghe Zhang; Haley M. So; Mohammad Asadi; Dongfang Zhao; Yangwen Liang; Shuangquan Wang; Gordon Wetzstein; Kee-Bong Song; Donghoon Kim,,,datacv2025.txt
+4,2025,paper,On the Generalization of Optical Flow: Quantifying Robustness to Dataset Shifts,Katrin Bauer; Andrés Bruhn; Jenny Schmalfuss,,,datacv2025.txt
+4,2025,paper,Enhancing Domain Diversity in Synthetic Data Face Recognition with Dataset Fusion,Anjith George; Sébastien Marcel,,,datacv2025.txt
+4,2025,paper,"Express4D: Expressive, Friendly, and Extensible 4D Facial Motion Generation Benchmark",Yaron Aloni; Rotem Shalev-Arkushin; Yonatan Shafir; Guy Tevet; Ohad Fried; Amit Haim Bermano,,,datacv2025.txt
+4,2025,paper,Hybrid Generative Fusion for Efficient and Privacy-Preserving Face Recognition Dataset Generation,Feiran Li; Qianqian Xu; Shilong Bao; Boyu Han; Zhiyong Yang; Qingming Huang,,,datacv2025.txt
+4,2025,paper,Mapillary Vistas Validation for Fine-Grained Traffic Signs: A Benchmark Revealing Vision-Language Model Limitations,Sparsh Garg; Abhishek Aich,,,datacv2025.txt
+4,2025,session,Organizers,,,,datacv2025.txt
+4,2025,talk,Organizing committee,Fatemeh Saleh (organizer); Liang Zheng (organizer); Qiang Qiu (organizer); José Lezama (organizer); Xin Zhao (organizer); Qiuhong Ke (organizer); Manmohan Chandraker (organizer); Xiaoxiao Sun (organizer); Yue Yao (organizer); Kevin W. Bowyer (organizer); Haiyu Wu (organizer),Organizers,,datacv2025.txt
+5,2026,paper,Which Frames Matter? Frame Selection for Training Object Detectors on Driving Videos,Vinicius Avena; João Victor D Sobrinho; Douglas Castilho; Rodrigo S. Couto; Miguel E M Campista; Luis H M. K. Costa; Andre C P L F Carvalho,,,datacv2026.txt
+5,2026,paper,"Edit, Crop, and Prompt: Training-Free Visual Question Answering via Preprocessing Pipelines for Real-World Visual Illusions",Jingwei Bao; Yunhui Deng,,,datacv2026.txt
+5,2026,paper,Gen-SIS: Generative Self-augmentation Improves Self-supervised Learning,Varun Belagali; Srikar Yellapragada; Alexandros Graikos; Saarthak Kapse; Zilinghan Li; Tarak Nath Nandi; Ravi K Madduri; Prateek Prasanna; Joel Saltz; Dimitris Samaras,,,datacv2026.txt
+5,2026,paper,Real-Wild-VLM: Prompting Large Vision-Language Models for Wildlife Recognition in Camera-Trap Videos,Yutong Deng; Qi Song; Lei Bao; Jianping Ge,,,datacv2026.txt
+5,2026,paper,"Less Detail, Better Answers: Degradation-Driven Prompting for VQA",Haoxuan Han; Weijie wang; Zeyu Zhang; Yefei He; Bohan Zhuang,,,datacv2026.txt
+5,2026,paper,Beyond Data Augmentation: Energy-Based Kuramoto Neurons for Semi-Supervised Learning,Yundi Hong; Ao Li; Xinyuan Song; Yan Zhong; Hongyang He; Victor Sanchez,,,datacv2026.txt
+5,2026,paper,VGGHeads: 3D Multi Head Alignment with a Large-Scale Synthetic Dataset,Orest Kupyn; Eugene Khvedchenya; Christian Rupprecht,,,datacv2026.txt
+5,2026,paper,Unleashing the Potential of Generative Data Augmentation for Semantic Segmentation via Intrinsic Mask Distribution Modeling,Yuqi Lin; Wenqi Shao; Shiqu Liu; Zhihong Gu; Wenxiao Wang; Xiaofei He; Kaipeng Zhang,,,datacv2026.txt
+5,2026,paper,An Approach to Enriching Surgical Video Datasets for Fine-Grained Spatial-Temporal Understanding of Vision-Language Models,Lennart Maack; Alexander Schlaefer,,,datacv2026.txt
+5,2026,paper,Enhancing Coreset Selection Via Teacher-Guided Soft Labels,Saumyaranjan Mohanty; Konda Reddy Mopuri,,,datacv2026.txt
+5,2026,paper,"IndoorCrowd: A Multi-Scene Dataset for Human Detection, Segmentation, and Tracking with an Automated Annotation Pipeline",Sebastian-Ion Nae; Radu Moldoveanu; Alexandra Ștefania Ghiță; Adina Magda Florea,,,datacv2026.txt
+5,2026,paper,When Every Label Counts: Wasserstein-Optimal Dataset Representation for Coreset Selection in Annotation-Scarce AI-Generated Image Quality Assessment,Tushar Shinde; Sreejita Roy,,,datacv2026.txt
+5,2026,paper,Analyzing Training-Free Corruption Detection for Object Detection Datasets,Christian Sieberichs; Simon Geerkens; Thomas Waschulzik; Ramesh Visvanathan; Alexander Braun,,,datacv2026.txt
+5,2026,paper,OASIS: Generating Synthetic Skin Artifacts,Elena Sizikova; Niloufar Saharkhiz; Jana G Delfino; Aldo Badano,,,datacv2026.txt
+5,2026,paper,Schema Affects Evaluation Conclusions: Metadata Context in Medical VLM Benchmarks,Daniel Vela Jarquin,,,datacv2026.txt
+5,2026,paper,BlendFusion - Scalable Synthetic Data Generation for Diffusion Model Training,Thejas Venkatesh; Suguna Varshini Velury,,,datacv2026.txt
+5,2026,paper,"Seeing the Evidence, Missing the Answer: Tool-Guided Vision-Language Models on Visual Illusions",Xuesong Wang; Harry Wang,,,datacv2026.txt
+5,2026,paper,PIVOT: Prior-Interrupting Visual Option Testing for Counterintuitive Image Understanding with Frozen VLMs,Hang Yu; Hong Sun; Xiaochen Liu; Jiahao Wen; Ruihan Wang; Shilv Cai; Haoning Alice Xi; Zhenbo Li,,,datacv2026.txt
+5,2026,paper,Illusion-Aware Visual Preprocessing and Anti-Illusion Prompting for Classic Illusion Understanding in Vision-Language Models,Junli Zha; Jiahui Wang; Xinkai Lu; Jinbo Wang,,,datacv2026.txt
+5,2026,paper,A Two-Stage ICL Pipeline for Robust Visual Illusion Understanding,Yiming Zhang; Xiongkuo Min; Guangtao Zhai,,,datacv2026.txt
+5,2026,paper,FG-PersonX: A Scalable Synthetic Dataset for Fine-Grained Person Re-Identification,Ruotian Zhang; Xiangteng He,,,datacv2026.txt
+5,2026,paper,4KLSDB: A Large-Scale Dataset for 4K Image Restoration and Text-to-Image Generation,Zihao Zhu; Kuan-Ru Huang; ZhaoMing Xu; Renjie Li; Bo Wu; Ruizheng Bai; Mingyang Wu; Sayak Paul; Zhengzhong Tu,,,datacv2026.txt

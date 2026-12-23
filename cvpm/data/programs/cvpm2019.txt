@@ -1,0 +1,25 @@
+# CVPM 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_CVPM (which papers belong to the workshop; read 2026-12-23)
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Efficient Real-Time Camera Based Estimation of Heart Rate and Its Variability | Amogh Gudi {Amogh Gudi Dblpbfexcjab}; Marian Bittner {Marian Bittner Dblpbicxgcef}; Roelof Lochmans {Roelof Lochmans Dblpceixhgfc}; Jan van Gemert {Jan van Gemert Dblpcfxdbfd}
+On the Vector Space in Photoplethysmography Imaging | Christian S. Pilz {Christian S. Pilz Dblpcafxedhf}
+A-MAL: Automatic Motion Assessment Learning from Properly Performed Motions in 3D Skeleton Videos | Tal Hakim {Tal Hakim Dblpcebxjfji}; Ilan Shimshoni {Ilan Shimshoni Dblpbcxfcae}
+Who Goes There? Exploiting Silhouettes and Wearable Signals for Subject Identification in Multi-Person Environments | Alessandro Masullo {Alessandro Masullo Dblpccaxfehg}; Tilo Burghardt {Tilo Burghardt Dblpbfhxdgbc}; Dima Damen {Dima Damen Dblpjfxdgbi}; Toby Perrett {Toby Perrett Dblpbhdxfbbg}; Majid Mirmehdi {Majid Mirmehdi Dblphjxcdhf}
+Dynamic Facial Models for Video-Based Dimensional Affect Estimation | Siyang Song {Siyang Song Dblpccaxdajg}; Enrique Sánchez-Lozano {Enrique Sánchez-Lozano Dblpbbjxbehf}; Mani Kumar Tellamekala {Mani Kumar Tellamekala Dblpcffxaadb}; Linlin Shen {Linlin Shen Dblpiixfgah}; Alan Johnston {Alan Johnston Dblphbxcjgf}; Michel F. Valstar {Michel F. Valstar Dblpaaxchje}
+Multimodal Deep Models for Predicting Affective Responses Evoked by Movies | Ha Thi Phuong Thao {Ha Thi Phuong Thao Dblpcejxcdgg}; Dorien Herremans {Dorien Herremans Dblpbdcxbgjb}; Gemma Roig {Gemma Roig Dblpfixjgag}
+Single-Image Facial Expression Recognition Using Deep 3D Re-Centralization | Zhipeng Bao {Zhipeng Bao Dblpceexihji}; Shaodi You {Shaodi You Dblphcxhjfa}; Lin Gu {Lin Gu Dblphaxdebdyd}; Zhenglu Yang {Zhenglu Yang Dblpedxfbeg}
+Clinical Scene Segmentation with Tiny Datasets | Thomas J. Smith {Thomas J. Smith Dblpihxcbbj}; Michel F. Valstar {Michel F. Valstar Dblpaaxchje}; Don Sharkey {Don Sharkey Dblpcacxeibd}; John A. Crowe {John A. Crowe Dblpgexbbage}
+Performance Evaluation of Visual Object Detection and Tracking Algorithms Used in Remote Photoplethysmography | Changchen Zhao {Changchen Zhao Dblpbdixecee}; Peiyi Mei {Peiyi Mei Dblpcgaxddbd}; Shoushuai Xu {Shoushuai Xu Dblpcgaxddgi}; Yongqiang Li {Yongqiang Li Dblphgxgefcyd}; Yuanjing Feng {Yuanjing Feng Dblpjjxjgig}
+Camera-Based On-Line Short Cessation of Breathing Detection | Ilde Lorato {Ilde Lorato Dblpcaaxhhfh}; Sander Stuijk {Sander Stuijk Dblpecxgfbd}; Mohammed Meftah {Mohammed Meftah Dblpbfgxbhcj}; Wim Verkruijsse {Wim Verkruijsse Dblpdfbxaagg}; Gerard de Haan {Gerard de Haan Dblpfhxbhfb}
+Contact-Free Monitoring of Physiological Parameters in People With Profound Intellectual and Multiple Disabilities | Gasper Slapnicar {Gasper Slapnicar Dblpcbjxgjhc}; Erik Dovgan {Erik Dovgan Dblpcdxhfac}; Pia Cuk {Pia Cuk Dblpcgaxcgif}; Mitja Lustrek {Mitja Lustrek Dblplxmitjalustrek}
+Micro Expression Classification using Facial Color and Deep Learning Methods | Hadas Shahar {Hadas Shahar Dblpcgaxdceg}; Hagit Hel-Or {Hagit Hel-Or Dblphxhagithelor}
+A Thermal Camera Based Continuous Body Temperature Measurement System | Jia-Wei Lin {Jia-Wei Lin Dblpgdxiica}; Ming-Hung Lu {Ming-Hung Lu Dblpcgaxchhg}; Yuan-Hsiang Lin {Yuan-Hsiang Lin Dblpddxfcda}
+Architectural Tricks for Deep Learning in Remote Photoplethysmography | Mikhail Kopeliovich {Mikhail Kopeliovich Dblpccjxigbg}; Yuriy Mironenko {Yuriy Mironenko Dblpcfcxejeg}; Mikhail Petrushan {Mikhail Petrushan Dblpccjxigaa}
+Impact of Sympathetic Activation in Imaging Photoplethysmography | Alexander Woyczyk {Alexander Woyczyk Dblpcgaxcjee}; Stefan Rasche {Stefan Rasche Dblpbhdxgjgj}; Sebastian Zaunseder {Sebastian Zaunseder Dblpbcxehfj}
+Combating the Impact of Video Compression on Non-Contact Vital Sign Measurement Using Supervised Learning | Ewa Magdalena Nowara {Ewa Magdalena Nowara Dblpcacxfaba}; Daniel McDuff {Daniel McDuff Dblpgdxjgag}
+Modeling on the Feasibility of Camera-Based Blood Glucose Measurement | Yiyin Wang {Yiyin Wang Dblpiixeigg}; Wenjin Wang {Wenjin Wang Dblpgbxejaiyc}; Mark van Gastel {Mark van Gastel Dblpbgbxfbij}; Gerard de Haan {Gerard de Haan Dblpfhxbhfb}
+Predicting Heart Rate Variations of Deepfake Videos using Neural ODE | Steven Lawrence Fernandes {Steven Lawrence Fernandes Dblpbjixhgif}; Sunny Raj {Sunny Raj Dblpcabxaicg}; Eddy Ortiz {Eddy Ortiz Dblpcfixfbib}; Iustina Vintila {Iustina Vintila Dblpcfixfbfd}; Margaret Salter {Margaret Salter Dblpcajxhadd}; Gordana Urosevic {Gordana Urosevic Dblpcgaxdcjj}; Sumit Kumar Jha {Sumit Kumar Jha Dblpafxfaegyb}
+@session Organizers |
+@talk Organizing committee | Wenjin Wang {Wenjin Wang Dblpgbxejaiyc} [organizer]; Daniel McDuff {Daniel McDuff Dblpgdxjgag} [organizer]; Sander Stuijk {Sander Stuijk Dblpecxgfbd} [organizer]

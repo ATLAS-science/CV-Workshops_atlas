@@ -1,20 +1,32 @@
 edition,year,kind,title,people,session,track,programme
-1,2025,paper,Harmonizing Attention Fields with Knowledge Distillation for Multi-View 3D Object Detection,Yafei Qi; Menghao Yang; Fan Wu; Chen Wang; Yongmin Zhang,,,wdfm2025.txt
-1,2025,paper,ZFusion: An Effective Fuser of Camera and 4D Radar for 3D Object Perception in Autonomous Driving,Sheng Yang; Tong Zhan; Shichen Qiao; Jicheng Gong; Qing Yang; Jian Wang; Yanfeng Lu,,,wdfm2025.txt
-1,2025,paper,PF3Det: A Prompted Foundation Feature Assisted Visual LiDAR 3D Detector,Kaidong Li; Tianxiao Zhang; Kuan-Chuan Peng; Guanghui Wang,,,wdfm2025.txt
-1,2025,paper,Talk2Traffic: Interactive and Editable Traffic Scenario Generation for Autonomous Driving with Multimodal Large Language Model,Zihao Sheng; Zilin Huang; Yansong Qu; Yue Leng; Sikai Chen,,,wdfm2025.txt
-1,2025,paper,CleanMAP: Distilling Multimodal LLMs for Confidence-Driven Crowdsourced HD Map Updates,Ankit Kumar Shaw; Kun Jiang; Tuopu Wen; Chandan Kumar Sah; Yining Shi; Mengmeng Yang; Diange Yang; Xiaoli Lian,,,wdfm2025.txt
-1,2025,paper,Fairness-Aware Boosting Model for Imbalanced 3D Point Cloud Segmentation in Autonomous Driving,Elahe Yahyapour; Chengbo Ai,,,wdfm2025.txt
-1,2025,paper,Robusto-1 Dataset: Comparing Humans and VLMs on real out-of-distribution Autonomous Driving VQA from Peru,Dunant Cusipuma; David Ortega; Victor Flores-Benites; Arturo Deza,,,wdfm2025.txt
-1,2025,paper,Clip4Retrofit: Enabling Real-Time Image Labeling on Edge Devices via Cross-Architecture CLIP Distillation,Li Zhong; Ahmed Ghazal; Jun-Jun Wan; Frederik Zilly; Patrick Mackens; Joachim E. Vollrath; Bogdan Sorin Coseriu,,,wdfm2025.txt
-1,2025,paper,RAD: Retrieval-Augmented Decision-Making of Meta-Actions with Vision-Language Models in Autonomous Driving,Yujin Wang; Quanfeng Liu; Zhengxin Jiang; Tianyi Wang; Junfeng Jiao; Hongqing Chu; Bingzhao Gao; Hong Chen,,,wdfm2025.txt
-1,2025,paper,ReferGPT: Towards Zero-Shot Referring Multi-Object Tracking,Tzoulio Chamiti; Leandro Di Bella; Adrian Munteanu; Nikos Deligiannis,,,wdfm2025.txt
-1,2025,paper,Drive4C: A Closed-Loop Benchmark on What Foundation Models Really Need to Be Capable of for Language-Guided Autonomous Driving,Tin Stribor Sohn; Maximilian Dillitzer; Johannes Bach; Jason J. Corso; Tim Brühl; Robin Schwager; Tim Dieter Eberhardt; Eric Sax,,,wdfm2025.txt
-1,2025,paper,ReasonDrive: Efficient Visual Question Answering for Autonomous Vehicles with Reasoning-Enhanced Small Vision-Language Models,Amirhosein Chahe; Lifeng Zhou,,,wdfm2025.txt
-2,2026,paper,Li-AutoFlow: Autoregressive Flow Matching for Continuous AV Scene Prediction,Harshil Bhatia; Soham Dasgupta,,,wdfm2026.txt
-2,2026,paper,Policy-Guided World Model Planning for Language-Conditioned Visual Navigation,Amirhosein Chahe; Lifeng Zhou,,,wdfm2026.txt
-2,2026,paper,Intelligent Robot Manipulation Requires Self-Directed Learning,Li Chen; Chonghao Sima; Kashyap Chitta; Antonio Loquercio; Ping Luo; Yi Ma; Hongyang Li,,,wdfm2026.txt
-2,2026,paper,Unblocking the Path: VLM-Assisted Robot Navigation in Indoor Environments,Jerry Gambrell; Shuaib Olanrewaju; Minghan Wei,,,wdfm2026.txt
-2,2026,paper,Orion-Lite: Distilling LLM Reasoning into Efficient Vision-Only Driving Models,Jing Gu; Niccolò Cavagnero; Gijs Dubbelman,,,wdfm2026.txt
-2,2026,paper,ICR-Drive: Instruction Counterfactual Robustness for End-to-End Language-Driven Autonomous Driving,Kaiser Hamid; Can Cui; Nade Liang,,,wdfm2026.txt
-2,2026,paper,Remedying the Curse of Autonomous Driving: VLM Driven Training-Free Framework for Efficient Long-Tail Video Detection,Burhaneddin Yaman; Xinyue Wang; Zhaoyin Jia; Min Cai; Thomas Lampo; Jin Sun; Vivasvat Keswani; Danhua Guo,,,wdfm2026.txt
+1,2025,paper,Harmonizing Attention Fields with Knowledge Distillation for Multi-View 3D Object Detection,Yafei Qi; Menghao Yang; Fan Wu; Chen Wang; Yongmin Zhang,,,wdfm2025cvpr.txt
+1,2025,paper,ZFusion: An Effective Fuser of Camera and 4D Radar for 3D Object Perception in Autonomous Driving,Sheng Yang; Tong Zhan; Shichen Qiao; Jicheng Gong; Qing Yang; Jian Wang; Yanfeng Lu,,,wdfm2025cvpr.txt
+1,2025,paper,PF3Det: A Prompted Foundation Feature Assisted Visual LiDAR 3D Detector,Kaidong Li; Tianxiao Zhang; Kuan-Chuan Peng; Guanghui Wang,,,wdfm2025cvpr.txt
+1,2025,paper,Talk2Traffic: Interactive and Editable Traffic Scenario Generation for Autonomous Driving with Multimodal Large Language Model,Zihao Sheng; Zilin Huang; Yansong Qu; Yue Leng; Sikai Chen,,,wdfm2025cvpr.txt
+1,2025,paper,CleanMAP: Distilling Multimodal LLMs for Confidence-Driven Crowdsourced HD Map Updates,Ankit Kumar Shaw; Kun Jiang; Tuopu Wen; Chandan Kumar Sah; Yining Shi; Mengmeng Yang; Diange Yang; Xiaoli Lian,,,wdfm2025cvpr.txt
+1,2025,paper,Fairness-Aware Boosting Model for Imbalanced 3D Point Cloud Segmentation in Autonomous Driving,Elahe Yahyapour; Chengbo Ai,,,wdfm2025cvpr.txt
+1,2025,paper,Robusto-1 Dataset: Comparing Humans and VLMs on real out-of-distribution Autonomous Driving VQA from Peru,Dunant Cusipuma; David Ortega; Victor Flores-Benites; Arturo Deza,,,wdfm2025cvpr.txt
+1,2025,paper,Clip4Retrofit: Enabling Real-Time Image Labeling on Edge Devices via Cross-Architecture CLIP Distillation,Li Zhong; Ahmed Ghazal; Jun-Jun Wan; Frederik Zilly; Patrick Mackens; Joachim E. Vollrath; Bogdan Sorin Coseriu,,,wdfm2025cvpr.txt
+1,2025,paper,RAD: Retrieval-Augmented Decision-Making of Meta-Actions with Vision-Language Models in Autonomous Driving,Yujin Wang; Quanfeng Liu; Zhengxin Jiang; Tianyi Wang; Junfeng Jiao; Hongqing Chu; Bingzhao Gao; Hong Chen,,,wdfm2025cvpr.txt
+1,2025,paper,ReferGPT: Towards Zero-Shot Referring Multi-Object Tracking,Tzoulio Chamiti; Leandro Di Bella; Adrian Munteanu; Nikos Deligiannis,,,wdfm2025cvpr.txt
+1,2025,paper,Drive4C: A Closed-Loop Benchmark on What Foundation Models Really Need to Be Capable of for Language-Guided Autonomous Driving,Tin Stribor Sohn; Maximilian Dillitzer; Johannes Bach; Jason J. Corso; Tim Brühl; Robin Schwager; Tim Dieter Eberhardt; Eric Sax,,,wdfm2025cvpr.txt
+1,2025,paper,ReasonDrive: Efficient Visual Question Answering for Autonomous Vehicles with Reasoning-Enhanced Small Vision-Language Models,Amirhosein Chahe; Lifeng Zhou,,,wdfm2025cvpr.txt
+2,2025,paper,Distillation Improves Visual Place Recognition for Low Quality Images,Anbang Yang; Ge Jin; Junjie Huang; Yao Wang; John-Ross Rizzo; Chen Feng,,,wdfm2025iccv.txt
+2,2025,paper,From Static to Dynamic: A Survey of Topology-Aware Perception in Autonomous Driving,Yixiao Chen; Ruining Yang; Xin Chen; Jia He; Dongliang Xu; Yue Yao,,,wdfm2025iccv.txt
+2,2025,paper,A Survey on Vision-Language-Action Models for Autonomous Driving,Sicong Jiang; Menglin Kong; Yihong Tang; Lijun Sun; Kangan Qian; Ziang Luo; Tianze Zhu; Yunlong Wang; Xin Zhao; Tuopu Wen; Zheng Fu; Yang Zhong; Siwen Jiao; Hao Ye; Zilin Huang; Zihao Sheng; Sikai Chen; Seongjin Choi; Kun Jiang; Diange Yang,,,wdfm2025iccv.txt
+2,2025,paper,Cross-Camera Module Training of Raw Sensor Data-Based Automotive Machine Vision: Challenges and Solutions,Setareh Kian; Shannon Brooks-Lehnert; Keigo Hirakawa,,,wdfm2025iccv.txt
+2,2025,paper,SafeRoute: Enhancing Traffic Scene Understanding via a Unified Deep Learning and Multimodal LLM,Ankit Kumar Shaw; Chandan Kumar Sah; Xiaoli Lian; Arsalan Shahid Baig; Tuopu Wen; Kun Jiang; Mengmeng Yang; Diange Yang; Li Zhang,,,wdfm2025iccv.txt
+2,2025,paper,Analyzing Closed-Loop Training Techniques for Realistic Traffic Agent Models in Autonomous Highway Driving Simulations,Matthias Bitzer; Reinis Cimurs; Benjamin Coors; Johannes Goth; Sebastian Ziesche; Philipp Geiger; Maximilian Naumann,,,wdfm2025iccv.txt
+2,2025,paper,NuScenes-SpatialQA: A Spatial Understanding and Reasoning Benchmark for Vision-Language Models in Autonomous Driving,Kexin Tian; Jingrui Mao; Yunlong Zhang; Jiwan Jiang; Yang Zhou; Zhengzhong Tu,,,wdfm2025iccv.txt
+2,2025,paper,TinyBEV: Cross-Modal Knowledge Distillation for Efficient Multi-Task Bird's-Eye-View Perception and Planning,Reeshad Khan; John Gauch,,,wdfm2025iccv.txt
+2,2025,paper,SynSHRP2: A Synthetic Multimodal Benchmark for Driving Safety-Critical Events Derived from Real-World Driving Data,Liang Shi; Boyu Jiang; Zhenyuan Yuan; Miguel A. Perez; Feng Guo,,,wdfm2025iccv.txt
+2,2025,paper,VFM-UDA++: Improving Network Architectures and Data Strategies for Unsupervised Domain Adaptive Semantic Segmentation,Brunó Bence Englert; Gijs Dubbelman,,,wdfm2025iccv.txt
+2,2025,session,Organizers,,,,wdfm2025iccv.txt
+2,2025,talk,Organizing committee,Burhan Yaman (organizer); Yunsheng Ma (organizer); Xin Ye (organizer); Can Cui (organizer); Mahmut Yurt (organizer); Selim Engin (organizer); Sungyeon Park (organizer); Deyuan Qu (organizer); Xu Cao (organizer); Wenqian Ye (organizer); Chun-Hao Liu (organizer); Qi Chen (organizer); Yezhou Yang (organizer); Ziran Wang (organizer),Organizers,,wdfm2025iccv.txt
+3,2026,paper,Li-AutoFlow: Autoregressive Flow Matching for Continuous AV Scene Prediction,Harshil Bhatia; Soham Dasgupta,,,wdfm2026.txt
+3,2026,paper,Policy-Guided World Model Planning for Language-Conditioned Visual Navigation,Amirhosein Chahe; Lifeng Zhou,,,wdfm2026.txt
+3,2026,paper,Intelligent Robot Manipulation Requires Self-Directed Learning,Li Chen; Chonghao Sima; Kashyap Chitta; Antonio Loquercio; Ping Luo; Yi Ma; Hongyang Li,,,wdfm2026.txt
+3,2026,paper,Unblocking the Path: VLM-Assisted Robot Navigation in Indoor Environments,Jerry Gambrell; Shuaib Olanrewaju; Minghan Wei,,,wdfm2026.txt
+3,2026,paper,Orion-Lite: Distilling LLM Reasoning into Efficient Vision-Only Driving Models,Jing Gu; Niccolò Cavagnero; Gijs Dubbelman,,,wdfm2026.txt
+3,2026,paper,ICR-Drive: Instruction Counterfactual Robustness for End-to-End Language-Driven Autonomous Driving,Kaiser Hamid; Can Cui; Nade Liang,,,wdfm2026.txt
+3,2026,paper,Remedying the Curse of Autonomous Driving: VLM Driven Training-Free Framework for Efficient Long-Tail Video Detection,Burhaneddin Yaman; Xinyue Wang; Zhaoyin Jia; Min Cai; Thomas Lampo; Jin Sun; Vivasvat Keswani; Danhua Guo,,,wdfm2026.txt

@@ -9,186 +9,196 @@ edition,year,kind,title,people,session,track,programme
 1,2013,paper,Object Tracking by Occlusion Detection via Structured Sparse Learning,Tianzhu Zhang; Bernard Ghanem; Changsheng Xu; Narendra Ahuja,,,cvsports2013.txt
 1,2013,paper,Scale and Rotation Invariant Approach to Tracking Human Body Part Regions in Videos,Yihang Bo; Hao Jiang,,,cvsports2013.txt
 1,2013,paper,Athlete Pose Estimation from Monocular TV Sports Footage,Mykyta Fastovets; Jean-Yves Guillemaut; Adrian Hilton,,,cvsports2013.txt
-2,2017,paper,Automatic Curation of Golf Highlights Using Multimodal Excitement Features,Michele Merler; Dhiraj Joshi; Quoc-Bao Nguyen; Stephen Hammer; John Kent; John R. Smith; Rogério Schmidt Feris,,,cvsports2017.txt
-2,2017,paper,Singlets: Multi-resolution Motion Singularities for Soccer Video Abstraction,Katy Blanc; Diane Lingrand; Frédéric Precioso,,,cvsports2017.txt
-2,2017,paper,Learning to Score Olympic Events,Paritosh Parmar; Brendan Tran Morris,,,cvsports2017.txt
-2,2017,paper,Hockey Action Recognition via Integrated Stacked Hourglass Network,Mehrnaz Fani; Helmut Neher; David A. Clausi; Alexander Wong; John S. Zelek,,,cvsports2017.txt
-2,2017,paper,Extraction and Classification of Diving Clips from Continuous Video Footage,Aiden Nibali; Zhen He; Stuart Morgan; Daniel Greenwood,,,cvsports2017.txt
-2,2017,paper,Accurate and Efficient 3D Human Pose Estimation Algorithm Using Single Depth Images for Pose Analysis in Golf,Soonchan Park; Ju Yong Chang; Hyuk Jeong; Jae-Ho Lee; Jiyoung Park,,,cvsports2017.txt
-2,2017,paper,Athlete Pose Estimation by a Global-Local Network,Jihye Hwang; Sungheon Park; Nojun Kwak,,,cvsports2017.txt
-2,2017,paper,Continuous Video to Simple Signals for Swimming Stroke Detection with Convolutional Neural Networks,Brandon Victor; Zhen He; Stuart Morgan; Dino Miniutti,,,cvsports2017.txt
-2,2017,paper,Application of Computer Vision and Vector Space Model for Tactical Movement Classification in Badminton,Kokum Weeratunga; Anuja T. Dharmaratne; Khoo Boon How,,,cvsports2017.txt
-2,2017,paper,Automatic Tactical Adjustment in Real-Time: Modeling Adversary Formations with Radon-Cumulative Distribution Transform and Canonical Correlation Analysis,Amir M. Rahimi; Soheil Kolouri; Rajan Bhattacharyya,,,cvsports2017.txt
-2,2017,paper,Classification of Puck Possession Events in Ice Hockey,Moumita Roy Tora; Jianhui Chen; James J. Little,,,cvsports2017.txt
-2,2017,paper,Football Action Recognition Using Hierarchical LSTM,Takamasa Tsunoda; Yasuhiro Komori; Masakazu Matsugu; Tatsuya Harada,,,cvsports2017.txt
-2,2017,paper,Ball 3D Trajectory Reconstruction without Preliminary Temporal and Geometrical Camera Calibration,Shogo Miyata; Hideo Saito; Kosuke Takahashi; Dan Mikami; Mariko Isogawa; Hideaki Kimata,,,cvsports2017.txt
-2,2017,paper,Deep Learning for Domain-Specific Action Recognition in Tennis,Silvia Vinyes Mora; William J. Knottenbelt,,,cvsports2017.txt
-2,2017,paper,Court-Based Volleyball Video Summarization Focusing on Rally Scene,Takahiro Itazuri; Tsukasa Fukusato; Shugo Yamaguchi; Shigeo Morishima,,,cvsports2017.txt
-2,2017,paper,Measuring Energy Expenditure in Sports by Thermal Video Analysis,Rikke Gade; Ryan Godsk Larsen; Thomas B. Moeslund,,,cvsports2017.txt
-3,2018,paper,SoccerNet: A Scalable Dataset for Action Spotting in Soccer Videos,Silvio Giancola; Mohieddine Amine; Tarek Dghaily; Bernard Ghanem,,,cvsports2018.txt
-3,2018,paper,Deep Decision Trees for Discriminative Dictionary Learning With Adversarial Multi-Agent Trajectories,Tharindu Fernando; Sridha Sridharan; Clinton Fookes; Simon Denman,,,cvsports2018.txt
-3,2018,paper,Part-Based Player Identification Using Deep Convolutional Representation and Multi-Scale Pooling,Arda Senocak; Tae-Hyun Oh; Junsik Kim; In So Kweon,,,cvsports2018.txt
-3,2018,paper,Fine-Grained Activity Recognition in Baseball Videos,A. J. Piergiovanni; Michael S. Ryoo,,,cvsports2018.txt
-3,2018,paper,Soccer: Who Has the Ball? Generating Visual Analytics and Player Statistics,Rajkumar Theagarajan; Federico Pala; Xiu Zhang; Bir Bhanu,,,cvsports2018.txt
-3,2018,paper,Convolutional Neural Networks Based Ball Detection in Tennis Games,Vito Renò; Nicola Mosca; Roberto Marani; Massimiliano Nitti; Tiziana D'Orazio; Ettore Stella,,,cvsports2018.txt
-3,2018,paper,A Bottom-Up Approach Based on Semantics for the Interpretation of the Main Camera Stream in Soccer Games,Anthony Cioppa; Adrien Deliège; Marc Van Droogenbroeck,,,cvsports2018.txt
-3,2018,paper,Human Pose As Calibration Pattern; 3D Human Pose Estimation With Multiple Unsynchronized and Uncalibrated Cameras,Kosuke Takahashi; Dan Mikami; Mariko Isogawa; Hideaki Kimata,,,cvsports2018.txt
-3,2018,paper,Jersey Number Recognition With Semi-Supervised Spatial Transformer Network,Gen Li; Shikun Xu; Xiang Liu; Lei Li; Changhu Wang,,,cvsports2018.txt
-3,2018,paper,Kinematic Pose Rectification for Performance Analysis and Retrieval in Sports,Dan Zecha; Moritz Einfalt; Christian Eggert; Rainer Lienhart,,,cvsports2018.txt
-3,2018,paper,Automatic Cricket Highlight Generation Using Event-Driven and Excitement-Based Features,Pushkar Shukla; Hemant Sadana; Apaar Bansal; Deepak Verma; Carlos E. L. Elmadjian; Balasubramanian Raman; Matthew Turk,,,cvsports2018.txt
-3,2018,paper,Estimation of Center of Mass for Sports Scene Using Weighted Visual Hull,Tomoya Kaichi; Shohei Mori; Hideo Saito; Kosuke Takahashi; Dan Mikami; Mariko Isogawa; Hideaki Kimata,,,cvsports2018.txt
-3,2018,paper,A Directed Sparse Graphical Model for Multi-Target Tracking,Mohib Ullah; Faouzi Alaya Cheikh,,,cvsports2018.txt
-3,2018,paper,Estimating the Number of Soccer Players Using Simulation-Based Occlusion Handling,Noor ul Huda; Kasper H. Jensen; Rikke Gade; Thomas B. Moeslund,,,cvsports2018.txt
-4,2019,paper,Early Detection of Injuries in MLB Pitchers From Video,A. J. Piergiovanni; Michael S. Ryoo,,,cvsports2019.txt
-4,2019,paper,Fine-Grained Visual Dribbling Style Analysis for Soccer Videos With Augmented Dribble Energy Image,Runze Li; Bir Bhanu,,,cvsports2019.txt
-4,2019,paper,Investigation on Combining 3D Convolution of Image Data and Optical Flow to Generate Temporal Action Proposals,Patrick Schlosser; David Münch; Michael Arens,,,cvsports2019.txt
-4,2019,paper,Pose-Guided R-CNN for Jersey Number Recognition in Sports,Hengyue Liu; Bir Bhanu,,,cvsports2019.txt
-4,2019,paper,Attentive Spatio-Temporal Representation Learning for Diving Classification,Gagan Kanojia; Sudhakar Kumawat; Shanmuganathan Raman,,,cvsports2019.txt
-4,2019,paper,Associative Embedding for Team Discrimination,Maxime Istasse; Julien Moreau; Christophe De Vleeschouwer,,,cvsports2019.txt
-4,2019,paper,Multi-Person 3D Pose Estimation and Tracking in Sports,Lewis Bridgeman; Marco Volino; Jean-Yves Guillemaut; Adrian Hilton,,,cvsports2019.txt
-4,2019,paper,Sports Camera Calibration via Synthetic Data,Jianhui Chen; James J. Little,,,cvsports2019.txt
-4,2019,paper,ARTHuS: Adaptive Real-Time Human Segmentation in Sports Through Online Distillation,Anthony Cioppa; Adrien Deliège; Maxime Istasse; Christophe De Vleeschouwer; Marc Van Droogenbroeck,,,cvsports2019.txt
-4,2019,paper,Generation of Ball Possession Statistics in Soccer Using Minimum-Cost Flow Network,Saikat Sarkar; Amlan Chakrabarti; Dipti Prasad Mukherjee,,,cvsports2019.txt
-4,2019,paper,Refining Joint Locations for Human Pose Tracking in Sports Videos,Dan Zecha; Moritz Einfalt; Rainer Lienhart,,,cvsports2019.txt
-4,2019,paper,Temporal Distance Matrices for Squat Classification,Ryoji Ogata; Edgar Simo-Serra; Satoshi Iizuka; Hiroshi Ishikawa,,,cvsports2019.txt
-4,2019,paper,Temporal Hockey Action Recognition via Pose and Optical Flows,Zixi Cai; Helmut Neher; Kanav Vats; David A. Clausi; John S. Zelek,,,cvsports2019.txt
-4,2019,paper,GolfDB: A Video Database for Golf Swing Sequencing,William J. McNally; Kanav Vats; Tyler Pinto; Chris Dulhanty; John McPhee; Alexander Wong,,,cvsports2019.txt
-5,2020,paper,Utilizing Mask R-CNN for Waterline Detection in Canoe Sprint Video Analysis,Marie-Sophie von Braun; Patrick Frenzel; Christian Käding; Mirco Fuchs,,,cvsports2020.txt
-5,2020,paper,VR Alpine Ski Training Augmentation using Visual Cues of Leading Skier,Erwin Wu; Takayuki Nozawa; Florian Perteneder; Hideki Koike,,,cvsports2020.txt
-5,2020,paper,Multimodal and multiview distillation for real-time player detection on a football field,Anthony Cioppa; Adrien Deliège; Noor ul Huda; Rikke Gade; Marc Van Droogenbroeck; Thomas B. Moeslund,,,cvsports2020.txt
-5,2020,paper,Event detection in coarsely annotated sports videos via parallel multi receptive field 1D convolutions,Kanav Vats; Mehrnaz Fani; Pascale Walters; David A. Clausi; John S. Zelek,,,cvsports2020.txt
-5,2020,paper,TTNet: Real-time temporal and spatial video analysis of table tennis,Roman Voeikov; Nikolay Falaleev; Ruslan Baikulov,,,cvsports2020.txt
-5,2020,paper,Using Player's Body-Orientation to Model Pass Feasibility in Soccer,Adrià Arbués Sangüesa; Adrián Martín; Javier Fernández; Coloma Ballester; Gloria Haro,,,cvsports2020.txt
-5,2020,paper,A Non-invasive Vision Based Approach to Velocity Measurement of Skeleton Training,Murray Evans; Laurie Needham; Steffi L. Colyer; Darren P. Cosker,,,cvsports2020.txt
-5,2020,paper,A System for Acquisition and Modelling of Ice-Hockey Stick Shape Deformation from Player Shot Videos,Kaustubha Mendhurwar; Gaurav Handa; Leixiao Zhu; Sudhir P. Mudur; Etienne Beauchesne; Marc LeVangie; Aiden Hallihan; Abbas Javadtalab; Tiberiu Popa,,,cvsports2020.txt
-5,2020,paper,Decoupling Video and Human Motion: Towards Practical Event Detection in Athlete Recordings,Moritz Einfalt; Rainer Lienhart,,,cvsports2020.txt
-5,2020,paper,As Seen on TV: Automatic Basketball Video Production using Gaussian-based Actionness and Game States Recognition,Julian Quiroga; Henry Carrillo; Edisson Maldonado; John Ruiz; Luis M. Zapata,,,cvsports2020.txt
-5,2020,paper,Improved Soccer Action Spotting using both Audio and Video Streams,Bastien Vanderplaetse; Stéphane Dupont,,,cvsports2020.txt
-5,2020,paper,Group Activity Detection from Trajectory and Video Data in Soccer,Ryan Sanford; Siavash Gorji; Luiz G. Hafemann; Bahareh Pourbabaee; Mehrsan Javan,,,cvsports2020.txt
-5,2020,paper,FALCONS: FAst Learner-grader for CONtorted poses in Sports,Mahdiar Nekoui; Fidel Omar Tito Cruz; Li Cheng,,,cvsports2020.txt
-6,2021,paper,Temporally-Aware Feature Pooling for Action Spotting in Soccer Broadcasts,Silvio Giancola; Bernard Ghanem,,,cvsports2021.txt
-6,2021,paper,Toward Improving the Visual Characterization of Sport Activities With Abstracted Scene Graphs,Amir M. Rahimi; Kevin G. Lee; Amit Agarwal; Hyukseong Kwon; Rajan Bhattacharyya,,,cvsports2021.txt
-6,2021,paper,SoccerNet-v2: A Dataset and Benchmarks for Holistic Understanding of Broadcast Soccer Videos,Adrien Deliège; Anthony Cioppa; Silvio Giancola; Meisam Jamshidi Seikavandi; Jacob V. Dueholm; Kamal Nasrollahi; Bernard Ghanem; Thomas B. Moeslund; Marc Van Droogenbroeck,,,cvsports2021.txt
-6,2021,paper,Detecting and Matching Related Objects With One Proposal Multiple Predictions,Yang Liu; Luiz G. Hafemann; Michael Jamieson; Mehrsan Javan,,,cvsports2021.txt
-6,2021,paper,Contrastive Learning for Sports Video: Unsupervised Player Classification,Maria Koshkina; Hemanth Pidaparthy; James H. Elder,,,cvsports2021.txt
-6,2021,paper,Camera Calibration and Player Localization in SoccerNet-v2 and Investigation of Their Representations for Action Spotting,Anthony Cioppa; Adrien Deliège; Floriane Magera; Silvio Giancola; Olivier Barnich; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2021.txt
-6,2021,paper,DeepDarts: Modeling Keypoints as Objects for Automatic Scorekeeping in Darts Using a Single Camera,William J. McNally; Pascale Walters; Kanav Vats; Alexander Wong; John McPhee,,,cvsports2021.txt
-6,2021,paper,LoL-V2T: Large-Scale Esports Video Description Dataset,Tsunehiko Tanaka; Edgar Simo-Serra,,,cvsports2021.txt
-6,2021,paper,Puck Localization and Multi-Task Event Recognition in Broadcast Hockey Videos,Kanav Vats; Mehrnaz Fani; David A. Clausi; John S. Zelek,,,cvsports2021.txt
-6,2021,paper,Table Tennis Stroke Recognition Using Two-Dimensional Human Pose Estimation,Kaustubh Milind Kulkarni; Sucheth Shenoy,,,cvsports2021.txt
-6,2021,paper,Automatic Play Segmentation of Hockey Videos,Hemanth Pidaparthy; Michael H. Dowling; James H. Elder,,,cvsports2021.txt
-6,2021,paper,Automated Tackle Injury Risk Assessment in Contact-Based Sports - A Rugby Union Example,Zubair Martin; Sharief Hendricks; Amir Patel,,,cvsports2021.txt
-7,2022,paper,Ice hockey player identification via transformers and weakly supervised learning,Kanav Vats; William J. McNally; Pascale Walters; David A. Clausi; John S. Zelek,,,cvsports2022.txt
-7,2022,paper,Efficient tracking of team sport players with few game-specific annotations,Adrien Maglo; Astrid Orcesi; Quoc-Cuong Pham,,,cvsports2022.txt
-7,2022,paper,3D Ball Localization From A Single Calibrated Image,Gabriel Van Zandycke; Christophe De Vleeschouwer,,,cvsports2022.txt
-7,2022,paper,Semi-Supervised Training to Improve Player and Ball Detection in Soccer,Renaud Vandeghen; Anthony Cioppa; Marc Van Droogenbroeck,,,cvsports2022.txt
-7,2022,paper,SoccerNet-Tracking: Multiple Object Tracking Dataset and Benchmark in Soccer Videos,Anthony Cioppa; Silvio Giancola; Adrien Deliège; Le Kang; Xin Zhou; Zhiyu Cheng; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2022.txt
-7,2022,paper,Pass Receiver Prediction in Soccer using Video and Players' Trajectories,Yutaro Honda; Rei Kawakami; Ryota Yoshihashi; Kenta Kato; Takeshi Naemura,,,cvsports2022.txt
-7,2022,paper,MonoTrack: Shuttle trajectory reconstruction from monocular badminton video,Paul Liu; Jui-Hsien Wang,,,cvsports2022.txt
-7,2022,paper,Sports Field Registration via Keypoints-aware Label Condition,Yen-Jui Chu; Jheng-Wei Su; Kai-Wen Hsiao; Chi-Yu Lien; Shu-Ho Fan; Min-Chun Hu; Ruen-Rone Lee; Chih-Yuan Yao; Hung-Kuo Chu,,,cvsports2022.txt
-7,2022,paper,Recognition of Freely Selected Keypoints on Human Limbs,Katja Ludwig; Daniel Kienzle; Rainer Lienhart,,,cvsports2022.txt
-7,2022,paper,Pose Tutor: An Explainable System for Pose Correction in the Wild,Bhat Dittakavi; Divyagna Bavikadi; Sai Vikas Desai; Soumi Chakraborty; Nishant Reddy; Vineeth N. Balasubramanian; Bharathi Callepalli; Ayon Sharma,,,cvsports2022.txt
-7,2022,paper,End-to-End High-Risk Tackle Detection System for Rugby,Naoki Nonaka; Ryo Fujihira; Monami Nishio; Hidetaka Murakami; Takuya Tajima; Mutsuo Yamada; Akira Maeda; Jun Seita,,,cvsports2022.txt
-7,2022,paper,Watch and Act: Dual Interacting Agents for Automatic Generation of Possession Statistics in Soccer,Saikat Sarkar; Dipti Prasad Mukherjee; Amlan Chakrabarti,,,cvsports2022.txt
-7,2022,paper,SoccerTrack: A Dataset and Tracking Algorithm for Soccer with Fish-eye and Drone Videos,Atom Scott; Ikuma Uchida; Masaki Onishi; Yoshinari Kameda; Kazuhiro Fukui; Keisuke Fujii,,,cvsports2022.txt
-7,2022,paper,Interaction Classification with Key Actor Detection in Multi-Person Sports Videos,Farzaneh Askari; Rohit Ramaprasad; James J. Clark; Martin D. Levine,,,cvsports2022.txt
-7,2022,paper,FenceNet: Fine-grained Footwork Recognition in Fencing,Kevin Zhu; Alexander Wong; John McPhee,,,cvsports2022.txt
-8,2023,paper,SoccerNet-Caption: Dense Video Captioning for Soccer Broadcasts Commentaries,Hassan Mkhallati; Anthony Cioppa; Silvio Giancola; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2023.txt
-8,2023,paper,VARS: Video Assistant Referee System for Automated Soccer Decision Making from Multiple Views,Jan Held; Anthony Cioppa; Silvio Giancola; Abdullah Hamdi; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2023.txt
-8,2023,paper,Towards Active Learning for Action Spotting in Association Football Videos,Silvio Giancola; Anthony Cioppa; Julia Georgieva; Johsan Billingham; Andreas Serner; Kerry Peek; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2023.txt
-8,2023,paper,Monocular 3D Human Pose Estimation for Sports Broadcasts using Partial Sports Field Registration,Tobias Baumgartner; Stefanie Klatt,,,cvsports2023.txt
-8,2023,paper,Combining Physics and Deep Learning Models to Simulate the Flight of a Golf Ball,William J. McNally; Jacob Lambeth; Dustin Brekke,,,cvsports2023.txt
-8,2023,paper,A Scale-Invariant Trajectory Simplification Method for Efficient Data Collection in Videos,Yang Liu; Luiz G. Hafemann,,,cvsports2023.txt
-8,2023,paper,NeighborTrack: Single Object Tracking by Bipartite Matching with Neighbor Tracklets and Its Applications to Sports,Yu-Hsi Chen; Chien-Yao Wang; Cheng-Yun Yang; Hung-Shuo Chang; Youn-Long Lin; Yung-Yu Chuang; Hong-Yuan Mark Liao,,,cvsports2023.txt
-8,2023,paper,Human Spine Motion Capture using Perforated Kinesiology Tape,Hendrik Hachmann; Bodo Rosenhahn,,,cvsports2023.txt
-8,2023,paper,SPARTAN: Self-supervised Spatiotemporal Transformers Approach to Group Activity Recognition,Naga Venkata Sai Raviteja Chappa; Pha A. Nguyen; Alexander H. Nelson; Han-Seok Seo; Xin Li; Page Daniel Dobbs; Khoa Luu,,,cvsports2023.txt
-8,2023,paper,One-shot skeleton-based action recognition on strength and conditioning exercises,Michael Deyzel; Rensu P. Theart,,,cvsports2023.txt
-8,2023,paper,"All Keypoints You Need: Detecting Arbitrary Keypoints on the Body of Triple, High, and Long Jump Athletes",Katja Ludwig; Julian Lorenz; Robin Schön; Rainer Lienhart,,,cvsports2023.txt
-8,2023,paper,Visualizing Skiers' Trajectories in Monocular Videos,Matteo Dunnhofer; Luca Sordi; Christian Micheloni,,,cvsports2023.txt
-8,2023,paper,TemPose: a new skeleton-based transformer model designed for fine-grained motion recognition in badminton,Magnus Ibh; Stella Grasshof; Dan Witzner Hansen; Pascal Madeleine,,,cvsports2023.txt
-8,2023,paper,Homography based Player Identification in Live Sports,Yash Pandya; Kaustav Nandy; Shivam Agarwal,,,cvsports2023.txt
-8,2023,paper,SportsPose - A Dynamic 3D sports pose dataset,Christian Keilstrup Ingwersen; Christian Mikkelstrup; Janus Nørtoft Jensen; Morten Rieger Hannemose; Anders Bjorholm Dahl,,,cvsports2023.txt
-8,2023,paper,Self-Supervised Video Interaction Classification using Image Representation of Skeleton Data,Farzaneh Askari; Ruixi Jiang; Zhiwei Li; Jiatong Niu; Yuyan Shi; James J. Clark,,,cvsports2023.txt
-9,2024,paper,FineRehab: A Multi-modality and Multi-task Dataset for Rehabilitation Analysis,Jianwei Li; Jun Xue; Rui Cao; Xiaoxia Du; Siyu Mo; Kehao Ran; Zeyan Zhang,,,cvsports2024.txt
-9,2024,paper,Augmenting Pass Prediction via Imitation Learning in Soccer Simulations,Takeshi Kaneko; Rei Kawakami; Takeshi Naemura; Nakamasa Inoue,,,cvsports2024.txt
-9,2024,paper,Hierarchical NeuroSymbolic Approach for Comprehensive and Explainable Action Quality Assessment,Lauren Okamoto; Paritosh Parmar,,,cvsports2024.txt
-9,2024,paper,AutoSoccerPose: Automated 3D posture Analysis of Soccer Shot Movements,Calvin Yeung; Kenjiro Ide; Keisuke Fujii,,,cvsports2024.txt
-9,2024,paper,Video Interaction Recognition using an Attention Augmented Relational Network and Skeleton Data,Farzaneh Askari; Cyril Yared; Rohit Ramaprasad; Devin Garg; Anjun Hu; James J. Clark,,,cvsports2024.txt
-9,2024,paper,A General Framework for Jersey Number Recognition in Sports Video,Maria Koshkina; James H. Elder,,,cvsports2024.txt
-9,2024,paper,MV-Soccer: Motion-Vector Augmented Instance Segmentation for Soccer Player Tracking,Fahad Majeed; Nauman Ullah Gilal; Khaled A. Al-Thelaya; Yin Yang; Marco Agus; Jens Schneider,,,cvsports2024.txt
-9,2024,paper,Rugby Scene Classification Enhanced by Vision Language Model,Naoki Nonaka; Ryo Fujihira; Toshiki Koshiba; Akira Maeda; Jun Seita,,,cvsports2024.txt
-9,2024,paper,X-VARS: Introducing Explainability in Football Refereeing with Multi-Modal Large Language Models,Jan Held; Hani Itani; Anthony Cioppa; Silvio Giancola; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2024.txt
-9,2024,paper,SoccerNet-Depth: a Scalable Dataset for Monocular Depth Estimation in Sports Videos,Arnaud Leduc; Anthony Cioppa; Silvio Giancola; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2024.txt
-9,2024,paper,SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap,Vladimir Somers; Victor Joos; Anthony Cioppa; Silvio Giancola; Seyed Abolfazl Ghasemzadeh; Floriane Magera; Baptiste Standaert; Amir M. Mansourian; Xin Zhou; Shohreh Kasaei; Bernard Ghanem; Alexandre Alahi; Marc Van Droogenbroeck; Christophe De Vleeschouwer,,,cvsports2024.txt
-9,2024,paper,Multi-Modal Hit Detection and Positional Analysis in Padel Competitions,Robbe Decorte; Martin Paré; Jelle Vanhaeverbeke; Joachim Taelman; Maarten Slembrouck; Steven Verstockt,,,cvsports2024.txt
-9,2024,paper,Pseudo-label based unsupervised fine-tuning of a monocular 3D pose estimation model for sports motions,Tomohiro Suzuki; Ryota Tanaka; Kazuya Takeda; Keisuke Fujii,,,cvsports2024.txt
-9,2024,paper,"No Bells, Just Whistles: Sports Field Registration by Leveraging Geometric Properties",Marc Gutiérrez-Pérez; Antonio Agudo,,,cvsports2024.txt
-9,2024,paper,A Universal Protocol to Benchmark Camera Calibration for Sports,Floriane Magera; Thomas Hoyoux; Olivier Barnich; Marc Van Droogenbroeck,,,cvsports2024.txt
-9,2024,paper,Table tennis ball spin estimation with an event camera,Thomas Gossard; Julian Krismer; Andreas Ziegler; Jonas Tebbe; Andreas Zell,,,cvsports2024.txt
-9,2024,paper,TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos,Atom Scott; Ikuma Uchida; Ning Ding; Rikuhei Umemoto; Rory P. Bunker; Ren Kobayashi; Takeshi Koyama; Masaki Onishi; Yoshinari Kameda; Keisuke Fujii,,,cvsports2024.txt
-9,2024,paper,Event-based Ball Spin Estimation in Sports,Takuya Nakabayashi; Kyota Higa; Masahiro Yamaguchi; Ryo Fujiwara; Hideo Saito,,,cvsports2024.txt
-9,2024,paper,A stroke of genius: Predicting the next move in badminton,Magnus Ibh; Stella Grasshof; Dan Witzner Hansen,,,cvsports2024.txt
-9,2024,paper,Beyond the Premier: Assessing Action Spotting Transfer Capability Across Diverse Domains,Bruno Cabado; Anthony Cioppa; Silvio Giancola; Andrés Villa; Bertha Guijarro-Berdiñas; Emilio J. Padrón; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2024.txt
-9,2024,paper,Medium Scale Benchmark for Cricket Excited Actions Understanding,Altaf Hussain; Noman Khan; Muhammad Munsif; Min Je Kim; Sung Wook Baik,,,cvsports2024.txt
-9,2024,paper,T-DEED: Temporal-Discriminability Enhancer Encoder-Decoder for Precise Event Spotting in Sports Videos,Artur Xarles; Sergio Escalera; Thomas B. Moeslund; Albert Clapés,,,cvsports2024.txt
-9,2024,paper,PitcherNet: Powering the Moneyball Evolution in Baseball Video Analytics,Jerrin Bright; Bavesh Balaji; Yuhao Chen; David A. Clausi; John S. Zelek,,,cvsports2024.txt
-9,2024,paper,ExerAIde: AI-assisted Multimodal Diagnosis for Enhanced Sports Performance and Personalised Rehabilitation,Ahmed Rashid Qazi; Asim Iqbal,,,cvsports2024.txt
-10,2025,paper,TT3D: Table Tennis 3D Reconstruction,Thomas Gossard; Andreas Ziegler; Andreas Zell,,,cvsports2025.txt
-10,2025,paper,Multi-person Physics-based Pose Estimation for Combat Sports,Hossein Feizollah Zadeh Khoiee; David R. Labbé; Thomas Romeas; Jocelyn Faubert; Sheldon Andrews,,,cvsports2025.txt
-10,2025,paper,Towards Ball Spin and Trajectory Analysis in Table Tennis Broadcast Videos via Physically Grounded Synthetic-to-Real Transfer,Daniel Kienzle; Robin Schön; Rainer Lienhart; Shin'ichi Satoh,,,cvsports2025.txt
-10,2025,paper,Efficient 2D to Full 3D Human Pose Uplifting including Joint Rotations,Katja Ludwig; Yuliia Oksymets; Robin Schön; Daniel Kienzle; Rainer Lienhart,,,cvsports2025.txt
-10,2025,paper,VNL-STES: A Benchmark Dataset and Model for Spatiotemporal Event Spotting in Volleyball Analytics,Hoang Quoc Nguyen; Ankhzaya Jamsrandorj; Vanyi Chao; Yin May Oo; Muhammad Amrulloh Robbani; Kyung-Ryoul Mun; Jinwook Kim,,,cvsports2025.txt
-10,2025,paper,Leveraging Anthropometric Measurements to Improve Human Mesh Estimation and Ensure Consistent Body Shapes,Katja Ludwig; Julian Lorenz; Daniel Kienzle; Tuan Bui; Rainer Lienhart,,,cvsports2025.txt
-10,2025,paper,An End-to-End Pipeline for Virtual Banner Replacement in Football Broadcasts,Victor Gaspar; Anthony Cioppa; Jan Held; Silvio Giancola; Marc Braham; Adrien Deliège; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2025.txt
-10,2025,paper,FieldMOT: A Field-Registered Multi-Object Tracking for Sports Videos,Hong-Qi Chen; Chao-Chi Liao; Yuan-Heng Sun; Cheng-Kuan Lin; Yu-Chee Tseng,,,cvsports2025.txt
-10,2025,paper,From Beats to Scores: A Multi-Modal Framework for Comprehensive Figure Skating Assessment,Fengshun Wang; Qiurui Wang; Dan Chen,,,cvsports2025.txt
-10,2025,paper,Two Views Are Better than One: Monocular 3D Pose Estimation with Multiview Consistency,Christian Keilstrup Ingwersen; Rasmus Tirsgaard; Rasmus Nylander; Janus Nørtoft Jensen; Anders Bjorholm Dahl; Morten Rieger Hannemose,,,cvsports2025.txt
-10,2025,paper,Virtual Pose Coach: A Motion-Retargeting Approach for Pose Training,Tzu-Chun Chiu; Ming-Han Lee; Kun-Ru Wu; Yu-Shuen Wang; Yu-Chee Tseng,,,cvsports2025.txt
-10,2025,paper,Jump-Aware: Player Position Rectification and Identification in Dynamic Sports Using Jump Event Spotting,Yin May Oo; Ankhzaya Jamsrandorj; Vanyi Chao; Hoang Quoc Nguyen; Yewon Hwang; Kyung-Ryoul Mun; Jinwook Kim,,,cvsports2025.txt
-10,2025,paper,AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements,Calvin Yeung; Tomohiro Suzuki; Ryota Tanaka; Zhuoer Yin; Keisuke Fujii,,,cvsports2025.txt
-10,2025,paper,Towards fine-grained spatial control for soccer game image generation,Amadou S. Sangare; Adrien Maglo; Baptiste Engel; Mohamed Chaouch,,,cvsports2025.txt
-10,2025,paper,Skor-xG: SKeleton-ORiented Expected Goal Estimation in Soccer,Yizhou Xu; Lars Bretzner; Tiesheng Wang; Atsuto Maki,,,cvsports2025.txt
-10,2025,paper,SoccerNet-v3D: Leveraging Sports Broadcast Replays for 3D Scene Understanding,Marc Gutiérrez-Pérez; Antonio Agudo,,,cvsports2025.txt
-10,2025,paper,CaddieSet: A Golf Swing Dataset with Human Joint Features and Ball Information,Seunghyeon Jung; Seoyoung Hong; Jiwoo Jeong; Seungwon Jeong; Jaerim Choi; Hoki Kim; Woojin Lee,,,cvsports2025.txt
-10,2025,paper,Sport Field Calibration with NeRF-guided Camera Optimization from a Single Image,Liang Fan; Xiaoqian Liu; Malcolm Roberts,,,cvsports2025.txt
-10,2025,paper,GST: Precise 3D Human Body from a Single Image with Gaussian Splatting Transformers,Lorenza Prospero; Abdullah Hamdi; João F. Henriques; Christian Rupprecht,,,cvsports2025.txt
-10,2025,paper,FineCausal: A Causal-Based Framework for Interpretable Fine-Grained Action Quality Assessment,Ruisheng Han; Kanglei Zhou; Amir Atapour-Abarghouei; Xiaohui Liang; Hubert P. H. Shum,,,cvsports2025.txt
-10,2025,paper,From Broadcast to Minimap: Achieving State-of-the-Art SoccerNet Game State Reconstruction,Vladimir Golovkin; Nikolay Nemtsev; Vasyl Shandyba; Oleg Udin; Nikita Kasatkin; Pavel Kononov; Anton Afanasiev; Sergey Ulasen; Andrei Boiarov,,,cvsports2025.txt
-10,2025,paper,No Train Yet Gain: Towards Generic Multi-Object Tracking in Sports and Beyond,Tomasz Stanczyk; Seongro Yoon; François Brémond,,,cvsports2025.txt
-10,2025,paper,Human Mesh Reconstruction of Sports Players with Multiple Dynamic Cameras,Yamato Hokari; Ryosuke Hori; Hideo Saito,,,cvsports2025.txt
-10,2025,paper,Ice Hockey Puck Localization Using Contextual Cues,Liam Salass; Jerrin Bright; Amir Nazemi; Yuhao Chen; John S. Zelek; David A. Clausi,,,cvsports2025.txt
-10,2025,paper,Can Geometry Save Central Views for Sports Field Registration?,Floriane Magera; Thomas Hoyoux; Martin Castin; Olivier Barnich; Anthony Cioppa; Marc Van Droogenbroeck,,,cvsports2025.txt
-10,2025,paper,Action Anticipation from SoccerNet Football Video Broadcasts,Mohamad Dalal; Artur Xarles; Anthony Cioppa; Silvio Giancola; Marc Van Droogenbroeck; Bernard Ghanem; Albert Clapés; Sergio Escalera; Thomas B. Moeslund,,,cvsports2025.txt
-10,2025,paper,Pose-to-Pose: A New Task and Benchmark for Human Pose Transition in Yoga,Bhat Dittakavi; Swarnim Maheshwari; Vineeth N. Balasubramanian,,,cvsports2025.txt
-10,2025,paper,Single-Stage Uncertainty-Aware Jersey Number Recognition in Soccer,Lukasz Grad,,,cvsports2025.txt
-10,2025,paper,Domain Adaptation of VLM for Soccer Video Understanding,Tiancheng Jiang; Henry Wang; Md Sirajus Salekin; Parmida Atighehchian; Shinan Zhang,,,cvsports2025.txt
-10,2025,paper,Where Is The Ball: 3D Ball Trajectory Estimation From 2D Monocular Tracking,Puntawat Ponglertnapakorn; Supasorn Suwajanakorn,,,cvsports2025.txt
-10,2025,paper,Action Valuation in Sports: A Survey,Artur Xarles; Sergio Escalera; Thomas B. Moeslund; Albert Clapés,,,cvsports2025.txt
-10,2025,paper,SportMamba: Adaptive Non-Linear Multi-Object Tracking with State Space Models for Team Sports,Dheeraj Khanna; Jerrin Bright; Yuhao Chen; John S. Zelek,,,cvsports2025.txt
-10,2025,paper,Polar Coordinate-Based 2D Pose Prior with Neural Distance Field,Qi Gan; Sao Mai Nguyen; Eric Fenaux; Stéphan Clémençon; Mounim A. El-Yacoubi,,,cvsports2025.txt
-10,2025,paper,The Way Up: A Dataset for Hold Usage Detection in Sport Climbing,Anna Maschek; David C. Schedl,,,cvsports2025.txt
-10,2025,paper,Towards Unconstrained 2D Pose Estimation of the Human Spine,Muhammad Saif Ullah Khan; Stephan Krauß; Didier Stricker,,,cvsports2025.txt
-11,2026,paper,Towards Athlete Fatigue Assessment from Association Football Videos,Xavier Bou; Nathan Correger; Alexandre Cloots; Cédric Gavage; Silvio Giancola; Cédric Schwartz; François Delvaux; Rudi Cloots; Marc Van Droogenbroeck; Anthony Cioppa,,,cvsports2026.txt
-11,2026,paper,Interpretable Pre-Release Baseball Pitch Type Anticipation from Broadcast 3D Kinematics,Jerrin Bright; Michelle Lu; John S. Zelek,,,cvsports2026.txt
-11,2026,paper,Scalable Injury-Risk Screening in Baseball Pitching From Broadcast Video,Jerrin Bright; Justin Mende; John S. Zelek,,,cvsports2026.txt
-11,2026,paper,BST: Badminton Stroke-type Transformer for Skeleton-based Action Recognition in Racket Sports,Jing-Yuan Chang,,,cvsports2026.txt
-11,2026,paper,Graph-based Association for Multi-View Multiple Player 3D Tracking in Volleyball Videos,Yu-Hsiang Chen; Wei-Ta Chu; Takeo Kanade,,,cvsports2026.txt
-11,2026,paper,BFMD: A Full-Match Badminton Dense Dataset for Dense Shot Captioning,Ning Ding; Keisuke Fujii; Toru Tamaki,,,cvsports2026.txt
-11,2026,paper,LTPI: A Benchmark for Long-term Player Identification from Single-Camera Football Video,Murad Dusov; Vasiliy Chelpanov; Andrey Sakhovskiy; Vadim Linkov; Oleg Durygin; Mikhail Moiseev; Matvey Isupov; Konstantin Mitin; Semen Budennyy,,,cvsports2026.txt
-11,2026,paper,BlurBall: Joint Ball and Motion Blur Estimation for Table Tennis Ball Tracking,Thomas Gossard; Filip Radovic; Andreas Ziegler; Andreas Zell,,,cvsports2026.txt
-11,2026,paper,Physics-Based 3D Ball Trajectory Reconstruction from Monocular Soccer Video: A Multi-Model Benchmark,Lukasz Grad; Krzysztof M Czajkowski; Aliaksandr Varashylau,,,cvsports2026.txt
-11,2026,paper,Beyond Pedestrians: Caption-Guided CLIP Framework for High-Difficulty Video-based Person Re-Identification,Shogo Hamano; Shunya Wakasugi; Tatsuhito Sato; Sayaka Nakamura,,,cvsports2026.txt
-11,2026,paper,SAMIDARE: Advanced Tracking-by-Segmentation for Dense Scenarios,Shozaburo Hirano; Norimichi Ukita,,,cvsports2026.txt
-11,2026,paper,Non-Intrusive Monocular 3D Ball Tracking via Infrared Shadow Geometry for Practical Sports Applications,Hiro Horino; Daishi Kitano; Dan Mikami,,,cvsports2026.txt
-11,2026,paper,CADDIE: Compact Adaptive Detection-Driven Inference for Real-Time Golf Club Pose Estimation,Changsoo Jung; Fan Yang; Nathaniel Blanchard; HonYung Wong,,,cvsports2026.txt
-11,2026,paper,Monte Carlo Pass Search: Using Trajectory Generation for 3D Counterfactual Pass Evaluation in Football,Andrew Kang; Priya Narasimhan,,,cvsports2026.txt
-11,2026,paper,Pixels or Positions? Benchmarking Modalities in Group Activity Recognition,Drishya Karki; Merey Ramazanova; Anthony Cioppa; Silvio Giancola; Bernard Ghanem,,,cvsports2026.txt
-11,2026,paper,SetPieceRAG: Domain-Specific RAG for Knowledge-Intensive Soccer VQA with Large Language Models,Youngseon Kim; Jongmin Lee,,,cvsports2026.txt
-11,2026,paper,Direct Measurement of Human Joint Positions under Clothing using Coaxial RGB-Infrared Imaging,Daishi Kitano; Seiji Matsumura; Naoki Saijo; Makio Kashino; Dan Mikami,,,cvsports2026.txt
-11,2026,paper,Transition-Constrained Sequence Modeling for Fine-Grained Skating Action Recognition,Maria Koshkina; Tanmay Pilla; Amir Nazemi; Yuhao Chen; John S. Zelek; David A. Clausi,,,cvsports2026.txt
-11,2026,paper,Pole-Arina: A Privacy-Preserving Dataset and Benchmark for Static Pole Tricks,Diana Marin; Katharina Scheucher; Peter Kán,,,cvsports2026.txt
-11,2026,paper,3D Reconstruction of American Football Game Situations from Handheld Monocular Video,Kanta Sawafuji; Rintaro Otsubo; Dan Mikami; Hideo Saito,,,cvsports2026.txt
-11,2026,paper,PlayGen-MoG: Framework for Diverse Multi-Agent Play Generation via Mixture-of-Gaussians Trajectory Prediction,Kevin Song,,,cvsports2026.txt
-11,2026,paper,Unified Sports Field Registration with Lens Distortion Modeling,Jonas Theiner; Eric Müller-Budack; Ralph Ewerth,,,cvsports2026.txt
-11,2026,paper,Game Context-Aware 3D Human Mesh Recovery in Ice Hockey,Zhibo Wang; Amir Nazemi; Sirisha Rambhatla; Yuhao Chen; David Clausi,,,cvsports2026.txt
-11,2026,paper,GRAZE: Grounded Refinement and Motion-Aware Zero-Shot Event Localization,Syed Ahsan Masud Zaidi; Lior Shamir; William Hsu; Scott Dietrich; Talha Zaidi,,,cvsports2026.txt
+2,2015,paper,Tennis Player Segmentation for Semantic Behavior Analysis,Vito Renò; Nicola Mosca; Massimiliano Nitti; Tiziana D'Orazio; Donato Campagnoli; Andrea Prati; Ettore Stella,,,cvsports2015.txt
+2,2015,paper,Stroboscopic Image Synthesis of Sports Player from Hand-Held Camera Sequence,Kunihiro Hasegawa; Hideo Saito,,,cvsports2015.txt
+2,2015,paper,Soccer Jersey Number Recognition Using Convolutional Neural Networks,Sebastian Gerke; Karsten Müller; Ralf Schäfer,,,cvsports2015.txt
+2,2015,paper,Tracking When the Camera Looks Away,Khurram Soomro; Salman Khokhar; Mubarak Shah,,,cvsports2015.txt
+2,2015,paper,Attributed Graphs for Tracking Multiple Objects in Structured Sports Videos,Henrique Morimitsu; Roberto M. Cesar; Isabelle Bloch,,,cvsports2015.txt
+2,2015,paper,Understanding Sport Activities from Correspondences of Clustered Trajectories,Francesco Turchini; Lorenzo Seidenari; Alberto Del Bimbo,,,cvsports2015.txt
+2,2015,paper,Audio-Visual Classification of Sports Types,Rikke Gade; Mohamed Abou-Zleikha; Mads Græsbøll Christensen; Thomas B. Moeslund,,,cvsports2015.txt
+2,2015,paper,Injury Mechanism Classification in Soccer Videos,O. V. Ramana Murthy; Roland Goecke,,,cvsports2015.txt
+2,2015,paper,Predicting Ball Ownership in Basketball from a Monocular View Using Only Player Trajectories,Xinyu Wei; Long Sha; Patrick Lucey; Peter Carr; Sridha Sridharan; Iain A. Matthews,,,cvsports2015.txt
+2,2015,paper,Depth Compensation Model for Gaze Estimation in Sport Analysis,Fabricio Batista Narcizo; Dan Witzner Hansen,,,cvsports2015.txt
+3,2017,paper,Automatic Curation of Golf Highlights Using Multimodal Excitement Features,Michele Merler; Dhiraj Joshi; Quoc-Bao Nguyen; Stephen Hammer; John Kent; John R. Smith; Rogério Schmidt Feris,,,cvsports2017.txt
+3,2017,paper,Singlets: Multi-resolution Motion Singularities for Soccer Video Abstraction,Katy Blanc; Diane Lingrand; Frédéric Precioso,,,cvsports2017.txt
+3,2017,paper,Learning to Score Olympic Events,Paritosh Parmar; Brendan Tran Morris,,,cvsports2017.txt
+3,2017,paper,Hockey Action Recognition via Integrated Stacked Hourglass Network,Mehrnaz Fani; Helmut Neher; David A. Clausi; Alexander Wong; John S. Zelek,,,cvsports2017.txt
+3,2017,paper,Extraction and Classification of Diving Clips from Continuous Video Footage,Aiden Nibali; Zhen He; Stuart Morgan; Daniel Greenwood,,,cvsports2017.txt
+3,2017,paper,Accurate and Efficient 3D Human Pose Estimation Algorithm Using Single Depth Images for Pose Analysis in Golf,Soonchan Park; Ju Yong Chang; Hyuk Jeong; Jae-Ho Lee; Jiyoung Park,,,cvsports2017.txt
+3,2017,paper,Athlete Pose Estimation by a Global-Local Network,Jihye Hwang; Sungheon Park; Nojun Kwak,,,cvsports2017.txt
+3,2017,paper,Continuous Video to Simple Signals for Swimming Stroke Detection with Convolutional Neural Networks,Brandon Victor; Zhen He; Stuart Morgan; Dino Miniutti,,,cvsports2017.txt
+3,2017,paper,Application of Computer Vision and Vector Space Model for Tactical Movement Classification in Badminton,Kokum Weeratunga; Anuja T. Dharmaratne; Khoo Boon How,,,cvsports2017.txt
+3,2017,paper,Automatic Tactical Adjustment in Real-Time: Modeling Adversary Formations with Radon-Cumulative Distribution Transform and Canonical Correlation Analysis,Amir M. Rahimi; Soheil Kolouri; Rajan Bhattacharyya,,,cvsports2017.txt
+3,2017,paper,Classification of Puck Possession Events in Ice Hockey,Moumita Roy Tora; Jianhui Chen; James J. Little,,,cvsports2017.txt
+3,2017,paper,Football Action Recognition Using Hierarchical LSTM,Takamasa Tsunoda; Yasuhiro Komori; Masakazu Matsugu; Tatsuya Harada,,,cvsports2017.txt
+3,2017,paper,Ball 3D Trajectory Reconstruction without Preliminary Temporal and Geometrical Camera Calibration,Shogo Miyata; Hideo Saito; Kosuke Takahashi; Dan Mikami; Mariko Isogawa; Hideaki Kimata,,,cvsports2017.txt
+3,2017,paper,Deep Learning for Domain-Specific Action Recognition in Tennis,Silvia Vinyes Mora; William J. Knottenbelt,,,cvsports2017.txt
+3,2017,paper,Court-Based Volleyball Video Summarization Focusing on Rally Scene,Takahiro Itazuri; Tsukasa Fukusato; Shugo Yamaguchi; Shigeo Morishima,,,cvsports2017.txt
+3,2017,paper,Measuring Energy Expenditure in Sports by Thermal Video Analysis,Rikke Gade; Ryan Godsk Larsen; Thomas B. Moeslund,,,cvsports2017.txt
+4,2018,paper,SoccerNet: A Scalable Dataset for Action Spotting in Soccer Videos,Silvio Giancola; Mohieddine Amine; Tarek Dghaily; Bernard Ghanem,,,cvsports2018.txt
+4,2018,paper,Deep Decision Trees for Discriminative Dictionary Learning With Adversarial Multi-Agent Trajectories,Tharindu Fernando; Sridha Sridharan; Clinton Fookes; Simon Denman,,,cvsports2018.txt
+4,2018,paper,Part-Based Player Identification Using Deep Convolutional Representation and Multi-Scale Pooling,Arda Senocak; Tae-Hyun Oh; Junsik Kim; In So Kweon,,,cvsports2018.txt
+4,2018,paper,Fine-Grained Activity Recognition in Baseball Videos,A. J. Piergiovanni; Michael S. Ryoo,,,cvsports2018.txt
+4,2018,paper,Soccer: Who Has the Ball? Generating Visual Analytics and Player Statistics,Rajkumar Theagarajan; Federico Pala; Xiu Zhang; Bir Bhanu,,,cvsports2018.txt
+4,2018,paper,Convolutional Neural Networks Based Ball Detection in Tennis Games,Vito Renò; Nicola Mosca; Roberto Marani; Massimiliano Nitti; Tiziana D'Orazio; Ettore Stella,,,cvsports2018.txt
+4,2018,paper,A Bottom-Up Approach Based on Semantics for the Interpretation of the Main Camera Stream in Soccer Games,Anthony Cioppa; Adrien Deliège; Marc Van Droogenbroeck,,,cvsports2018.txt
+4,2018,paper,Human Pose As Calibration Pattern; 3D Human Pose Estimation With Multiple Unsynchronized and Uncalibrated Cameras,Kosuke Takahashi; Dan Mikami; Mariko Isogawa; Hideaki Kimata,,,cvsports2018.txt
+4,2018,paper,Jersey Number Recognition With Semi-Supervised Spatial Transformer Network,Gen Li; Shikun Xu; Xiang Liu; Lei Li; Changhu Wang,,,cvsports2018.txt
+4,2018,paper,Kinematic Pose Rectification for Performance Analysis and Retrieval in Sports,Dan Zecha; Moritz Einfalt; Christian Eggert; Rainer Lienhart,,,cvsports2018.txt
+4,2018,paper,Automatic Cricket Highlight Generation Using Event-Driven and Excitement-Based Features,Pushkar Shukla; Hemant Sadana; Apaar Bansal; Deepak Verma; Carlos E. L. Elmadjian; Balasubramanian Raman; Matthew Turk,,,cvsports2018.txt
+4,2018,paper,Estimation of Center of Mass for Sports Scene Using Weighted Visual Hull,Tomoya Kaichi; Shohei Mori; Hideo Saito; Kosuke Takahashi; Dan Mikami; Mariko Isogawa; Hideaki Kimata,,,cvsports2018.txt
+4,2018,paper,A Directed Sparse Graphical Model for Multi-Target Tracking,Mohib Ullah; Faouzi Alaya Cheikh,,,cvsports2018.txt
+4,2018,paper,Estimating the Number of Soccer Players Using Simulation-Based Occlusion Handling,Noor ul Huda; Kasper H. Jensen; Rikke Gade; Thomas B. Moeslund,,,cvsports2018.txt
+5,2019,paper,Early Detection of Injuries in MLB Pitchers From Video,A. J. Piergiovanni; Michael S. Ryoo,,,cvsports2019.txt
+5,2019,paper,Fine-Grained Visual Dribbling Style Analysis for Soccer Videos With Augmented Dribble Energy Image,Runze Li; Bir Bhanu,,,cvsports2019.txt
+5,2019,paper,Investigation on Combining 3D Convolution of Image Data and Optical Flow to Generate Temporal Action Proposals,Patrick Schlosser; David Münch; Michael Arens,,,cvsports2019.txt
+5,2019,paper,Pose-Guided R-CNN for Jersey Number Recognition in Sports,Hengyue Liu; Bir Bhanu,,,cvsports2019.txt
+5,2019,paper,Attentive Spatio-Temporal Representation Learning for Diving Classification,Gagan Kanojia; Sudhakar Kumawat; Shanmuganathan Raman,,,cvsports2019.txt
+5,2019,paper,Associative Embedding for Team Discrimination,Maxime Istasse; Julien Moreau; Christophe De Vleeschouwer,,,cvsports2019.txt
+5,2019,paper,Multi-Person 3D Pose Estimation and Tracking in Sports,Lewis Bridgeman; Marco Volino; Jean-Yves Guillemaut; Adrian Hilton,,,cvsports2019.txt
+5,2019,paper,Sports Camera Calibration via Synthetic Data,Jianhui Chen; James J. Little,,,cvsports2019.txt
+5,2019,paper,ARTHuS: Adaptive Real-Time Human Segmentation in Sports Through Online Distillation,Anthony Cioppa; Adrien Deliège; Maxime Istasse; Christophe De Vleeschouwer; Marc Van Droogenbroeck,,,cvsports2019.txt
+5,2019,paper,Generation of Ball Possession Statistics in Soccer Using Minimum-Cost Flow Network,Saikat Sarkar; Amlan Chakrabarti; Dipti Prasad Mukherjee,,,cvsports2019.txt
+5,2019,paper,Refining Joint Locations for Human Pose Tracking in Sports Videos,Dan Zecha; Moritz Einfalt; Rainer Lienhart,,,cvsports2019.txt
+5,2019,paper,Temporal Distance Matrices for Squat Classification,Ryoji Ogata; Edgar Simo-Serra; Satoshi Iizuka; Hiroshi Ishikawa,,,cvsports2019.txt
+5,2019,paper,Temporal Hockey Action Recognition via Pose and Optical Flows,Zixi Cai; Helmut Neher; Kanav Vats; David A. Clausi; John S. Zelek,,,cvsports2019.txt
+5,2019,paper,GolfDB: A Video Database for Golf Swing Sequencing,William J. McNally; Kanav Vats; Tyler Pinto; Chris Dulhanty; John McPhee; Alexander Wong,,,cvsports2019.txt
+6,2020,paper,Utilizing Mask R-CNN for Waterline Detection in Canoe Sprint Video Analysis,Marie-Sophie von Braun; Patrick Frenzel; Christian Käding; Mirco Fuchs,,,cvsports2020.txt
+6,2020,paper,VR Alpine Ski Training Augmentation using Visual Cues of Leading Skier,Erwin Wu; Takayuki Nozawa; Florian Perteneder; Hideki Koike,,,cvsports2020.txt
+6,2020,paper,Multimodal and multiview distillation for real-time player detection on a football field,Anthony Cioppa; Adrien Deliège; Noor ul Huda; Rikke Gade; Marc Van Droogenbroeck; Thomas B. Moeslund,,,cvsports2020.txt
+6,2020,paper,Event detection in coarsely annotated sports videos via parallel multi receptive field 1D convolutions,Kanav Vats; Mehrnaz Fani; Pascale Walters; David A. Clausi; John S. Zelek,,,cvsports2020.txt
+6,2020,paper,TTNet: Real-time temporal and spatial video analysis of table tennis,Roman Voeikov; Nikolay Falaleev; Ruslan Baikulov,,,cvsports2020.txt
+6,2020,paper,Using Player's Body-Orientation to Model Pass Feasibility in Soccer,Adrià Arbués Sangüesa; Adrián Martín; Javier Fernández; Coloma Ballester; Gloria Haro,,,cvsports2020.txt
+6,2020,paper,A Non-invasive Vision Based Approach to Velocity Measurement of Skeleton Training,Murray Evans; Laurie Needham; Steffi L. Colyer; Darren P. Cosker,,,cvsports2020.txt
+6,2020,paper,A System for Acquisition and Modelling of Ice-Hockey Stick Shape Deformation from Player Shot Videos,Kaustubha Mendhurwar; Gaurav Handa; Leixiao Zhu; Sudhir P. Mudur; Etienne Beauchesne; Marc LeVangie; Aiden Hallihan; Abbas Javadtalab; Tiberiu Popa,,,cvsports2020.txt
+6,2020,paper,Decoupling Video and Human Motion: Towards Practical Event Detection in Athlete Recordings,Moritz Einfalt; Rainer Lienhart,,,cvsports2020.txt
+6,2020,paper,As Seen on TV: Automatic Basketball Video Production using Gaussian-based Actionness and Game States Recognition,Julian Quiroga; Henry Carrillo; Edisson Maldonado; John Ruiz; Luis M. Zapata,,,cvsports2020.txt
+6,2020,paper,Improved Soccer Action Spotting using both Audio and Video Streams,Bastien Vanderplaetse; Stéphane Dupont,,,cvsports2020.txt
+6,2020,paper,Group Activity Detection from Trajectory and Video Data in Soccer,Ryan Sanford; Siavash Gorji; Luiz G. Hafemann; Bahareh Pourbabaee; Mehrsan Javan,,,cvsports2020.txt
+6,2020,paper,FALCONS: FAst Learner-grader for CONtorted poses in Sports,Mahdiar Nekoui; Fidel Omar Tito Cruz; Li Cheng,,,cvsports2020.txt
+7,2021,paper,Temporally-Aware Feature Pooling for Action Spotting in Soccer Broadcasts,Silvio Giancola; Bernard Ghanem,,,cvsports2021.txt
+7,2021,paper,Toward Improving the Visual Characterization of Sport Activities With Abstracted Scene Graphs,Amir M. Rahimi; Kevin G. Lee; Amit Agarwal; Hyukseong Kwon; Rajan Bhattacharyya,,,cvsports2021.txt
+7,2021,paper,SoccerNet-v2: A Dataset and Benchmarks for Holistic Understanding of Broadcast Soccer Videos,Adrien Deliège; Anthony Cioppa; Silvio Giancola; Meisam Jamshidi Seikavandi; Jacob V. Dueholm; Kamal Nasrollahi; Bernard Ghanem; Thomas B. Moeslund; Marc Van Droogenbroeck,,,cvsports2021.txt
+7,2021,paper,Detecting and Matching Related Objects With One Proposal Multiple Predictions,Yang Liu; Luiz G. Hafemann; Michael Jamieson; Mehrsan Javan,,,cvsports2021.txt
+7,2021,paper,Contrastive Learning for Sports Video: Unsupervised Player Classification,Maria Koshkina; Hemanth Pidaparthy; James H. Elder,,,cvsports2021.txt
+7,2021,paper,Camera Calibration and Player Localization in SoccerNet-v2 and Investigation of Their Representations for Action Spotting,Anthony Cioppa; Adrien Deliège; Floriane Magera; Silvio Giancola; Olivier Barnich; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2021.txt
+7,2021,paper,DeepDarts: Modeling Keypoints as Objects for Automatic Scorekeeping in Darts Using a Single Camera,William J. McNally; Pascale Walters; Kanav Vats; Alexander Wong; John McPhee,,,cvsports2021.txt
+7,2021,paper,LoL-V2T: Large-Scale Esports Video Description Dataset,Tsunehiko Tanaka; Edgar Simo-Serra,,,cvsports2021.txt
+7,2021,paper,Puck Localization and Multi-Task Event Recognition in Broadcast Hockey Videos,Kanav Vats; Mehrnaz Fani; David A. Clausi; John S. Zelek,,,cvsports2021.txt
+7,2021,paper,Table Tennis Stroke Recognition Using Two-Dimensional Human Pose Estimation,Kaustubh Milind Kulkarni; Sucheth Shenoy,,,cvsports2021.txt
+7,2021,paper,Automatic Play Segmentation of Hockey Videos,Hemanth Pidaparthy; Michael H. Dowling; James H. Elder,,,cvsports2021.txt
+7,2021,paper,Automated Tackle Injury Risk Assessment in Contact-Based Sports - A Rugby Union Example,Zubair Martin; Sharief Hendricks; Amir Patel,,,cvsports2021.txt
+8,2022,paper,Ice hockey player identification via transformers and weakly supervised learning,Kanav Vats; William J. McNally; Pascale Walters; David A. Clausi; John S. Zelek,,,cvsports2022.txt
+8,2022,paper,Efficient tracking of team sport players with few game-specific annotations,Adrien Maglo; Astrid Orcesi; Quoc-Cuong Pham,,,cvsports2022.txt
+8,2022,paper,3D Ball Localization From A Single Calibrated Image,Gabriel Van Zandycke; Christophe De Vleeschouwer,,,cvsports2022.txt
+8,2022,paper,Semi-Supervised Training to Improve Player and Ball Detection in Soccer,Renaud Vandeghen; Anthony Cioppa; Marc Van Droogenbroeck,,,cvsports2022.txt
+8,2022,paper,SoccerNet-Tracking: Multiple Object Tracking Dataset and Benchmark in Soccer Videos,Anthony Cioppa; Silvio Giancola; Adrien Deliège; Le Kang; Xin Zhou; Zhiyu Cheng; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2022.txt
+8,2022,paper,Pass Receiver Prediction in Soccer using Video and Players' Trajectories,Yutaro Honda; Rei Kawakami; Ryota Yoshihashi; Kenta Kato; Takeshi Naemura,,,cvsports2022.txt
+8,2022,paper,MonoTrack: Shuttle trajectory reconstruction from monocular badminton video,Paul Liu; Jui-Hsien Wang,,,cvsports2022.txt
+8,2022,paper,Sports Field Registration via Keypoints-aware Label Condition,Yen-Jui Chu; Jheng-Wei Su; Kai-Wen Hsiao; Chi-Yu Lien; Shu-Ho Fan; Min-Chun Hu; Ruen-Rone Lee; Chih-Yuan Yao; Hung-Kuo Chu,,,cvsports2022.txt
+8,2022,paper,Recognition of Freely Selected Keypoints on Human Limbs,Katja Ludwig; Daniel Kienzle; Rainer Lienhart,,,cvsports2022.txt
+8,2022,paper,Pose Tutor: An Explainable System for Pose Correction in the Wild,Bhat Dittakavi; Divyagna Bavikadi; Sai Vikas Desai; Soumi Chakraborty; Nishant Reddy; Vineeth N. Balasubramanian; Bharathi Callepalli; Ayon Sharma,,,cvsports2022.txt
+8,2022,paper,End-to-End High-Risk Tackle Detection System for Rugby,Naoki Nonaka; Ryo Fujihira; Monami Nishio; Hidetaka Murakami; Takuya Tajima; Mutsuo Yamada; Akira Maeda; Jun Seita,,,cvsports2022.txt
+8,2022,paper,Watch and Act: Dual Interacting Agents for Automatic Generation of Possession Statistics in Soccer,Saikat Sarkar; Dipti Prasad Mukherjee; Amlan Chakrabarti,,,cvsports2022.txt
+8,2022,paper,SoccerTrack: A Dataset and Tracking Algorithm for Soccer with Fish-eye and Drone Videos,Atom Scott; Ikuma Uchida; Masaki Onishi; Yoshinari Kameda; Kazuhiro Fukui; Keisuke Fujii,,,cvsports2022.txt
+8,2022,paper,Interaction Classification with Key Actor Detection in Multi-Person Sports Videos,Farzaneh Askari; Rohit Ramaprasad; James J. Clark; Martin D. Levine,,,cvsports2022.txt
+8,2022,paper,FenceNet: Fine-grained Footwork Recognition in Fencing,Kevin Zhu; Alexander Wong; John McPhee,,,cvsports2022.txt
+9,2023,paper,SoccerNet-Caption: Dense Video Captioning for Soccer Broadcasts Commentaries,Hassan Mkhallati; Anthony Cioppa; Silvio Giancola; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2023.txt
+9,2023,paper,VARS: Video Assistant Referee System for Automated Soccer Decision Making from Multiple Views,Jan Held; Anthony Cioppa; Silvio Giancola; Abdullah Hamdi; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2023.txt
+9,2023,paper,Towards Active Learning for Action Spotting in Association Football Videos,Silvio Giancola; Anthony Cioppa; Julia Georgieva; Johsan Billingham; Andreas Serner; Kerry Peek; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2023.txt
+9,2023,paper,Monocular 3D Human Pose Estimation for Sports Broadcasts using Partial Sports Field Registration,Tobias Baumgartner; Stefanie Klatt,,,cvsports2023.txt
+9,2023,paper,Combining Physics and Deep Learning Models to Simulate the Flight of a Golf Ball,William J. McNally; Jacob Lambeth; Dustin Brekke,,,cvsports2023.txt
+9,2023,paper,A Scale-Invariant Trajectory Simplification Method for Efficient Data Collection in Videos,Yang Liu; Luiz G. Hafemann,,,cvsports2023.txt
+9,2023,paper,NeighborTrack: Single Object Tracking by Bipartite Matching with Neighbor Tracklets and Its Applications to Sports,Yu-Hsi Chen; Chien-Yao Wang; Cheng-Yun Yang; Hung-Shuo Chang; Youn-Long Lin; Yung-Yu Chuang; Hong-Yuan Mark Liao,,,cvsports2023.txt
+9,2023,paper,Human Spine Motion Capture using Perforated Kinesiology Tape,Hendrik Hachmann; Bodo Rosenhahn,,,cvsports2023.txt
+9,2023,paper,SPARTAN: Self-supervised Spatiotemporal Transformers Approach to Group Activity Recognition,Naga Venkata Sai Raviteja Chappa; Pha A. Nguyen; Alexander H. Nelson; Han-Seok Seo; Xin Li; Page Daniel Dobbs; Khoa Luu,,,cvsports2023.txt
+9,2023,paper,One-shot skeleton-based action recognition on strength and conditioning exercises,Michael Deyzel; Rensu P. Theart,,,cvsports2023.txt
+9,2023,paper,"All Keypoints You Need: Detecting Arbitrary Keypoints on the Body of Triple, High, and Long Jump Athletes",Katja Ludwig; Julian Lorenz; Robin Schön; Rainer Lienhart,,,cvsports2023.txt
+9,2023,paper,Visualizing Skiers' Trajectories in Monocular Videos,Matteo Dunnhofer; Luca Sordi; Christian Micheloni,,,cvsports2023.txt
+9,2023,paper,TemPose: a new skeleton-based transformer model designed for fine-grained motion recognition in badminton,Magnus Ibh; Stella Grasshof; Dan Witzner Hansen; Pascal Madeleine,,,cvsports2023.txt
+9,2023,paper,Homography based Player Identification in Live Sports,Yash Pandya; Kaustav Nandy; Shivam Agarwal,,,cvsports2023.txt
+9,2023,paper,SportsPose - A Dynamic 3D sports pose dataset,Christian Keilstrup Ingwersen; Christian Mikkelstrup; Janus Nørtoft Jensen; Morten Rieger Hannemose; Anders Bjorholm Dahl,,,cvsports2023.txt
+9,2023,paper,Self-Supervised Video Interaction Classification using Image Representation of Skeleton Data,Farzaneh Askari; Ruixi Jiang; Zhiwei Li; Jiatong Niu; Yuyan Shi; James J. Clark,,,cvsports2023.txt
+10,2024,paper,FineRehab: A Multi-modality and Multi-task Dataset for Rehabilitation Analysis,Jianwei Li; Jun Xue; Rui Cao; Xiaoxia Du; Siyu Mo; Kehao Ran; Zeyan Zhang,,,cvsports2024.txt
+10,2024,paper,Augmenting Pass Prediction via Imitation Learning in Soccer Simulations,Takeshi Kaneko; Rei Kawakami; Takeshi Naemura; Nakamasa Inoue,,,cvsports2024.txt
+10,2024,paper,Hierarchical NeuroSymbolic Approach for Comprehensive and Explainable Action Quality Assessment,Lauren Okamoto; Paritosh Parmar,,,cvsports2024.txt
+10,2024,paper,AutoSoccerPose: Automated 3D posture Analysis of Soccer Shot Movements,Calvin Yeung; Kenjiro Ide; Keisuke Fujii,,,cvsports2024.txt
+10,2024,paper,Video Interaction Recognition using an Attention Augmented Relational Network and Skeleton Data,Farzaneh Askari; Cyril Yared; Rohit Ramaprasad; Devin Garg; Anjun Hu; James J. Clark,,,cvsports2024.txt
+10,2024,paper,A General Framework for Jersey Number Recognition in Sports Video,Maria Koshkina; James H. Elder,,,cvsports2024.txt
+10,2024,paper,MV-Soccer: Motion-Vector Augmented Instance Segmentation for Soccer Player Tracking,Fahad Majeed; Nauman Ullah Gilal; Khaled A. Al-Thelaya; Yin Yang; Marco Agus; Jens Schneider,,,cvsports2024.txt
+10,2024,paper,Rugby Scene Classification Enhanced by Vision Language Model,Naoki Nonaka; Ryo Fujihira; Toshiki Koshiba; Akira Maeda; Jun Seita,,,cvsports2024.txt
+10,2024,paper,X-VARS: Introducing Explainability in Football Refereeing with Multi-Modal Large Language Models,Jan Held; Hani Itani; Anthony Cioppa; Silvio Giancola; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2024.txt
+10,2024,paper,SoccerNet-Depth: a Scalable Dataset for Monocular Depth Estimation in Sports Videos,Arnaud Leduc; Anthony Cioppa; Silvio Giancola; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2024.txt
+10,2024,paper,SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap,Vladimir Somers; Victor Joos; Anthony Cioppa; Silvio Giancola; Seyed Abolfazl Ghasemzadeh; Floriane Magera; Baptiste Standaert; Amir M. Mansourian; Xin Zhou; Shohreh Kasaei; Bernard Ghanem; Alexandre Alahi; Marc Van Droogenbroeck; Christophe De Vleeschouwer,,,cvsports2024.txt
+10,2024,paper,Multi-Modal Hit Detection and Positional Analysis in Padel Competitions,Robbe Decorte; Martin Paré; Jelle Vanhaeverbeke; Joachim Taelman; Maarten Slembrouck; Steven Verstockt,,,cvsports2024.txt
+10,2024,paper,Pseudo-label based unsupervised fine-tuning of a monocular 3D pose estimation model for sports motions,Tomohiro Suzuki; Ryota Tanaka; Kazuya Takeda; Keisuke Fujii,,,cvsports2024.txt
+10,2024,paper,"No Bells, Just Whistles: Sports Field Registration by Leveraging Geometric Properties",Marc Gutiérrez-Pérez; Antonio Agudo,,,cvsports2024.txt
+10,2024,paper,A Universal Protocol to Benchmark Camera Calibration for Sports,Floriane Magera; Thomas Hoyoux; Olivier Barnich; Marc Van Droogenbroeck,,,cvsports2024.txt
+10,2024,paper,Table tennis ball spin estimation with an event camera,Thomas Gossard; Julian Krismer; Andreas Ziegler; Jonas Tebbe; Andreas Zell,,,cvsports2024.txt
+10,2024,paper,TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos,Atom Scott; Ikuma Uchida; Ning Ding; Rikuhei Umemoto; Rory P. Bunker; Ren Kobayashi; Takeshi Koyama; Masaki Onishi; Yoshinari Kameda; Keisuke Fujii,,,cvsports2024.txt
+10,2024,paper,Event-based Ball Spin Estimation in Sports,Takuya Nakabayashi; Kyota Higa; Masahiro Yamaguchi; Ryo Fujiwara; Hideo Saito,,,cvsports2024.txt
+10,2024,paper,A stroke of genius: Predicting the next move in badminton,Magnus Ibh; Stella Grasshof; Dan Witzner Hansen,,,cvsports2024.txt
+10,2024,paper,Beyond the Premier: Assessing Action Spotting Transfer Capability Across Diverse Domains,Bruno Cabado; Anthony Cioppa; Silvio Giancola; Andrés Villa; Bertha Guijarro-Berdiñas; Emilio J. Padrón; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2024.txt
+10,2024,paper,Medium Scale Benchmark for Cricket Excited Actions Understanding,Altaf Hussain; Noman Khan; Muhammad Munsif; Min Je Kim; Sung Wook Baik,,,cvsports2024.txt
+10,2024,paper,T-DEED: Temporal-Discriminability Enhancer Encoder-Decoder for Precise Event Spotting in Sports Videos,Artur Xarles; Sergio Escalera; Thomas B. Moeslund; Albert Clapés,,,cvsports2024.txt
+10,2024,paper,PitcherNet: Powering the Moneyball Evolution in Baseball Video Analytics,Jerrin Bright; Bavesh Balaji; Yuhao Chen; David A. Clausi; John S. Zelek,,,cvsports2024.txt
+10,2024,paper,ExerAIde: AI-assisted Multimodal Diagnosis for Enhanced Sports Performance and Personalised Rehabilitation,Ahmed Rashid Qazi; Asim Iqbal,,,cvsports2024.txt
+11,2025,paper,TT3D: Table Tennis 3D Reconstruction,Thomas Gossard; Andreas Ziegler; Andreas Zell,,,cvsports2025.txt
+11,2025,paper,Multi-person Physics-based Pose Estimation for Combat Sports,Hossein Feizollah Zadeh Khoiee; David R. Labbé; Thomas Romeas; Jocelyn Faubert; Sheldon Andrews,,,cvsports2025.txt
+11,2025,paper,Towards Ball Spin and Trajectory Analysis in Table Tennis Broadcast Videos via Physically Grounded Synthetic-to-Real Transfer,Daniel Kienzle; Robin Schön; Rainer Lienhart; Shin'ichi Satoh,,,cvsports2025.txt
+11,2025,paper,Efficient 2D to Full 3D Human Pose Uplifting including Joint Rotations,Katja Ludwig; Yuliia Oksymets; Robin Schön; Daniel Kienzle; Rainer Lienhart,,,cvsports2025.txt
+11,2025,paper,VNL-STES: A Benchmark Dataset and Model for Spatiotemporal Event Spotting in Volleyball Analytics,Hoang Quoc Nguyen; Ankhzaya Jamsrandorj; Vanyi Chao; Yin May Oo; Muhammad Amrulloh Robbani; Kyung-Ryoul Mun; Jinwook Kim,,,cvsports2025.txt
+11,2025,paper,Leveraging Anthropometric Measurements to Improve Human Mesh Estimation and Ensure Consistent Body Shapes,Katja Ludwig; Julian Lorenz; Daniel Kienzle; Tuan Bui; Rainer Lienhart,,,cvsports2025.txt
+11,2025,paper,An End-to-End Pipeline for Virtual Banner Replacement in Football Broadcasts,Victor Gaspar; Anthony Cioppa; Jan Held; Silvio Giancola; Marc Braham; Adrien Deliège; Bernard Ghanem; Marc Van Droogenbroeck,,,cvsports2025.txt
+11,2025,paper,FieldMOT: A Field-Registered Multi-Object Tracking for Sports Videos,Hong-Qi Chen; Chao-Chi Liao; Yuan-Heng Sun; Cheng-Kuan Lin; Yu-Chee Tseng,,,cvsports2025.txt
+11,2025,paper,From Beats to Scores: A Multi-Modal Framework for Comprehensive Figure Skating Assessment,Fengshun Wang; Qiurui Wang; Dan Chen,,,cvsports2025.txt
+11,2025,paper,Two Views Are Better than One: Monocular 3D Pose Estimation with Multiview Consistency,Christian Keilstrup Ingwersen; Rasmus Tirsgaard; Rasmus Nylander; Janus Nørtoft Jensen; Anders Bjorholm Dahl; Morten Rieger Hannemose,,,cvsports2025.txt
+11,2025,paper,Virtual Pose Coach: A Motion-Retargeting Approach for Pose Training,Tzu-Chun Chiu; Ming-Han Lee; Kun-Ru Wu; Yu-Shuen Wang; Yu-Chee Tseng,,,cvsports2025.txt
+11,2025,paper,Jump-Aware: Player Position Rectification and Identification in Dynamic Sports Using Jump Event Spotting,Yin May Oo; Ankhzaya Jamsrandorj; Vanyi Chao; Hoang Quoc Nguyen; Yewon Hwang; Kyung-Ryoul Mun; Jinwook Kim,,,cvsports2025.txt
+11,2025,paper,AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements,Calvin Yeung; Tomohiro Suzuki; Ryota Tanaka; Zhuoer Yin; Keisuke Fujii,,,cvsports2025.txt
+11,2025,paper,Towards fine-grained spatial control for soccer game image generation,Amadou S. Sangare; Adrien Maglo; Baptiste Engel; Mohamed Chaouch,,,cvsports2025.txt
+11,2025,paper,Skor-xG: SKeleton-ORiented Expected Goal Estimation in Soccer,Yizhou Xu; Lars Bretzner; Tiesheng Wang; Atsuto Maki,,,cvsports2025.txt
+11,2025,paper,SoccerNet-v3D: Leveraging Sports Broadcast Replays for 3D Scene Understanding,Marc Gutiérrez-Pérez; Antonio Agudo,,,cvsports2025.txt
+11,2025,paper,CaddieSet: A Golf Swing Dataset with Human Joint Features and Ball Information,Seunghyeon Jung; Seoyoung Hong; Jiwoo Jeong; Seungwon Jeong; Jaerim Choi; Hoki Kim; Woojin Lee,,,cvsports2025.txt
+11,2025,paper,Sport Field Calibration with NeRF-guided Camera Optimization from a Single Image,Liang Fan; Xiaoqian Liu; Malcolm Roberts,,,cvsports2025.txt
+11,2025,paper,GST: Precise 3D Human Body from a Single Image with Gaussian Splatting Transformers,Lorenza Prospero; Abdullah Hamdi; João F. Henriques; Christian Rupprecht,,,cvsports2025.txt
+11,2025,paper,FineCausal: A Causal-Based Framework for Interpretable Fine-Grained Action Quality Assessment,Ruisheng Han; Kanglei Zhou; Amir Atapour-Abarghouei; Xiaohui Liang; Hubert P. H. Shum,,,cvsports2025.txt
+11,2025,paper,From Broadcast to Minimap: Achieving State-of-the-Art SoccerNet Game State Reconstruction,Vladimir Golovkin; Nikolay Nemtsev; Vasyl Shandyba; Oleg Udin; Nikita Kasatkin; Pavel Kononov; Anton Afanasiev; Sergey Ulasen; Andrei Boiarov,,,cvsports2025.txt
+11,2025,paper,No Train Yet Gain: Towards Generic Multi-Object Tracking in Sports and Beyond,Tomasz Stanczyk; Seongro Yoon; François Brémond,,,cvsports2025.txt
+11,2025,paper,Human Mesh Reconstruction of Sports Players with Multiple Dynamic Cameras,Yamato Hokari; Ryosuke Hori; Hideo Saito,,,cvsports2025.txt
+11,2025,paper,Ice Hockey Puck Localization Using Contextual Cues,Liam Salass; Jerrin Bright; Amir Nazemi; Yuhao Chen; John S. Zelek; David A. Clausi,,,cvsports2025.txt
+11,2025,paper,Can Geometry Save Central Views for Sports Field Registration?,Floriane Magera; Thomas Hoyoux; Martin Castin; Olivier Barnich; Anthony Cioppa; Marc Van Droogenbroeck,,,cvsports2025.txt
+11,2025,paper,Action Anticipation from SoccerNet Football Video Broadcasts,Mohamad Dalal; Artur Xarles; Anthony Cioppa; Silvio Giancola; Marc Van Droogenbroeck; Bernard Ghanem; Albert Clapés; Sergio Escalera; Thomas B. Moeslund,,,cvsports2025.txt
+11,2025,paper,Pose-to-Pose: A New Task and Benchmark for Human Pose Transition in Yoga,Bhat Dittakavi; Swarnim Maheshwari; Vineeth N. Balasubramanian,,,cvsports2025.txt
+11,2025,paper,Single-Stage Uncertainty-Aware Jersey Number Recognition in Soccer,Lukasz Grad,,,cvsports2025.txt
+11,2025,paper,Domain Adaptation of VLM for Soccer Video Understanding,Tiancheng Jiang; Henry Wang; Md Sirajus Salekin; Parmida Atighehchian; Shinan Zhang,,,cvsports2025.txt
+11,2025,paper,Where Is The Ball: 3D Ball Trajectory Estimation From 2D Monocular Tracking,Puntawat Ponglertnapakorn; Supasorn Suwajanakorn,,,cvsports2025.txt
+11,2025,paper,Action Valuation in Sports: A Survey,Artur Xarles; Sergio Escalera; Thomas B. Moeslund; Albert Clapés,,,cvsports2025.txt
+11,2025,paper,SportMamba: Adaptive Non-Linear Multi-Object Tracking with State Space Models for Team Sports,Dheeraj Khanna; Jerrin Bright; Yuhao Chen; John S. Zelek,,,cvsports2025.txt
+11,2025,paper,Polar Coordinate-Based 2D Pose Prior with Neural Distance Field,Qi Gan; Sao Mai Nguyen; Eric Fenaux; Stéphan Clémençon; Mounim A. El-Yacoubi,,,cvsports2025.txt
+11,2025,paper,The Way Up: A Dataset for Hold Usage Detection in Sport Climbing,Anna Maschek; David C. Schedl,,,cvsports2025.txt
+11,2025,paper,Towards Unconstrained 2D Pose Estimation of the Human Spine,Muhammad Saif Ullah Khan; Stephan Krauß; Didier Stricker,,,cvsports2025.txt
+12,2026,paper,Towards Athlete Fatigue Assessment from Association Football Videos,Xavier Bou; Nathan Correger; Alexandre Cloots; Cédric Gavage; Silvio Giancola; Cédric Schwartz; François Delvaux; Rudi Cloots; Marc Van Droogenbroeck; Anthony Cioppa,,,cvsports2026.txt
+12,2026,paper,Interpretable Pre-Release Baseball Pitch Type Anticipation from Broadcast 3D Kinematics,Jerrin Bright; Michelle Lu; John S. Zelek,,,cvsports2026.txt
+12,2026,paper,Scalable Injury-Risk Screening in Baseball Pitching From Broadcast Video,Jerrin Bright; Justin Mende; John S. Zelek,,,cvsports2026.txt
+12,2026,paper,BST: Badminton Stroke-type Transformer for Skeleton-based Action Recognition in Racket Sports,Jing-Yuan Chang,,,cvsports2026.txt
+12,2026,paper,Graph-based Association for Multi-View Multiple Player 3D Tracking in Volleyball Videos,Yu-Hsiang Chen; Wei-Ta Chu; Takeo Kanade,,,cvsports2026.txt
+12,2026,paper,BFMD: A Full-Match Badminton Dense Dataset for Dense Shot Captioning,Ning Ding; Keisuke Fujii; Toru Tamaki,,,cvsports2026.txt
+12,2026,paper,LTPI: A Benchmark for Long-term Player Identification from Single-Camera Football Video,Murad Dusov; Vasiliy Chelpanov; Andrey Sakhovskiy; Vadim Linkov; Oleg Durygin; Mikhail Moiseev; Matvey Isupov; Konstantin Mitin; Semen Budennyy,,,cvsports2026.txt
+12,2026,paper,BlurBall: Joint Ball and Motion Blur Estimation for Table Tennis Ball Tracking,Thomas Gossard; Filip Radovic; Andreas Ziegler; Andreas Zell,,,cvsports2026.txt
+12,2026,paper,Physics-Based 3D Ball Trajectory Reconstruction from Monocular Soccer Video: A Multi-Model Benchmark,Lukasz Grad; Krzysztof M Czajkowski; Aliaksandr Varashylau,,,cvsports2026.txt
+12,2026,paper,Beyond Pedestrians: Caption-Guided CLIP Framework for High-Difficulty Video-based Person Re-Identification,Shogo Hamano; Shunya Wakasugi; Tatsuhito Sato; Sayaka Nakamura,,,cvsports2026.txt
+12,2026,paper,SAMIDARE: Advanced Tracking-by-Segmentation for Dense Scenarios,Shozaburo Hirano; Norimichi Ukita,,,cvsports2026.txt
+12,2026,paper,Non-Intrusive Monocular 3D Ball Tracking via Infrared Shadow Geometry for Practical Sports Applications,Hiro Horino; Daishi Kitano; Dan Mikami,,,cvsports2026.txt
+12,2026,paper,CADDIE: Compact Adaptive Detection-Driven Inference for Real-Time Golf Club Pose Estimation,Changsoo Jung; Fan Yang; Nathaniel Blanchard; HonYung Wong,,,cvsports2026.txt
+12,2026,paper,Monte Carlo Pass Search: Using Trajectory Generation for 3D Counterfactual Pass Evaluation in Football,Andrew Kang; Priya Narasimhan,,,cvsports2026.txt
+12,2026,paper,Pixels or Positions? Benchmarking Modalities in Group Activity Recognition,Drishya Karki; Merey Ramazanova; Anthony Cioppa; Silvio Giancola; Bernard Ghanem,,,cvsports2026.txt
+12,2026,paper,SetPieceRAG: Domain-Specific RAG for Knowledge-Intensive Soccer VQA with Large Language Models,Youngseon Kim; Jongmin Lee,,,cvsports2026.txt
+12,2026,paper,Direct Measurement of Human Joint Positions under Clothing using Coaxial RGB-Infrared Imaging,Daishi Kitano; Seiji Matsumura; Naoki Saijo; Makio Kashino; Dan Mikami,,,cvsports2026.txt
+12,2026,paper,Transition-Constrained Sequence Modeling for Fine-Grained Skating Action Recognition,Maria Koshkina; Tanmay Pilla; Amir Nazemi; Yuhao Chen; John S. Zelek; David A. Clausi,,,cvsports2026.txt
+12,2026,paper,Pole-Arina: A Privacy-Preserving Dataset and Benchmark for Static Pole Tricks,Diana Marin; Katharina Scheucher; Peter Kán,,,cvsports2026.txt
+12,2026,paper,3D Reconstruction of American Football Game Situations from Handheld Monocular Video,Kanta Sawafuji; Rintaro Otsubo; Dan Mikami; Hideo Saito,,,cvsports2026.txt
+12,2026,paper,PlayGen-MoG: Framework for Diverse Multi-Agent Play Generation via Mixture-of-Gaussians Trajectory Prediction,Kevin Song,,,cvsports2026.txt
+12,2026,paper,Unified Sports Field Registration with Lens Distortion Modeling,Jonas Theiner; Eric Müller-Budack; Ralph Ewerth,,,cvsports2026.txt
+12,2026,paper,Game Context-Aware 3D Human Mesh Recovery in Ice Hockey,Zhibo Wang; Amir Nazemi; Sirisha Rambhatla; Yuhao Chen; David Clausi,,,cvsports2026.txt
+12,2026,paper,GRAZE: Grounded Refinement and Motion-Aware Zero-Shot Event Localization,Syed Ahsan Masud Zaidi; Lior Shamir; William Hsu; Scott Dietrich; Talha Zaidi,,,cvsports2026.txt

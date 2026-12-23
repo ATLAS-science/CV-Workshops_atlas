@@ -12,17 +12,27 @@ edition,year,kind,title,people,session,track,programme
 2,2020,paper,Subpixel Dense Refinement Network for Skeletonization,Sohom Dey,,,dlgc2020.txt
 2,2020,paper,Capturing Cellular Topology in Multi-Gigapixel Pathology Images,Wenqi Lu; Simon Graham; Mohsin Bilal; Nasir M. Rajpoot; Fayyaz A. Minhas,,,dlgc2020.txt
 2,2020,paper,A Novel Local Geometry Capture in Pointnet++ for 3D Classification,Shivanand Venkanna Sheshappanavar; Chandra Kambhamettu,,,dlgc2020.txt
-3,2022,paper,Context Attention Network for Skeleton Extraction,Zixuan Huang; Yunfeng Wang; Zhiwen Chen; Xin Gao; Ruili Feng; Xiaobo Li,,,dlgc2022.txt
-3,2022,paper,CAMION: Cascade Multi-input Multi-output Network for Skeleton Extraction,Sheng Fang; Kaiyu Li; Zhe Li,,,dlgc2022.txt
-3,2022,paper,Multimodal Shape Completion via Implicit Maximum Likelihood Estimation,Himanshu Arora; Saurabh Mishra; Shichong Peng; Ke Li; Ali Mahdavi-Amiri,,,dlgc2022.txt
-3,2022,paper,GraphWalks: Efficient Shape Agnostic Geodesic Shortest Path Estimation,Rolandos Alexandros Potamias; Alexandros Neofytou; Kyriaki-Margarita Bintsi; Stefanos Zafeiriou,,,dlgc2022.txt
-3,2022,paper,VG-VAE: A Venatus Geometry Point-Cloud Variational Auto-Encoder,Tejas Anvekar; Ramesh Ashok Tabib; Dikshit Hegde; Uma Mudengudi,,,dlgc2022.txt
-3,2022,paper,Shape Enhanced Keypoints Learning with Geometric Prior for 6D Object Pose Tracking,Mateusz Majcher; Bogdan Kwolek,,,dlgc2022.txt
-3,2022,paper,Concept Activation Vectors for Generating User-Defined 3D Shapes,Stefan Druc; Aditya Balu; Peter Wooldridge; Adarsh Krishnamurthy; Soumik Sarkar,,,dlgc2022.txt
-4,2023,paper,Improving Shape Awareness and Interpretability in Deep Networks Using Geometric Moments,Rajhans Singh; Ankita Shukla; Pavan K. Turaga,,,dlgc2023.txt
-4,2023,paper,GenSim: Unsupervised Generic Garment Simulator,Lokender Tiwari; Brojeshwar Bhowmick; Sanjana Sinha,,,dlgc2023.txt
-4,2023,paper,GPr-Net: Geometric Prototypical Network for Point Cloud Few-Shot Learning,Tejas Anvekar; Dena Bazazian,,,dlgc2023.txt
-5,2024,paper,RDPN6D: Residual-based Dense Point-wise Network for 6Dof Object Pose Estimation Based on RGB-D Images,Zong-Wei Hong; Yen-Yang Hung; Chu-Song Chen,,,dlgc2024.txt
-5,2024,paper,LGAfford-Net: A Local Geometry Aware Affordance Detection Network for 3D Point Clouds,Ramesh Ashok Tabib; Dikshit Hegde; Uma Mudenagudi,,,dlgc2024.txt
-5,2024,paper,SDFConnect: Neural Implicit Surface Reconstruction of a Sparse Point Cloud with Topological Constraints,Anushrut Jignasu; Aditya Balu; Soumik Sarkar; Chinmay Hegde; Baskar Ganapathysubramanian; Adarsh Krishnamurthy,,,dlgc2024.txt
-5,2024,paper,3D Reconstruction of Protein Structures from Multi-view AFM Images using Neural Radiance Fields (NeRFs),Jaydeep Rade; Ethan Herron; Soumik Sarkar; Anwesha Sarkar; Adarsh Krishnamurthy,,,dlgc2024.txt
+3,2021,paper,Learning Laplacians in Chebyshev Graph Convolutional Networks,Hichem Sahbi,,,dlgc2021.txt
+3,2021,paper,Investigating transformers in the decomposition of polygonal shapes as point collections,Andrea Alfieri; Yancong Lin; Jan C. van Gemert,,,dlgc2021.txt
+3,2021,paper,Evaluation of Latent Space Learning with Procedurally-Generated Datasets of Shapes,Sharjeel Ali; Oliver van Kaick,,,dlgc2021.txt
+3,2021,paper,Towards Efficient Point Cloud Graph Neural Networks Through Architectural Simplification,Shyam A. Tailor; René de Jong; Tiago Azevedo; Matthew Mattina; Partha Maji,,,dlgc2021.txt
+3,2021,paper,U-Net based skeletonization and bag of tricks,Nam Hoang Nguyen,,,dlgc2021.txt
+3,2021,paper,3D Shapes Local Geometry Codes Learning with SDF,Shun Yao; Fei Yang; Yongmei Cheng; Mikhail G. Mozerov,,,dlgc2021.txt
+3,2021,paper,PatchAugment: Local Neighborhood Augmentation in Point Cloud Classification,Shivanand Venkanna Sheshappanavar; Vinit Veerendraveer Singh; Chandra Kambhamettu,,,dlgc2021.txt
+3,2021,paper,DISCO - U-Net based Autoencoder Architecture with Dual Input Streams for Skeleton Image Drawing,Soonyong Song; Heechul Bae; Junhee Park,,,dlgc2021.txt
+3,2021,paper,Distance and Edge Transform for Skeleton Extraction,Xiaojun Tang; Rui Zheng; Yinghao Wang,,,dlgc2021.txt
+3,2021,paper,SkeletonNetV2: A Dense Channel Attention Blocks for Skeleton Extraction,Sabari Nathan; Priya Kansal,,,dlgc2021.txt
+4,2022,paper,Context Attention Network for Skeleton Extraction,Zixuan Huang; Yunfeng Wang; Zhiwen Chen; Xin Gao; Ruili Feng; Xiaobo Li,,,dlgc2022.txt
+4,2022,paper,CAMION: Cascade Multi-input Multi-output Network for Skeleton Extraction,Sheng Fang; Kaiyu Li; Zhe Li,,,dlgc2022.txt
+4,2022,paper,Multimodal Shape Completion via Implicit Maximum Likelihood Estimation,Himanshu Arora; Saurabh Mishra; Shichong Peng; Ke Li; Ali Mahdavi-Amiri,,,dlgc2022.txt
+4,2022,paper,GraphWalks: Efficient Shape Agnostic Geodesic Shortest Path Estimation,Rolandos Alexandros Potamias; Alexandros Neofytou; Kyriaki-Margarita Bintsi; Stefanos Zafeiriou,,,dlgc2022.txt
+4,2022,paper,VG-VAE: A Venatus Geometry Point-Cloud Variational Auto-Encoder,Tejas Anvekar; Ramesh Ashok Tabib; Dikshit Hegde; Uma Mudengudi,,,dlgc2022.txt
+4,2022,paper,Shape Enhanced Keypoints Learning with Geometric Prior for 6D Object Pose Tracking,Mateusz Majcher; Bogdan Kwolek,,,dlgc2022.txt
+4,2022,paper,Concept Activation Vectors for Generating User-Defined 3D Shapes,Stefan Druc; Aditya Balu; Peter Wooldridge; Adarsh Krishnamurthy; Soumik Sarkar,,,dlgc2022.txt
+5,2023,paper,Improving Shape Awareness and Interpretability in Deep Networks Using Geometric Moments,Rajhans Singh; Ankita Shukla; Pavan K. Turaga,,,dlgc2023.txt
+5,2023,paper,GenSim: Unsupervised Generic Garment Simulator,Lokender Tiwari; Brojeshwar Bhowmick; Sanjana Sinha,,,dlgc2023.txt
+5,2023,paper,GPr-Net: Geometric Prototypical Network for Point Cloud Few-Shot Learning,Tejas Anvekar; Dena Bazazian,,,dlgc2023.txt
+6,2024,paper,RDPN6D: Residual-based Dense Point-wise Network for 6Dof Object Pose Estimation Based on RGB-D Images,Zong-Wei Hong; Yen-Yang Hung; Chu-Song Chen,,,dlgc2024.txt
+6,2024,paper,LGAfford-Net: A Local Geometry Aware Affordance Detection Network for 3D Point Clouds,Ramesh Ashok Tabib; Dikshit Hegde; Uma Mudenagudi,,,dlgc2024.txt
+6,2024,paper,SDFConnect: Neural Implicit Surface Reconstruction of a Sparse Point Cloud with Topological Constraints,Anushrut Jignasu; Aditya Balu; Soumik Sarkar; Chinmay Hegde; Baskar Ganapathysubramanian; Adarsh Krishnamurthy,,,dlgc2024.txt
+6,2024,paper,3D Reconstruction of Protein Structures from Multi-view AFM Images using Neural Radiance Fields (NeRFs),Jaydeep Rade; Ethan Herron; Soumik Sarkar; Anwesha Sarkar; Adarsh Krishnamurthy,,,dlgc2024.txt

@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2011,
+   "dates": "November 6-13, 2011",
+   "place": "Barcelona, Spain",
+   "web": "https://dblp.org/db/conf/iccv/",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2012,
    "dates": "October 7-13, 2012",
    "place": "Florence, Italy",
@@ -36,11 +45,97 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:dimitrios-i-kosmopoulos-dblpiexcbag",
+   "name": "Dimitrios I. Kosmopoulos",
+   "aliases": [],
+   "dblp": [
+    "84/2106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-arens-dblpgjxfdjb",
+   "name": "Michael Arens",
+   "aliases": [],
+   "dblp": [
+    "69/5391"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-bowden-dblpbxrichardbowden",
+   "name": "Richard Bowden",
+   "aliases": [],
+   "dblp": [
+    "b/RichardBowden"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+   "name": "Yoshihiko Gotoh",
+   "aliases": [],
+   "dblp": [
+    "52/6271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jordi-gonzalez-dblpcexddbayb",
+   "name": "Jordi Gonzàlez",
+   "aliases": [
+    "Jordi Gonzàlez"
+   ],
+   "dblp": [
+    "24/3310-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-david-marshall-dblpmxadavidmarshall",
+   "name": "A. David Marshall",
+   "aliases": [],
+   "dblp": [
+    "m/ADavidMarshall"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alexey-abramov-dblpfcxidgf",
    "name": "Alexey Abramov",
    "aliases": [],
    "dblp": [
     "52/8365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexia-briassouli-dblpfaxgbd",
+   "name": "Alexia Briassouli",
+   "aliases": [],
+   "dblp": [
+    "50/613"
    ],
    "orcid": "",
    "affiliations": [],
@@ -65,6 +160,18 @@
    "aliases": [],
    "dblp": [
     "32/6036"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:athanasios-voulodimos-dblpfjxddba",
+   "name": "Athanasios Voulodimos",
+   "aliases": [],
+   "dblp": [
+    "59/3310"
    ],
    "orcid": "",
    "affiliations": [],
@@ -101,6 +208,18 @@
    "aliases": [],
    "dblp": [
     "48/5225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beril-sirmacek-dblpeaxiefj",
+   "name": "Beril Sirmaçek",
+   "aliases": [],
+   "dblp": [
+    "40/8459"
    ],
    "orcid": "",
    "affiliations": [],
@@ -180,11 +299,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:dimitrios-i-kosmopoulos-dblpiexcbag",
-   "name": "Dimitrios I. Kosmopoulos",
+   "id": "name:dalia-coppi-dblpdexjjga",
+   "name": "Dalia Coppi",
    "aliases": [],
    "dblp": [
-    "84/2106"
+    "34/9960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-munch-dblpbbixaahg",
+   "name": "David Münch",
+   "aliases": [],
+   "dblp": [
+    "118/0076"
    ],
    "orcid": "",
    "affiliations": [],
@@ -204,11 +335,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:domenec-puig-dblphgxeeh",
+   "name": "Domenec Puig",
+   "aliases": [],
+   "dblp": [
+    "76/447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dong-yi-dblpgaxbich",
+   "name": "Dong Yi",
+   "aliases": [],
+   "dblp": [
+    "60/1827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:eftychios-protopapadakis-dblpbbjxbgef",
    "name": "Eftychios Protopapadakis",
    "aliases": [],
    "dblp": [
     "119/1645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eng-jon-ong-dblpbgxbddf",
+   "name": "Eng-Jon Ong",
+   "aliases": [],
+   "dblp": [
+    "16/1335"
    ],
    "orcid": "",
    "affiliations": [],
@@ -276,6 +443,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:hatem-a-rashwan-dblpfexbahib",
+   "name": "Hatem A. Rashwan",
+   "aliases": [],
+   "dblp": [
+    "54/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:helen-cooper-dblphjxbjhb",
+   "name": "Helen Cooper",
+   "aliases": [],
+   "dblp": [
+    "79/1971"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:horst-bischof-dblpgjxdhjd",
    "name": "Horst Bischof",
    "aliases": [],
@@ -293,6 +484,30 @@
    "aliases": [],
    "dblp": [
     "99/3836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-kaloskampis-dblpbixbafbe",
+   "name": "Ioannis Kaloskampis",
+   "aliases": [],
+   "dblp": [
+    "18/10514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-kompatsiaris-dblpkxyianniskompatsiaris",
+   "name": "Ioannis Kompatsiaris",
+   "aliases": [],
+   "dblp": [
+    "k/YiannisKompatsiaris"
    ],
    "orcid": "",
    "affiliations": [],
@@ -324,11 +539,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:joris-ijsselmuiden-dblpafxiech",
+   "name": "Joris IJsselmuiden",
+   "aliases": [],
+   "dblp": [
+    "05/8427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jerome-i-mars-dblpdexdhgb",
    "name": "Jérôme I. Mars",
    "aliases": [],
    "dblp": [
     "34/3761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jurgen-brauer-dblpabxbahib",
+   "name": "Jürgen Brauer",
+   "aliases": [],
+   "dblp": [
+    "01/10781"
    ],
    "orcid": "",
    "affiliations": [],
@@ -420,6 +659,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:lei-zhang-dblpjhxihae",
+   "name": "Lei Zhang",
+   "aliases": [],
+   "dblp": [
+    "97/8704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:leonid-sigal-dblpajxejjb",
    "name": "Leonid Sigal",
    "aliases": [],
@@ -504,6 +755,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:miguel-angel-garcia-dblpaixbihh",
+   "name": "Miguel Ángel García",
+   "aliases": [],
+   "dblp": [
+    "08/1877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:mikael-g-nilsson-dblpbhaxjaeb",
    "name": "Mikael G. Nilsson",
    "aliases": [],
@@ -516,11 +779,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:muhammad-usman-ghani-khan-dblpgcxbahib",
+   "name": "Muhammad Usman Ghani Khan",
+   "aliases": [],
+   "dblp": [
+    "62/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nicola-conci-dblpdcxdgfc",
    "name": "Nicola Conci",
    "aliases": [],
    "dblp": [
     "32/3652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-pugeault-dblpdfxbdei",
+   "name": "Nicolas Pugeault",
+   "aliases": [],
+   "dblp": [
+    "35/1348"
    ],
    "orcid": "",
    "affiliations": [],
@@ -576,6 +863,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:peter-reinartz-dblpffxfab",
+   "name": "Peter Reinartz",
+   "aliases": [],
+   "dblp": [
+    "55/501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ping-he-dblpddxeffayb",
    "name": "Ping He",
    "aliases": [],
@@ -600,11 +899,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+   "name": "Rainer Stiefelhagen",
+   "aliases": [],
+   "dblp": [
+    "31/4699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:rikard-berthilsson-dblpdjxbhjf",
    "name": "Rikard Berthilsson",
    "aliases": [],
    "dblp": [
     "39/1795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rita-cucchiara-dblpcxritacucchiara",
+   "name": "Rita Cucchiara",
+   "aliases": [],
+   "dblp": [
+    "c/RitaCucchiara"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-calderara-dblpbdxecc",
+   "name": "Simone Calderara",
+   "aliases": [],
+   "dblp": [
+    "13/422"
    ],
    "orcid": "",
    "affiliations": [],
@@ -636,6 +971,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:stan-z-li-dblplxstanzli",
+   "name": "Stan Z. Li",
+   "aliases": [],
+   "dblp": [
+    "l/StanZLi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:stefano-pellegrini-dblpefxigba",
    "name": "Stefano Pellegrini",
    "aliases": [],
@@ -653,6 +1000,18 @@
    "aliases": [],
    "dblp": [
     "08/1262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theodora-a-varvarigou-dblpacxfeij",
+   "name": "Theodora A. Varvarigou",
+   "aliases": [],
+   "dblp": [
+    "02/5489"
    ],
    "orcid": "",
    "affiliations": [],
@@ -684,6 +1043,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:wenjuan-gong-dblpgaxgafg",
+   "name": "Wenjuan Gong",
+   "aliases": [],
+   "dblp": [
+    "60/6056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:xiao-hua-xu-dblpeixhjbbyb",
    "name": "Xiao-hua Xu",
    "aliases": [],
@@ -696,11 +1067,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yoshihiko-gotoh-dblpfcxgchb",
-   "name": "Yoshihiko Gotoh",
+   "id": "name:yuanhao-yu-dblpaaxbahic",
+   "name": "Yuanhao Yu",
    "aliases": [],
    "dblp": [
-    "52/6271"
+    "00/10782"
    ],
    "orcid": "",
    "affiliations": [],
@@ -720,6 +1091,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yulia-hicks-dblphxyuliahicks",
+   "name": "Yulia Hicks",
+   "aliases": [],
+   "dblp": [
+    "h/YuliaHicks"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhen-lei-dblpffxbbcyb",
+   "name": "Zhen Lei",
+   "aliases": [],
+   "dblp": [
+    "55/112-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:zoran-kalafatic-dblpdixbgih",
    "name": "Zoran Kalafatic",
    "aliases": [],
@@ -730,18 +1125,6 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
-  },
-  {
-   "id": "name:jordi-gonzalez-dblpcexddbayb",
-   "name": "Jordi Gonzàlez",
-   "aliases": [],
-   "dblp": [
-    "24/3310-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
   },
   {
    "id": "name:marco-bertini-dblphaxbbhdyb",
@@ -782,8 +1165,276 @@
  ],
  "items": [
   {
-   "id": "artemis2012:000",
+   "id": "artemis2011:000",
    "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "On improving the robustness of differential optical flow",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hatem-a-rashwan-dblpfexbahib",
+     "as_printed": "Hatem A. Rashwan"
+    },
+    {
+     "id": "name:domenec-puig-dblphgxeeh",
+     "as_printed": "Domenec Puig"
+    },
+    {
+     "id": "name:miguel-angel-garcia-dblpaixbihh",
+     "as_printed": "Miguel Ángel García"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "High-level situation recognition using Fuzzy Metric Temporal Logic, case studies in surveillance and smart environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-munch-dblpbbixaahg",
+     "as_printed": "David Münch"
+    },
+    {
+     "id": "name:joris-ijsselmuiden-dblpafxiech",
+     "as_printed": "Joris IJsselmuiden"
+    },
+    {
+     "id": "name:michael-arens-dblpgjxfdjb",
+     "as_printed": "Michael Arens"
+    },
+    {
+     "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+     "as_printed": "Rainer Stiefelhagen"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Automatic analysis of composite activities in video sequences using Key Action Discovery and hierarchical graphical models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ioannis-kaloskampis-dblpbixbafbe",
+     "as_printed": "Ioannis Kaloskampis"
+    },
+    {
+     "id": "name:yulia-hicks-dblphxyuliahicks",
+     "as_printed": "Yulia Hicks"
+    },
+    {
+     "id": "name:a-david-marshall-dblpmxadavidmarshall",
+     "as_printed": "A. David Marshall"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:003",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Automatic crowd density and motion analysis in airborne image sequences based on a probabilistic framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:beril-sirmacek-dblpeaxiefj",
+     "as_printed": "Beril Sirmaçek"
+    },
+    {
+     "id": "name:peter-reinartz-dblpffxfab",
+     "as_printed": "Peter Reinartz"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:004",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "On the effect of temporal information on monocular 3d human pose estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jurgen-brauer-dblpabxbahib",
+     "as_printed": "Jürgen Brauer"
+    },
+    {
+     "id": "name:wenjuan-gong-dblpgaxgafg",
+     "as_printed": "Wenjuan Gong"
+    },
+    {
+     "id": "name:jordi-gonzalez-dblpcexddbayb",
+     "as_printed": "Jordi Gonzàlez"
+    },
+    {
+     "id": "name:michael-arens-dblpgjxfdjb",
+     "as_printed": "Michael Arens"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:005",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Reading the signs: A video based sign dictionary",
+   "session": "",
+   "people": [
+    {
+     "id": "name:helen-cooper-dblphjxbjhb",
+     "as_printed": "Helen Cooper"
+    },
+    {
+     "id": "name:nicolas-pugeault-dblpdfxbdei",
+     "as_printed": "Nicolas Pugeault"
+    },
+    {
+     "id": "name:richard-bowden-dblpbxrichardbowden",
+     "as_printed": "Richard Bowden"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:006",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "People appearance tracing in video by spectral graph transduction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dalia-coppi-dblpdexjjga",
+     "as_printed": "Dalia Coppi"
+    },
+    {
+     "id": "name:simone-calderara-dblpbdxecc",
+     "as_printed": "Simone Calderara"
+    },
+    {
+     "id": "name:rita-cucchiara-dblpcxritacucchiara",
+     "as_printed": "Rita Cucchiara"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:007",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Spatiotemporally localized new event detection in crowds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexia-briassouli-dblpfaxgbd",
+     "as_printed": "Alexia Briassouli"
+    },
+    {
+     "id": "name:ioannis-kompatsiaris-dblpkxyianniskompatsiaris",
+     "as_printed": "Ioannis Kompatsiaris"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:008",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Detecting individual in crowd with moving feature's structure consistency",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuanhao-yu-dblpaaxbahic",
+     "as_printed": "Yuanhao Yu"
+    },
+    {
+     "id": "name:zhen-lei-dblpffxbbcyb",
+     "as_printed": "Zhen Lei"
+    },
+    {
+     "id": "name:dong-yi-dblpgaxbich",
+     "as_printed": "Dong Yi"
+    },
+    {
+     "id": "name:stan-z-li-dblplxstanzli",
+     "as_printed": "Stan Z. Li"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:009",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Video scene classification based on natural language description",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lei-zhang-dblpjhxihae",
+     "as_printed": "Lei Zhang"
+    },
+    {
+     "id": "name:muhammad-usman-ghani-khan-dblpgcxbahib",
+     "as_printed": "Muhammad Usman Ghani Khan"
+    },
+    {
+     "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+     "as_printed": "Yoshihiko Gotoh"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:010",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Video summarization guiding evaluative rectification for industrial activity recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:athanasios-voulodimos-dblpfjxddba",
+     "as_printed": "Athanasios Voulodimos"
+    },
+    {
+     "id": "name:anastasios-d-doulamis-dblpfcxgchh",
+     "as_printed": "Anastasios D. Doulamis"
+    },
+    {
+     "id": "name:dimitrios-i-kosmopoulos-dblpiexcbag",
+     "as_printed": "Dimitrios I. Kosmopoulos"
+    },
+    {
+     "id": "name:theodora-a-varvarigou-dblpacxfeij",
+     "as_printed": "Theodora A. Varvarigou"
+    }
+   ]
+  },
+  {
+   "id": "artemis2011:011",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Learning temporal signatures for Lip Reading",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eng-jon-ong-dblpbgxbddf",
+     "as_printed": "Eng-Jon Ong"
+    },
+    {
+     "id": "name:richard-bowden-dblpbxrichardbowden",
+     "as_printed": "Richard Bowden"
+    }
+   ]
+  },
+  {
+   "id": "artemis2012:000",
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "A Method for Online Analysis of Structured Processes Using Bayesian Filters and Echo State Networks",
@@ -801,7 +1452,7 @@
   },
   {
    "id": "artemis2012:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Monocular Camera Fall Detection System Exploiting 3D Measures: A Semi-supervised Learning Approach",
@@ -831,7 +1482,7 @@
   },
   {
    "id": "artemis2012:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Person Identification Using Full-Body Motion and Anthropometric Biometrics from Kinect Videos",
@@ -857,7 +1508,7 @@
   },
   {
    "id": "artemis2012:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Spatio-temporal Video Representation with Locality-Constrained Linear Coding",
@@ -879,7 +1530,7 @@
   },
   {
    "id": "artemis2012:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Real Time Detection of Social Interactions in Surveillance Video",
@@ -901,7 +1552,7 @@
   },
   {
    "id": "artemis2012:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Towards Space-Time Semantics in Two Frames",
@@ -927,7 +1578,7 @@
   },
   {
    "id": "artemis2012:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "SuperFloxels: A Mid-level Representation for Video Sequences",
@@ -953,7 +1604,7 @@
   },
   {
    "id": "artemis2012:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Relative Camera Localisation in Non-overlapping Camera Networks Using Multiple Trajectories",
@@ -975,7 +1626,7 @@
   },
   {
    "id": "artemis2012:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Detecting Interesting Events Using Unsupervised Density Ratio Estimation",
@@ -1001,7 +1652,7 @@
   },
   {
    "id": "artemis2012:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Destination Flow for Crowd Simulation",
@@ -1027,7 +1678,7 @@
   },
   {
    "id": "artemis2012:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "3D Rotation Invariant Decomposition of Motion Signals",
@@ -1049,7 +1700,7 @@
   },
   {
    "id": "artemis2012:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Learn to Move: Activity Specific Motion Models for Tracking by Detection",
@@ -1071,7 +1722,7 @@
   },
   {
    "id": "artemis2012:012",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Flow Counting Using Realboosted Multi-sized Window Detectors",
@@ -1093,7 +1744,7 @@
   },
   {
    "id": "artemis2012:013",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Dynamic Markov Random Field Model for Visual Tracking",
@@ -1119,7 +1770,7 @@
   },
   {
    "id": "artemis2012:014",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Mode Seeking with an Adaptive Distance Measure",
@@ -1145,7 +1796,7 @@
   },
   {
    "id": "artemis2012:015",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Constrained Clustering with Local Constraint Propagation",
@@ -1167,7 +1818,7 @@
   },
   {
    "id": "artemis2012:016",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "paper",
    "title": "Occlusion Handling in Video Segmentation via Predictive Feedback",
@@ -1189,7 +1840,7 @@
   },
   {
    "id": "artemis2012:017",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "session",
    "title": "Organizers",
@@ -1198,7 +1849,7 @@
   },
   {
    "id": "artemis2012:018",
-   "edition": 1,
+   "edition": 2,
    "year": 2012,
    "kind": "talk",
    "title": "Organizing committee",

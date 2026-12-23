@@ -18,21 +18,18 @@
    "web": "https://link.springer.com/book/10.1007/978-3-030-66096-3",
    "programme": true,
    "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2023,
+   "dates": "October 1-6, 2023",
+   "place": "Paris, France",
+   "web": "https://openaccess.thecvf.com/ICCV2023_workshops/SHARP",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
-  {
-   "id": "name:alexandre-saint-dblpcbexjdbi",
-   "name": "Alexandre Saint",
-   "aliases": [],
-   "dblp": [
-    "214/9318"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
   {
    "id": "name:djamila-aouada-dblpcaxhihc",
    "name": "Djamila Aouada",
@@ -63,6 +60,30 @@
    "aliases": [],
    "dblp": [
     "116/8798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-saint-dblpcbexjdbi",
+   "name": "Alexandre Saint",
+   "aliases": [],
+   "dblp": [
+    "214/9318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gleb-gusev-dblpbbhxjbed",
+   "name": "Gleb Gusev",
+   "aliases": [],
+   "dblp": [
+    "117/9143"
    ],
    "orcid": "",
    "affiliations": [],
@@ -120,11 +141,71 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:gleb-gusev-dblpbbhxjbed",
-   "name": "Gleb Gusev",
+   "id": "name:ahmet-serdar-karadeniz-dblpcfgxfacg",
+   "name": "Ahmet Serdar Karadeniz",
    "aliases": [],
    "dblp": [
-    "117/9143"
+    "256/5026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitrios-mallis-dblpbgixddgf",
+   "name": "Dimitrios Mallis",
+   "aliases": [],
+   "dblp": [
+    "168/3365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elona-dupont-dblpdcgxiffj",
+   "name": "Elona Dupont",
+   "aliases": [],
+   "dblp": [
+    "326/8559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatemeh-karimi-nejadasl-dblpbiixabdd",
+   "name": "Fatemeh Karimi Nejadasl",
+   "aliases": [],
+   "dblp": [
+    "188/0133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gianluca-berardi-dblpdahxiigc",
+   "name": "Gianluca Berardi",
+   "aliases": [],
+   "dblp": [
+    "307/8862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hedi-tabia-dblpggxigbf",
+   "name": "Hedi Tabia",
+   "aliases": [],
+   "dblp": [
+    "66/8615"
    ],
    "orcid": "",
    "affiliations": [],
@@ -137,6 +218,198 @@
    "aliases": [],
    "dblp": [
     "24/2285-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonardo-gigli-dblpccgxcgaf",
+   "name": "Leonardo Gigli",
+   "aliases": [],
+   "dblp": [
+    "226/2605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-r-oswald-dblpdhxhchc",
+   "name": "Martin R. Oswald",
+   "aliases": [],
+   "dblp": [
+    "37/7272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mitsuteru-sakamoto-dblpbdxbaiji",
+   "name": "Mitsuteru Sakamoto",
+   "aliases": [],
+   "dblp": [
+    "13/10898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-dhia-elhak-besbes-dblpceixgehj",
+   "name": "Mohamed Dhia Elhak Besbes",
+   "aliases": [],
+   "dblp": [
+    "248/6479"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-sadil-khan-dblpdffxffac",
+   "name": "Mohammad Sadil Khan",
+   "aliases": [],
+   "dblp": [
+    "355/5502"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mouna-fradi-dblpdafxbifi",
+   "name": "Mouna Fradi",
+   "aliases": [],
+   "dblp": [
+    "305/1858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-onghena-dblpdcjxbaja",
+   "name": "Pierre Onghena",
+   "aliases": [],
+   "dblp": [
+    "329/1090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santiago-velasco-forero-dblpjcxigbg",
+   "name": "Santiago Velasco-Forero",
+   "aliases": [],
+   "dblp": [
+    "92/8616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sk-aziz-ali-dblpbjbxegjc",
+   "name": "Sk Aziz Ali",
+   "aliases": [],
+   "dblp": [
+    "191/4692"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takayuki-shinohara-dblpbegxcejg",
+   "name": "Takayuki Shinohara",
+   "aliases": [],
+   "dblp": [
+    "146/2496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theo-gevers-dblpbcxggaa",
+   "name": "Theo Gevers",
+   "aliases": [],
+   "dblp": [
+    "12/6600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshiaki-satoh-dblphaxceaa",
+   "name": "Toshiaki Satoh",
+   "aliases": [],
+   "dblp": [
+    "70/2400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weijie-wei-dblpbhjxfdbiyb",
+   "name": "Weijie Wei",
+   "aliases": [],
+   "dblp": [
+    "179/5318-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yonghe-li-dblpcgaxebbh",
+   "name": "Yonghe Li",
+   "aliases": [],
+   "dblp": [
+    "260/4117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yulia-gryaditskaya-dblpbghxbbdd",
+   "name": "Yulia Gryaditskaya",
+   "aliases": [],
+   "dblp": [
+    "167/1133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zahra-vahidi-ferdousi-dblpcchxfddg",
+   "name": "Zahra Vahidi Ferdousi",
+   "aliases": [],
+   "dblp": [
+    "227/5336"
    ],
    "orcid": "",
    "affiliations": [],
@@ -285,6 +558,170 @@
      "id": "name:bjorn-ottersten-dblpefxcjad",
      "as_printed": "Bjorn Ottersten",
      "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "sharp2023:000",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Building CAD Model Reconstruction from Point Clouds via Instance Segmentation, Signed Distance Function, and Graph Cut",
+   "session": "",
+   "people": [
+    {
+     "id": "name:takayuki-shinohara-dblpbegxcejg",
+     "as_printed": "Takayuki Shinohara"
+    },
+    {
+     "id": "name:yonghe-li-dblpcgaxebbh",
+     "as_printed": "Yonghe Li"
+    },
+    {
+     "id": "name:mitsuteru-sakamoto-dblpbdxbaiji",
+     "as_printed": "Mitsuteru Sakamoto"
+    },
+    {
+     "id": "name:toshiaki-satoh-dblphaxceaa",
+     "as_printed": "Toshiaki Satoh"
+    }
+   ]
+  },
+  {
+   "id": "sharp2023:001",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "2D Cross-View Object Segmentation and Perceptual Grouping in Computer-Aided Design Drawings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohamed-dhia-elhak-besbes-dblpceixgehj",
+     "as_printed": "Mohamed Dhia Elhak Besbes"
+    },
+    {
+     "id": "name:zahra-vahidi-ferdousi-dblpcchxfddg",
+     "as_printed": "Zahra Vahidi Ferdousi"
+    },
+    {
+     "id": "name:hedi-tabia-dblpggxigbf",
+     "as_printed": "Hedi Tabia"
+    },
+    {
+     "id": "name:mouna-fradi-dblpdafxbifi",
+     "as_printed": "Mouna Fradi"
+    }
+   ]
+  },
+  {
+   "id": "sharp2023:002",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "APNet: Urban-level Scene Segmentation of Aerial Images and Point Clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:weijie-wei-dblpbhjxfdbiyb",
+     "as_printed": "Weijie Wei"
+    },
+    {
+     "id": "name:martin-r-oswald-dblpdhxhchc",
+     "as_printed": "Martin R. Oswald"
+    },
+    {
+     "id": "name:fatemeh-karimi-nejadasl-dblpbiixabdd",
+     "as_printed": "Fatemeh Karimi Nejadasl"
+    },
+    {
+     "id": "name:theo-gevers-dblpbcxggaa",
+     "as_printed": "Theo Gevers"
+    }
+   ]
+  },
+  {
+   "id": "sharp2023:003",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Rotation-invariant Hierarchical Segmentation on Poincaré Ball for 3D Point Cloud",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pierre-onghena-dblpdcjxbaja",
+     "as_printed": "Pierre Onghena"
+    },
+    {
+     "id": "name:leonardo-gigli-dblpccgxcgaf",
+     "as_printed": "Leonardo Gigli"
+    },
+    {
+     "id": "name:santiago-velasco-forero-dblpjcxigbg",
+     "as_printed": "Santiago Velasco-Forero"
+    }
+   ]
+  },
+  {
+   "id": "sharp2023:004",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Fine-Tuned but Zero-Shot 3D Shape Sketch View Similarity and Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gianluca-berardi-dblpdahxiigc",
+     "as_printed": "Gianluca Berardi"
+    },
+    {
+     "id": "name:yulia-gryaditskaya-dblpbghxbbdd",
+     "as_printed": "Yulia Gryaditskaya"
+    }
+   ]
+  },
+  {
+   "id": "sharp2023:005",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "SHARP Challenge 2023: Solving CAD History and pArameters Recovery from Point clouds and 3D scans. Overview, Datasets, Metrics, and Baselines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dimitrios-mallis-dblpbgixddgf",
+     "as_printed": "Dimitrios Mallis"
+    },
+    {
+     "id": "name:sk-aziz-ali-dblpbjbxegjc",
+     "as_printed": "Sk Aziz Ali"
+    },
+    {
+     "id": "name:elona-dupont-dblpdcgxiffj",
+     "as_printed": "Elona Dupont"
+    },
+    {
+     "id": "name:kseniya-cherenkova-dblpccfxehbf",
+     "as_printed": "Kseniya Cherenkova"
+    },
+    {
+     "id": "name:ahmet-serdar-karadeniz-dblpcfgxfacg",
+     "as_printed": "Ahmet Serdar Karadeniz"
+    },
+    {
+     "id": "name:mohammad-sadil-khan-dblpdffxffac",
+     "as_printed": "Mohammad Sadil Khan"
+    },
+    {
+     "id": "name:anis-kacem-dblpbbgxihji",
+     "as_printed": "Anis Kacem"
+    },
+    {
+     "id": "name:gleb-gusev-dblpbbhxjbed",
+     "as_printed": "Gleb Gusev"
+    },
+    {
+     "id": "name:djamila-aouada-dblpcaxhihc",
+     "as_printed": "Djamila Aouada"
     }
    ]
   }
