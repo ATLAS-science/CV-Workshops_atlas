@@ -5698,11 +5698,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:michael-yang-dblpbhxjhh",
    "name": "Michael Yang",
    "aliases": [],
    "dblp": [
     "17/977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+   "name": "Raquel Urtasun",
+   "aliases": [],
+   "dblp": [
+    "u/RaquelUrtasun"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6038,12 +6062,49 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "mula2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    }
+   ]
+  },
+  {
+   "id": "mula2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+     "as_printed": "Raquel Urtasun"
+    }
+   ]
+  },
+  {
+   "id": "mula2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mula2018:015",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

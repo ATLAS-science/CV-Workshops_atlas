@@ -1,8 +1,9 @@
 # 3DRMS 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11015-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 The Second Workshop on 3D Reconstruction Meets Semantics: Challenge Results Discussion | Radim Tylecek {Radim Tylecek Dblpcgxjcec}; Torsten Sattler {Torsten Sattler Dblpfbxjafe}; Hoang-An Le {Hoang-An Le Dblpbcgxccac}; Thomas Brox {Thomas Brox Dblpjhxefig}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Robert B. Fisher {Robert B. Fisher Dblpfxrobertbfisher}; Theo Gevers {Theo Gevers Dblpbcxggaa}
 A Deeper Look at 3D Shape Classifiers | Jong-Chyi Su {Jong-Chyi Su Dblpbhjxcbbb}; Matheus Gadelha {Matheus Gadelha Dblpbffxdchi}; Rui Wang {Rui Wang Dblpwxruiwangd}; Subhransu Maji {Subhransu Maji Dblpjcxgfji}
 3D-PSRNet: Part Segmented 3D Point Cloud Reconstruction from a Single Image | Priyanka Mandikal {Priyanka Mandikal Dblpccdxfjfb}; Navaneet K. L. {Navaneet K. L. Dblpccgxehej}; R. Venkatesh Babu {R. Venkatesh Babu Dblpcaxgcij}
@@ -11,5 +12,9 @@ Temporally Consistent Depth Estimation in Videos with Recurrent Architectures | 
 End-to-End 6-DoF Object Pose Estimation Through Differentiable Rasterization | Andrea Palazzi {Andrea Palazzi Dblpbidxgggc}; Luca Bergamini {Luca Bergamini Dblpcbbxjedi}; Simone Calderara {Simone Calderara Dblpbdxecc}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
 YOLO3D: End-to-End Real-Time 3D Oriented Object Bounding Box Detection from LiDAR Point Cloud | Waleed Ali {Waleed Ali Dblpedxcgafyc}; Sherif Abdelkarim {Sherif Abdelkarim Dblpccfxefbg}; Mahmoud Zidan {Mahmoud Zidan Dblpjgxhcff}; Mohamed Zahran {Mohamed Zahran Dblpdaxhiac}; Ahmad El Sallab {Ahmad El Sallab Dblpbjcxbegb}
 Increasing the Robustness of CNN-Based Human Body Segmentation in Range Images by Modeling Sensor-Specific Artifacts | Lama Seoud {Lama Seoud Dblpdiexgdhh}; Jonathan Boisvert {Jonathan Boisvert Dblpefxdhhb}; Marc-Antoine Drouin {Marc-Antoine Drouin Dblpcixbdfj}; Michel Picard {Michel Picard Dblpfixfdfh}; Guy Godin {Guy Godin Dblpahxdfjf}
+@session Talks and panels |
+@invited Invited talk | Andrew J. Davison {Andrew J. Davison Dblpdxandrewjdavison}
+@invited Invited talk | Thomas A. Funkhouser {Thomas A. Funkhouser Dblpfxtafunkhouser}
+@invited Invited talk | Christian Häne {Christian Häne Dblpgdxbaddf}
 @session Organizers |
 @talk Organizing committee | Radim Tylecek {Radim Tylecek Dblpcgxjcec} [organizer]; Torsten Sattler {Torsten Sattler Dblpfbxjafe} [organizer]; Thomas Brox {Thomas Brox Dblpjhxefig} [organizer]; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]; Robert B. Fisher {Robert B. Fisher Dblpfxrobertbfisher} [organizer]; Theo Gevers {Theo Gevers Dblpbcxggaa} [organizer]

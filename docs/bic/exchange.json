@@ -716,11 +716,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:erik-meijering-dblpmxerikhwmeijering",
-   "name": "Erik Meijering",
+   "id": "name:virginie-uhlmann-dblpbeixjhji",
+   "name": "Virginie Uhlmann",
    "aliases": [],
    "dblp": [
-    "m/ErikHWMeijering"
+    "148/9798"
    ],
    "orcid": "",
    "affiliations": [],
@@ -728,11 +728,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:virginie-uhlmann-dblpbeixjhji",
-   "name": "Virginie Uhlmann",
+   "id": "name:erik-meijering-dblpmxerikhwmeijering",
+   "name": "Erik Meijering",
    "aliases": [],
    "dblp": [
-    "148/9798"
+    "m/ErikHWMeijering"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6956,6 +6956,30 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:jean-christophe-olivo-marin-dblpbhxdgea",
+   "name": "Jean-Christophe Olivo-Marin",
+   "aliases": [],
+   "dblp": [
+    "17/3640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julia-mahamid-dblpeacxeigd",
+   "name": "Julia Mahamid",
+   "aliases": [],
+   "dblp": [
+    "402/4863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:michael-liebling-dblpgcxcied",
    "name": "Michael Liebling",
    "aliases": [],
@@ -6973,6 +6997,30 @@
    "aliases": [],
    "dblp": [
     "p/PietroPerona"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rainer-heintzmann-dblpgcxfceg",
+   "name": "Rainer Heintzmann",
+   "aliases": [],
+   "dblp": [
+    "62/5246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rene-vidal-dblpvxrenevidal",
+   "name": "René Vidal",
+   "aliases": [],
+   "dblp": [
+    "v/ReneVidal"
    ],
    "orcid": "",
    "affiliations": [],
@@ -8669,12 +8717,91 @@
    "edition": 4,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "bic2018:018",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rene-vidal-dblpvxrenevidal",
+     "as_printed": "René Vidal"
+    }
+   ]
+  },
+  {
+   "id": "bic2018:019",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jean-christophe-olivo-marin-dblpbhxdgea",
+     "as_printed": "Jean-Christophe Olivo-Marin"
+    }
+   ]
+  },
+  {
+   "id": "bic2018:020",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rainer-heintzmann-dblpgcxfceg",
+     "as_printed": "Rainer Heintzmann"
+    }
+   ]
+  },
+  {
+   "id": "bic2018:021",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Mathematical models for bioimage analysis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:virginie-uhlmann-dblpbeixjhji",
+     "as_printed": "Virginie Uhlmann"
+    }
+   ]
+  },
+  {
+   "id": "bic2018:022",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Visualising & Interpreting Molecular Landscapes by In-Cell Cryo-Electron Tomography",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:julia-mahamid-dblpeacxeigd",
+     "as_printed": "Julia Mahamid"
+    }
+   ]
+  },
+  {
+   "id": "bic2018:023",
+   "edition": 4,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bic2018:024",
    "edition": 4,
    "year": 2018,
    "kind": "talk",

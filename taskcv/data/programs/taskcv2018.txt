@@ -1,13 +1,19 @@
 # TASK-CV 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11012-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 DeeSIL: Deep-Shallow Incremental Learning | Eden Belouadah {Eden Belouadah Dblpccfxfefa}; Adrian Popescu {Adrian Popescu Dblpeexfhjiyb}
 Dynamic Adaptation on Non-stationary Visual Domains | Sindi Shkodrani {Sindi Shkodrani Dblpccfxefhb}; Michael Hofmann {Michael Hofmann Dblpbfxffffyj}; Efstratios Gavves {Efstratios Gavves Dblpadxigjd}
 Domain Adaptive Semantic Segmentation Through Structure Enhancement | Fengmao Lv {Fengmao Lv Dblpbegxgebi}; Qing Lian {Qing Lian Dblpcdexeeag}; Guowu Yang {Guowu Yang Dblpdixefdi}; Guosheng Lin {Guosheng Lin Dblpbcgxehhi}; Sinno Jialin Pan {Sinno Jialin Pan Dblpiaxfebc}; Lixin Duan {Lixin Duan Dblpfexhafh}
 Adding New Tasks to a Single Network with Weight Transformations Using Binary Masks | Massimiliano Mancini {Massimiliano Mancini Dblpbjcxcafi}; Elisa Ricci {Elisa Ricci Dblpiixdjh}; Barbara Caputo {Barbara Caputo Dblpaexhadi}; Samuel Rota Bulò {Samuel Rota Bulò Dblpafxebdj}
 Generating Shared Latent Variables for Robots to Imitate Human Movements and Understand Their Physical Limitations | Maxime Devanne {Maxime Devanne Dblpbddxjigb}; Sao Mai Nguyen {Sao Mai Nguyen Dblpecxbafeg}
 Model Selection for Generalized Zero-Shot Learning | Hongguang Zhang {Hongguang Zhang Dblpbfxicjj}; Piotr Koniusz {Piotr Koniusz Dblpcfxigbg}
+@session Talks and panels |
+@invited Invited talk | Nicolas Courty {Nicolas Courty Dblphexecbj}
+@invited Invited talk | Samory Kpotufe {Samory Kpotufe Dblpaexjdcb}
+@invited Invited talk | Mingsheng Long {Mingsheng Long Dblphexjacd}
+@invited Invited talk | Ming-Yu Liu {Ming-Yu Liu Dblpbhxidgiyb}
 @session Organizers |
 @talk Organizing committee | Tatiana Tommasi {Tatiana Tommasi Dblpbaxbcgg} [organizer]; David Vázquez {David Vázquez Dblpjexigfd} [organizer]; Kate Saenko {Kate Saenko Dblpiixchfe} [organizer]; Ben Usman {Ben Usman Dblpbfjxbida} [organizer]; Xingchao Peng {Xingchao Peng Dblpbfgxacci} [organizer]; Judy Hoffman {Judy Hoffman Dblpefxbaddg} [organizer]; Neela Kaushik {Neela Kaushik Dblpcahxhiia} [organizer]; Antonio M. López {Antonio M. López Dblpbbxgaah} [organizer]; Wen Li [organizer]; Francesco Orabona {Francesco Orabona Dblpiaxdhja} [organizer]

@@ -208,6 +208,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+   "name": "Stefanos Zafeiriou",
+   "aliases": [],
+   "dblp": [
+    "25/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:abhinav-dhall-dblpafxhfjb",
    "name": "Abhinav Dhall",
    "aliases": [],
@@ -1384,18 +1396,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
-   "name": "Stefanos Zafeiriou",
-   "aliases": [],
-   "dblp": [
-    "25/1885"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:surgan-jandial-dblpcegxejbf",
    "name": "Surgan Jandial",
    "aliases": [],
@@ -1713,6 +1713,18 @@
    "aliases": [],
    "dblp": [
     "31/739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-j-black-dblpbxmichaeljblack",
+   "name": "Michael J. Black",
+   "aliases": [],
+   "dblp": [
+    "b/MichaelJBlack"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2421,12 +2433,49 @@
    "edition": 2,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "hbu2018:015",
+   "edition": 2,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou"
+    }
+   ]
+  },
+  {
+   "id": "hbu2018:016",
+   "edition": 2,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-j-black-dblpbxmichaeljblack",
+     "as_printed": "Michael J. Black"
+    }
+   ]
+  },
+  {
+   "id": "hbu2018:017",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hbu2018:018",
    "edition": 2,
    "year": 2018,
    "kind": "talk",

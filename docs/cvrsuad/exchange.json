@@ -2609,11 +2609,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:arnaud-de-la-fortelle-dblpefxffhj",
+   "name": "Arnaud de La Fortelle",
+   "aliases": [],
+   "dblp": [
+    "45/5579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:daniel-cremers-dblpcxdanielcremers",
    "name": "Daniel Cremers",
    "aliases": [],
    "dblp": [
     "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dariu-m-gavrila-dblpgxdariugavrila",
+   "name": "Dariu M. Gavrila",
+   "aliases": [],
+   "dblp": [
+    "g/DariuGavrila"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2655,6 +2679,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:henning-hamer-dblpfaxigfc",
+   "name": "Henning Hamer",
+   "aliases": [],
+   "dblp": [
+    "50/8652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:lukas-neumann-dblpcebxgdcg",
    "name": "Lukas Neumann",
    "aliases": [],
@@ -2667,11 +2703,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+   "name": "Mohan M. Trivedi",
+   "aliases": [],
+   "dblp": [
+    "t/MohanMTrivedi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:nick-barnes-dblpebxcjae",
    "name": "Nick Barnes",
    "aliases": [],
    "dblp": [
     "41/2904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oscar-beijbom-dblpbbhxeiac",
+   "name": "Oscar Beijbom",
+   "aliases": [],
+   "dblp": [
+    "117/4802"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3961,12 +4021,91 @@
    "edition": 5,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "cvrsuad2018:009",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Machine Vision for Human-Centered Autonomous Driving",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+     "as_printed": "Mohan M. Trivedi"
+    }
+   ]
+  },
+  {
+   "id": "cvrsuad2018:010",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Continental's eHorizon and Road Database",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:henning-hamer-dblpfaxigfc",
+     "as_printed": "Henning Hamer"
+    }
+   ]
+  },
+  {
+   "id": "cvrsuad2018:011",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "EuroCity Persons: A Novel Benchmark for Vulnerable Road User Detection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dariu-m-gavrila-dblpgxdariugavrila",
+     "as_printed": "Dariu M. Gavrila"
+    }
+   ]
+  },
+  {
+   "id": "cvrsuad2018:012",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "The Perception-Decision Gap",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:arnaud-de-la-fortelle-dblpefxffhj",
+     "as_printed": "Arnaud de La Fortelle"
+    }
+   ]
+  },
+  {
+   "id": "cvrsuad2018:013",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "The Deep Learning Toolchain for Autonomous Driving",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:oscar-beijbom-dblpbbhxeiac",
+     "as_printed": "Oscar Beijbom"
+    }
+   ]
+  },
+  {
+   "id": "cvrsuad2018:014",
+   "edition": 5,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvrsuad2018:015",
    "edition": 5,
    "year": 2018,
    "kind": "talk",

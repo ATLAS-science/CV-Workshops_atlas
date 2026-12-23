@@ -811,6 +811,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:andrew-j-davison-dblpdxandrewjdavison",
+   "name": "Andrew J. Davison",
+   "aliases": [],
+   "dblp": [
+    "d/AndrewJDavison"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christian-hane-dblpgdxbaddf",
+   "name": "Christian Häne",
+   "aliases": [],
+   "dblp": [
+    "63/10335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:jitendra-malik-dblpfixcjee",
    "name": "Jitendra Malik",
    "aliases": [],
@@ -840,6 +864,18 @@
    "aliases": [],
    "dblp": [
     "84/465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-a-funkhouser-dblpfxtafunkhouser",
+   "name": "Thomas A. Funkhouser",
+   "aliases": [],
+   "dblp": [
+    "f/TAFunkhouser"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1372,12 +1408,63 @@
    "edition": 2,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "r3ms2018:009",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrew-j-davison-dblpdxandrewjdavison",
+     "as_printed": "Andrew J. Davison"
+    }
+   ]
+  },
+  {
+   "id": "r3ms2018:010",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thomas-a-funkhouser-dblpfxtafunkhouser",
+     "as_printed": "Thomas A. Funkhouser"
+    }
+   ]
+  },
+  {
+   "id": "r3ms2018:011",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:christian-hane-dblpgdxbaddf",
+     "as_printed": "Christian Häne"
+    }
+   ]
+  },
+  {
+   "id": "r3ms2018:012",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "r3ms2018:013",
    "edition": 2,
    "year": 2018,
    "kind": "talk",

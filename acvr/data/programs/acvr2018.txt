@@ -1,8 +1,9 @@
 # ACVR 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11024-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Deep Learning for Assistive Computer Vision | Marco Leo {Marco Leo Dblpicxeffh}; Antonino Furnari {Antonino Furnari Dblpbehxdjfc}; Gérard G. Medioni {Gerard G. Medioni Dblpacxdabg}; Mohan M. Trivedi {Mohan Trivedi Dblptxmohanmtrivedi}; Giovanni Maria Farinella {Giovanni Maria Farinella Dblpdbxgged}
 Recovering 6D Object Pose: A Review and Multi-modal Analysis | Caner Sahin {Caner Sahin Dblpbhhxijbh}; Tae-Kyun Kim {Tae-Kyun Kim Dblpcixhihyb}
 Computer Vision for Medical Infant Motion Analysis: State of the Art and RGB-D Data Set | Nikolas Hesse {Nikolas Hesse Dblpbcgxajhi}; Christoph Bodensteiner {Christoph Bodensteiner Dblpahxbcgb}; Michael Arens {Michael Arens Dblpgjxfdjb}; Ulrich G. Hofmann {Ulrich G. Hofmann Dblphxulrichghofmann}; Raphael Weinberger {Raphael Weinberger Dblpccgxdjfc}; A. Sebastian Schroeder {A. Sebastian Schroeder Dblpccgxeace}
@@ -16,5 +17,8 @@ Comparing Methods for Assessment of Facial Dynamics in Patients with Major Neuro
 Deep Execution Monitor for Robot Assistive Tasks | Lorenzo Mauro {Lorenzo Mauro Dblpcdexbgjj}; Edoardo Alati {Edoardo Alati Dblpcdexbhae}; Marta Sanzari {Marta Sanzari Dblpbhgxbehi}; Valsamis Ntouskos {Valsamis Ntouskos Dblpaixbbede}; Gianluca Massimiani {Gianluca Massimiani Dblpcdexbhaf}; Fiora Pirri {Fiora Pirri Dblppxfiorapirri}
 Chasing Feet in the Wild: A Proposed Egocentric Motion-Aware Gait Assessment Tool | Mina Nouredanesh {Mina Nouredanesh Dblpbiaxfgbd}; Aaron W. Li {Aaron W. Li Dblpcaixgfce}; Alan Godfrey {Alan Godfrey Dblpbhhxfjea}; Jesse Hoey {Jesse Hoey Dblpdfxbccc}; James Tung {James Tung Dblpedxbaija}
 Inferring Human Knowledgeability from Eye Gaze in Mobile Learning Environments | Oya Çeliktutan {Oya Çeliktutan Dblpafxejeh}; Yiannis Demiris {Yiannis Demiris Dblpehxbehd}
+@session Talks and panels |
+@invited 3D Hand Pose Estimation for Novel Man-Machine Interface | Tae-Kyun Kim {Tae-Kyun Kim Dblpcixhihyb}
+@invited Computer Vision and Smart Lighting relevant to Assistive Technologies | Fabio Galasso {Fabio Galasso Dblpeixdijh}
 @session Organizers |
 @talk Organizing committee | Giovanni Maria Farinella {Giovanni Maria Farinella Dblpdbxgged} [organizer]; Marco Leo {Marco Leo Dblpicxeffh} [organizer]; Gerard G. Medioni {Gerard G. Medioni Dblpacxdabg} [organizer]; Mohan Trivedi {Mohan Trivedi Dblptxmohanmtrivedi} [organizer]

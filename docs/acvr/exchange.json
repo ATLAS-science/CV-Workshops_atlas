@@ -1437,6 +1437,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tae-kyun-kim-dblpcixhihyb",
+   "name": "Tae-Kyun Kim",
+   "aliases": [],
+   "dblp": [
+    "28/787-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:a-sebastian-schroeder-dblpccgxeace",
    "name": "A. Sebastian Schroeder",
    "aliases": [],
@@ -8841,18 +8853,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tae-kyun-kim-dblpcixhihyb",
-   "name": "Tae-Kyun Kim",
-   "aliases": [],
-   "dblp": [
-    "28/787-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:takaaki-shiratori-dblpbhxfcha",
    "name": "Takaaki Shiratori",
    "aliases": [],
@@ -10094,6 +10094,18 @@
    "aliases": [],
    "dblp": [
     "04/7038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fabio-galasso-dblpeixdijh",
+   "name": "Fabio Galasso",
+   "aliases": [],
+   "dblp": [
+    "48/3897"
    ],
    "orcid": "",
    "affiliations": [],
@@ -13595,12 +13607,49 @@
    "edition": 5,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "acvr2018:014",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "3D Hand Pose Estimation for Novel Man-Machine Interface",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tae-kyun-kim-dblpcixhihyb",
+     "as_printed": "Tae-Kyun Kim"
+    }
+   ]
+  },
+  {
+   "id": "acvr2018:015",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Computer Vision and Smart Lighting relevant to Assistive Technologies",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso"
+    }
+   ]
+  },
+  {
+   "id": "acvr2018:016",
+   "edition": 5,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "acvr2018:017",
    "edition": 5,
    "year": 2018,
    "kind": "talk",

@@ -511,6 +511,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:adrian-hilton-dblpgdxde",
+   "name": "Adrian Hilton",
+   "aliases": [],
+   "dblp": [
+    "63/34"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:anastasia-tkach-dblpbghxbbfe",
    "name": "Anastasia Tkach",
    "aliases": [],
@@ -571,6 +583,30 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:franziska-mueller-dblpbgjxehgjyb",
+   "name": "Franziska Mueller",
+   "aliases": [],
+   "dblp": [
+    "169/4769-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lourdes-agapito-dblphaxdgjh",
+   "name": "Lourdes Agapito",
+   "aliases": [],
+   "dblp": [
+    "70/3697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:michael-black-dblpbxmichaeljblack",
    "name": "Michael Black",
    "aliases": [],
@@ -588,6 +624,30 @@
    "aliases": [],
    "dblp": [
     "i/ShahramIzadi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefanie-wuhrer-dblpaaxdjfa",
+   "name": "Stefanie Wuhrer",
+   "aliases": [],
+   "dblp": [
+    "00/3950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yaser-sheikh-dblphbxdfbg",
+   "name": "Yaser Sheikh",
+   "aliases": [],
+   "dblp": [
+    "71/3516"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1029,12 +1089,91 @@
    "edition": 2,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "peoplecap2018:006",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lourdes-agapito-dblphaxdgjh",
+     "as_printed": "Lourdes Agapito"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:007",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:adrian-hilton-dblpgdxde",
+     "as_printed": "Adrian Hilton"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:008",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:franziska-mueller-dblpbgjxehgjyb",
+     "as_printed": "Franziska Mueller"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:009",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yaser-sheikh-dblphbxdfbg",
+     "as_printed": "Yaser Sheikh"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:010",
+   "edition": 2,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stefanie-wuhrer-dblpaaxdjfa",
+     "as_printed": "Stefanie Wuhrer"
+    }
+   ]
+  },
+  {
+   "id": "peoplecap2018:011",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "peoplecap2018:012",
    "edition": 2,
    "year": 2018,
    "kind": "talk",

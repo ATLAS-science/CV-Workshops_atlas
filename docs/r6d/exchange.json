@@ -340,6 +340,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:thibault-groueix-dblpcbfxedab",
+   "name": "Thibault Groueix",
+   "aliases": [],
+   "dblp": [
+    "215/4301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:benjamin-busam-dblpbgixfeeg",
    "name": "Benjamin Busam",
    "aliases": [],
@@ -520,18 +532,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:thibault-groueix-dblpcbfxedab",
-   "name": "Thibault Groueix",
-   "aliases": [],
-   "dblp": [
-    "215/4301"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:xiangyang-ji-dblpfdxbf",
    "name": "Xiangyang Ji",
    "aliases": [],
@@ -657,6 +657,30 @@
    "aliases": [],
    "dblp": [
     "239/5798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kostas-e-bekris-dblpecxbha",
+   "name": "Kostas E. Bekris",
+   "aliases": [],
+   "dblp": [
+    "42/170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kurt-konolige-dblpkxkurtkonolige",
+   "name": "Kurt Konolige",
+   "aliases": [],
+   "dblp": [
+    "k/KurtKonolige"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1588,35 +1612,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:kostas-e-bekris-dblpecxbha",
-   "name": "Kostas E. Bekris",
-   "aliases": [],
-   "dblp": [
-    "42/170"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:kourosh-khoshelham-dblpihxhbdc",
    "name": "Kourosh Khoshelham",
    "aliases": [],
    "dblp": [
     "87/7132"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:kurt-konolige-dblpkxkurtkonolige",
-   "name": "Kurt Konolige",
-   "aliases": [],
-   "dblp": [
-    "k/KurtKonolige"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4036,12 +4036,77 @@
    "edition": 3,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "r6d2018:012",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:federico-tombari-dblpbgxdfdj",
+     "as_printed": "Federico Tombari"
+    }
+   ]
+  },
+  {
+   "id": "r6d2018:013",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kostas-e-bekris-dblpecxbha",
+     "as_printed": "Kostas E. Bekris"
+    }
+   ]
+  },
+  {
+   "id": "r6d2018:014",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kurt-konolige-dblpkxkurtkonolige",
+     "as_printed": "Kurt Konolige"
+    }
+   ]
+  },
+  {
+   "id": "r6d2018:015",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thibault-groueix-dblpcbfxedab",
+     "as_printed": "Thibault Groueix"
+    }
+   ]
+  },
+  {
+   "id": "r6d2018:016",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "r6d2018:017",
    "edition": 3,
    "year": 2018,
    "kind": "talk",

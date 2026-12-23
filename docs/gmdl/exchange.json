@@ -73,6 +73,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:iasonas-kokkinos-dblpcbxejcc",
+   "name": "Iasonas Kokkinos",
+   "aliases": [],
+   "dblp": [
+    "21/4922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:andrea-vedaldi-dblpjjxcicf",
    "name": "Andrea Vedaldi",
    "aliases": [],
@@ -126,18 +138,6 @@
    "aliases": [],
    "dblp": [
     "195/5718"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:iasonas-kokkinos-dblpcbxejcc",
-   "name": "Iasonas Kokkinos",
-   "aliases": [],
-   "dblp": [
-    "21/4922"
    ],
    "orcid": "",
    "affiliations": [],
@@ -242,9 +242,9 @@
   },
   {
    "id": "name:michael-bronstein-dblpahxcggi",
-   "name": "Michael Bronstein",
+   "name": "Michael M. Bronstein",
    "aliases": [
-    "Michael M. Bronstein"
+    "Michael Bronstein"
    ],
    "dblp": [
     "07/2668"
@@ -2607,6 +2607,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:kostas-daniilidis-dblpdxkostasdaniilidis",
+   "name": "Kostas Daniilidis",
+   "aliases": [],
+   "dblp": [
+    "d/KostasDaniilidis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:xiaowei-zhou-dblpdaxbchdyb",
    "name": "Xiaowei Zhou",
    "aliases": [],
@@ -2619,11 +2631,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:kostas-daniilidis-dblpdxkostasdaniilidis",
-   "name": "Kostas Daniilidis",
+   "id": "name:sanja-fidler-dblpaixggah",
+   "name": "Sanja Fidler",
    "aliases": [],
    "dblp": [
-    "d/KostasDaniilidis"
+    "08/6607"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2648,18 +2660,6 @@
    "aliases": [],
    "dblp": [
     "16/355"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:sanja-fidler-dblpaixggah",
-   "name": "Sanja Fidler",
-   "aliases": [],
-   "dblp": [
-    "08/6607"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2703,6 +2703,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:eric-brachmann-dblpbbhxjgij",
+   "name": "Eric Brachmann",
+   "aliases": [],
+   "dblp": [
+    "117/9689"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:hao-su",
    "name": "Hao Su",
    "aliases": [],
@@ -2718,6 +2730,18 @@
    "aliases": [],
    "dblp": [
     "j/JanaKosecka"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonidas-j-guibas-dblpgxleonidasjguibas",
+   "name": "Leonidas J. Guibas",
+   "aliases": [],
+   "dblp": [
+    "g/LeonidasJGuibas"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2761,11 +2785,47 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:noah-snavely-dblpddxegdg",
+   "name": "Noah Snavely",
+   "aliases": [],
+   "dblp": [
+    "33/4636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:taco-cohen-dblpbecxcjad",
+   "name": "Taco Cohen",
+   "aliases": [],
+   "dblp": [
+    "142/2903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:thomas-brox-dblpjhxefig",
    "name": "Thomas Brox",
    "aliases": [],
    "dblp": [
     "97/4586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tomasz-malisiewicz-dblpdfxbjac",
+   "name": "Tomasz Malisiewicz",
+   "aliases": [],
+   "dblp": [
+    "35/1902"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4139,12 +4199,147 @@
    "edition": 3,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "gmdl2018:019",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sanja-fidler-dblpaixggah",
+     "as_printed": "Sanja Fidler"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:020",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:eric-brachmann-dblpbbhxjgij",
+     "as_printed": "Eric Brachmann"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:021",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:leonidas-j-guibas-dblpgxleonidasjguibas",
+     "as_printed": "Leonidas J. Guibas"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:022",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kostas-daniilidis-dblpdxkostasdaniilidis",
+     "as_printed": "Kostas Daniilidis"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:023",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:iasonas-kokkinos-dblpcbxejcc",
+     "as_printed": "Iasonas Kokkinos"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:024",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tomasz-malisiewicz-dblpdfxbjac",
+     "as_printed": "Tomasz Malisiewicz"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:025",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:taco-cohen-dblpbecxcjad",
+     "as_printed": "Taco Cohen"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:026",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-bronstein-dblpahxcggi",
+     "as_printed": "Michael M. Bronstein"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:027",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:noah-snavely-dblpddxegdg",
+     "as_printed": "Noah Snavely"
+    }
+   ]
+  },
+  {
+   "id": "gmdl2018:028",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "gmdl2018:029",
    "edition": 3,
    "year": 2018,
    "kind": "talk",

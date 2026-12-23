@@ -318,7 +318,7 @@ def main():
             out = []
             for a in html.unescape(authors).split(";"):
                 n, _, pid = a.rpartition("#")
-                shown = SUFFIX.sub("", n).strip()
+                shown = re.sub(r", (Jr|Sr)\b", r" \1", SUFFIX.sub("", n)).strip()
                 if pid:
                     full = f"{main_name[pid]} {code(pid)}"
                     pid_of[name_key(full)] = pid
@@ -332,15 +332,14 @@ def main():
             prog = f"{wid}{year}{'' if sum(1 for y, _ in held[wid] if y == year) == 1 else conf}.txt"
             page, note = pages.get((conf, year, wid), ("", ""))
             given = items.get((wid, year, conf))
-            if given and not fs:
-                total += write_items(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], given, who)
-                eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
-                            "web": given[0][4], "program": prog})
-                continue
             if write_programme(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], fs, who, page, given or (), note):
                 eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
                             "web": page or f"https://dblp.org/db/conf/{conf}/", "program": prog})
                 total += len(fs)
+            elif given:                        # no papers in the books, or only a preface: the pages of the workshop
+                total += write_items(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], given, who)
+                eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
+                            "web": given[0][4], "program": prog})
         page = REPO / "docs" / wid / "index.html"
         if not page.exists():                  # the page is the same for every atlas
             page.parent.mkdir(parents=True, exist_ok=True)

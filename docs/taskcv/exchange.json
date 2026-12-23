@@ -2145,6 +2145,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:mingsheng-long-dblphexjacd",
+   "name": "Mingsheng Long",
+   "aliases": [],
+   "dblp": [
+    "74/9023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:wen-li",
    "name": "Wen Li",
    "aliases": [],
@@ -2213,11 +2225,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:mingsheng-long-dblphexjacd",
-   "name": "Mingsheng Long",
+   "id": "name:ming-yu-liu-dblpbhxidgiyb",
+   "name": "Ming-Yu Liu",
    "aliases": [],
    "dblp": [
-    "74/9023"
+    "17/8368-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2237,11 +2249,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:nicolas-courty-dblphexecbj",
+   "name": "Nicolas Courty",
+   "aliases": [],
+   "dblp": [
+    "74/4219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:ping-hu-dblpfdxfejayb",
    "name": "Ping Hu",
    "aliases": [],
    "dblp": [
     "53/5490-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samory-kpotufe-dblpaexjdcb",
+   "name": "Samory Kpotufe",
+   "aliases": [],
+   "dblp": [
+    "04/9321"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3394,12 +3430,77 @@
    "edition": 5,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "taskcv2018:007",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nicolas-courty-dblphexecbj",
+     "as_printed": "Nicolas Courty"
+    }
+   ]
+  },
+  {
+   "id": "taskcv2018:008",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:samory-kpotufe-dblpaexjdcb",
+     "as_printed": "Samory Kpotufe"
+    }
+   ]
+  },
+  {
+   "id": "taskcv2018:009",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mingsheng-long-dblphexjacd",
+     "as_printed": "Mingsheng Long"
+    }
+   ]
+  },
+  {
+   "id": "taskcv2018:010",
+   "edition": 5,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ming-yu-liu-dblpbhxidgiyb",
+     "as_printed": "Ming-Yu Liu"
+    }
+   ]
+  },
+  {
+   "id": "taskcv2018:011",
+   "edition": 5,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "taskcv2018:012",
    "edition": 5,
    "year": 2018,
    "kind": "talk",

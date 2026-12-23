@@ -1,8 +1,9 @@
 # 3DRW 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Deep Depth from Defocus: How Can Defocus Blur Improve 3D Estimation Using Dense Neural Networks? | Marcela Carvalho {Marcela Carvalho Dblpccgxcege}; Bertrand Le Saux {Bertrand Le Saux Dblpegxeabj}; Pauline Trouvé-Peloux {Pauline Trouvé-Peloux Dblpeixbagjj}; Andrés Almansa {Andrés Almansa Dblpiaxgfib}; Frédéric Champagnat {Frédéric Champagnat Dblpahxfghc}
 Deep Modular Network Architecture for Depth Estimation from Single Indoor Images | Seiya Ito {Seiya Ito Dblpcdexaaae}; Naoshi Kaneko {Naoshi Kaneko Dblpcahxcahg}; Yuma Shinohara {Yuma Shinohara Dblpcddxjjij}; Kazuhiko Sumi {Kazuhiko Sumi Dblpiixbccb}
 Generative Adversarial Networks for Unsupervised Monocular Depth Prediction | Filippo Aleotti {Filippo Aleotti Dblpccexcaag}; Fabio Tosi {Fabio Tosi Dblpcafxdjhf}; Matteo Poggi {Matteo Poggi Dblpbghxahcc}; Stefano Mattoccia {Stefano Mattoccia Dblpafxgbeh}
@@ -16,5 +17,11 @@ Improving Thin Structures in Surface Reconstruction from Sparse Point Cloud | Ma
 Polygonal Reconstruction of Building Interiors from Cluttered Pointclouds | Inge Coudron {Inge Coudron Dblpcaaxaaid}; Steven Puttemans {Steven Puttemans Dblpbdcxcced}; Toon Goedemé {Toon Goedemé Dblpbdxbadc}
 Paired 3D Model Generation with Conditional Generative Adversarial Networks | Cihan Öngün {Cihan Öngün Dblpbfcxfhjg}; Alptekin Temizel {Alptekin Temizel Dblpdixcbbe}
 Predicting Muscle Activity and Joint Angle from Skin Shape | Ryusuke Sagawa {Ryusuke Sagawa Dblpffxjic}; Ko Ayusawa {Ko Ayusawa Dblphixdche}; Yusuke Yoshiyasu {Yusuke Yoshiyasu Dblpeaxjjii}; Akihiko Murai {Akihiko Murai Dblpegxbae}
+@session Talks and panels |
+@invited Computer Vision, Visual Learning, and 3D Reconstruction | Long Quan {Long Quan Dblpaexfhf}
+@invited The Long March of 3D Reconstruction: From Tabletop to Outer Space | Andrea Fusiello {Andrea Fusiello Dblpfxandreafusiello}
+@invited Born in the wild: Self-supervised 3D Face Model Learning | Michael Zollhöfer {Michael Zollhöfer Dblpfcxifhd}
+@invited Social Perception with Machine Vision | Yaser Sheikh {Yaser Sheikh Dblphbxdfbg}
+@invited Depth, Semantics, and Localization for Autonomous Driving Applications | Srikumar Ramalingam {Srikumar Ramalingam Dblpbhxecbg}
 @session Organizers |
 @talk Organizing committee | Akihiro Sugimoto {Akihiro Sugimoto Dblpdgxedbi} [organizer]; Tomas Pajdla {Tomas Pajdla Dblppxtomaspajdla} [organizer]; Takeshi Masuda {Takeshi Masuda Dblpjgxcbbdyb} [organizer]; Shohei Nobuhara {Shohei Nobuhara Dblpccxeage} [organizer]; Hiroshi Kawasaki {Hiroshi Kawasaki Dblpiexefhf} [organizer]

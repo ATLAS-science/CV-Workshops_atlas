@@ -4748,6 +4748,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:kate-saenko-dblpiixchfe",
+   "name": "Kate Saenko",
+   "aliases": [],
+   "dblp": [
+    "88/2754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:nirat-saini-dblpcabxidaa",
    "name": "Nirat Saini",
    "aliases": [],
@@ -4765,6 +4777,30 @@
    "aliases": [],
    "dblp": [
     "182/9370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:svetlana-lazebnik-dblpffxfbia",
+   "name": "Svetlana Lazebnik",
+   "aliases": [],
+   "dblp": [
+    "55/5180"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tamara-l-berg-dblpgdxghih",
+   "name": "Tamara L. Berg",
+   "aliases": [],
+   "dblp": [
+    "63/6787"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5554,12 +5590,63 @@
    "edition": 2,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "wicv2018b:018",
+   "edition": 2,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Vision & Language",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tamara-l-berg-dblpgdxghih",
+     "as_printed": "Tamara L. Berg"
+    }
+   ]
+  },
+  {
+   "id": "wicv2018b:019",
+   "edition": 2,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Adapting Neural Networks to New Tasks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:svetlana-lazebnik-dblpffxfbia",
+     "as_printed": "Svetlana Lazebnik"
+    }
+   ]
+  },
+  {
+   "id": "wicv2018b:020",
+   "edition": 2,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Explainable AI Models and Why We Need Them",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kate-saenko-dblpiixchfe",
+     "as_printed": "Kate Saenko"
+    }
+   ]
+  },
+  {
+   "id": "wicv2018b:021",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wicv2018b:022",
    "edition": 2,
    "year": 2018,
    "kind": "talk",

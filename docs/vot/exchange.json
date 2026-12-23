@@ -9634,6 +9634,18 @@
    "affiliations": [],
    "confidence": "medium",
    "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jean-christophe-olivo-marin-dblpbhxdgea",
+   "name": "Jean-Christophe Olivo-Marin",
+   "aliases": [],
+   "dblp": [
+    "17/3640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -12988,12 +13000,35 @@
    "edition": 6,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "vot2018:010",
+   "edition": 6,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jean-christophe-olivo-marin-dblpbhxdgea",
+     "as_printed": "Jean-Christophe Olivo-Marin"
+    }
+   ]
+  },
+  {
+   "id": "vot2018:011",
+   "edition": 6,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vot2018:012",
    "edition": 6,
    "year": 2018,
    "kind": "talk",
