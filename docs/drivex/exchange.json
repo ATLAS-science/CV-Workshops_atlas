@@ -27,6 +27,15 @@
    "web": "https://openaccess.thecvf.com/CVPR2026_workshops/DriveX",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 3,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3066",
+   "programme": true,
+   "host": "eccv"
   }
  ],
  "people": [
@@ -797,6 +806,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walter-zimmer-dblpdaxgchj",
+   "name": "Walter Zimmer",
+   "aliases": [],
+   "dblp": [
+    "30/6279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1213,6 +1234,30 @@
     {
      "id": "name:xin-su",
      "as_printed": "Xin Su"
+    }
+   ]
+  },
+  {
+   "id": "drivex2026b:000",
+   "edition": 3,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "drivex2026b:001",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:walter-zimmer-dblpdaxgchj",
+     "as_printed": "Walter Zimmer",
+     "role": "organizer"
     }
    ]
   }

@@ -1,0 +1,279 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "unlearnme",
+  "short": "U&ME",
+  "name": "Unlearning and Model Editing Workshop and Challenge",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/unlearnme/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "September 29-October 4, 2024",
+   "place": "Milan, Italy",
+   "web": "https://link.springer.com/book/10.1007/978-3-031-91672-4",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3107",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:deepak-sridhar-dblpccexifgd",
+   "name": "Deepak Sridhar",
+   "aliases": [],
+   "dblp": [
+    "224/8563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jialei-shi-dblpcegxdijh",
+   "name": "Jialei Shi",
+   "aliases": [],
+   "dblp": [
+    "246/3897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-f-buford-dblpbxjohnfbuford",
+   "name": "John F. Buford",
+   "aliases": [],
+   "dblp": [
+    "b/JohnFBuford"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kostis-gourgoulias-dblpbiaxfdje",
+   "name": "Kostis Gourgoulias",
+   "aliases": [],
+   "dblp": [
+    "180/5394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:najah-ghalyan-dblpdeixfdgj",
+   "name": "Najah Ghalyan",
+   "aliases": [],
+   "dblp": [
+    "348/5369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nuno-vasconcelos-dblphixeiag",
+   "name": "Nuno Vasconcelos",
+   "aliases": [],
+   "dblp": [
+    "78/4806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sean-j-moran-dblpdaixcbgc",
+   "name": "Sean J. Moran",
+   "aliases": [],
+   "dblp": [
+    "308/2162"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iacopo-masi-dblpjjxigbh",
+   "name": "Iacopo Masi",
+   "aliases": [],
+   "dblp": [
+    "99/8617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:diego-garcia-olano-dblpbggxfaba",
+   "name": "Diego Garcia-Olano",
+   "aliases": [],
+   "dblp": [
+    "166/5010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mayank-vatsa-dblpfixdcd",
+   "name": "Mayank Vatsa",
+   "aliases": [],
+   "dblp": [
+    "58/323"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tal-hassner-dblpgcxg",
+   "name": "Tal Hassner",
+   "aliases": [],
+   "dblp": [
+    "62/6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "unlearnme2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "DeepClean: Machine Unlearning on the Cheap by Resetting Privacy Sensitive Weights Using the Fisher Diagonal",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jialei-shi-dblpcegxdijh",
+     "as_printed": "Jialei Shi"
+    },
+    {
+     "id": "name:kostis-gourgoulias-dblpbiaxfdje",
+     "as_printed": "Kostis Gourgoulias"
+    },
+    {
+     "id": "name:john-f-buford-dblpbxjohnfbuford",
+     "as_printed": "John F. Buford"
+    },
+    {
+     "id": "name:sean-j-moran-dblpdaixcbgc",
+     "as_printed": "Sean J. Moran"
+    },
+    {
+     "id": "name:najah-ghalyan-dblpdeixfdgj",
+     "as_printed": "Najah Ghalyan"
+    }
+   ]
+  },
+  {
+   "id": "unlearnme2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Prompt Sliders for Fine-Grained Control, Editing and Erasing of Concepts in Diffusion Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:deepak-sridhar-dblpccexifgd",
+     "as_printed": "Deepak Sridhar"
+    },
+    {
+     "id": "name:nuno-vasconcelos-dblphixeiag",
+     "as_printed": "Nuno Vasconcelos"
+    }
+   ]
+  },
+  {
+   "id": "unlearnme2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "unlearnme2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:diego-garcia-olano-dblpbggxfaba",
+     "as_printed": "Diego Garcia-Olano",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tal-hassner-dblpgcxg",
+     "as_printed": "Tal Hassner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:iacopo-masi-dblpjjxigbh",
+     "as_printed": "Iacopo Masi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mayank-vatsa-dblpfixdcd",
+     "as_printed": "Mayank Vatsa",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "unlearnme2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "unlearnme2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:iacopo-masi-dblpjjxigbh",
+     "as_printed": "Iacopo Masi",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

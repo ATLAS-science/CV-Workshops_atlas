@@ -1,45 +1,86 @@
 edition,year,kind,title,people,session,track,programme
-1,2015,paper,ChaLearn Looking at People 2015 challenges: Action spotting and cultural event recognition,Xavier Baró; Jordi Gonzàlez; Junior Fabian; Miguel Ángel Bautista; Marc Oliu; Hugo Jair Escalante; Isabelle Guyon; Sergio Escalera,,,lap2015.txt
-1,2015,paper,Exploring Fisher vector and deep networks for action spotting,Zhe Wang; Limin Wang; Wenbin Du; Yu Qiao,,,lap2015.txt
-1,2015,paper,Applying action attribute class validation to improve human activity recognition,David Tahmoush,,,lap2015.txt
-1,2015,paper,Keep it accurate and diverse: Enhancing action recognition performance by ensemble learning,Mohammad Ali Bagheri; Qigang Gao; Sergio Escalera; Albert Clapés; Kamal Nasrollahi; Michael B. Holte; Thomas B. Moeslund,,,lap2015.txt
-1,2015,paper,Object-Scene Convolutional Neural Networks for event recognition in images,Limin Wang; Zhe Wang; Wenbin Du; Yu Qiao,,,lap2015.txt
-1,2015,paper,Cultural Event recognition with visual ConvNets and temporal models,Amaia Salvador; Daniel Manchon-Vizuete; Andrea Calafell; Xavier Giró-i-Nieto; Matthias Zeppelzauer,,,lap2015.txt
-1,2015,paper,Cultural event recognition by subregion classification with convolutional neural network,Sungheon Park; Nojun Kwak,,,lap2015.txt
-1,2015,paper,Recognizing cultural events in images: A study of image categorization models,Heeyoung Kwon; Kiwon Yun; Minh Hoai; Dimitris Samaras,,,lap2015.txt
-1,2015,paper,Articulated pose estimation with tiny synthetic videos,Dennis Park; Deva Ramanan,,,lap2015.txt
-1,2015,paper,A semantic occlusion model for human pose estimation from a single depth image,Umer Rafi; Juergen Gall; Bastian Leibe,,,lap2015.txt
-1,2015,paper,A new retexturing method for virtual fitting room using Kinect 2 camera,Andres Traumann; Gholamreza Anbarjafari; Sergio Escalera,,,lap2015.txt
-1,2015,paper,Pain recognition using spatiotemporal oriented energy of facial muscles,Ramin Irani; Kamal Nasrollahi; Thomas B. Moeslund,,,lap2015.txt
-1,2015,paper,Spatiotemporal analysis of RGB-D-T facial images for multimodal pain level recognition,Ramin Irani; Kamal Nasrollahi; Marc Oliu; Ciprian A. Corneanu; Sergio Escalera; Chris Bahnsen; Dennis H. Lundtoft; Thomas B. Moeslund; Tanja L. Pedersen; Maria-Louise Klitgaard; Laura Petrini,,,lap2015.txt
-2,2016,paper,ChaLearn Looking at People and Faces of the World: Face AnalysisWorkshop and Challenge 2016,Sergio Escalera; Mercedes Torres; Brais Martínez; Xavier Baró; Hugo Jair Escalante; Isabelle Guyon; Georgios Tzimiropoulos; Ciprian A. Corneanu; Marc Oliu; Mohammad Ali Bagheri; Michel F. Valstar,,,lap2016.txt
-2,2016,paper,Apparent Age Estimation Using Ensemble of Deep Learning Models,Refik Can Malli; Mehmet Aygun; Hazim Kemal Ekenel,,,lap2016.txt
-2,2016,paper,Deep Age Distribution Learning for Apparent Age Estimation,Zeng-Wei Huo; Xu Yang; Chao Xing; Ying Zhou; Peng Hou; Jiaqi Lv; Xin Geng,,,lap2016.txt
-2,2016,paper,"Structured Output SVM Prediction of Apparent Age, Gender and Smile from Deep Features",Michal Uricár; Radu Timofte; Rasmus Rothe; Jiri Matas; Luc Van Gool,,,lap2016.txt
-2,2016,paper,Gender and Smile Classification Using Deep Convolutional Neural Networks,Kaipeng Zhang; Lianzhi Tan; Zhifeng Li; Yu Qiao,,,lap2016.txt
-2,2016,paper,DeepBE: Learning Deep Binary Encoding for Multi-label Classification,Chenghua Li; Qi Kang; Guojing Ge; Qiang Song; Hanqing Lu; Jian Cheng,,,lap2016.txt
-2,2016,paper,Facial Attributes Classification Using Multi-task Representation Learning,Max Ehrlich; Timothy J. Shields; Timur R. Almaev; Mohamed R. Amer,,,lap2016.txt
-2,2016,paper,ChaLearn Looking at People RGB-D Isolated and Continuous Datasets for Gesture Recognition,Jun Wan; Stan Z. Li; Yibing Zhao; Shuai Zhou; Isabelle Guyon; Sergio Escalera,,,lap2016.txt
-2,2016,paper,Dominant Codewords Selection with Topic Model for Action Recognition,Hirokatsu Kataoka; Kenji Iwata; Yutaka Satoh; Masaki Hayashi; Yoshimitsu Aoki; Slobodan Ilic,,,lap2016.txt
-2,2016,paper,"Inferring Visual Persuasion via Body Language, Setting, and Deep Features",Xinyue Huang; Adriana Kovashka,,,lap2016.txt
-2,2016,paper,Kernel ELM and CNN Based Facial Age Estimation,Furkan Gürpinar; Heysem Kaya; Hamdi Dibeklioglu; Albert Ali Salah,,,lap2016.txt
-2,2016,paper,Person-Independent 3D Gaze Estimation Using Face Frontalization,László A. Jeni; Jeffrey F. Cohn,,,lap2016.txt
-2,2016,paper,Apparent Age Estimation from Face Images Combining General and Children-Specialized Deep Learning Models,Grigory Antipov; Moez Baccouche; Sid-Ahmed Berrani; Jean-Luc Dugelay,,,lap2016.txt
-2,2016,paper,Identifying Same Persons from Temporally Synchronized Videos Taken by Multiple Wearable Cameras,Kang Zheng; Hao Guo; Xiaochuan Fan; Hongkai Yu; Song Wang,,,lap2016.txt
-3,2017,paper,Multi-modal Score Fusion and Decision Trees for Explainable Automatic Job Candidate Screening from Video CVs,Heysem Kaya; Furkan Gürpinar; Albert Ali Salah,,,lap2017.txt
-3,2017,paper,Personality Traits and Job Candidate Screening via Analyzing Facial Videos,Salah Eddine Bekhouche; Fadi Dornaika; Abdelkrim Ouafi; Abdelmalik Taleb-Ahmed,,,lap2017.txt
-3,2017,paper,Human-Explainable Features for Job Candidate Screening Prediction,Achmadnoer Sukma Wicaksana; Cynthia C. S. Liem,,,lap2017.txt
-3,2017,paper,Explaining Distributed Neural Activations via Unsupervised Learning,Soheil Kolouri; Charles E. Martin; Heiko Hoffmann,,,lap2017.txt
-3,2017,paper,Automated Screening of Job Candidate Based on Multimodal Video Processing,Jelena Gorbova; Iiris Lüsi; Andre Litvin; Gholamreza Anbarjafari,,,lap2017.txt
-3,2017,paper,Explaining the Unexplained: A CLass-Enhanced Attentive Response (CLEAR) Approach to Understanding Deep Neural Networks,Devinder Kumar; Alexander Wong; Graham W. Taylor,,,lap2017.txt
-3,2017,paper,Decoding the Deep: Exploring Class Hierarchies of Deep Representations Using Multiresolution Matrix Factorization,Vamsi K. Ithapu,,,lap2017.txt
-3,2017,paper,Interpreting CNN Models for Apparent Personality Trait Regression,Carles Ventura; David Masip; Àgata Lapedriza,,,lap2017.txt
-4,2021,paper,Skeletor: Skeletal Transformers for Robust Body-Pose Estimation,Tao Jiang; Necati Cihan Camgöz; Richard Bowden,,,lap2021.txt
-4,2021,paper,Sign Segmentation With Changepoint-Modulated Pseudo-Labelling,Katrin Renz; Nicolaj C. Stache; Neil Fox; Gül Varol; Samuel Albanie,,,lap2021.txt
-4,2021,paper,Skeleton Aware Multi-Modal Sign Language Recognition,Songyao Jiang; Bin Sun; Lichen Wang; Yue Bai; Kunpeng Li; Yun Fu,,,lap2021.txt
-4,2021,paper,Mutual Support of Data Modalities in the Task of Sign Language Recognition,Ivan Gruber; Zdenek Krnoul; Marek Hrúz; Jakub Kanis; Matyas Bohacek,,,lap2021.txt
-4,2021,paper,Evaluating the Immediate Applicability of Pose Estimation for Sign Language Recognition,Amit Moryossef; Ioannis Tsochantaridis; Joe Dinn; Necati Cihan Camgöz; Richard Bowden; Tao Jiang; Annette Rios; Mathias Müller; Sarah Ebling,,,lap2021.txt
-4,2021,paper,Isolated Sign Recognition From RGB Video Using Pose Flow and Self-Attention,Mathieu De Coster; Mieke Van Herreweghe; Joni Dambre,,,lap2021.txt
-4,2021,paper,Sign Language Production: A Review,Razieh Rastgoo; Kourosh Kiani; Sergio Escalera; Mohammad Sabokrou,,,lap2021.txt
-4,2021,paper,Isolated Sign Language Recognition With Multi-Scale Spatial-Temporal Graph Convolutional Networks,Manuel Vázquez-Enríquez; José Luis Alba-Castro; Laura Docío Fernández; Eduardo Rodríguez Banga,,,lap2021.txt
-4,2021,paper,"ChaLearn LAP Large Scale Signer Independent Isolated Sign Language Recognition Challenge: Design, Results and Future Research",Ozge Mercanoglu Sincan; Júlio C. S. Jacques Júnior; Sergio Escalera; Hacer Yalim Keles,,,lap2021.txt
+1,2014,paper,ChaLearn Looking at People Challenge 2014: Dataset and Results,Sergio Escalera; Xavier Baró; Jordi Gonzàlez; Miguel Ángel Bautista; Meysam Madadi; Miguel Reyes; Víctor Ponce-López; Hugo Jair Escalante; Jamie Shotton; Isabelle Guyon,,,lap2014.txt
+1,2014,paper,Multi-scale Deep Learning for Gesture Detection and Localization,Natalia Neverova; Christian Wolf; Graham W. Taylor; Florian Nebout,,,lap2014.txt
+1,2014,paper,A Multi-scale Boosted Detector for Efficient and Robust Gesture Recognition,Camille Monnier; Stan German; Andrey Ost,,,lap2014.txt
+1,2014,paper,Nonparametric Gesture Labeling from Multi-modal Data,Ju Yong Chang,,,lap2014.txt
+1,2014,paper,Action and Gesture Temporal Spotting with Super Vector Representation,Xiaojiang Peng; Limin Wang; Zhuowei Cai; Yu Qiao,,,lap2014.txt
+1,2014,paper,Mixture of Heterogeneous Attribute Analyzers for Human Action Detection,Yong Pei; Bingbing Ni; Indriyati Atmosukarto,,,lap2014.txt
+1,2014,paper,Action Detection with Improved Dense Trajectories and Sliding Window,Zhixin Shu; Kiwon Yun; Dimitris Samaras,,,lap2014.txt
+1,2014,paper,Deep Dynamic Neural Networks for Gesture Segmentation and Recognition,Di Wu; Ling Shao,,,lap2014.txt
+1,2014,paper,Sign Language Recognition Using Convolutional Neural Networks,Lionel Pigou; Sander Dieleman; Pieter-Jan Kindermans; Benjamin Schrauwen,,,lap2014.txt
+1,2014,paper,Gesture Recognition Using Template Based Random Forest Classifiers,Necati Cihan Camgöz; Ahmet Alp Kindiroglu; Lale Akarun,,,lap2014.txt
+1,2014,paper,Continuous Gesture Recognition from Articulated Poses,Georgios D. Evangelidis; Gurkirt Singh; Radu Horaud,,,lap2014.txt
+1,2014,paper,"Multi-modality Gesture Detection and Recognition with Un-supervision, Randomization and Discrimination",Guang Chen; Daniel Clarke; Manuel Giuliani; Andre Gaschler; Di Wu; David Weikersdorfer; Alois C. Knoll,,,lap2014.txt
+1,2014,paper,Multi-modal Gesture Recognition Using Skeletal Joints and Motion Trail Model,Bin Liang; Lihong Zheng,,,lap2014.txt
+1,2014,paper,Increasing 3D Resolution of Kinect Faces,Stefano Berretti; Pietro Pala; Alberto Del Bimbo,,,lap2014.txt
+1,2014,paper,Subspace Procrustes Analysis,Xavier Perez-Sala; Fernando De la Torre; Laura Igual; Sergio Escalera; Cecilio Angulo,,,lap2014.txt
+1,2014,paper,Easy Minimax Estimation with Random Forests for Human Pose Estimation,P. Daphne Tsatsoulis; David A. Forsyth,,,lap2014.txt
+1,2014,paper,Learning to Segment Humans by Stacking Their Body Parts,Eloi Puertas; Miguel Ángel Bautista; Daniel Sánchez; Sergio Escalera; Oriol Pujol,,,lap2014.txt
+1,2014,paper,G3Di: A Gaming Interaction Dataset with a Real Time Detection and Evaluation Framework,Victoria Bloom; Vasileios Argyriou; Dimitrios Makris,,,lap2014.txt
+1,2014,paper,Three-Dimensional Hand Pointing Recognition Using Two Cameras by Interpolation and Integration of Classification Scores,Dai Fujita; Takashi Komuro,,,lap2014.txt
+1,2014,paper,Video-Based Action Detection Using Multiple Wearable Cameras,Kang Zheng; Yuewei Lin; Youjie Zhou; Dhaval Salvi; Xiaochuan Fan; Dazhou Guo; Zibo Meng; Song Wang,,,lap2014.txt
+1,2014,paper,Multiple Human Pose Estimation with Temporally Consistent 3D Pictorial Structures,Vasileios Belagiannis; Xinchao Wang; Bernt Schiele; Pascal Fua; Slobodan Ilic; Nassir Navab,,,lap2014.txt
+1,2014,session,Organizers,,,,lap2014.txt
+1,2014,talk,Organizing committee,Sergio Escalera (organizer); Jordi Gonzàlez (organizer); Xavier Baró (organizer); Isabelle Guyon (organizer); Jamie Shotton (organizer),Organizers,,lap2014.txt
+2,2015,paper,ChaLearn Looking at People 2015 challenges: Action spotting and cultural event recognition,Xavier Baró; Jordi Gonzàlez; Junior Fabian; Miguel Ángel Bautista; Marc Oliu; Hugo Jair Escalante; Isabelle Guyon; Sergio Escalera,,,lap2015.txt
+2,2015,paper,Exploring Fisher vector and deep networks for action spotting,Zhe Wang; Limin Wang; Wenbin Du; Yu Qiao,,,lap2015.txt
+2,2015,paper,Applying action attribute class validation to improve human activity recognition,David Tahmoush,,,lap2015.txt
+2,2015,paper,Keep it accurate and diverse: Enhancing action recognition performance by ensemble learning,Mohammad Ali Bagheri; Qigang Gao; Sergio Escalera; Albert Clapés; Kamal Nasrollahi; Michael B. Holte; Thomas B. Moeslund,,,lap2015.txt
+2,2015,paper,Object-Scene Convolutional Neural Networks for event recognition in images,Limin Wang; Zhe Wang; Wenbin Du; Yu Qiao,,,lap2015.txt
+2,2015,paper,Cultural Event recognition with visual ConvNets and temporal models,Amaia Salvador; Daniel Manchon-Vizuete; Andrea Calafell; Xavier Giró-i-Nieto; Matthias Zeppelzauer,,,lap2015.txt
+2,2015,paper,Cultural event recognition by subregion classification with convolutional neural network,Sungheon Park; Nojun Kwak,,,lap2015.txt
+2,2015,paper,Recognizing cultural events in images: A study of image categorization models,Heeyoung Kwon; Kiwon Yun; Minh Hoai; Dimitris Samaras,,,lap2015.txt
+2,2015,paper,Articulated pose estimation with tiny synthetic videos,Dennis Park; Deva Ramanan,,,lap2015.txt
+2,2015,paper,A semantic occlusion model for human pose estimation from a single depth image,Umer Rafi; Juergen Gall; Bastian Leibe,,,lap2015.txt
+2,2015,paper,A new retexturing method for virtual fitting room using Kinect 2 camera,Andres Traumann; Gholamreza Anbarjafari; Sergio Escalera,,,lap2015.txt
+2,2015,paper,Pain recognition using spatiotemporal oriented energy of facial muscles,Ramin Irani; Kamal Nasrollahi; Thomas B. Moeslund,,,lap2015.txt
+2,2015,paper,Spatiotemporal analysis of RGB-D-T facial images for multimodal pain level recognition,Ramin Irani; Kamal Nasrollahi; Marc Oliu; Ciprian A. Corneanu; Sergio Escalera; Chris Bahnsen; Dennis H. Lundtoft; Thomas B. Moeslund; Tanja L. Pedersen; Maria-Louise Klitgaard; Laura Petrini,,,lap2015.txt
+3,2016,paper,ChaLearn Looking at People and Faces of the World: Face AnalysisWorkshop and Challenge 2016,Sergio Escalera; Mercedes Torres; Brais Martínez; Xavier Baró; Hugo Jair Escalante; Isabelle Guyon; Georgios Tzimiropoulos; Ciprian A. Corneanu; Marc Oliu; Mohammad Ali Bagheri; Michel F. Valstar,,,lap2016cvpr.txt
+3,2016,paper,Apparent Age Estimation Using Ensemble of Deep Learning Models,Refik Can Malli; Mehmet Aygun; Hazim Kemal Ekenel,,,lap2016cvpr.txt
+3,2016,paper,Deep Age Distribution Learning for Apparent Age Estimation,Zeng-Wei Huo; Xu Yang; Chao Xing; Ying Zhou; Peng Hou; Jiaqi Lv; Xin Geng,,,lap2016cvpr.txt
+3,2016,paper,"Structured Output SVM Prediction of Apparent Age, Gender and Smile from Deep Features",Michal Uricár; Radu Timofte; Rasmus Rothe; Jiri Matas; Luc Van Gool,,,lap2016cvpr.txt
+3,2016,paper,Gender and Smile Classification Using Deep Convolutional Neural Networks,Kaipeng Zhang; Lianzhi Tan; Zhifeng Li; Yu Qiao,,,lap2016cvpr.txt
+3,2016,paper,DeepBE: Learning Deep Binary Encoding for Multi-label Classification,Chenghua Li; Qi Kang; Guojing Ge; Qiang Song; Hanqing Lu; Jian Cheng,,,lap2016cvpr.txt
+3,2016,paper,Facial Attributes Classification Using Multi-task Representation Learning,Max Ehrlich; Timothy J. Shields; Timur R. Almaev; Mohamed R. Amer,,,lap2016cvpr.txt
+3,2016,paper,ChaLearn Looking at People RGB-D Isolated and Continuous Datasets for Gesture Recognition,Jun Wan; Stan Z. Li; Yibing Zhao; Shuai Zhou; Isabelle Guyon; Sergio Escalera,,,lap2016cvpr.txt
+3,2016,paper,Dominant Codewords Selection with Topic Model for Action Recognition,Hirokatsu Kataoka; Kenji Iwata; Yutaka Satoh; Masaki Hayashi; Yoshimitsu Aoki; Slobodan Ilic,,,lap2016cvpr.txt
+3,2016,paper,"Inferring Visual Persuasion via Body Language, Setting, and Deep Features",Xinyue Huang; Adriana Kovashka,,,lap2016cvpr.txt
+3,2016,paper,Kernel ELM and CNN Based Facial Age Estimation,Furkan Gürpinar; Heysem Kaya; Hamdi Dibeklioglu; Albert Ali Salah,,,lap2016cvpr.txt
+3,2016,paper,Person-Independent 3D Gaze Estimation Using Face Frontalization,László A. Jeni; Jeffrey F. Cohn,,,lap2016cvpr.txt
+3,2016,paper,Apparent Age Estimation from Face Images Combining General and Children-Specialized Deep Learning Models,Grigory Antipov; Moez Baccouche; Sid-Ahmed Berrani; Jean-Luc Dugelay,,,lap2016cvpr.txt
+3,2016,paper,Identifying Same Persons from Temporally Synchronized Videos Taken by Multiple Wearable Cameras,Kang Zheng; Hao Guo; Xiaochuan Fan; Hongkai Yu; Song Wang,,,lap2016cvpr.txt
+4,2016,paper,Deep Bimodal Regression for Apparent Personality Analysis,Chen-Lin Zhang; Hao Zhang; Xiu-Shen Wei; Jianxin Wu,,,lap2016eccv.txt
+4,2016,paper,SASE: RGB-Depth Database for Human Head Pose Estimation,Iiris Lüsi; Sergio Escalera; Gholamreza Anbarjafari,,,lap2016eccv.txt
+4,2016,paper,Bi-modal First Impressions Recognition Using Temporally Ordered Deep Audio and Stochastic Visual Features,Arulkumar Subramaniam; Vismay Patel; Ashish Mishra; Prashanth Balasubramanian; Anurag Mittal,,,lap2016eccv.txt
+4,2016,paper,Deep Impression: Audiovisual Deep Residual Networks for Multimodal Apparent Personality Trait Recognition,Yagmur Güçlütürk; Umut Güçlü; Marcel A. J. van Gerven; Rob van Lier,,,lap2016eccv.txt
+4,2016,paper,Deep Learning for Facial Action Unit Detection Under Large Head Poses,Zoltán Tosér; László A. Jeni; András Lörincz; Jeffrey F. Cohn,,,lap2016eccv.txt
+4,2016,paper,Combining Deep Facial and Ambient Features for First Impression Estimation,Furkan Gürpinar; Heysem Kaya; Albert Ali Salah,,,lap2016eccv.txt
+4,2016,paper,The Static Multimodal Dyadic Behavior Dataset for Engagement Prediction,P. Daphne Tsatsoulis; Paige Kordas; Michael Marshall; David A. Forsyth; Agata Rozga,,,lap2016eccv.txt
+4,2016,paper,ChaLearn LAP 2016: First Round Challenge on First Impressions - Dataset and Results,Víctor Ponce-López; Baiyu Chen; Marc Oliu; Ciprian A. Corneanu; Albert Clapés; Isabelle Guyon; Xavier Baró; Hugo Jair Escalante; Sergio Escalera,,,lap2016eccv.txt
+4,2016,paper,Overcoming Calibration Problems in Pattern Labeling with Pairwise Ratings: Application to Personality Traits,Baiyu Chen; Sergio Escalera; Isabelle Guyon; Víctor Ponce-López; Nihar B. Shah; Marc Oliu,,,lap2016eccv.txt
+4,2016,session,Organizers,,,,lap2016eccv.txt
+4,2016,talk,Organizing committee,Sergio Escalera (organizer); Xavier Baró (organizer); Isabelle Guyon (organizer); Hugo Jair Escalante (organizer); Víctor Ponce-López (organizer),Organizers,,lap2016eccv.txt
+5,2017,paper,Multi-modal Score Fusion and Decision Trees for Explainable Automatic Job Candidate Screening from Video CVs,Heysem Kaya; Furkan Gürpinar; Albert Ali Salah,,,lap2017.txt
+5,2017,paper,Personality Traits and Job Candidate Screening via Analyzing Facial Videos,Salah Eddine Bekhouche; Fadi Dornaika; Abdelkrim Ouafi; Abdelmalik Taleb-Ahmed,,,lap2017.txt
+5,2017,paper,Human-Explainable Features for Job Candidate Screening Prediction,Achmadnoer Sukma Wicaksana; Cynthia C. S. Liem,,,lap2017.txt
+5,2017,paper,Explaining Distributed Neural Activations via Unsupervised Learning,Soheil Kolouri; Charles E. Martin; Heiko Hoffmann,,,lap2017.txt
+5,2017,paper,Automated Screening of Job Candidate Based on Multimodal Video Processing,Jelena Gorbova; Iiris Lüsi; Andre Litvin; Gholamreza Anbarjafari,,,lap2017.txt
+5,2017,paper,Explaining the Unexplained: A CLass-Enhanced Attentive Response (CLEAR) Approach to Understanding Deep Neural Networks,Devinder Kumar; Alexander Wong; Graham W. Taylor,,,lap2017.txt
+5,2017,paper,Decoding the Deep: Exploring Class Hierarchies of Deep Representations Using Multiresolution Matrix Factorization,Vamsi K. Ithapu,,,lap2017.txt
+5,2017,paper,Interpreting CNN Models for Apparent Personality Trait Regression,Carles Ventura; David Masip; Àgata Lapedriza,,,lap2017.txt
+6,2020,paper,FairFace Challenge at ECCV 2020: Analyzing Bias in Face Recognition,Tomas Sixta; Júlio C. S. Jacques Júnior; Pau Buch-Cardona; Eduard Vazquez; Sergio Escalera,,,lap2020.txt
+6,2020,paper,AsArcFace: Asymmetric Additive Angular Margin Loss for Fairface Recognition,Shengyao Zhou; Junfan Luo; Junkun Zhou; Xiang Ji,,,lap2020.txt
+6,2020,paper,"Fair Face Recognition Using Data Balancing, Enhancement and Fusion",Jun Yu; Xinlong Hao; Haonian Xie; Ye Yu,,,lap2020.txt
+6,2020,paper,Investigating Bias and Fairness in Facial Expression Recognition,Tian Xu; Jennifer White; Sinan Kalkan; Hatice Gunes,,,lap2020.txt
+6,2020,paper,Disguised Face Verification Using Inverse Disguise Quality,Amlaan Kar; Maneet Singh; Mayank Vatsa; Richa Singh,,,lap2020.txt
+6,2020,session,Organizers,,,,lap2020.txt
+6,2020,talk,Organizing committee,Sergio Escalera (organizer); Rama Chellappa (organizer); Eduard Vazquez (organizer); Neil Robertson (organizer); Pau Buch-Cardona (organizer); Tomas Sixta (organizer); Júlio C. S. Jacques Júnior (organizer),Organizers,,lap2020.txt
+7,2021,paper,Skeletor: Skeletal Transformers for Robust Body-Pose Estimation,Tao Jiang; Necati Cihan Camgöz; Richard Bowden,,,lap2021.txt
+7,2021,paper,Sign Segmentation With Changepoint-Modulated Pseudo-Labelling,Katrin Renz; Nicolaj C. Stache; Neil Fox; Gül Varol; Samuel Albanie,,,lap2021.txt
+7,2021,paper,Skeleton Aware Multi-Modal Sign Language Recognition,Songyao Jiang; Bin Sun; Lichen Wang; Yue Bai; Kunpeng Li; Yun Fu,,,lap2021.txt
+7,2021,paper,Mutual Support of Data Modalities in the Task of Sign Language Recognition,Ivan Gruber; Zdenek Krnoul; Marek Hrúz; Jakub Kanis; Matyas Bohacek,,,lap2021.txt
+7,2021,paper,Evaluating the Immediate Applicability of Pose Estimation for Sign Language Recognition,Amit Moryossef; Ioannis Tsochantaridis; Joe Dinn; Necati Cihan Camgöz; Richard Bowden; Tao Jiang; Annette Rios; Mathias Müller; Sarah Ebling,,,lap2021.txt
+7,2021,paper,Isolated Sign Recognition From RGB Video Using Pose Flow and Self-Attention,Mathieu De Coster; Mieke Van Herreweghe; Joni Dambre,,,lap2021.txt
+7,2021,paper,Sign Language Production: A Review,Razieh Rastgoo; Kourosh Kiani; Sergio Escalera; Mohammad Sabokrou,,,lap2021.txt
+7,2021,paper,Isolated Sign Language Recognition With Multi-Scale Spatial-Temporal Graph Convolutional Networks,Manuel Vázquez-Enríquez; José Luis Alba-Castro; Laura Docío Fernández; Eduardo Rodríguez Banga,,,lap2021.txt
+7,2021,paper,"ChaLearn LAP Large Scale Signer Independent Isolated Sign Language Recognition Challenge: Design, Results and Future Research",Ozge Mercanoglu Sincan; Júlio C. S. Jacques Júnior; Sergio Escalera; Hacer Yalim Keles,,,lap2021.txt

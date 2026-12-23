@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adriana-kovashka-dblpfbxigfc, dblp: "51/8652"}
+  - {id: name:avik-bhattacharya-dblpbbhxiche, dblp: "117/8274"}
+  - {id: name:biplab-banerjee-dblpihxjfhb, dblp: "87/9571"}
+  - {id: name:brendt-wohlberg-dblpefxfeda, dblp: "45/5430"}
+  - {id: name:brigit-schroeder-dblpcejxcgbd, dblp: "249/2613"}
+  - {id: name:dan-constantini-dblpchbxhffb, dblp: "271/7551"}
+  - {id: name:diane-oyen-dblpihxbaibd, dblp: "87/10813"}
+  - {id: name:jiayun-wang-dblpcadxijhc, dblp: "203/8972"}
+  - {id: name:jierui-lin-dblpcffxjcee, dblp: "255/9244"}
+  - {id: name:juan-castorena-dblpbbxijjg, dblp: "11/8996"}
+  - {id: name:kushal-kafle-dblpbiixgdii, dblp: "188/6388"}
+  - {id: name:liping-yang-dblpbdxbfigyc, dblp: "13/1586-2"}
+  - {id: name:louis-poirier-dblpchbxhbfb, dblp: "271/7151"}
+  - {id: name:manish-bhattarai-dblpcfaxjcci, dblp: "250/9228"}
+  - {id: name:michael-a-haddad-dblpchbxhaei, dblp: "271/7048"}
+  - {id: name:michal-kucer-dblpcbixjfae, dblp: "218/9504"}
+  - {id: name:mihai-datcu-dblpeaxcbf, dblp: "40/215"}
+  - {id: name:ming-gong-dblpdexefcb, dblp: "34/4521"}
+  - {id: name:pradyumna-reddy-dblpbeixigjj, dblp: "148/8699"}
+  - {id: name:qian-yu-dblpbgxdhja, dblp: "16/3790"}
+  - {id: name:qiwei-li-dblpdfxiiag, dblp: "35/8806"}
+  - {id: name:runtao-liu-dblpbjixahff, dblp: "198/0755"}
+  - {id: name:shawn-m-jones-dblpbehxfcej, dblp: "147/5249"}
+  - {id: name:shouvik-mani-dblpcahxhgdb, dblp: "207/7631"}
+  - {id: name:stella-x-yu-dblpfixfaij, dblp: "58/5089"}
+  - {id: name:subarna-tripathi-dblpidxdcid, dblp: "83/3283"}
+  - {id: name:ujjal-kr-dutta-dblpccgxchbe, dblp: "226/2714"}
+  - {id: name:ushasi-chaudhuri-dblpcajxbfch, dblp: "209/1527"}
+  - {id: name:vijayan-k-asari-dblphbxdfbi, dblp: "71/3518"}
+  - {id: name:willy-douhard-dblpchbxhbci, dblp: "271/7128"}
+  - {id: name:yubei-chen-dblpdaxbaage, dblp: "30/10064"}
+  - {id: name:zac-yu-dblpccbxdffg, dblp: "221/3556"}

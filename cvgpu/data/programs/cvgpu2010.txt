@@ -1,0 +1,18 @@
+# CVGPU 2010, held with ECCV 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35740-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35740-4 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Effective and Efficient Image Copy Detection Based on GPU | Hongtao Xie {Hongtao Xie Dblpcfxfiiyb}; Ke Gao {Ke Gao Dblpibxcecdybc}; Yongdong Zhang {Yongdong Zhang Dblpzxyongdongzhang}; Jintao Li {Jintao Li Dblplxjintaoliyb}; Yizhi Liu {Yizhi Liu Dblphhxhefe}; Huamin Ren {Huamin Ren Dblpbexdbch}
+Really Quick Shift: Image Segmentation on a GPU | Brian Fulkerson {Brian Fulkerson Dblpfbxfbba}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
+GPU Accelerated Likelihoods for Stereo-Based Articulated Tracking | Rune Møllegaard Friborg {Rune Møllegaard Friborg Dblpgaxedbe}; Søren Hauberg {Søren Hauberg Dblpdjxhccg}; Kenny Erleben {Kenny Erleben Dblpiixeefd}
+A Highly Efficient GPU Implementation for Variational Optic Flow Based on the Euler-Lagrange Framework | Pascal Gwosdek {Pascal Gwosdek Dblpgfxhifc}; Henning Zimmer {Henning Zimmer Dblpfixegbg}; Sven Grewenig {Sven Grewenig Dblpigxieid}; Andrés Bruhn {Andrés Bruhn Dblpdgxbjbc}; Joachim Weickert {Joachim Weickert Dblpwxjoachimweickert}
+From Multiple Views to Textured 3D Meshes: A GPU-Powered Approach | Konstantinos Tzevanidis {Konstantinos Tzevanidis Dblpghxhbbd}; Xenophon Zabulis {Xenophon Zabulis Dblphfxeied}; Thomas Sarmis {Thomas Sarmis Dblpafxhbia}; Panayotis Koutlemanis {Panayotis Koutlemanis Dblpebxcjag}; Nikolaos Kyriazis {Nikolaos Kyriazis Dblpebxjbha}; Antonis A. Argyros {Antonis A. Argyros Dblpibxdhbf}
+Comparison of Dense Stereo Using CUDA | Ke Zhu {Ke Zhu Dblpdcxeabeyc}; Matthias Butenuth {Matthias Butenuth Dblpccxgej}; Pablo d'Angelo {Pablo d'Angelo Dblpbaxdbfe}
+Energy-Aware Real-Time Face Recognition System on Mobile CPU-GPU Platform | Yi-Chu Wang {Yi-Chu Wang Dblpecxdeib}; Bryan Donyanavard {Bryan Donyanavard Dblpbccxdeej}; Kwang-Ting (Tim) Cheng {Kwang-Ting (Tim) Cheng Dblpcxkwangtingcheng}
+Practical Time Bundle Adjustment for 3D Reconstruction on the GPU | Siddharth Choudhary {Siddharth Choudhary Dblpbbjxbfac}; Shubham Gupta {Shubham Gupta Dblpgjxiccj}; P. J. Narayanan {P. J. Narayanan Dblpnxpjnarayanan}
+Accelerating Visual Categorization with the GPU | Koen E. A. van de Sande {Koen E. A. van de Sande Dblpbdxeada}; Theo Gevers {Theo Gevers Dblpbcxggaa}; Cees G. M. Snoek {Cees G. M. Snoek Dblpsxceessnoek}
+Parallel Generalized Thresholding Scheme for Live Dense Geometry from a Handheld Camera | Jan Stühmer {Jan Stühmer Dblpjbxieid}; Stefan Gumhold {Stefan Gumhold Dblpgxstefangumhold}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+Fast Organization of Large Photo Collections Using CUDA | Tim Johnson {Tim Johnson Dblpdfxgifa}; Pierre Fite Georgel {Pierre Fite Georgel Dblpjixgibc}; Rahul Raguram {Rahul Raguram Dblpgdxfhdh}; Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb}
+@session Organizers |
+@talk Organizing committee | Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb} [organizer]; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]; Horst Bischof {Horst Bischof Dblpgjxdhjd} [organizer]

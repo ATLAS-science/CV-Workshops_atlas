@@ -1,0 +1,710 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dira",
+  "short": "DIRA",
+  "name": "Workshop on Diagram Image Retrieval and Analysis: Representation, Learning, and Similarity Metrics",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/dira/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "June 13-19, 2020",
+   "place": "online (planned in Seattle, WA, USA)",
+   "web": "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w8",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2022,
+   "dates": "October 23-27, 2022",
+   "place": "Tel Aviv, Israel",
+   "web": "https://link.springer.com/book/10.1007/978-3-031-25085-9",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:diane-oyen-dblpihxbaibd",
+   "name": "Diane Oyen",
+   "aliases": [],
+   "dblp": [
+    "87/10813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juan-castorena-dblpbbxijjg",
+   "name": "Juan Castorena",
+   "aliases": [],
+   "dblp": [
+    "11/8996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liping-yang-dblpbdxbfigyc",
+   "name": "Liping Yang",
+   "aliases": [],
+   "dblp": [
+    "13/1586-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manish-bhattarai-dblpcfaxjcci",
+   "name": "Manish Bhattarai",
+   "aliases": [],
+   "dblp": [
+    "250/9228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adriana-kovashka-dblpfbxigfc",
+   "name": "Adriana Kovashka",
+   "aliases": [],
+   "dblp": [
+    "51/8652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avik-bhattacharya-dblpbbhxiche",
+   "name": "Avik Bhattacharya",
+   "aliases": [],
+   "dblp": [
+    "117/8274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:biplab-banerjee-dblpihxjfhb",
+   "name": "Biplab Banerjee",
+   "aliases": [],
+   "dblp": [
+    "87/9571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brendt-wohlberg-dblpefxfeda",
+   "name": "Brendt Wohlberg",
+   "aliases": [],
+   "dblp": [
+    "45/5430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brigit-schroeder-dblpcejxcgbd",
+   "name": "Brigit Schroeder",
+   "aliases": [],
+   "dblp": [
+    "249/2613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-constantini-dblpchbxhffb",
+   "name": "Dan Constantini",
+   "aliases": [],
+   "dblp": [
+    "271/7551"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiayun-wang-dblpcadxijhc",
+   "name": "Jiayun Wang",
+   "aliases": [],
+   "dblp": [
+    "203/8972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jierui-lin-dblpcffxjcee",
+   "name": "Jierui Lin",
+   "aliases": [],
+   "dblp": [
+    "255/9244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:louis-poirier-dblpchbxhbfb",
+   "name": "Louis Poirier",
+   "aliases": [],
+   "dblp": [
+    "271/7151"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-a-haddad-dblpchbxhaei",
+   "name": "Michael A. Haddad",
+   "aliases": [],
+   "dblp": [
+    "271/7048"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihai-datcu-dblpeaxcbf",
+   "name": "Mihai Datcu",
+   "aliases": [],
+   "dblp": [
+    "40/215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ming-gong-dblpdexefcb",
+   "name": "Ming Gong",
+   "aliases": [],
+   "dblp": [
+    "34/4521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qian-yu-dblpbgxdhja",
+   "name": "Qian Yu",
+   "aliases": [],
+   "dblp": [
+    "16/3790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiwei-li-dblpdfxiiag",
+   "name": "Qiwei Li",
+   "aliases": [],
+   "dblp": [
+    "35/8806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:runtao-liu-dblpbjixahff",
+   "name": "Runtao Liu",
+   "aliases": [],
+   "dblp": [
+    "198/0755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shawn-m-jones-dblpbehxfcej",
+   "name": "Shawn M. Jones",
+   "aliases": [],
+   "dblp": [
+    "147/5249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shouvik-mani-dblpcahxhgdb",
+   "name": "Shouvik Mani",
+   "aliases": [],
+   "dblp": [
+    "207/7631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stella-x-yu-dblpfixfaij",
+   "name": "Stella X. Yu",
+   "aliases": [],
+   "dblp": [
+    "58/5089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subarna-tripathi-dblpidxdcid",
+   "name": "Subarna Tripathi",
+   "aliases": [],
+   "dblp": [
+    "83/3283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ujjal-kr-dutta-dblpccgxchbe",
+   "name": "Ujjal Kr Dutta",
+   "aliases": [],
+   "dblp": [
+    "226/2714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ushasi-chaudhuri-dblpcajxbfch",
+   "name": "Ushasi Chaudhuri",
+   "aliases": [],
+   "dblp": [
+    "209/1527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vijayan-k-asari-dblphbxdfbi",
+   "name": "Vijayan K. Asari",
+   "aliases": [],
+   "dblp": [
+    "71/3518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:willy-douhard-dblpchbxhbci",
+   "name": "Willy Douhard",
+   "aliases": [],
+   "dblp": [
+    "271/7128"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yubei-chen-dblpdaxbaage",
+   "name": "Yubei Chen",
+   "aliases": [],
+   "dblp": [
+    "30/10064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zac-yu-dblpccbxdffg",
+   "name": "Zac Yu",
+   "aliases": [],
+   "dblp": [
+    "221/3556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cory-scott",
+   "name": "Cory Scott",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kushal-kafle-dblpbiixgdii",
+   "name": "Kushal Kafle",
+   "aliases": [],
+   "dblp": [
+    "188/6388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michal-kucer-dblpcbixjfae",
+   "name": "Michal Kucer",
+   "aliases": [],
+   "dblp": [
+    "218/9504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pradyumna-reddy-dblpbeixigjj",
+   "name": "Pradyumna Reddy",
+   "aliases": [],
+   "dblp": [
+    "148/8699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dira2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Syntharch: Interactive Image Search with Attribute-Conditioned Synthesis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zac-yu-dblpccbxdffg",
+     "as_printed": "Zac Yu"
+    },
+    {
+     "id": "name:adriana-kovashka-dblpfbxigfc",
+     "as_printed": "Adriana Kovashka"
+    }
+   ]
+  },
+  {
+   "id": "dira2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Learning Spatial Relationships between Samples of Patent Image Shapes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:juan-castorena-dblpbbxijjg",
+     "as_printed": "Juan Castorena"
+    },
+    {
+     "id": "name:manish-bhattarai-dblpcfaxjcci",
+     "as_printed": "Manish Bhattarai"
+    },
+    {
+     "id": "name:diane-oyen-dblpihxbaibd",
+     "as_printed": "Diane Oyen"
+    }
+   ]
+  },
+  {
+   "id": "dira2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Diagram Image Retrieval using Sketch-Based Deep Learning and Transfer Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manish-bhattarai-dblpcfaxjcci",
+     "as_printed": "Manish Bhattarai"
+    },
+    {
+     "id": "name:diane-oyen-dblpihxbaibd",
+     "as_printed": "Diane Oyen"
+    },
+    {
+     "id": "name:juan-castorena-dblpbbxijjg",
+     "as_printed": "Juan Castorena"
+    },
+    {
+     "id": "name:liping-yang-dblpbdxbfigyc",
+     "as_printed": "Liping Yang"
+    },
+    {
+     "id": "name:brendt-wohlberg-dblpefxfeda",
+     "as_printed": "Brendt Wohlberg"
+    }
+   ]
+  },
+  {
+   "id": "dira2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Automatic Digitization of Engineering Diagrams using Deep Learning and Graph Search",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shouvik-mani-dblpcahxhgdb",
+     "as_printed": "Shouvik Mani"
+    },
+    {
+     "id": "name:michael-a-haddad-dblpchbxhaei",
+     "as_printed": "Michael A. Haddad"
+    },
+    {
+     "id": "name:dan-constantini-dblpchbxhffb",
+     "as_printed": "Dan Constantini"
+    },
+    {
+     "id": "name:willy-douhard-dblpchbxhbci",
+     "as_printed": "Willy Douhard"
+    },
+    {
+     "id": "name:qiwei-li-dblpdfxiiag",
+     "as_printed": "Qiwei Li"
+    },
+    {
+     "id": "name:louis-poirier-dblpchbxhbfb",
+     "as_printed": "Louis Poirier"
+    }
+   ]
+  },
+  {
+   "id": "dira2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Structured Query-Based Image Retrieval Using Scene Graphs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brigit-schroeder-dblpcejxcgbd",
+     "as_printed": "Brigit Schroeder"
+    },
+    {
+     "id": "name:subarna-tripathi-dblpidxdcid",
+     "as_printed": "Subarna Tripathi"
+    }
+   ]
+  },
+  {
+   "id": "dira2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Diagram Image Retrieval and Analysis: Challenges and Opportunities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:liping-yang-dblpbdxbfigyc",
+     "as_printed": "Liping Yang"
+    },
+    {
+     "id": "name:ming-gong-dblpdexefcb",
+     "as_printed": "Ming Gong"
+    },
+    {
+     "id": "name:vijayan-k-asari-dblphbxdfbi",
+     "as_printed": "Vijayan K. Asari"
+    }
+   ]
+  },
+  {
+   "id": "dira2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "A Simplified Framework for Zero-shot Cross-Modal Sketch Data Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ushasi-chaudhuri-dblpcajxbfch",
+     "as_printed": "Ushasi Chaudhuri"
+    },
+    {
+     "id": "name:biplab-banerjee-dblpihxjfhb",
+     "as_printed": "Biplab Banerjee"
+    },
+    {
+     "id": "name:avik-bhattacharya-dblpbbhxiche",
+     "as_printed": "Avik Bhattacharya"
+    },
+    {
+     "id": "name:mihai-datcu-dblpeaxcbf",
+     "as_printed": "Mihai Datcu"
+    }
+   ]
+  },
+  {
+   "id": "dira2022:000",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Fuse and Attend: Generalized Embedding Learning for Art and Sketches",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ujjal-kr-dutta-dblpccgxchbe",
+     "as_printed": "Ujjal Kr Dutta"
+    }
+   ]
+  },
+  {
+   "id": "dira2022:001",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "3D Shape Reconstruction from Free-Hand Sketches",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiayun-wang-dblpcadxijhc",
+     "as_printed": "Jiayun Wang"
+    },
+    {
+     "id": "name:jierui-lin-dblpcffxjcee",
+     "as_printed": "Jierui Lin"
+    },
+    {
+     "id": "name:qian-yu-dblpbgxdhja",
+     "as_printed": "Qian Yu"
+    },
+    {
+     "id": "name:runtao-liu-dblpbjixahff",
+     "as_printed": "Runtao Liu"
+    },
+    {
+     "id": "name:yubei-chen-dblpdaxbaage",
+     "as_printed": "Yubei Chen"
+    },
+    {
+     "id": "name:stella-x-yu-dblpfixfaij",
+     "as_printed": "Stella X. Yu"
+    }
+   ]
+  },
+  {
+   "id": "dira2022:002",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Abstract Images Have Different Levels of Retrievability Per Reverse Image Search Engine",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shawn-m-jones-dblpbehxfcej",
+     "as_printed": "Shawn M. Jones"
+    },
+    {
+     "id": "name:diane-oyen-dblpihxbaibd",
+     "as_printed": "Diane Oyen"
+    }
+   ]
+  },
+  {
+   "id": "dira2022:003",
+   "edition": 2,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dira2022:004",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:diane-oyen-dblpihxbaibd",
+     "as_printed": "Diane Oyen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kushal-kafle-dblpbiixgdii",
+     "as_printed": "Kushal Kafle",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michal-kucer-dblpcbixjfae",
+     "as_printed": "Michal Kucer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pradyumna-reddy-dblpbeixigjj",
+     "as_printed": "Pradyumna Reddy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:cory-scott",
+     "as_printed": "Cory Scott",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

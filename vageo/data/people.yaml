@@ -10,23 +10,39 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexei-efros-dblpeaxgbfi, dblp: "40/6158"}
   - {id: name:andrew-zhai-dblpbebxbchb, dblp: "141/1271"}
   - {id: name:arnt-borre-salberg-dblpfcxjcj, dblp: "52/929"}
+  - {id: name:asaad-hakeem-dblpddxfcbh, dblp: "33/5217"}
   - {id: name:avideh-zakhor-dblpcixbjhe, dblp: "28/1974"}
+  - {id: name:c-lawrence-zitnick-dblpbaxgiii, dblp: "10/6888"}
   - {id: name:eric-tzeng-dblpbdgxfhgh, dblp: "136/5767"}
   - {id: name:eriko-nurvitadhi-dblpedxdaec, dblp: "43/3042"}
   - {id: name:franz-kurz-dblpgixidaf, dblp: "68/8305"}
   - {id: name:friedrich-fraundorfer-dblpgaxccde, dblp: "60/2234"}
+  - {id: name:harpreet-s-sawhney-dblpigxgij, dblp: "86/689"}
+  - {id: name:hui-cheng-dblpihxdgdd, dblp: "87/3633"}
   - {id: name:hyun-soo-park-dblpgixedcf, dblp: "68/4325"}
   - {id: name:james-c-hoe-dblpddxdjga, dblp: "33/3960"}
+  - {id: name:james-hays-dblpfhxfjfi, dblp: "57/5958"}
+  - {id: name:jiejie-zhu-dblpcdxdaf, dblp: "23/305"}
+  - {id: name:kostas-daniilidis-dblpdxkostasdaniilidis, dblp: "d/KostasDaniilidis"}
+  - {id: name:luc-van-gool-dblpgbxfabh, dblp: "61/5017"}
   - {id: name:marco-korner-dblphixbbcgb, dblp: "78/11261"}
   - {id: name:matthew-clements-dblpjcxdiga, dblp: "92/3860"}
+  - {id: name:mayank-bansal-dblpaixgeja, dblp: "08/6490"}
   - {id: name:mei-chen-dblphaxhcj, dblp: "70/729"}
   - {id: name:michael-kampffmeyer-dblpbjbxjdic, dblp: "191/9382"}
+  - {id: name:mubarak-shah-dblpsxmubarakshah, dblp: "s/MubarakShah"}
+  - {id: name:nick-vander-valk-dblpbbjxbfbb, dblp: "119/1511"}
+  - {id: name:niels-haering-dblpicxfafa, dblp: "82/5050"}
   - {id: name:pablo-d-angelo-dblpbaxdbfe, dblp: "10/3154"}
   - {id: name:peter-reinartz-dblpffxfab, dblp: "55/501"}
   - {id: name:raphael-townshend-dblpbebxbcgf, dblp: "141/1265"}
+  - {id: name:richard-szeliski-dblpegxcbig, dblp: "46/2186"}
   - {id: name:robert-jenssen-dblpefxfibd, dblp: "45/5813"}
+  - {id: name:sudipta-n-sinha-dblpafxcfh, dblp: "05/257"}
   - {id: name:tobias-koch-dblpjcxdbchyc, dblp: "92/3127-2"}
+  - {id: name:varsha-hedau-dblpgfxdhfg, dblp: "65/3756"}
   - {id: name:yaser-sheikh-dblphbxdfbg, dblp: "71/3516"}
   - {id: name:yu-wang-dblpacxfiijybba, dblp: "02/5889-110"}

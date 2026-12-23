@@ -1,6 +1,26 @@
 edition,year,kind,title,people,session,track,programme
-1,2014,paper,Photo Recall: Using the Internet to Label Your Photos,Neeraj Kumar; Steven M. Seitz,,,vsm2014.txt
-1,2014,paper,Streetscore - Predicting the Perceived Safety of One Million Streetscapes,Nikhil Naik; Jade Philipoom; Ramesh Raskar; César A. Hidalgo,,,vsm2014.txt
-1,2014,paper,A Stream Algebra for Computer Vision Pipelines,Mohamed A. Helala; Ken Q. Pu; Faisal Z. Qureshi,,,vsm2014.txt
-1,2014,paper,What Is Usual in Unusual Videos? Trajectory Snippet Histograms for Discovering Unusualness,Ahmet Iscen; Anil Armagan; Pinar Duygulu,,,vsm2014.txt
-1,2014,paper,Clustering Social Event Images Using Kernel Canonical Correlation Analysis,Unaiza Ahsan; Irfan A. Essa,,,vsm2014.txt
+1,2012,paper,Weakly Supervised Learning of Object Segmentations from Web-Scale Video,Glenn Hartmann; Matthias Grundmann; Judy Hoffman; David Tsai; Vivek Kwatra; Omid Madani; Sudheendra Vijayanarasimhan; Irfan A. Essa; James M. Rehg; Rahul Sukthankar,,,vsm2012.txt
+1,2012,paper,Classifier Ensemble Recommendation,Pyry Matikainen; Rahul Sukthankar; Martial Hebert,,,vsm2012.txt
+1,2012,paper,Towards Exhaustive Pairwise Matching in Large Image Collections,Kumar Srijan; C. V. Jawahar,,,vsm2012.txt
+1,2012,paper,Large Vocabularies for Keypoint-Based Representation and Matching of Image Patches,Andrzej Sluzek,,,vsm2012.txt
+1,2012,paper,Linearized Smooth Additive Classifiers,Subhransu Maji,,,vsm2012.txt
+1,2012,paper,Ask'nSeek: A New Game for Object Detection and Labeling,Axel Carlier; Oge Marques; Vincent Charvillat,,,vsm2012.txt
+1,2012,paper,Learning to Match Images in Large-Scale Collections,Song Cao; Noah Snavely,,,vsm2012.txt
+1,2012,paper,Efficient Mining of Repetitions in Large-Scale TV Streams with Product Quantization Hashing,Jiangbo Yuan; Guillaume Gravier; Sébastien Campion; Xiuwen Liu; Hervé Jégou,,,vsm2012.txt
+1,2012,paper,An Efficient Parallel Strategy for Matching Visual Self-similarities in Large Image Databases,Katharina Schwarz; Tobias Häußler; Hendrik P. A. Lensch,,,vsm2012.txt
+1,2012,session,Organizers,,,,vsm2012.txt
+1,2012,talk,Organizing committee,Lamberto Ballan (organizer); Alex C. Berg (organizer); Marco Bertini (organizer); Cees G.m. Snoek (organizer),Organizers,,vsm2012.txt
+2,2014,paper,Photo Recall: Using the Internet to Label Your Photos,Neeraj Kumar; Steven M. Seitz,,,vsm2014.txt
+2,2014,paper,Streetscore - Predicting the Perceived Safety of One Million Streetscapes,Nikhil Naik; Jade Philipoom; Ramesh Raskar; César A. Hidalgo,,,vsm2014.txt
+2,2014,paper,A Stream Algebra for Computer Vision Pipelines,Mohamed A. Helala; Ken Q. Pu; Faisal Z. Qureshi,,,vsm2014.txt
+2,2014,paper,What Is Usual in Unusual Videos? Trajectory Snippet Histograms for Discovering Unusualness,Ahmet Iscen; Anil Armagan; Pinar Duygulu,,,vsm2014.txt
+2,2014,paper,Clustering Social Event Images Using Kernel Canonical Correlation Analysis,Unaiza Ahsan; Irfan A. Essa,,,vsm2014.txt
+3,2016,paper,Label-Based Automatic Alignment of Video with Narrative Sentences,Pelin Dogan; Markus H. Gross; Jean-Charles Bazin,,,vsm2016.txt
+3,2016,paper,Towards Category Based Large-Scale Image Retrieval Using Transductive Support Vector Machines,Hakan Cevikalp; Merve Elmas; Savas Özkan,,,vsm2016.txt
+3,2016,paper,Solving Multi-codebook Quantization in the GPU,Julieta Martinez; Holger H. Hoos; James J. Little,,,vsm2016.txt
+3,2016,paper,Learning Joint Representations of Videos and Sentences with Web Image Search,Mayu Otani; Yuta Nakashima; Esa Rahtu; Janne Heikkilä; Naokazu Yokoya,,,vsm2016.txt
+3,2016,paper,Depth2Action: Exploring Embedded Depth for Large-Scale Action Recognition,Yi Zhu; Shawn D. Newsam,,,vsm2016.txt
+3,2016,paper,Cross-Dimensional Weighting for Aggregated Deep Convolutional Features,Yannis Kalantidis; Clayton Mellina; Simon Osindero,,,vsm2016.txt
+3,2016,paper,"LOH and Behold: Web-Scale Visual Search, Recommendation and Clustering Using Locally Optimized Hashing",Yannis Kalantidis; Lyndon Kennedy; Huy Nguyen; Clayton Mellina; David A. Shamma,,,vsm2016.txt
+3,2016,session,Organizers,,,,vsm2016.txt
+3,2016,talk,Organizing committee,Lamberto Ballan (organizer); Marco Bertini (organizer); Thomas Mensink (organizer),Organizers,,vsm2016.txt

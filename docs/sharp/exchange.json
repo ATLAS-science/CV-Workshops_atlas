@@ -1,0 +1,292 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sharp",
+  "short": "SHARP",
+  "name": "SHARP Workshop and Challenge: Shape Recovery from Partial Scans; CAD History and Parameters",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/sharp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "August 23-28, 2020",
+   "place": "online (planned in Glasgow, UK)",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-66096-3",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alexandre-saint-dblpcbexjdbi",
+   "name": "Alexandre Saint",
+   "aliases": [],
+   "dblp": [
+    "214/9318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:djamila-aouada-dblpcaxhihc",
+   "name": "Djamila Aouada",
+   "aliases": [],
+   "dblp": [
+    "20/7872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kseniya-cherenkova-dblpccfxehbf",
+   "name": "Kseniya Cherenkova",
+   "aliases": [],
+   "dblp": [
+    "225/4715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anis-kacem-dblpbbgxihji",
+   "name": "Anis Kacem",
+   "aliases": [],
+   "dblp": [
+    "116/8798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-pons-moll-dblpggxigfc",
+   "name": "Gerard Pons-Moll",
+   "aliases": [],
+   "dblp": [
+    "66/8652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julian-chibane-dblpcgaxabdd",
+   "name": "Julian Chibane",
+   "aliases": [],
+   "dblp": [
+    "260/0133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjorn-ottersten-dblpefxcjad",
+   "name": "Björn E. Ottersten",
+   "aliases": [
+    "Bjorn Ottersten"
+   ],
+   "dblp": [
+    "45/2903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-fofi-dblphexeddc",
+   "name": "David Fofi",
+   "aliases": [],
+   "dblp": [
+    "74/4332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gleb-gusev-dblpbbhxjbed",
+   "name": "Gleb Gusev",
+   "aliases": [],
+   "dblp": [
+    "117/9143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-papadopoulos-dblpcexccifyc",
+   "name": "Konstantinos Papadopoulos",
+   "aliases": [],
+   "dblp": [
+    "24/2285-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sharp2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Implicit Feature Networks for Texture Completion from Partial 3D Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julian-chibane-dblpcgaxabdd",
+     "as_printed": "Julian Chibane"
+    },
+    {
+     "id": "name:gerard-pons-moll-dblpggxigfc",
+     "as_printed": "Gerard Pons-Moll"
+    }
+   ]
+  },
+  {
+   "id": "sharp2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "3DBooSTeR: 3D Body Shape and Texture Recovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandre-saint-dblpcbexjdbi",
+     "as_printed": "Alexandre Saint"
+    },
+    {
+     "id": "name:anis-kacem-dblpbbgxihji",
+     "as_printed": "Anis Kacem"
+    },
+    {
+     "id": "name:kseniya-cherenkova-dblpccfxehbf",
+     "as_printed": "Kseniya Cherenkova"
+    },
+    {
+     "id": "name:djamila-aouada-dblpcaxhihc",
+     "as_printed": "Djamila Aouada"
+    }
+   ]
+  },
+  {
+   "id": "sharp2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "SHARP 2020: The 1st Shape Recovery from Partial Textured 3D Scans Challenge Results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandre-saint-dblpcbexjdbi",
+     "as_printed": "Alexandre Saint"
+    },
+    {
+     "id": "name:anis-kacem-dblpbbgxihji",
+     "as_printed": "Anis Kacem"
+    },
+    {
+     "id": "name:kseniya-cherenkova-dblpccfxehbf",
+     "as_printed": "Kseniya Cherenkova"
+    },
+    {
+     "id": "name:konstantinos-papadopoulos-dblpcexccifyc",
+     "as_printed": "Konstantinos Papadopoulos"
+    },
+    {
+     "id": "name:julian-chibane-dblpcgaxabdd",
+     "as_printed": "Julian Chibane"
+    },
+    {
+     "id": "name:gerard-pons-moll-dblpggxigfc",
+     "as_printed": "Gerard Pons-Moll"
+    },
+    {
+     "id": "name:gleb-gusev-dblpbbhxjbed",
+     "as_printed": "Gleb Gusev"
+    },
+    {
+     "id": "name:david-fofi-dblphexeddc",
+     "as_printed": "David Fofi"
+    },
+    {
+     "id": "name:djamila-aouada-dblpcaxhihc",
+     "as_printed": "Djamila Aouada"
+    },
+    {
+     "id": "name:bjorn-ottersten-dblpefxcjad",
+     "as_printed": "Björn E. Ottersten"
+    }
+   ]
+  },
+  {
+   "id": "sharp2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sharp2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:djamila-aouada-dblpcaxhihc",
+     "as_printed": "Djamila Aouada",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kseniya-cherenkova-dblpccfxehbf",
+     "as_printed": "Kseniya Cherenkova",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alexandre-saint-dblpcbexjdbi",
+     "as_printed": "Alexandre Saint",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-fofi-dblphexeddc",
+     "as_printed": "David Fofi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gleb-gusev-dblpbbhxjbed",
+     "as_printed": "Gleb Gusev",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bjorn-ottersten-dblpefxcjad",
+     "as_printed": "Bjorn Ottersten",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

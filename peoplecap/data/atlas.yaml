@@ -1,0 +1,23 @@
+# Settings of the PeopleCap atlas. It has no repository of its own: it lives in
+# the folder peoplecap/ of the atlas of computer vision workshops, and its page is docs/peoplecap/
+# (build: ATLAS_SUB=peoplecap). Made by tools/import_workshops.py.
+id: peoplecap
+short: "PeopleCap"
+name: "Workshop on Capturing and Modeling Human Bodies, Faces and Hands"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/peoplecap/
+intro: >-
+  Every circle is a person who took part in PeopleCap, the Workshop on Capturing and Modeling Human Bodies, Faces and Hands.
+  It is about 3D models of human bodies, faces and hands.
+  It was held together with ECCV, the European Conference on Computer Vision (2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV.
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

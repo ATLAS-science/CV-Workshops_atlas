@@ -1,0 +1,18 @@
+# EVW 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-68238-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Hardware Architecture of Embedded Inference Accelerator and Analysis of Algorithms for Depthwise and Large-Kernel Convolutions | Tse-Wei Chen {Tse-Wei Chen Dblpbdxfffiyb}; Wei Tao {Wei Tao Dblpbhxgbfjyb}; Deyu Wang {Deyu Wang Dblpbgfxcjae}; Dongchao Wen {Dongchao Wen Dblpcdaxcdff}; Kinya Osa {Kinya Osa Dblpbfgxdeib}; Masami Kato {Masami Kato Dblpffxbihj}
+SegBlocks: Towards Block-Based Adaptive Resolution Networks for Fast Segmentation | Thomas Verelst {Thomas Verelst Dblpcdhxjhbf}; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}
+Weight-Dependent Gates for Differentiable Neural Network Pruning | Yun Li {Yun Li Dblpihxgcie}; Weiqun Wu {Weiqun Wu Dblpcdhxbgff}; Zechun Liu {Zechun Liu Dblpbhfxcbce}; Chi Zhang {Chi Zhang Dblpjbxbjfycg}; Xiangyu Zhang {Xiangyu Zhang Dblpjfxdhgayf}; Haotian Yao {Haotian Yao Dblpcfjxafhd}; Baoqun Yin {Baoqun Yin Dblpjgxdfij}
+QuantNet: Learning to Quantize by Learning Within Fully Differentiable Framework | Junjie Liu {Junjie Liu Dblpehxbbdfjyd}; Dongchao Wen {Dongchao Wen Dblpcdaxcdff}; Deyu Wang {Deyu Wang Dblpbgfxcjae}; Wei Tao {Wei Tao Dblpbhxgbfjyb}; Tse-Wei Chen {Tse-Wei Chen Dblpbdxfffiyb}; Kinya Osa {Kinya Osa Dblpbfgxdeib}; Masami Kato {Masami Kato Dblpffxbihj}
+An Efficient Method for Face Quality Assessment on the Edge | Sefa Burak Okcu {Sefa Burak Okcu Dblpciexcfhd}; Burak Oguz Özkalayci {Burak Oguz Özkalayci Dblpcfaxfejc}; Cevahir Çigla {Cevahir Çigla Dblphgxdbea}
+Efficient Approximation of Filters for High-Accuracy Binary Convolutional Neural Networks | Junyong Park {Junyong Park Dblpjhxiechyd}; Yong-Hyuk Moon {Yong-Hyuk Moon Dblpedxedbd}; Yong-Ju Lee {Yong-Ju Lee Dblpcabxjcgg}
+One Weight Bitwidth to Rule Them All | Ting-Wu Chin {Ting-Wu Chin Dblpbjjxigda}; Pierce I-Jen Chuang {Pierce I-Jen Chuang Dblphhxiaac}; Vikas Chandra {Vikas Chandra Dblpfhxfbgd}; Diana Marculescu {Diana Marculescu Dblpfjxchbf}
+Real-Time Detection of Multiple Targets from a Moving 360$^{\circ }$ Panoramic Imager in the Wild | Boyan Yuan {Boyan Yuan Dblpciexcfge}; Nabil Belbachir {Ahmed Nabil Belbachir Dblpjfxgfhf}
+Post Training Mixed-Precision Quantization Based on Key Layers Selection | Lingyan Liang {Lingyan Liang Dblpciexcfgd}
+Subtensor Quantization for Mobilenets | Thu Dinh {Thu Dinh Dblpcgaxajaf}; Andrey Melnikov {Andrey Melnikov Dblpbdgxjjba}; Vasilios Daskalopoulos {Vasilios Daskalopoulos Dblpchixieij}; Sek Chai {Sek Chai Dblpbbhxahee}
+Feed-Forward On-Edge Fine-Tuning Using Static Synthetic Gradient Modules | Robby Neven {Robby Neven Dblpchexhbad}; Marian Verhelst {Marian Verhelst Dblpjcxdcdd}; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}; Toon Goedemé {Toon Goedemé Dblpbdxbadc}
+@session Organizers |
+@talk Organizing committee | Tse-Wei Chen [organizer]; Nabil Belbachir {Ahmed Nabil Belbachir Dblpjfxgfhf} [organizer]; Stephan Weiss {Stephan Weiss Dblpbjxebjayc} [organizer]; Marius Leordeanu {Marius Leordeanu Dblpcbxfjif} [organizer]

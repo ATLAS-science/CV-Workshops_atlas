@@ -1,0 +1,23 @@
+# Settings of the TASK-CV atlas. It has no repository of its own: it lives in
+# the folder taskcv/ of the atlas of computer vision workshops, and its page is docs/taskcv/
+# (build: ATLAS_SUB=taskcv). Made by tools/import_workshops.py.
+id: taskcv
+short: "TASK-CV"
+name: "Workshop on Transferring and Adapting Source Knowledge in Computer Vision (with the VisDA Challenge)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/taskcv/
+intro: >-
+  Every circle is a person who took part in TASK-CV, the Workshop on Transferring and Adapting Source Knowledge in Computer Vision.
+  It is about using what was learned on one set of pictures for pictures of another kind.
+  It was held together with ECCV, the European Conference on Computer Vision (2014, 2016, 2018, 2020), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV.
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

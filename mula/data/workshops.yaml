@@ -10,11 +10,12 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_MULA", program: "mula2019.txt", checked: true, host: cvpr}
-- {n: 2, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w56", program: "mula2020.txt", checked: true, host: cvpr}
-- {n: 3, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/MULA", program: "mula2021.txt", checked: true, host: cvpr}
-- {n: 4, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/MULA", program: "mula2022.txt", checked: true, host: cvpr}
-- {n: 5, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/MULA", program: "mula2023.txt", checked: true, host: cvpr}
-- {n: 6, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/MULA", program: "mula2024.txt", checked: true, host: cvpr}
-- {n: 7, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/MULA2025", program: "mula2025.txt", checked: true, host: cvpr}
-- {n: 8, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/MULA2026", program: "mula2026.txt", checked: true, host: cvpr}
+- {n: 1, year: 2018, dates: "September 8-14, 2018", place: "Munich, Germany", web: "https://link.springer.com/book/10.1007/978-3-030-11024-6", program: "mula2018.txt", checked: true, host: eccv}
+- {n: 2, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_MULA", program: "mula2019.txt", checked: true, host: cvpr}
+- {n: 3, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w56", program: "mula2020.txt", checked: true, host: cvpr}
+- {n: 4, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/MULA", program: "mula2021.txt", checked: true, host: cvpr}
+- {n: 5, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/MULA", program: "mula2022.txt", checked: true, host: cvpr}
+- {n: 6, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/MULA", program: "mula2023.txt", checked: true, host: cvpr}
+- {n: 7, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/MULA", program: "mula2024.txt", checked: true, host: cvpr}
+- {n: 8, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/MULA2025", program: "mula2025.txt", checked: true, host: cvpr}
+- {n: 9, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/MULA2026", program: "mula2026.txt", checked: true, host: cvpr}

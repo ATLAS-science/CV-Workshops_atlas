@@ -12,3 +12,30 @@ edition,year,kind,title,people,session,track,programme
 1,2012,paper,Combining Laplacian eigenmaps and vesselness filters for vessel segmentation in X-ray angiography,Faten M'hiri; Luc Duong; Christian Desrosiers,,,mcv2012.txt
 1,2012,paper,Multiple kernel learning based modality classification for medical images,Viktor Gál; Etienne E. Kerre; Mike Nachtegael,,,mcv2012.txt
 1,2012,paper,Temporally consistent diffeomorphic motion estimation with mutual information: Application to echocardiographic sequences,Zhijun Zhang; David J. Sahn; Xubo B. Song,,,mcv2012.txt
+2,2022,paper,Swin-Unet: Unet-Like Pure Transformer for Medical Image Segmentation,Hu Cao; Yueyue Wang; Joy Chen; Dongsheng Jiang; Xiaopeng Zhang; Qi Tian; Manning Wang,,,mcv2022.txt
+2,2022,paper,Self-attention Capsule Network for Tissue Classification in Case of Challenging Medical Image Statistics,Assaf Hoogi; Brian Wilcox; Yachee Gupta; Daniel L. Rubin,,,mcv2022.txt
+2,2022,paper,ReLaX: Retinal Layer Attribution for Guided Explanations of Automated Optical Coherence Tomography Classification,Evan Wen; ReBecca Sorenson; Max Ehrlich,,,mcv2022.txt
+2,2022,paper,Neural Registration and Segmentation of White Matter Tracts in Multi-modal Brain MRI,Noa Barzilay; Ilya Nelkenbaum; Eli Konen; Nahum Kiryati; Arnaldo Mayer,,,mcv2022.txt
+2,2022,paper,Complementary Phase Encoding for Pair-Wise Neural Deblurring of Accelerated Brain MRI,Gali Hod; Michael Green; Mark Waserman; Eli Konen; Shai Shrot; Ilya Nelkenbaum; Nahum Kiryati; Arnaldo Mayer,,,mcv2022.txt
+2,2022,paper,Frequency Dropout: Feature-Level Regularization via Randomized Filtering,Mobarakol Islam; Ben Glocker,,,mcv2022.txt
+2,2022,paper,PVBM: A Python Vasculature Biomarker Toolbox Based on Retinal Blood Vessel Segmentation,Jonathan Fhima; Jan Van Eijgen; Ingeborg Stalmans; Yevgeniy Men; Moti Freiman; Joachim A. Behar,,,mcv2022.txt
+2,2022,paper,Simultaneous Detection and Classification of Partially and Weakly Supervised Cells,Alona Golts; Ido Livneh; Yaniv Zohar; Aaron Ciechanover; Michael Elad,,,mcv2022.txt
+2,2022,paper,Deep-ASPECTS: A Segmentation-Assisted Model for Stroke Severity Measurement,Ujjwal Upadhyay; Mukul Ranjan; Satish Golla; Swetha Tanamala; Preetham Sreenivas; Sasank Chilamkurthy; Jeyaraj Pandian; Jason Tarpley,,,mcv2022.txt
+2,2022,paper,ExSwin-Unet: An Unbalanced Weighted Unet with Shifted Window and External Attentions for Fetal Brain MRI Image Segmentation,Yufei Wen; Chongxin Liang; Jingyin Lin; Huisi Wu; Jing Qin,,,mcv2022.txt
+2,2022,paper,Contour Dice Loss for Structures with Fuzzy and Complex Boundaries in Fetal MRI,Bella Specktor-Fadida; Bossmat Yehuda; Daphna Link-Sourani; Liat Ben-Sira; Dafna Ben-Bashat; Leo Joskowicz,,,mcv2022.txt
+2,2022,paper,Multi-scale Multi-task Distillation for Incremental 3D Medical Image Segmentation,Mu Tian; Qinzhu Yang; Yi Gao,,,mcv2022.txt
+2,2022,paper,A Data-Efficient Deep Learning Framework for Segmentation and Classification of Histopathology Images,Pranav Singh; Jacopo Cirrone,,,mcv2022.txt
+2,2022,paper,Bounded Future MS-TCN++ for Surgical Gesture Recognition,Adam Goldbraikh; Netanell Avisdris; Carla M. Pugh; Shlomi Laufer,,,mcv2022.txt
+2,2022,paper,Anatomy-Aware Contrastive Representation Learning for Fetal Ultrasound,Zeyu Fu; Jianbo Jiao; Robail Yasrab; Lior Drukker; Aris T. Papageorghiou; J. Alison Noble,,,mcv2022.txt
+2,2022,paper,Joint Calibrationless Reconstruction and Segmentation of Parallel MRI,Aniket Pramanik; Mathews Jacob,,,mcv2022.txt
+2,2022,paper,Patient-Level Microsatellite Stability Assessment from Whole Slide Images by Combining Momentum Contrast Learning and Group Patch Embeddings,Daniel Shats; Hadar Hezi; Guy Shani; Yosef E. Maruvka; Moti Freiman,,,mcv2022.txt
+2,2022,paper,Segmenting Glandular Biopsy Images Using the Separate Merged Objects Algorithm,David Sabban; Ilan Shimshoni,,,mcv2022.txt
+2,2022,paper,qDWI-Morph: Motion-Compensated Quantitative Diffusion-Weighted MRI Analysis for Fetal Lung Maturity Assessment,Yael Zaffrani-Reznikov; Onur Afacan; Sila Kurugol; Simon K. Warfield; Moti Freiman,,,mcv2022.txt
+2,2022,paper,Estimating Withdrawal Time in Colonoscopies,Liran Katzir; Danny Veikherman; Valentin Dashinsky; Roman Goldenberg; Ilan Shimshoni; Nadav Rabani; Regev Cohen; Ori Kelner; Ehud Rivlin; Daniel Freedman,,,mcv2022.txt
+2,2022,paper,Beyond Local Processing: Adapting CNNs for CT Reconstruction,Bassel Hamoud; Yuval Bahat; Tomer Michaeli,,,mcv2022.txt
+2,2022,paper,CL-GAN: Contrastive Learning-Based Generative Adversarial Network for Modality Transfer with Limited Paired Data,Hajar Emami; Ming Dong; Carri Glide-Hurst,,,mcv2022.txt
+2,2022,paper,IMPaSh: A Novel Domain-Shift Resistant Representation for Colorectal Cancer Tissue Classification,Trinh Thi Le Vuong; Quoc Dang Vu; Mostafa Jahanifar; Simon Graham; Jin Tae Kwak; Nasir M. Rajpoot,,,mcv2022.txt
+2,2022,paper,Surgical Workflow Recognition: From Analysis of Challenges to Architectural Study,Tobias Czempiel; Aidean Sharghi; Magdalini Paschali; Nassir Navab; Omid Mohareri,,,mcv2022.txt
+2,2022,paper,RVENet: A Large Echocardiographic Dataset for the Deep Learning-Based Assessment of Right Ventricular Function,Bálint Magyar; Márton Tokodi; András Soós; Máté Tolvaj; Bálint Károly Lakatos; Alexandra Fábián; Elena Surkova; Béla Merkely; Attila Kovács; András Horváth,,,mcv2022.txt
+2,2022,session,Organizers,,,,mcv2022.txt
+2,2022,talk,Organizing committee,Tal Arbel (organizer); Ayelet Akselrod-Ballin (organizer); Vasileios Belagiannis (organizer); Qi Dou (organizer); Moti Freiman (organizer); Nicolas Padoy (organizer); Tammy Riklin Raviv (organizer); Mathias Unberath (organizer); Yuyin Zhou (organizer),Organizers,,mcv2022.txt

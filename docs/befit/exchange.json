@@ -1,0 +1,419 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "befit",
+  "short": "BeFIT",
+  "name": "International Workshop on Benchmarking Facial Image Analysis Technologies",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/befit/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "October 7-13, 2012",
+   "place": "Florence, Italy",
+   "web": "https://link.springer.com/book/10.1007/978-3-642-33885-4",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:augustin-lux-dblpfexfbg",
+   "name": "Augustin Lux",
+   "aliases": [],
+   "dblp": [
+    "54/516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:berk-gokberk-dblpegxejcc",
+   "name": "Berk Gökberk",
+   "aliases": [],
+   "dblp": [
+    "46/4922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudine-combe-dblpbbjxbgdj",
+   "name": "Claudine Combe",
+   "aliases": [],
+   "dblp": [
+    "119/1639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-l-crowley-dblpfaxdcij",
+   "name": "James L. Crowley",
+   "aliases": [],
+   "dblp": [
+    "50/3289"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-ruiz-del-solar-dblprxjavierruizdelsolar",
+   "name": "Javier Ruiz-del-Solar",
+   "aliases": [],
+   "dblp": [
+    "r/JavierRuizdelSolar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianchao-yang-dblpjgxdidf",
+   "name": "Jianchao Yang",
+   "aliases": [],
+   "dblp": [
+    "96/3835"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-a-ruiz-hernandez-dblpddxfege",
+   "name": "John A. Ruiz-Hernandez",
+   "aliases": [],
+   "dblp": [
+    "33/5464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lale-akarun-dblpbcxfhie",
+   "name": "Lale Akarun",
+   "aliases": [],
+   "dblp": [
+    "12/5784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-gunther-dblpjcxhdhh",
+   "name": "Manuel Günther",
+   "aliases": [],
+   "dblp": [
+    "92/7377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matti-pietikainen-dblpjfxejff",
+   "name": "Matti Pietikäinen",
+   "aliases": [],
+   "dblp": [
+    "95/4955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mauricio-correa-dblpgdxeabd",
+   "name": "Mauricio Correa",
+   "aliases": [],
+   "dblp": [
+    "63/4013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nese-alyuz-dblpjgxfibj",
+   "name": "Nese Alyüz",
+   "aliases": [],
+   "dblp": [
+    "96/5819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rodrigo-verschae-dblpibxjgi",
+   "name": "Rodrigo Verschae",
+   "aliases": [],
+   "dblp": [
+    "81/968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roy-wallace-dblpgexiafe",
+   "name": "Roy Wallace",
+   "aliases": [],
+   "dblp": [
+    "64/8054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-marcel-dblpdbxfaeg",
+   "name": "Sébastien Marcel",
+   "aliases": [],
+   "dblp": [
+    "31/5046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-s-huang-dblphxthomasshuang",
+   "name": "Thomas S. Huang",
+   "aliases": [],
+   "dblp": [
+    "h/ThomasSHuang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:usman-tariq-dblpiexcagj",
+   "name": "Usman Tariq",
+   "aliases": [],
+   "dblp": [
+    "84/2069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gang-hua-dblphfxfcaj",
+   "name": "Gang Hua",
+   "aliases": [],
+   "dblp": [
+    "75/5209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hazim-kemal-ekenel-dblpcgxbdjg",
+   "name": "Hazim Kemal Ekenel",
+   "aliases": [],
+   "dblp": [
+    "26/1396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shiguang-shan-dblpsxshiguangshan",
+   "name": "Shiguang Shan",
+   "aliases": [],
+   "dblp": [
+    "s/ShiguangShan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "befit2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "A Virtual Environment Tool for Benchmarking Face Analysis Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mauricio-correa-dblpgdxeabd",
+     "as_printed": "Mauricio Correa"
+    },
+    {
+     "id": "name:javier-ruiz-del-solar-dblprxjavierruizdelsolar",
+     "as_printed": "Javier Ruiz-del-Solar"
+    },
+    {
+     "id": "name:rodrigo-verschae-dblpibxjgi",
+     "as_printed": "Rodrigo Verschae"
+    }
+   ]
+  },
+  {
+   "id": "befit2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "An Open Source Framework for Standardized Comparisons of Face Recognition Algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manuel-gunther-dblpjcxhdhh",
+     "as_printed": "Manuel Günther"
+    },
+    {
+     "id": "name:roy-wallace-dblpgexiafe",
+     "as_printed": "Roy Wallace"
+    },
+    {
+     "id": "name:sebastien-marcel-dblpdbxfaeg",
+     "as_printed": "Sébastien Marcel"
+    }
+   ]
+  },
+  {
+   "id": "befit2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Adaptive Registration for Occlusion Robust 3D Face Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nese-alyuz-dblpjgxfibj",
+     "as_printed": "Nese Alyüz"
+    },
+    {
+     "id": "name:berk-gokberk-dblpegxejcc",
+     "as_printed": "Berk Gökberk"
+    },
+    {
+     "id": "name:lale-akarun-dblpbcxfhie",
+     "as_printed": "Lale Akarun"
+    }
+   ]
+  },
+  {
+   "id": "befit2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Robust and Computationally Efficient Face Detection Using Gaussian Derivative Features of Higher Orders",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-a-ruiz-hernandez-dblpddxfege",
+     "as_printed": "John A. Ruiz-Hernandez"
+    },
+    {
+     "id": "name:james-l-crowley-dblpfaxdcij",
+     "as_printed": "James L. Crowley"
+    },
+    {
+     "id": "name:claudine-combe-dblpbbjxbgdj",
+     "as_printed": "Claudine Combe"
+    },
+    {
+     "id": "name:augustin-lux-dblpfexfbg",
+     "as_printed": "Augustin Lux"
+    },
+    {
+     "id": "name:matti-pietikainen-dblpjfxejff",
+     "as_printed": "Matti Pietikäinen"
+    }
+   ]
+  },
+  {
+   "id": "befit2012:004",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Multi-view Facial Expression Recognition Analysis with Generic Sparse Coding Feature",
+   "session": "",
+   "people": [
+    {
+     "id": "name:usman-tariq-dblpiexcagj",
+     "as_printed": "Usman Tariq"
+    },
+    {
+     "id": "name:jianchao-yang-dblpjgxdidf",
+     "as_printed": "Jianchao Yang"
+    },
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang"
+    }
+   ]
+  },
+  {
+   "id": "befit2012:005",
+   "edition": 1,
+   "year": 2012,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "befit2012:006",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hazim-kemal-ekenel-dblpcgxbdjg",
+     "as_printed": "Hazim Kemal Ekenel",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gang-hua-dblphfxfcaj",
+     "as_printed": "Gang Hua",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shiguang-shan-dblpsxshiguangshan",
+     "as_printed": "Shiguang Shan",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

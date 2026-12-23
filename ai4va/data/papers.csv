@@ -1,5 +1,28 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,Attention-Enhanced Multi-ControlNet for Artist-Aligned Manga Background Generation,Louis King; Deblina Bhattacharjee,,,ai4va2026.txt
-1,2026,paper,Enhancing Spatial Understanding in Vision-Language Segmentation via Diffusion-Based Pipelines,Filippo Santiano; Zejun Zhang; Deblina Bhattacharjee,,,ai4va2026.txt
-1,2026,paper,Conversational Inquiry vs. Explanatory Narration: How AI Mediation Shapes Viewer Engagement with Art,Blessin Varkey; Shrayon Bose; Akash Mohan; Kalipatnapu Karthikeya Sarma; Vikram Jamwal; Anil Sharma,,,ai4va2026.txt
-1,2026,paper,Form and Void: Entangled Composition through an Autonomous AI Agent,Shiwen Wang; Jian Yang; Xu Wang; Xincan Wang; Weiming Dong,,,ai4va2026.txt
+1,2024,paper,Bridging Text and Image for Artist Style Transfer via Contrastive Learning,Zhi-Song Liu; Li-Wen Wang; Jun Xiao; Vicky Kalogeiton,,,ai4va2024.txt
+1,2024,paper,Magic-Me: Identity-Specific Video Customized Diffusion,Ze Ma; Daquan Zhou; Xue-She Wang; Chun-Hsiao Yeh; Xiuyu Li; Huanrui Yang; Zhen Dong; Kurt Keutzer; Jiashi Feng,,,ai4va2024.txt
+1,2024,paper,Alfie: Democratising RGBA Image Generation with No $$$,Fabio Quattrini; Vittorio Pippi; Silvia Cascianelli; Rita Cucchiara,,,ai4va2024.txt
+1,2024,paper,ComiCap: A VLMs Pipeline for Dense Captioning of Comic Panels,Emanuele Vivoli; Niccolò Biondi; Marco Bertini; Dimosthenis Karatzas,,,ai4va2024.txt
+1,2024,paper,Making Images from Images: Tightly Constrained Parallel Denoising,Shumeet Baluja; David Marwood; Ashwin Baluja,,,ai4va2024.txt
+1,2024,paper,ArCSEM: Artistic Colorization of SEM Images via Gaussian Splatting,Takuma Nishimura; Andreea Dogaru; Martin Oeggerli; Bernhard Egger,,,ai4va2024.txt
+1,2024,paper,DreamWalk: Style Space Exploration Using Diffusion Guidance,Michelle Shu; Charles Herrmann; Richard Strong Bowen; Forrester Cole; Ramin Zabih,,,ai4va2024.txt
+1,2024,paper,An Art-Centric Perspective on AI-Based Content Moderation of Nudity,Piera Riccio; Georgina Curto; Thomas Hofmann; Nuria Oliver,,,ai4va2024.txt
+1,2024,paper,Evaluation of Illustration Generators with Domain-Specific Representations,Tomoya Sawada; Marie Katsurai,,,ai4va2024.txt
+1,2024,paper,Unlocking Comics: The AI4VA Dataset for Visual Understanding,Peter Gronquist; Deblina Bhattacharjee; Bahar Aydemir; Baran Ozaydin; Tong Zhang; Mathieu Salzmann; Sabine Süsstrunk,,,ai4va2024.txt
+1,2024,paper,Art2Mus: Bridging Visual Arts and Music Through Cross-Modal Generation,Ivan Rinaldi; Nicola Fanelli; Giovanna Castellano; Gennaro Vessio,,,ai4va2024.txt
+1,2024,paper,Art Forgery Detection Using Kolmogorov Arnold and Convolutional Neural Networks,Sandro Boccuzzo; Deborah Desirée Meyer; Ludovica Schaerf,,,ai4va2024.txt
+1,2024,paper,Sketch & Paint: Stroke-by-Stroke Evolution of Visual Artworks,Jeripothula Prudviraj; Vikram Jamwal,,,ai4va2024.txt
+1,2024,paper,Storytelling Video Generation with Retrieval Augmentation and Character Consistency,Yingqing He; Menghan Xia; Haoxin Chen; Xiaodong Cun; Yuan Gong; Jinbo Xing; Yong Zhang; Xintao Wang; Chao Weng; Ying Shan; Qifeng Chen,,,ai4va2024.txt
+1,2024,paper,MACGaussian: Robust 3D Gaussian Splatting from Sparse Input Views Using High-Precision Measurement-Arm-Camera (MAC) Capture,Saptarshi Neil Sinha; Muhammad Ali Shahid; Michael Weinmann,,,ai4va2024.txt
+1,2024,paper,xGen-VideoSyn-1: High-Fidelity Text-to-Video Synthesis with Compressed Representations,Can Qin; Congying Xia; Krithika Ramakrishnan; Michael S. Ryoo; Lifu Tu; Yihao Feng; Manli Shu; Honglu Zhou; Anas Awadalla; Jun Wang; Senthil Purushwalkam; Le Xue; Yingbo Zhou; Huan Wang; Silvio Savarese; Juan Carlos Niebles; Zeyuan Chen; Ran Xu; Caiming Xiong,,,ai4va2024.txt
+1,2024,paper,VQA-Driven Facet-Level Texture Segmentation in 3D Surfaces,Iyyakutti Iyappan Ganapathi; Sajid Javed; Syed Sadaf Ali; Mohamad Alansari; Said Boumaraf; Naoufel Werghi,,,ai4va2024.txt
+1,2024,paper,Khattat: Enhancing Readability and Concept Representation of Semantic Typography,Ahmed Hussein; Alaa Elsetohy; Sama Hadhoud; Tameem Bakr; Yasser Rohaim; Badr AlKhamissi,,,ai4va2024.txt
+1,2024,paper,Towards Multi-view Consistent Style Transfer with One-Step Diffusion via Vision Conditioning,Yushen Zuo; Jun Xiao; Kin-Chung Chan; Rongkang Dong; Cuixin Yang; Zongqi He; Hao Xie; Kin-Man Lam,,,ai4va2024.txt
+1,2024,session,Organizers,,,,ai4va2024.txt
+1,2024,talk,Organizing committee,Deblina Bhattacharjee (organizer); Bahar Aydemir (organizer); Bingchen Zhao (organizer); Tong Zhang (organizer); Peter Gronquist (organizer); Mathieu Salzmann (organizer); Adam Kortylewski (organizer); Sabine Süsstrunk (organizer),Organizers,,ai4va2024.txt
+2,2026,paper,Attention-Enhanced Multi-ControlNet for Artist-Aligned Manga Background Generation,Louis King; Deblina Bhattacharjee,,,ai4va2026cvpr.txt
+2,2026,paper,Enhancing Spatial Understanding in Vision-Language Segmentation via Diffusion-Based Pipelines,Filippo Santiano; Zejun Zhang; Deblina Bhattacharjee,,,ai4va2026cvpr.txt
+2,2026,paper,Conversational Inquiry vs. Explanatory Narration: How AI Mediation Shapes Viewer Engagement with Art,Blessin Varkey; Shrayon Bose; Akash Mohan; Kalipatnapu Karthikeya Sarma; Vikram Jamwal; Anil Sharma,,,ai4va2026cvpr.txt
+2,2026,paper,Form and Void: Entangled Composition through an Autonomous AI Agent,Shiwen Wang; Jian Yang; Xu Wang; Xincan Wang; Weiming Dong,,,ai4va2026cvpr.txt
+3,2026,session,Organizers,,,,ai4va2026eccv.txt
+3,2026,talk,Organizing committee,Deblina Bhattacharjee (organizer),Organizers,,ai4va2026eccv.txt

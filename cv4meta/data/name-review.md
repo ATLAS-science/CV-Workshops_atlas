@@ -22,3 +22,4 @@ None open.
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
 - Zhihao Li (2025) / Zhihao Li (2025)
+- Richard Zhang (2025) / Richard Zhang (2024)

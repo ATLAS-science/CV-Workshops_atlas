@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-bulat-dblpbifxgihi, dblp: "185/6878"}
+  - {id: name:aleix-m-martinez-dblpmxaleixmmartinez, dblp: "m/AleixMMartinez"}
+  - {id: name:antonio-c-p-nascimento-dblpbiixhgea, dblp: "188/7640"}
+  - {id: name:carl-martin-grewe-dblpbiixhhbi, dblp: "188/7718"}
+  - {id: name:carlos-fabian-benitez-quiroz-dblpjfxhicd, dblp: "95/7823"}
+  - {id: name:chao-gou-dblpbdexihed, dblp: "134/8743"}
+  - {id: name:fei-yue-wang-dblpbexdheyb, dblp: "14/374-1"}
+  - {id: name:flavio-h-de-bittencourt-zavan-dblpbiixhedg, dblp: "188/7436"}
+  - {id: name:georgios-tzimiropoulos-dblpadxdchd, dblp: "03/3273"}
+  - {id: name:jeffrey-cohn-dblpeaixijgh, dblp: "408/8967"}
+  - {id: name:jeffrey-f-cohn-dblpfexbbhb, dblp: "54/1171"}
+  - {id: name:john-mcdonagh-dblpbiixhegd, dblp: "188/7463"}
+  - {id: name:laszlo-a-jeni-dblpdfxhfeh, dblp: "35/7547"}
+  - {id: name:laszlo-jeni-dblpeehxaijd, dblp: "447/0893"}
+  - {id: name:lijun-yin-dblpyxlijunyin, dblp: "y/LijunYin"}
+  - {id: name:luan-p-e-silva-dblpbiixhgid, dblp: "188/7683"}
+  - {id: name:luciano-silva-dblpgjxcdab, dblp: "69/2301"}
+  - {id: name:nicu-sebe-dblpcaxdfbj, dblp: "20/3519"}
+  - {id: name:olga-r-p-bellon-dblpcgxdijc, dblp: "26/3892"}
+  - {id: name:qiang-ji-dblpecxdfig, dblp: "42/3586"}
+  - {id: name:ruiqi-zhao-dblpbicxhjfg, dblp: "182/7956"}
+  - {id: name:sergey-tulyakov-dblpeaxgbbf, dblp: "40/6115"}
+  - {id: name:shenghua-gao-dblpgdxhgec, dblp: "63/7642"}
+  - {id: name:stefan-zachow-dblpecxcje, dblp: "42/294"}
+  - {id: name:yan-wang-dblpfjxccch, dblp: "59/2227"}
+  - {id: name:yanyu-xu-dblpbiixhfgayb, dblp: "188/7560-1"}
+  - {id: name:yaojie-liu-dblpbiixhhhf, dblp: "188/7775"}
+  - {id: name:yue-wu-dblpebxfjhjyc, dblp: "41/5979-2"}
+  - {id: name:zoltan-kato-dblpkxzkato, dblp: "k/ZKato"}
+  - {id: name:zsolt-santa-dblpbcexhahi, dblp: "124/7078"}

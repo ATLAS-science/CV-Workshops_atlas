@@ -1,0 +1,15 @@
+# All ILR workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2020, dates: "August 23-28, 2020", place: "online (planned in Glasgow, UK)", web: "https://link.springer.com/book/10.1007/978-3-030-66415-2", program: "ilr2020.txt", checked: true, host: eccv}
+- {n: 2, year: 2024, dates: "September 29-October 4, 2024", place: "Milan, Italy", web: "https://link.springer.com/book/10.1007/978-3-031-91856-8", program: "ilr2024.txt", checked: true, host: eccv}
+- {n: 3, year: 2026, dates: "September 8-12, 2026", place: "Malmö, Sweden", web: "https://eccv.ecva.net/virtual/2026/workshop/3081", program: "ilr2026.txt", checked: true, host: eccv}

@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhishek-mandal-dblpdafxdcfc, dblp: "305/3252"}
+  - {id: name:adrien-deliege-dblpcccxchgh, dblp: "222/2767"}
+  - {id: name:ajmal-mian-dblpgdxiah, dblp: "63/807"}
+  - {id: name:amalia-f-foka-dblpfaxice, dblp: "50/824"}
+  - {id: name:amelia-katirai-dblpdgcxdcee, dblp: "362/3244"}
+  - {id: name:enzo-d-armenio-dblpdjaxjbig, dblp: "390/9186"}
+  - {id: name:eva-cetinic-dblpccfxeige, dblp: "225/4864"}
+  - {id: name:franz-josef-pfreundt-dblphgxcagf, dblp: "76/2065"}
+  - {id: name:george-retsinas-dblpbhbxfggj, dblp: "171/5669"}
+  - {id: name:georgina-curto-dblpdcfxbgjd, dblp: "325/1693"}
+  - {id: name:giorgos-sfikas-dblpabxheh, dblp: "01/747"}
+  - {id: name:janis-keuper-dblpaexgfhi, dblp: "04/6578"}
+  - {id: name:jordan-vice-dblpcfjxjjaa, dblp: "259/9900"}
+  - {id: name:kento-masui-dblpcbbxjchj, dblp: "211/9279"}
+  - {id: name:konstantina-nikolaidou-dblpcjcxdggb, dblp: "292/3661"}
+  - {id: name:laura-wagner-dblpbcgxcbcjyb, dblp: "126/2129-1"}
+  - {id: name:louis-weiss-dblpdhcxhcef, dblp: "372/7245"}
+  - {id: name:marcus-liwicki-dblpcixbceh, dblp: "28/1247"}
+  - {id: name:maria-giulia-dondero-dblpchcxiggg, dblp: "272/8666"}
+  - {id: name:maria-teresa-de-rosa-palmini-dblpdigxecbd, dblp: "386/4213"}
+  - {id: name:mayu-otani-dblphcxbbeic, dblp: "72/11482"}
+  - {id: name:naveed-akhtar-dblpbehxchef, dblp: "147/2745"}
+  - {id: name:noa-garcia-dblpcagxggha, dblp: "206/6670"}
+  - {id: name:nuria-oliver-dblpoxnuriaoliver, dblp: "o/NuriaOliver"}
+  - {id: name:patrick-grommelt-dblpdhcxgica, dblp: "372/6820"}
+  - {id: name:piera-riccio-dblpdbdxbaif, dblp: "313/1085"}
+  - {id: name:richard-i-hartley-dblphxrihartley, dblp: "h/RIHartley"}
+  - {id: name:susan-leavy-dblpcccxaaed, dblp: "222/0043"}
+  - {id: name:suzanne-little-dblpbbxcecd, dblp: "11/2423"}
+  - {id: name:tal-hakim-dblpcebxjfji, dblp: "241/9598"}
+  - {id: name:yankun-wu-dblpbjfxcfig, dblp: "195/2586"}

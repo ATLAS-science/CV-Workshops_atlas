@@ -22,5 +22,6 @@ None open.
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
 - Yanlong Cao (2019) / Yanpeng Cao (2019)
+- Michael Ying Yang (2019, 2021, 2023, 2024, 2025) / Michael Yang (2018)
 - Jianfei Yang (2019) / Jiangxin Yang (2019)
 - Wenbo Zheng (2021) / Wenru Zheng (2023)

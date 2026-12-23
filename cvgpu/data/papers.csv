@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Fast scale invariant feature detection and matching on programmable graphics hardware,Nico Cornelis; Luc Van Gool,,,cvgpu2008.txt
+1,2008,paper,Canny edge detection on NVIDIA CUDA,Yuancheng Luo; Ramani Duraiswami,,,cvgpu2008.txt
+1,2008,paper,Fast gain-adaptive KLT tracking on the GPU,Christopher Zach; David Gallup; Jan-Michael Frahm,,,cvgpu2008.txt
+1,2008,paper,Realtime phase-based optical flow on the GPU,Karl Pauwels; Marc M. Van Hulle,,,cvgpu2008.txt
+1,2008,paper,Visual cortex on the GPU: Biologically inspired classifier and feature descriptor for rapid recognition,Kris Woodbeck; Gerhard Roth; Huiqiong Chen,,,cvgpu2008.txt
+1,2008,paper,Stereo depth with a Unified Architecture GPU,Joel Gibson; Oge Marques,,,cvgpu2008.txt
+1,2008,paper,Hardware-based camera calibration and 3D modelling under circular motion,Bo Shu; Xianjie Qiu; Zhaoqi Wang,,,cvgpu2008.txt
+1,2008,paper,Implementation of Advanced Encryption Standard for encryption and decryption of images and text on a GPU,Manoj Seshadrinathan; Kelly L. Dempski,,,cvgpu2008.txt
+1,2008,paper,CUDA cuts: Fast graph cuts on the GPU,Vibhav Vineet; P. J. Narayanan,,,cvgpu2008.txt
+1,2008,paper,A GPU-based implementation of motion detection from a moving platform,Qian Yu; Gérard G. Medioni,,,cvgpu2008.txt
+1,2008,paper,Efficient scan-window based object detection using GPGPU,Li Zhang; Ramakant Nevatia,,,cvgpu2008.txt
+1,2008,paper,Efficient visual hull computation for real-time 3D reconstruction using CUDA,Alexander Ladikos; Selim Benhimane; Nassir Navab,,,cvgpu2008.txt
+1,2008,paper,Fast and exact solution of Total Variation models on the GPU,Thomas Pock; Markus Unger; Daniel Cremers; Horst Bischof,,,cvgpu2008.txt
+1,2008,paper,Fast k nearest neighbor search using GPU,Vincent Garcia; Eric Debreuve; Michel Barlaud,,,cvgpu2008.txt
+1,2008,paper,Mutual information computation and maximization using GPU,Yuping Lin; Gérard G. Medioni,,,cvgpu2008.txt
+2,2010,paper,Effective and Efficient Image Copy Detection Based on GPU,Hongtao Xie; Ke Gao; Yongdong Zhang; Jintao Li; Yizhi Liu; Huamin Ren,,,cvgpu2010.txt
+2,2010,paper,Really Quick Shift: Image Segmentation on a GPU,Brian Fulkerson; Stefano Soatto,,,cvgpu2010.txt
+2,2010,paper,GPU Accelerated Likelihoods for Stereo-Based Articulated Tracking,Rune Møllegaard Friborg; Søren Hauberg; Kenny Erleben,,,cvgpu2010.txt
+2,2010,paper,A Highly Efficient GPU Implementation for Variational Optic Flow Based on the Euler-Lagrange Framework,Pascal Gwosdek; Henning Zimmer; Sven Grewenig; Andrés Bruhn; Joachim Weickert,,,cvgpu2010.txt
+2,2010,paper,From Multiple Views to Textured 3D Meshes: A GPU-Powered Approach,Konstantinos Tzevanidis; Xenophon Zabulis; Thomas Sarmis; Panayotis Koutlemanis; Nikolaos Kyriazis; Antonis A. Argyros,,,cvgpu2010.txt
+2,2010,paper,Comparison of Dense Stereo Using CUDA,Ke Zhu; Matthias Butenuth; Pablo d'Angelo,,,cvgpu2010.txt
+2,2010,paper,Energy-Aware Real-Time Face Recognition System on Mobile CPU-GPU Platform,Yi-Chu Wang; Bryan Donyanavard; Kwang-Ting (Tim) Cheng,,,cvgpu2010.txt
+2,2010,paper,Practical Time Bundle Adjustment for 3D Reconstruction on the GPU,Siddharth Choudhary; Shubham Gupta; P. J. Narayanan,,,cvgpu2010.txt
+2,2010,paper,Accelerating Visual Categorization with the GPU,Koen E. A. van de Sande; Theo Gevers; Cees G. M. Snoek,,,cvgpu2010.txt
+2,2010,paper,Parallel Generalized Thresholding Scheme for Live Dense Geometry from a Handheld Camera,Jan Stühmer; Stefan Gumhold; Daniel Cremers,,,cvgpu2010.txt
+2,2010,paper,Fast Organization of Large Photo Collections Using CUDA,Tim Johnson; Pierre Fite Georgel; Rahul Raguram; Jan-Michael Frahm,,,cvgpu2010.txt
+2,2010,session,Organizers,,,,cvgpu2010.txt
+2,2010,talk,Organizing committee,Jan-Michael Frahm (organizer); Marc Pollefeys (organizer); Horst Bischof (organizer),Organizers,,cvgpu2010.txt

@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adel-bibi-dblpbhgxajge, dblp: "176/0964"}
+  - {id: name:andre-araujo-dblpbhhxbfghyb, dblp: "177/1567-1"}
+  - {id: name:anh-thai-dblpcfaxedje, dblp: "250/4394"}
+  - {id: name:bikram-boote-dblpcjcxchah, dblp: "292/2707"}
+  - {id: name:bingyi-cao-dblpbdaxhgce, dblp: "130/7624"}
+  - {id: name:bohyung-han-dblphdxeiia, dblp: "73/4880"}
+  - {id: name:cam-askew-dblpcjjxjchj, dblp: "299/9279"}
+  - {id: name:francisco-eiras-dblpcbixfied, dblp: "218/5843"}
+  - {id: name:giorgos-kordopatis-zilos-dblpbdixaigc, dblp: "138/0862"}
+  - {id: name:giorgos-tolias-dblpajxegfc, dblp: "09/4652"}
+  - {id: name:guangxing-han-dblpcaixeije, dblp: "208/4894"}
+  - {id: name:jack-sim-dblphbxjacj, dblp: "71/9029"}
+  - {id: name:james-m-rehg-dblprxjmrehg, dblp: "r/JMRehg"}
+  - {id: name:kaifeng-chen-dblpbigxheae, dblp: "186/7404"}
+  - {id: name:kemal-oksuz-dblpcacxhfcc, dblp: "202/7522"}
+  - {id: name:nikolaos-antonios-ypsilantis-dblpdbdxbefc, dblp: "313/1452"}
+  - {id: name:noa-garcia-dblpcagxggha, dblp: "206/6670"}
+  - {id: name:ondrej-chum-dblpjgxgd, dblp: "96/63"}
+  - {id: name:ozgur-kara-dblpcihxjbcc, dblp: "287/9122"}
+  - {id: name:philip-h-s-torr-dblptxphiliphstorr, dblp: "t/PhilipHSTorr"}
+  - {id: name:puneet-k-dokania-dblpbfaxecbb, dblp: "150/4211"}
+  - {id: name:sangmin-lee-dblpgixdbbyb, dblp: "68/311-1"}
+  - {id: name:stefan-stojanov-dblpcdjxfafi, dblp: "239/5058"}
+  - {id: name:tobias-weyand-dblphbxgjdb, dblp: "71/6931"}
+  - {id: name:torsten-sattler-dblpfbxjafe, dblp: "51/9054"}
+  - {id: name:wenqi-jia-dblpcfexicbg, dblp: "254/8216"}

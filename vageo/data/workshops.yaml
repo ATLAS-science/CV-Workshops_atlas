@@ -10,5 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W7", program: "vageo2013.txt", checked: true, host: cvpr}
-- {n: 2, year: 2016, dates: "June 27-30, 2016", place: "Las Vegas, NV, USA", web: "https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W19", program: "vageo2016.txt", checked: true, host: cvpr}
+- {n: 1, year: 2012, dates: "October 7-13, 2012", place: "Florence, Italy", web: "https://link.springer.com/book/10.1007/978-3-642-33863-2", program: "vageo2012.txt", checked: true, host: eccv}
+- {n: 2, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W7", program: "vageo2013.txt", checked: true, host: cvpr}
+- {n: 3, year: 2016, dates: "June 27-30, 2016", place: "Las Vegas, NV, USA", web: "https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W19", program: "vageo2016.txt", checked: true, host: cvpr}

@@ -21,6 +21,15 @@
   },
   {
    "n": 2,
+   "year": 2024,
+   "dates": "September 29-October 4, 2024",
+   "place": "Milan, Italy",
+   "web": "https://link.springer.com/book/10.1007/978-3-031-91989-3",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 3,
    "year": 2025,
    "dates": "June 11-15, 2025",
    "place": "Nashville, TN, USA",
@@ -29,16 +38,37 @@
    "host": "cvpr"
   },
   {
-   "n": 3,
+   "n": 4,
    "year": 2026,
    "dates": "June 3-7, 2026",
    "place": "Denver, CO, USA",
    "web": "https://openaccess.thecvf.com/CVPR2026_workshops/OpenSUN3D",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 5,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3035",
+   "programme": true,
+   "host": "eccv"
   }
  ],
  "people": [
+  {
+   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+   "name": "Marc Pollefeys",
+   "aliases": [],
+   "dblp": [
+    "p/MarcPollefeys"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:alexander-hermans-dblpbfbxjddc",
    "name": "Alexander Hermans",
@@ -206,6 +236,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:emilia-szymanska-dblpdagxhffa",
+   "name": "Emilia Szymanska",
+   "aliases": [],
+   "dblp": [
+    "306/7550"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:frederic-kaplan-dblpggxddef",
    "name": "Frédéric Kaplan",
    "aliases": [],
@@ -293,6 +335,18 @@
    "aliases": [],
    "dblp": [
     "37/6580"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-willem-buurlage-dblpbifxahii",
+   "name": "Jan-Willem Buurlage",
+   "aliases": [],
+   "dblp": [
+    "185/0788"
    ],
    "orcid": "",
    "affiliations": [],
@@ -430,11 +484,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
-   "name": "Marc Pollefeys",
+   "id": "name:mahdi-rad-dblpbhgxbfba",
+   "name": "Mahdi Rad",
    "aliases": [],
    "dblp": [
-    "p/MarcPollefeys"
+    "176/1510"
    ],
    "orcid": "",
    "affiliations": [],
@@ -447,6 +501,18 @@
    "aliases": [],
    "dblp": [
     "07/3806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihai-dusmanu-dblpcafxijgg",
+   "name": "Mihai Dusmanu",
+   "aliases": [],
+   "dblp": [
+    "205/8966"
    ],
    "orcid": "",
    "affiliations": [],
@@ -810,6 +876,136 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francis-engelmann-dblpbibxeahh",
+   "name": "Francis Engelmann",
+   "aliases": [],
+   "dblp": [
+    "181/4077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alex-delitzas",
+   "name": "Alex Delitzas",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ayca-takmaz-dblpcicxdihd",
+   "name": "Ayca Takmaz",
+   "aliases": [],
+   "dblp": [
+    "282/3873"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:elisabetta-fedele-dblpdfaxbahg",
+   "name": "Elisabetta Fedele",
+   "aliases": [],
+   "dblp": [
+    "350/1076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:federico-tombari-dblpbgxdfdj",
+   "name": "Federico Tombari",
+   "aliases": [],
+   "dblp": [
+    "16/3539"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:johanna-wald-dblpccfxfehb",
+   "name": "Johanna Wald",
+   "aliases": [],
+   "dblp": [
+    "225/5471"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonas-schult-dblpccixgjdg",
+   "name": "Jonas Schult",
+   "aliases": [],
+   "dblp": [
+    "228/6936"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:katerina-adam-dblpbhcxjjeg",
+   "name": "Katerina Adam",
+   "aliases": [],
+   "dblp": [
+    "172/9946"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonidas-guibas-dblpgxleonidasjguibas",
+   "name": "Leonidas Guibas",
+   "aliases": [],
+   "dblp": [
+    "g/LeonidasJGuibas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:or-litany-dblpbbjxbehg",
+   "name": "Or Litany",
+   "aliases": [],
+   "dblp": [
+    "119/1476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zuria-bauer-dblpccixbhia",
+   "name": "Zuria Bauer",
+   "aliases": [],
+   "dblp": [
+    "228/1780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -882,8 +1078,117 @@
    ]
   },
   {
-   "id": "opensun3d2025:000",
+   "id": "opensun3d2024b:000",
    "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Space3D-Bench: Spatial 3D Question Answering Benchmark",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emilia-szymanska-dblpdagxhffa",
+     "as_printed": "Emilia Szymanska"
+    },
+    {
+     "id": "name:mihai-dusmanu-dblpcafxijgg",
+     "as_printed": "Mihai Dusmanu"
+    },
+    {
+     "id": "name:jan-willem-buurlage-dblpbifxahii",
+     "as_printed": "Jan-Willem Buurlage"
+    },
+    {
+     "id": "name:mahdi-rad-dblpbhgxbfba",
+     "as_printed": "Mahdi Rad"
+    },
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys"
+    }
+   ]
+  },
+  {
+   "id": "opensun3d2024b:001",
+   "edition": 2,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "opensun3d2024b:002",
+   "edition": 2,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:francis-engelmann-dblpbibxeahh",
+     "as_printed": "Francis Engelmann",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ayca-takmaz-dblpcicxdihd",
+     "as_printed": "Ayca Takmaz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-delitzas",
+     "as_printed": "Alex Delitzas",
+     "role": "organizer"
+    },
+    {
+     "id": "name:elisabetta-fedele-dblpdfaxbahg",
+     "as_printed": "Elisabetta Fedele",
+     "role": "organizer"
+    },
+    {
+     "id": "name:johanna-wald-dblpccfxfehb",
+     "as_printed": "Johanna Wald",
+     "role": "organizer"
+    },
+    {
+     "id": "name:katerina-adam-dblpbhcxjjeg",
+     "as_printed": "Katerina Adam",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jonas-schult-dblpccixgjdg",
+     "as_printed": "Jonas Schult",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zuria-bauer-dblpccixbhia",
+     "as_printed": "Zuria Bauer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:or-litany-dblpbbjxbehg",
+     "as_printed": "Or Litany",
+     "role": "organizer"
+    },
+    {
+     "id": "name:federico-tombari-dblpbgxdfdj",
+     "as_printed": "Federico Tombari",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leonidas-guibas-dblpgxleonidasjguibas",
+     "as_printed": "Leonidas Guibas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "opensun3d2025:000",
+   "edition": 3,
    "year": 2025,
    "kind": "paper",
    "title": "Enforcing View-Consistency in Class-Agnostic 3D Segmentation Fields",
@@ -913,7 +1218,7 @@
   },
   {
    "id": "opensun3d2025:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2025,
    "kind": "paper",
    "title": "DCSEG: Decoupled 3D Open-Set Segmentation using Gaussian Splatting",
@@ -935,7 +1240,7 @@
   },
   {
    "id": "opensun3d2025:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2025,
    "kind": "paper",
    "title": "Segment Any Primitive: Zero-Shot 3D Primitive Segmentation from Point Cloud",
@@ -969,7 +1274,7 @@
   },
   {
    "id": "opensun3d2025:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2025,
    "kind": "paper",
    "title": "ForesightNav: Learning Scene Imagination for Efficient Exploration",
@@ -1003,7 +1308,7 @@
   },
   {
    "id": "opensun3d2025:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2025,
    "kind": "paper",
    "title": "OpenSplat3D: Open-Vocabulary 3D Instance Segmentation using Gaussian Splatting",
@@ -1037,7 +1342,7 @@
   },
   {
    "id": "opensun3d2025:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2025,
    "kind": "paper",
    "title": "HAECcity: Open-Vocabulary Scene Understanding of City-Scale Point Clouds with Superpoint Graph Clustering",
@@ -1055,7 +1360,7 @@
   },
   {
    "id": "opensun3d2026:000",
-   "edition": 3,
+   "edition": 4,
    "year": 2026,
    "kind": "paper",
    "title": "AViON4D: Audio-Visual Open-Vocabulary 4D Egocentric Scene Understanding",
@@ -1089,7 +1394,7 @@
   },
   {
    "id": "opensun3d2026:001",
-   "edition": 3,
+   "edition": 4,
    "year": 2026,
    "kind": "paper",
    "title": "EdgeSplats: Robust 3D Edge Reconstruction for In-The-Wild Data",
@@ -1111,7 +1416,7 @@
   },
   {
    "id": "opensun3d2026:002",
-   "edition": 3,
+   "edition": 4,
    "year": 2026,
    "kind": "paper",
    "title": "A Cookbook of 3D Vision: Data, Learning Paradigms, and Application",
@@ -1165,7 +1470,7 @@
   },
   {
    "id": "opensun3d2026:003",
-   "edition": 3,
+   "edition": 4,
    "year": 2026,
    "kind": "paper",
    "title": "Efficient Structure-Guided 3D Physical Property Reasoning",
@@ -1190,6 +1495,30 @@
     {
      "id": "name:longfei-shangguan-dblpjbxbaeha",
      "as_printed": "Longfei Shangguan"
+    }
+   ]
+  },
+  {
+   "id": "opensun3d2026b:000",
+   "edition": 5,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "opensun3d2026b:001",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:francis-engelmann-dblpbibxeahh",
+     "as_printed": "Francis Engelmann",
+     "role": "organizer"
     }
    ]
   }

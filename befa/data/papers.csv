@@ -1,6 +1,11 @@
 edition,year,kind,title,people,session,track,programme
-1,2019,paper,FaceGenderID: Exploiting Gender Information in DCNNs Face Recognition Systems,Rubén Vera-Rodríguez; Marta Blázquez; Aythami Morales; Ester Gonzalez-Sosa; João C. Neves; Hugo Proença,,,befa2019.txt
-1,2019,paper,Analyzing and Reducing the Damage of Dataset Bias to Face Recognition With Synthetic Data,Adam Kortylewski; Bernhard Egger; Andreas Schneider; Thomas Gerig; Andreas Morel-Forster; Thomas Vetter,,,befa2019.txt
-1,2019,paper,Face Recognition Algorithm Bias: Performance Differences on Images of Children and Adults,Nisha Srinivas; Karl Ricanek; Dana Michalski; David S. Bolme; Michael King,,,befa2019.txt
-1,2019,paper,Characterizing the Variability in Face Recognition Accuracy Relative to Race,Krishnapriya K. S; Kushal Vangara; Michael C. King; Vitor Albiero; Kevin W. Bowyer,,,befa2019.txt
-1,2019,paper,Color-Theoretic Experiments to Understand Unequal Gender Classification Accuracy From Face Images,Vidya Muthukumar,,,befa2019.txt
+1,2018,paper,Exploring Bias in Primate Face Detection and Recognition,Sanchit Sinha; Mohit Agarwal; Mayank Vatsa; Richa Singh; Saket Anand,,,befa2018.txt
+1,2018,paper,Turning a Blind Eye: Explicit Removal of Biases and Variation from Deep Neural Network Embeddings,Mohsan S. Alvi; Andrew Zisserman; Christoffer Nellåker,,,befa2018.txt
+1,2018,paper,"Mitigating Bias in Gender, Age and Ethnicity Classification: A Multi-task Convolution Neural Network Approach",Abhijit Das; Antitza Dantcheva; François Brémond,,,befa2018.txt
+1,2018,session,Organizers,,,,befa2018.txt
+1,2018,talk,Organizing committee,Rama Chellappa (organizer); Nalini Ratha (organizer); Rogerio Feris (organizer); Michele Merler (organizer); Vishal Patel (organizer),Organizers,,befa2018.txt
+2,2019,paper,FaceGenderID: Exploiting Gender Information in DCNNs Face Recognition Systems,Rubén Vera-Rodríguez; Marta Blázquez; Aythami Morales; Ester Gonzalez-Sosa; João C. Neves; Hugo Proença,,,befa2019.txt
+2,2019,paper,Analyzing and Reducing the Damage of Dataset Bias to Face Recognition With Synthetic Data,Adam Kortylewski; Bernhard Egger; Andreas Schneider; Thomas Gerig; Andreas Morel-Forster; Thomas Vetter,,,befa2019.txt
+2,2019,paper,Face Recognition Algorithm Bias: Performance Differences on Images of Children and Adults,Nisha Srinivas; Karl Ricanek; Dana Michalski; David S. Bolme; Michael King,,,befa2019.txt
+2,2019,paper,Characterizing the Variability in Face Recognition Accuracy Relative to Race,Krishnapriya K. S; Kushal Vangara; Michael C. King; Vitor Albiero; Kevin W. Bowyer,,,befa2019.txt
+2,2019,paper,Color-Theoretic Experiments to Understand Unequal Gender Classification Accuracy From Face Images,Vidya Muthukumar,,,befa2019.txt

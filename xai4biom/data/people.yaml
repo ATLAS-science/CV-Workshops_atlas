@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alfonso-ortega-de-la-puente-dblpbcbxbifeyc, dblp: "121/1854-2"}
+  - {id: name:ana-f-sequeira-dblpbdcxcbfi, dblp: "132/2158"}
+  - {id: name:bhushan-atote-dblpddbxffih, dblp: "331/5587"}
+  - {id: name:christoph-busch-dblpejxgchd, dblp: "49/6273"}
+  - {id: name:cynthia-rudin-dblpgcxgjdg, dblp: "62/6936"}
+  - {id: name:eduarda-caldeira-dblpdeixjdjf, dblp: "348/9395"}
+  - {id: name:fadi-boutros-dblpcdbxcfab, dblp: "231/2501"}
+  - {id: name:fahad-shamshad-dblpcaixhdgc, dblp: "208/7362"}
+  - {id: name:helena-montenegro-dblpcjixagad, dblp: "298/0603"}
+  - {id: name:hugo-proenca-dblphcxdhhg, dblp: "72/3776"}
+  - {id: name:isabel-rio-torto-dblpcejxbibf, dblp: "249/1815"}
+  - {id: name:jaime-s-cardoso-dblpgfxfcdg, dblp: "65/5236"}
+  - {id: name:joana-cabral-costa-dblpdccxbdgj, dblp: "322/1369"}
+  - {id: name:karthik-nandakumar-dblpidxdihe, dblp: "83/3874"}
+  - {id: name:kiran-b-raja-dblpbdgxbibd, dblp: "136/1813"}
+  - {id: name:leonardo-capozzi-dblpdbbxdbbe, dblp: "311/3114"}
+  - {id: name:marco-huber-dblpcfjxahfg, dblp: "259/0756"}
+  - {id: name:muzammal-naseer-dblpcbhxbgdf, dblp: "217/1635"}
+  - {id: name:naser-damer-dblpjixbaagf, dblp: "98/10065"}
+  - {id: name:paulo-lobato-correia-dblpiaxbicj, dblp: "80/1829"}
+  - {id: name:pedro-r-m-inacio-dblpcgxchgb, dblp: "26/2761"}
+  - {id: name:peter-eisert-dblpchxbacj, dblp: "27/1029"}
+  - {id: name:rafael-mamede-dblpciexccaa, dblp: "284/2200"}
+  - {id: name:raghavendra-ramachandra-dblpjcxbageh, dblp: "92/10647"}
+  - {id: name:tiago-goncalves-dblpicxjjgdyb, dblp: "82/9963-1"}
+  - {id: name:tiago-roxo-dblpcjcxibii, dblp: "292/8188"}
+  - {id: name:victor-sanchez-dblpjgxcfhe, dblp: "96/2574"}
+  - {id: name:wassim-kabbani-dblpddcxcgjc, dblp: "332/2692"}

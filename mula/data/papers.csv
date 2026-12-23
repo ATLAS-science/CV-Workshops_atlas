@@ -1,105 +1,118 @@
 edition,year,kind,title,people,session,track,programme
-1,2019,paper,Cut Quality Estimation in Industrial Laser Cutting Machines: A Machine Learning Approach,Giorgio Santolini; Paolo Rota; Davide Gandolfi; Paolo Bosetti,,,mula2019.txt
-1,2019,paper,A Large-Scale Attribute Dataset for Zero-Shot Learning,Bo Zhao; Yanwei Fu; Rui Liang; Jiahong Wu; Yonggang Wang; Yizhou Wang,,,mula2019.txt
-1,2019,paper,Learning Common Representation From RGB and Depth Images,Giorgio Giannone; Boris Chidlovskii,,,mula2019.txt
-1,2019,paper,Two Stream 3D Semantic Scene Completion,Martin Garbade; Yueh-Tung Chen; Johann Sawatzky; Juergen Gall,,,mula2019.txt
-1,2019,paper,WiFi and Vision Multimodal Learning for Accurate and Robust Device-Free Human Activity Recognition,Han Zou; Jianfei Yang; Hari Prasanna Das; Huihan Liu; Yuxun Zhou; Costas J. Spanos,,,mula2019.txt
-1,2019,paper,Unsupervised Domain Adaptation for Multispectral Pedestrian Detection,Dayan Guan; Xing Luo; Yanpeng Cao; Jiangxin Yang; Yanlong Cao; George Vosselman; Michael Ying Yang,,,mula2019.txt
-1,2019,paper,Natural Language Guided Visual Relationship Detection,Wentong Liao; Bodo Rosenhahn; Ling Shuai; Michael Ying Yang,,,mula2019.txt
-1,2019,paper,Cross-Stream Selective Networks for Action Recognition,Bowen Pan; Jiankai Sun; Wuwei Lin; Limin Wang; Weiyao Lin,,,mula2019.txt
-1,2019,paper,Co-Compressing and Unifying Deep CNN Models for Efficient Human Face and Speaker Recognition,Timmy S. T. Wan; Jia-Hong Lee; Yi-Ming Chan; Chu-Song Chen,,,mula2019.txt
-2,2020,paper,CPARR: Category-based Proposal Analysis for Referring Relationships,Chuanzi He; Haidong Zhu; Jiyang Gao; Kan Chen; Ram Nevatia,,,mula2020.txt
-2,2020,paper,Improved Active Speaker Detection based on Optical Flow,Chong Huang; Kazuhito Koishida,,,mula2020.txt
-2,2020,paper,Interactive Video Retrieval with Dialog,Sho Maeoki; Kohei Uehara; Tatsuya Harada,,,mula2020.txt
-2,2020,paper,Self-Supervised Object Detection and Retrieval Using Unlabeled Videos,Elad Amrani; Rami Ben-Ari; Inbar Shapira; Tal Hakim; Alex M. Bronstein,,,mula2020.txt
-2,2020,paper,Quality and Relevance Metrics for Selection of Multimodal Pretraining Data,Roshan Rao; Sudha Rao; Elnaz Nouri; Debadeepta Dey; Asli Celikyilmaz; Bill Dolan,,,mula2020.txt
-2,2020,paper,Multi-modal Dense Video Captioning,Vladimir Iashin; Esa Rahtu,,,mula2020.txt
-2,2020,paper,Cross-modal Variational Alignment of Latent Spaces,Thomas Theodoridis; Theocharis Chatzis; Vassilios Solachidis; Kosmas Dimitropoulos; Petros Daras,,,mula2020.txt
-2,2020,paper,Exploring Phrase Grounding without Training: Contextualisation and Extension to Text-Based Image Retrieval,Letitia Parcalabescu; Anette Frank,,,mula2020.txt
-2,2020,paper,Classification-aware Semi-supervised Domain Adaptation,Gewen He; Xiaofeng Liu; Fangfang Fan; Jane You,,,mula2020.txt
-3,2021,paper,Self-Supervised Feature Learning by Cross-Modality and Cross-View Correspondences,Longlong Jing; Ling Zhang; Yingli Tian,,,mula2021.txt
-3,2021,paper,Dealing With Missing Modalities in the Visual Question Answer-Difference Prediction Task Through Knowledge Distillation,Jae-Won Cho; Dong-Jin Kim; Jinsoo Choi; Yunjae Jung; In So Kweon,,,mula2021.txt
-3,2021,paper,Adaptive Intermediate Representations for Video Understanding,Juhana Kangaspunta; A. J. Piergiovanni; Rico Jonschkowski; Michael S. Ryoo; Anelia Angelova,,,mula2021.txt
-3,2021,paper,Practical Cross-Modal Manifold Alignment for Robotic Grounded Language Learning,André T. Nguyen; Luke E. Richards; Gaoussou Youssouf Kebe; Edward Raff; Kasra Darvish; Frank Ferraro; Cynthia Matuszek,,,mula2021.txt
-3,2021,paper,Beyond VQA: Generating Multi-Word Answers and Rationales to Visual Questions,Radhika Dua; Sai Srinivas Kancheti; Vineeth N. Balasubramanian,,,mula2021.txt
-3,2021,paper,Progressive Knowledge-Embedded Unified Perceptual Parsing for Scene Understanding,Wenbo Zheng; Lan Yan; Fei-Yue Wang; Chao Gou,,,mula2021.txt
-3,2021,paper,Using Text To Teach Image Retrieval,Haoyu Dong; Ze Wang; Qiang Qiu; Guillermo Sapiro,,,mula2021.txt
-3,2021,paper,An Improved Attention for Visual Question Answering,Tanzila Rahman; Shih-Han Chou; Leonid Sigal; Giuseppe Carenini,,,mula2021.txt
-3,2021,paper,Target-Tailored Source-Transformation for Scene Graph Generation,Wentong Liao; Cuiling Lan; Michael Ying Yang; Wenjun Zeng; Bodo Rosenhahn,,,mula2021.txt
-3,2021,paper,Radar Camera Fusion via Representation Learning in Autonomous Driving,Xu Dong; Binnan Zhuang; Yunxiang Mao; Langechuan Liu,,,mula2021.txt
-3,2021,paper,Cross-Modal Speaker Verification and Recognition: A Multilingual Perspective,Shah Nawaz; Muhammad Saad Saeed; Pietro Morerio; Arif Mahmood; Ignazio Gallo; Muhammad Haroon Yousaf; Alessio Del Bue,,,mula2021.txt
-3,2021,paper,Private-Shared Disentangled Multimodal VAE for Learning of Latent Representations,Mihee Lee; Vladimir Pavlovic,,,mula2021.txt
-3,2021,paper,"Editing Like Humans: A Contextual, Multimodal Framework for Automated Video Editing",Sharath C. Koorathota; Patrick Adelman; Kelly Cotton; Paul Sajda,,,mula2021.txt
-3,2021,paper,Exploring the Limits of Zero-Shot Learning - How Low Can You Go?,Hemanth Dandu; Karan Sharma; Suchendra M. Bhandarkar,,,mula2021.txt
-3,2021,paper,APES: Audiovisual Person Search in Untrimmed Video,Juan Leon Alcazar; Fabian Caba; Long Mai; Federico Perazzi; Joon-Young Lee; Pablo Arbeláez; Bernard Ghanem,,,mula2021.txt
-3,2021,paper,3D Hand Pose Estimation via Aligned Latent Space Injection and Kinematic Losses,Andreas Stergioulas; Theocharis Chatzis; Dimitrios Konstantinidis; Kosmas Dimitropoulos; Petros Daras,,,mula2021.txt
-4,2022,paper,Probabilistic Compositional Embeddings for Multimodal Image Retrieval,Neculai Andrei; Yanbei Chen; Zeynep Akata,,,mula2022.txt
-4,2022,paper,Coarse-to-Fine Reasoning for Visual Question Answering,Binh X. Nguyen; Tuong Do; Huy Tran; Erman Tjiputra; Quang D. Tran; Anh Nguyen,,,mula2022.txt
-4,2022,paper,Transformer Decoders with MultiModal Regularization for Cross-Modal Food Retrieval,Mustafa Shukor; Guillaume Couairon; Asya Grechka; Matthieu Cord,,,mula2022.txt
-4,2022,paper,Improving Multimodal Speech Recognition by Data Augmentation and Speech Representations,Dan Oneata; Horia Cucu,,,mula2022.txt
-4,2022,paper,Semantically Grounded Visual Embeddings for Zero-Shot Learning,Shah Nawaz; Jacopo Cavazza; Alessio Del Bue,,,mula2022.txt
-4,2022,paper,Reasoning with Multi-Structure Commonsense Knowledge in Visual Dialog,Shunyu Zhang; Xiaoze Jiang; Zequn Yang; Tao Wan; Zengchang Qin,,,mula2022.txt
-4,2022,paper,Modulating Bottom-Up and Top-Down Visual Processing via Language-Conditional Filters,Ilker Kesen; Ozan Arkan Can; Erkut Erdem; Aykut Erdem; Deniz Yüret,,,mula2022.txt
-4,2022,paper,Coupling Vision and Proprioception for Navigation of Legged Robots,Zipeng Fu; Ashish Kumar; Ananye Agarwal; Haozhi Qi; Jitendra Malik; Deepak Pathak,,,mula2022.txt
-4,2022,paper,Emphasizing Complementary Samples for Non-literal Cross-modal Retrieval,Christopher Thomas; Adriana Kovashka,,,mula2022.txt
-4,2022,paper,"Doubling down: sparse grounding with an additional, almost-matching caption for detection-oriented multimodal pretraining",Giacomo Nebbia; Adriana Kovashka,,,mula2022.txt
-4,2022,paper,M2FNet: Multi-modal Fusion Network for Emotion Recognition in Conversation,Vishal M. Chudasama; Purbayan Kar; Ashish Gudmalwar; Nirmesh Shah; Pankaj Wasnik; Naoyuki Onoe,,,mula2022.txt
-4,2022,paper,The Unreasonable Effectiveness of CLIP Features for Image Captioning: An Experimental Analysis,Manuele Barraco; Marcella Cornia; Silvia Cascianelli; Lorenzo Baraldi; Rita Cucchiara,,,mula2022.txt
-4,2022,paper,Guiding Attention using Partial-Order Relationships for Image Captioning,Murad Popattia; Muhammad Rafi; Rizwan Qureshi; Shah Nawaz,,,mula2022.txt
-4,2022,paper,Learning to Ask Informative Sub-Questions for Visual Question Answering,Kohei Uehara; Nan Duan; Tatsuya Harada,,,mula2022.txt
-4,2022,paper,Cascaded Siamese Self-supervised Audio to Video GAN,Nuha Aldausari; Arcot Sowmya; Nadine Marcus; Gelareh Mohammadi,,,mula2022.txt
-4,2022,paper,Multi-view Multi-label Canonical Correlation Analysis for Cross-modal Matching and Retrieval,Rushil Kaushal Sanghavi; Yashaswi Verma,,,mula2022.txt
-5,2023,paper,TFRGAN: Leveraging Text Information for Blind Face Restoration with Extreme Degradation,Chengxing Xie; Qian Ning; Weisheng Dong; Guangming Shi,,,mula2023.txt
-5,2023,paper,The MONET dataset: Multimodal drone thermal dataset recorded in rural scenarios,Luigi Riz; Andrea Caraffa; Matteo Bortolon; Mohamed Lamine Mekhalfi; Davide Boscaini; André Moura; José Antunes; André Dias; Hugo Silva; Andreas Leonidou; Christos Constantinides; Christos Keleshis; Dante Abate; Fabio Poiesi,,,mula2023.txt
-5,2023,paper,SSGVS: Semantic Scene Graph-to-Video Synthesis,Yuren Cong; Jinhui Yi; Bodo Rosenhahn; Michael Ying Yang,,,mula2023.txt
-5,2023,paper,Multi Event Localization by Audio-Visual Fusion with Omnidirectional Camera and Microphone Array,Wenru Zheng; Ryota Yoshihashi; Rei Kawakami; Ikuro Sato; Asako Kanezaki,,,mula2023.txt
-5,2023,paper,Dynamic Multimodal Fusion,Zihui Xue; Radu Marculescu,,,mula2023.txt
-5,2023,paper,Exposing and Mitigating Spurious Correlations for Cross-Modal Retrieval,Jae-Myung Kim; A. Sophia Koepke; Cordelia Schmid; Zeynep Akata,,,mula2023.txt
-5,2023,paper,Adapting Grounded Visual Question Answering Models to Low Resource Languages,Ying Wang; Jonas Pfeiffer; Nicolas Carion; Yann LeCun; Aishwarya Kamath,,,mula2023.txt
-5,2023,paper,SEM-POS: Grammatically and Semantically Correct Video Captioning,Asmar Nadeem; Adrian Hilton; Robert Dawes; Graham A. Thomas; Armin Mustafa,,,mula2023.txt
-5,2023,paper,Robust Multiview Multimodal Driver Monitoring System Using Masked Multi-Head Self-Attention,Yiming Ma; Victor Sanchez; Soodeh Nikan; Devesh Upadhyay; Bhushan Atote; Tanaya Guha,,,mula2023.txt
-6,2024,paper,Cross-Modal Fusion and Attention Mechanism for Weakly Supervised Video Anomaly Detection,Ayush Ghadiya; Purbayan Kar; Vishal M. Chudasama; Pankaj Wasnik,,,mula2024.txt
-6,2024,paper,Leveraging Generative Language Models for Weakly Supervised Sentence Component Analysis in Video-Language Joint Learning,Zaber Ibn Abdul Hakim; Najibul Haque Sarker; Rahul Pratap Singh; Bishmoy Paul; Ali Dabouei; Min Xu,,,mula2024.txt
-6,2024,paper,De-noised Vision-language Fusion Guided by Visual Cues for E-commerce Product Search,Zhizhang Hu; Shasha Li; Ming Du; Arnab Dhua; Douglas Gray,,,mula2024.txt
-6,2024,paper,RGB-D Cube R-CNN: 3D Object Detection with Selective Modality Dropout,Jens Piekenbrinck; Alexander Hermans; Narunas Vaskevicius; Timm Linder; Bastian Leibe,,,mula2024.txt
-6,2024,paper,Multimodal Understanding of Memes with Fair Explanations,Yang Zhong; Bhiman Kumar Baghel,,,mula2024.txt
-6,2024,paper,Listen Then See: Video Alignment with Speaker Attention,Aviral Agrawal; Carlos Mateo Samudio Lezcano; Iqui Balam Heredia-Marin; Prabhdeep Singh Sethi,,,mula2024.txt
-6,2024,paper,InVERGe: Intelligent Visual Encoder for Bridging Modalities in Report Generation,Ankan Deria; Komal Kumar; Snehashis Chakraborty; Dwarikanath Mahapatra; Sudipta Roy,,,mula2024.txt
-6,2024,paper,LAformer: Trajectory Prediction for Autonomous Driving with Lane-Aware Scene Constraints,Mengmeng Liu; Hao Cheng; Lin Chen; Hellward Broszio; Jiangtao Li; Runjiang Zhao; Monika Sester; Michael Ying Yang,,,mula2024.txt
-6,2024,paper,ZInD-Tell: Towards Translating Indoor Panoramas into Descriptions,Tonmoay Deb; Lichen Wang; Zachary Bessinger; Naji Khosravan; Eric Penner; Sing Bing Kang,,,mula2024.txt
-6,2024,paper,VMCML: Video and Music Matching via Cross-Modality Lifting,Yi-Shan Lee; Wei-Cheng Tseng; Fu-En Wang; Min Sun,,,mula2024.txt
-6,2024,paper,AIGeN: An Adversarial Approach for Instruction Generation in VLN,Niyati Rawal; Roberto Bigazzi; Lorenzo Baraldi; Rita Cucchiara,,,mula2024.txt
-6,2024,paper,Multi-Modal Fusion of Event and RGB for Monocular Depth Estimation Using a Unified Transformer-based Architecture,Anusha Devulapally; Md Fahim Faysal Khan; Siddharth Advani; Vijaykrishnan Narayanan,,,mula2024.txt
-6,2024,paper,Exploring the Role of Audio in Video Captioning,Yuhan Shen; Linjie Yang; Longyin Wen; Haichao Yu; Ehsan Elhamifar; Heng Wang,,,mula2024.txt
-7,2025,paper,Exploring Missing Modality in Multimodal Egocentric Datasets,Merey Ramazanova; Alejandro Pardo; Humam Alwassel; Bernard Ghanem,,,mula2025.txt
-7,2025,paper,QID: Efficient Query-Informed ViTs in Data-Scarce Regimes for OCR-free Document Understanding,Binh M. Le; Shaoyuan Xu; Jinmiao Fu; Zhishen Huang; Moyan Li; Yanhui Guo; Hongdong Li; Sameera Ramasinghe; Bryan Wang,,,mula2025.txt
-7,2025,paper,Pose-Aware Weakly-Supervised Action Segmentation,Zhihao Zhao; Reza Ghoddoosian; Isht Dwivedi; Nakul Agarwal; Behzad Dariush,,,mula2025.txt
-7,2025,paper,Location-Free Scene Graph Generation,Ege Özsoy; Felix Holm; Chantal Pellegrini; Tobias Czempiel; Mahdi Saleh; Nassir Navab; Benjamin Busam,,,mula2025.txt
-7,2025,paper,SplatTouch: Explicit 3D Representation Binding Vision and Touch,Antonio Luigi Stefani; Niccolò Bisagno; Nicola Conci; Francesco G. B. De Natale,,,mula2025.txt
-7,2025,paper,Online Gaussian Test-Time Adaptation of Vision-Language Models,Clément Fuchs; Maxime Zanella; Christophe De Vleeschouwer,,,mula2025.txt
-7,2025,paper,"ICT-QA: Question Answering over Multi-modal Contexts including Image, Chart, and Text Modalities",Youngrok Jang; Hyesoo Kong; Gyeonghun Kim; Yejin Lee; Stanley Jungkyu Choi; Kyunghoon Bae,,,mula2025.txt
-7,2025,paper,Vocabulary-free few-shot learning for vision-language models,Maxime Zanella; Clément Fuchs; Ismail Ben Ayed; Christophe De Vleeschouwer,,,mula2025.txt
-7,2025,paper,TLAC: Two-stage LMM Augmented CLIP for Zero-Shot Classification,Ans Munir; Faisal Z. Qureshi; Muhammad Haris Khan; Mohsen Ali,,,mula2025.txt
-7,2025,paper,TRISHUL: Towards Region Identification and Screen Hierarchy Understanding for Large VLM based GUI Agents,Kunal Singh; Shreyas Singh; Mukund Khanna,,,mula2025.txt
-7,2025,paper,MVCM: Enhancing Multi-View and Cross-Modality Alignment for Medical Visual Question Answering and Medical Image-Text Retrieval,Yuanhao Zou; Zhaozheng Yin,,,mula2025.txt
-7,2025,paper,Multimodal Rationales for Explainable Visual Question Answering,Kun Li; George Vosselman; Michael Ying Yang,,,mula2025.txt
-7,2025,paper,Improving multimodal hateful meme detection exploiting LMM-generated knowledge,Maria Tzelepi; Vasileios Mezaris,,,mula2025.txt
-7,2025,paper,Transformer-Based Lung Infection Severity Prediction with Cross Attention and Conditional TransMix Augmentation,Bouthaina Slika; Fadi Dornaika; Fares Bougourzi; Karim Hammoudi,,,mula2025.txt
-7,2025,paper,Skin Lesion Classification Using Dermoscopic Images and Clinical Metadata: Insights from Multimodal Models,Sakib Ahammed; Xia Cui; Wenqi Lu; Moi Hoon Yap,,,mula2025.txt
-7,2025,paper,LVP-CLIP: Revisiting CLIP for Continual Learning with Label Vector Pool,Yue Ma; Huantao Ren; Boyu Wang; Jingang Jin; Senem Velipasalar; Qinru Qiu,,,mula2025.txt
-7,2025,paper,Compositional Image-Text Matching and Retrieval by Grounding Entities,Madhukar Reddy Vongala; Saurabh Srivastava; Jana Kosecka,,,mula2025.txt
-8,2026,paper,"Multi-Scale Encoding, Gated Fusion, and Temporal Context for Lightweight Wearable Stress Detection",Mukhtiar Ali; Chulwoo Pack,,,mula2026.txt
-8,2026,paper,Consistent Yet Wrong: Evidence Insensitivity in Spatial Vision-Language Models,S Divakar Bhat; Toshihiko Yamasaki,,,mula2026.txt
-8,2026,paper,Enhancing Vision Text Compression in Vision Language Models via Adaptive Rendering,Janet Jenq; Hongda Shen,,,mula2026.txt
-8,2026,paper,Responses Fall Short of Understanding: Revealing the Gap between Internal Representations and Responses in Visual Document Understanding,Haruka Kawasaki; Ryota Tanaka; Kyosuke Nishida,,,mula2026.txt
-8,2026,paper,Non-Contrastive Vision-Language Learning with Predictive Embedding Alignment,Lukas Kuhn; Giuseppe Serra; Florian Buettner,,,mula2026.txt
-8,2026,paper,ViFiCon: Vision and Wireless Association Via Self-Supervised Contrastive Learning,Nicholas Meegan; Hansi Liu; Bryan Bo Cao; Abrar Alali; Kristin Dana; Marco Gruteser; Shubham Jain; Ashwin Ashok,,,mula2026.txt
-8,2026,paper,PRISM: Physics-Informed Multimodal Learning for Battery State-of-Health Estimation from Thermal Imaging and Time-Series Signals,Hazem Adel Musallam; Enjie Ghorbel; Samet Hicsonmez; Lakhdar Mamouri; Tedjani Mesbahi; Djamila Aouada,,,mula2026.txt
-8,2026,paper,Segmenting Collision Sound Sources in Egocentric Video,Kranti Kumar Parida; Omar Emara; Hazel Doughty; Dima Damen,,,mula2026.txt
-8,2026,paper,DocRevive: A Unified Pipeline for Document Text Restoration,Kunal Purkayastha; Ayan Banerjee; Josep Llados; Umapada Pal,,,mula2026.txt
-8,2026,paper,Probabilistic Multimodal Learning with Bayesian Disagreements,Srikumar Sastry; Anustup Choudhury; Pavani Madala; Guan-Ming Su,,,mula2026.txt
-8,2026,paper,"What Makes Multimodal Meme Classification Reliable? A Large-Scale Controlled Study of Fusion, Encoders, and Modality Reliance",Akshit Sharma; Prashant W. Patil,,,mula2026.txt
-8,2026,paper,DGM4+: Benchmarking Global Foreground-Background Inconsistencies in Multi-modal Media,Gagandeep Singh; Samudi Amarasinghe; Priyanka Singh,,,mula2026.txt
-8,2026,paper,VidText: Towards Comprehensive Evaluation for Video Text Understanding,Zhoufaran Yang; Yan Shu; Jing Wang; Zhifei Yang; Yan Zhang; Huaying Yuan; Yu Li; Keyang Lu; Gangyan Zeng; Shaohui Liu; Yu Zhou; Nicu Sebe,,,mula2026.txt
-8,2026,paper,LUNA-Seg: Learning Language-Guided Low-Rank Adaptation for Night-time Semantic Segmentation,Zhihao Zheng; Zhen Yao; Mooi Choo Chuah,,,mula2026.txt
-8,2026,paper,Bridging the Granularity Gap: Object-Centric Masking for Contextual Visual Learning,Jike Zhong; Yuxiang Lai; Konstantinos Psounis,,,mula2026.txt
+1,2018,paper,Boosting LiDAR-Based Semantic Labeling by Cross-modal Training Data Generation,Florian Piewak; Peter Pinggera; Manuel Schäfer; David Peter; Beate Schwarz; Nick Schneider; Markus Enzweiler; David Pfeiffer; J. Marius Zöllner,,,mula2018.txt
+1,2018,paper,Learning to Learn from Web Data Through Deep Semantic Embeddings,Raul Gomez; Lluís Gómez; Jaume Gibert; Dimosthenis Karatzas,,,mula2018.txt
+1,2018,paper,Learning from #Barcelona Instagram Data What Locals and Tourists Post About Its Neighbourhoods,Raul Gomez; Lluís Gómez; Jaume Gibert; Dimosthenis Karatzas,,,mula2018.txt
+1,2018,paper,A Structured Listwise Approach to Learning to Rank for Image Tagging,Jorge Sánchez; Franco Luque; Leandro Lichtensztein,,,mula2018.txt
+1,2018,paper,Visually Indicated Sound Generation by Perceptually Optimized Classification,Kan Chen; Chuanxi Zhang; Chen Fang; Zhaowen Wang; Trung Bui; Ram Nevatia,,,mula2018.txt
+1,2018,paper,CentralNet: A Multilayer Approach for Multimodal Fusion,Valentin Vielzeuf; Alexis Lechervy; Stéphane Pateux; Frédéric Jurie,,,mula2018.txt
+1,2018,paper,Where and What Am I Eating? Image-Based Food Menu Recognition,Marc Bolaños; Marc Valdivia; Petia Radeva,,,mula2018.txt
+1,2018,paper,ThermalGAN: Multimodal Color-to-Thermal Image Translation for Person Re-identification in Multispectral Dataset,Vladimir V. Kniaz; Vladimir A. Knyaz; Jirí Hladuvka; Walter G. Kropatsch; Vladimir Mizginov,,,mula2018.txt
+1,2018,paper,Visual-Semantic Alignment Across Domains Using a Semi-Supervised Approach,Angelo Carraggi; Marcella Cornia; Lorenzo Baraldi; Rita Cucchiara,,,mula2018.txt
+1,2018,paper,Generalized Bayesian Canonical Correlation Analysis with Missing Modalities,Toshihiko Matsuura; Kuniaki Saito; Yoshitaka Ushiku; Tatsuya Harada,,,mula2018.txt
+1,2018,paper,Unpaired Thermal to Visible Spectrum Transfer Using Adversarial Training,Adam Nyberg; Abdelrahman Eldesokey; David Bergström; David Gustafsson,,,mula2018.txt
+1,2018,session,Organizers,,,,mula2018.txt
+1,2018,talk,Organizing committee,Paolo Rota (organizer); Vittorio Murino (organizer); Michael Yang (organizer); Bodo Rosenhahn (organizer),Organizers,,mula2018.txt
+2,2019,paper,Cut Quality Estimation in Industrial Laser Cutting Machines: A Machine Learning Approach,Giorgio Santolini; Paolo Rota; Davide Gandolfi; Paolo Bosetti,,,mula2019.txt
+2,2019,paper,A Large-Scale Attribute Dataset for Zero-Shot Learning,Bo Zhao; Yanwei Fu; Rui Liang; Jiahong Wu; Yonggang Wang; Yizhou Wang,,,mula2019.txt
+2,2019,paper,Learning Common Representation From RGB and Depth Images,Giorgio Giannone; Boris Chidlovskii,,,mula2019.txt
+2,2019,paper,Two Stream 3D Semantic Scene Completion,Martin Garbade; Yueh-Tung Chen; Johann Sawatzky; Juergen Gall,,,mula2019.txt
+2,2019,paper,WiFi and Vision Multimodal Learning for Accurate and Robust Device-Free Human Activity Recognition,Han Zou; Jianfei Yang; Hari Prasanna Das; Huihan Liu; Yuxun Zhou; Costas J. Spanos,,,mula2019.txt
+2,2019,paper,Unsupervised Domain Adaptation for Multispectral Pedestrian Detection,Dayan Guan; Xing Luo; Yanpeng Cao; Jiangxin Yang; Yanlong Cao; George Vosselman; Michael Ying Yang,,,mula2019.txt
+2,2019,paper,Natural Language Guided Visual Relationship Detection,Wentong Liao; Bodo Rosenhahn; Ling Shuai; Michael Ying Yang,,,mula2019.txt
+2,2019,paper,Cross-Stream Selective Networks for Action Recognition,Bowen Pan; Jiankai Sun; Wuwei Lin; Limin Wang; Weiyao Lin,,,mula2019.txt
+2,2019,paper,Co-Compressing and Unifying Deep CNN Models for Efficient Human Face and Speaker Recognition,Timmy S. T. Wan; Jia-Hong Lee; Yi-Ming Chan; Chu-Song Chen,,,mula2019.txt
+3,2020,paper,CPARR: Category-based Proposal Analysis for Referring Relationships,Chuanzi He; Haidong Zhu; Jiyang Gao; Kan Chen; Ram Nevatia,,,mula2020.txt
+3,2020,paper,Improved Active Speaker Detection based on Optical Flow,Chong Huang; Kazuhito Koishida,,,mula2020.txt
+3,2020,paper,Interactive Video Retrieval with Dialog,Sho Maeoki; Kohei Uehara; Tatsuya Harada,,,mula2020.txt
+3,2020,paper,Self-Supervised Object Detection and Retrieval Using Unlabeled Videos,Elad Amrani; Rami Ben-Ari; Inbar Shapira; Tal Hakim; Alex M. Bronstein,,,mula2020.txt
+3,2020,paper,Quality and Relevance Metrics for Selection of Multimodal Pretraining Data,Roshan Rao; Sudha Rao; Elnaz Nouri; Debadeepta Dey; Asli Celikyilmaz; Bill Dolan,,,mula2020.txt
+3,2020,paper,Multi-modal Dense Video Captioning,Vladimir Iashin; Esa Rahtu,,,mula2020.txt
+3,2020,paper,Cross-modal Variational Alignment of Latent Spaces,Thomas Theodoridis; Theocharis Chatzis; Vassilios Solachidis; Kosmas Dimitropoulos; Petros Daras,,,mula2020.txt
+3,2020,paper,Exploring Phrase Grounding without Training: Contextualisation and Extension to Text-Based Image Retrieval,Letitia Parcalabescu; Anette Frank,,,mula2020.txt
+3,2020,paper,Classification-aware Semi-supervised Domain Adaptation,Gewen He; Xiaofeng Liu; Fangfang Fan; Jane You,,,mula2020.txt
+4,2021,paper,Self-Supervised Feature Learning by Cross-Modality and Cross-View Correspondences,Longlong Jing; Ling Zhang; Yingli Tian,,,mula2021.txt
+4,2021,paper,Dealing With Missing Modalities in the Visual Question Answer-Difference Prediction Task Through Knowledge Distillation,Jae-Won Cho; Dong-Jin Kim; Jinsoo Choi; Yunjae Jung; In So Kweon,,,mula2021.txt
+4,2021,paper,Adaptive Intermediate Representations for Video Understanding,Juhana Kangaspunta; A. J. Piergiovanni; Rico Jonschkowski; Michael S. Ryoo; Anelia Angelova,,,mula2021.txt
+4,2021,paper,Practical Cross-Modal Manifold Alignment for Robotic Grounded Language Learning,André T. Nguyen; Luke E. Richards; Gaoussou Youssouf Kebe; Edward Raff; Kasra Darvish; Frank Ferraro; Cynthia Matuszek,,,mula2021.txt
+4,2021,paper,Beyond VQA: Generating Multi-Word Answers and Rationales to Visual Questions,Radhika Dua; Sai Srinivas Kancheti; Vineeth N. Balasubramanian,,,mula2021.txt
+4,2021,paper,Progressive Knowledge-Embedded Unified Perceptual Parsing for Scene Understanding,Wenbo Zheng; Lan Yan; Fei-Yue Wang; Chao Gou,,,mula2021.txt
+4,2021,paper,Using Text To Teach Image Retrieval,Haoyu Dong; Ze Wang; Qiang Qiu; Guillermo Sapiro,,,mula2021.txt
+4,2021,paper,An Improved Attention for Visual Question Answering,Tanzila Rahman; Shih-Han Chou; Leonid Sigal; Giuseppe Carenini,,,mula2021.txt
+4,2021,paper,Target-Tailored Source-Transformation for Scene Graph Generation,Wentong Liao; Cuiling Lan; Michael Ying Yang; Wenjun Zeng; Bodo Rosenhahn,,,mula2021.txt
+4,2021,paper,Radar Camera Fusion via Representation Learning in Autonomous Driving,Xu Dong; Binnan Zhuang; Yunxiang Mao; Langechuan Liu,,,mula2021.txt
+4,2021,paper,Cross-Modal Speaker Verification and Recognition: A Multilingual Perspective,Shah Nawaz; Muhammad Saad Saeed; Pietro Morerio; Arif Mahmood; Ignazio Gallo; Muhammad Haroon Yousaf; Alessio Del Bue,,,mula2021.txt
+4,2021,paper,Private-Shared Disentangled Multimodal VAE for Learning of Latent Representations,Mihee Lee; Vladimir Pavlovic,,,mula2021.txt
+4,2021,paper,"Editing Like Humans: A Contextual, Multimodal Framework for Automated Video Editing",Sharath C. Koorathota; Patrick Adelman; Kelly Cotton; Paul Sajda,,,mula2021.txt
+4,2021,paper,Exploring the Limits of Zero-Shot Learning - How Low Can You Go?,Hemanth Dandu; Karan Sharma; Suchendra M. Bhandarkar,,,mula2021.txt
+4,2021,paper,APES: Audiovisual Person Search in Untrimmed Video,Juan Leon Alcazar; Fabian Caba; Long Mai; Federico Perazzi; Joon-Young Lee; Pablo Arbeláez; Bernard Ghanem,,,mula2021.txt
+4,2021,paper,3D Hand Pose Estimation via Aligned Latent Space Injection and Kinematic Losses,Andreas Stergioulas; Theocharis Chatzis; Dimitrios Konstantinidis; Kosmas Dimitropoulos; Petros Daras,,,mula2021.txt
+5,2022,paper,Probabilistic Compositional Embeddings for Multimodal Image Retrieval,Neculai Andrei; Yanbei Chen; Zeynep Akata,,,mula2022.txt
+5,2022,paper,Coarse-to-Fine Reasoning for Visual Question Answering,Binh X. Nguyen; Tuong Do; Huy Tran; Erman Tjiputra; Quang D. Tran; Anh Nguyen,,,mula2022.txt
+5,2022,paper,Transformer Decoders with MultiModal Regularization for Cross-Modal Food Retrieval,Mustafa Shukor; Guillaume Couairon; Asya Grechka; Matthieu Cord,,,mula2022.txt
+5,2022,paper,Improving Multimodal Speech Recognition by Data Augmentation and Speech Representations,Dan Oneata; Horia Cucu,,,mula2022.txt
+5,2022,paper,Semantically Grounded Visual Embeddings for Zero-Shot Learning,Shah Nawaz; Jacopo Cavazza; Alessio Del Bue,,,mula2022.txt
+5,2022,paper,Reasoning with Multi-Structure Commonsense Knowledge in Visual Dialog,Shunyu Zhang; Xiaoze Jiang; Zequn Yang; Tao Wan; Zengchang Qin,,,mula2022.txt
+5,2022,paper,Modulating Bottom-Up and Top-Down Visual Processing via Language-Conditional Filters,Ilker Kesen; Ozan Arkan Can; Erkut Erdem; Aykut Erdem; Deniz Yüret,,,mula2022.txt
+5,2022,paper,Coupling Vision and Proprioception for Navigation of Legged Robots,Zipeng Fu; Ashish Kumar; Ananye Agarwal; Haozhi Qi; Jitendra Malik; Deepak Pathak,,,mula2022.txt
+5,2022,paper,Emphasizing Complementary Samples for Non-literal Cross-modal Retrieval,Christopher Thomas; Adriana Kovashka,,,mula2022.txt
+5,2022,paper,"Doubling down: sparse grounding with an additional, almost-matching caption for detection-oriented multimodal pretraining",Giacomo Nebbia; Adriana Kovashka,,,mula2022.txt
+5,2022,paper,M2FNet: Multi-modal Fusion Network for Emotion Recognition in Conversation,Vishal M. Chudasama; Purbayan Kar; Ashish Gudmalwar; Nirmesh Shah; Pankaj Wasnik; Naoyuki Onoe,,,mula2022.txt
+5,2022,paper,The Unreasonable Effectiveness of CLIP Features for Image Captioning: An Experimental Analysis,Manuele Barraco; Marcella Cornia; Silvia Cascianelli; Lorenzo Baraldi; Rita Cucchiara,,,mula2022.txt
+5,2022,paper,Guiding Attention using Partial-Order Relationships for Image Captioning,Murad Popattia; Muhammad Rafi; Rizwan Qureshi; Shah Nawaz,,,mula2022.txt
+5,2022,paper,Learning to Ask Informative Sub-Questions for Visual Question Answering,Kohei Uehara; Nan Duan; Tatsuya Harada,,,mula2022.txt
+5,2022,paper,Cascaded Siamese Self-supervised Audio to Video GAN,Nuha Aldausari; Arcot Sowmya; Nadine Marcus; Gelareh Mohammadi,,,mula2022.txt
+5,2022,paper,Multi-view Multi-label Canonical Correlation Analysis for Cross-modal Matching and Retrieval,Rushil Kaushal Sanghavi; Yashaswi Verma,,,mula2022.txt
+6,2023,paper,TFRGAN: Leveraging Text Information for Blind Face Restoration with Extreme Degradation,Chengxing Xie; Qian Ning; Weisheng Dong; Guangming Shi,,,mula2023.txt
+6,2023,paper,The MONET dataset: Multimodal drone thermal dataset recorded in rural scenarios,Luigi Riz; Andrea Caraffa; Matteo Bortolon; Mohamed Lamine Mekhalfi; Davide Boscaini; André Moura; José Antunes; André Dias; Hugo Silva; Andreas Leonidou; Christos Constantinides; Christos Keleshis; Dante Abate; Fabio Poiesi,,,mula2023.txt
+6,2023,paper,SSGVS: Semantic Scene Graph-to-Video Synthesis,Yuren Cong; Jinhui Yi; Bodo Rosenhahn; Michael Ying Yang,,,mula2023.txt
+6,2023,paper,Multi Event Localization by Audio-Visual Fusion with Omnidirectional Camera and Microphone Array,Wenru Zheng; Ryota Yoshihashi; Rei Kawakami; Ikuro Sato; Asako Kanezaki,,,mula2023.txt
+6,2023,paper,Dynamic Multimodal Fusion,Zihui Xue; Radu Marculescu,,,mula2023.txt
+6,2023,paper,Exposing and Mitigating Spurious Correlations for Cross-Modal Retrieval,Jae-Myung Kim; A. Sophia Koepke; Cordelia Schmid; Zeynep Akata,,,mula2023.txt
+6,2023,paper,Adapting Grounded Visual Question Answering Models to Low Resource Languages,Ying Wang; Jonas Pfeiffer; Nicolas Carion; Yann LeCun; Aishwarya Kamath,,,mula2023.txt
+6,2023,paper,SEM-POS: Grammatically and Semantically Correct Video Captioning,Asmar Nadeem; Adrian Hilton; Robert Dawes; Graham A. Thomas; Armin Mustafa,,,mula2023.txt
+6,2023,paper,Robust Multiview Multimodal Driver Monitoring System Using Masked Multi-Head Self-Attention,Yiming Ma; Victor Sanchez; Soodeh Nikan; Devesh Upadhyay; Bhushan Atote; Tanaya Guha,,,mula2023.txt
+7,2024,paper,Cross-Modal Fusion and Attention Mechanism for Weakly Supervised Video Anomaly Detection,Ayush Ghadiya; Purbayan Kar; Vishal M. Chudasama; Pankaj Wasnik,,,mula2024.txt
+7,2024,paper,Leveraging Generative Language Models for Weakly Supervised Sentence Component Analysis in Video-Language Joint Learning,Zaber Ibn Abdul Hakim; Najibul Haque Sarker; Rahul Pratap Singh; Bishmoy Paul; Ali Dabouei; Min Xu,,,mula2024.txt
+7,2024,paper,De-noised Vision-language Fusion Guided by Visual Cues for E-commerce Product Search,Zhizhang Hu; Shasha Li; Ming Du; Arnab Dhua; Douglas Gray,,,mula2024.txt
+7,2024,paper,RGB-D Cube R-CNN: 3D Object Detection with Selective Modality Dropout,Jens Piekenbrinck; Alexander Hermans; Narunas Vaskevicius; Timm Linder; Bastian Leibe,,,mula2024.txt
+7,2024,paper,Multimodal Understanding of Memes with Fair Explanations,Yang Zhong; Bhiman Kumar Baghel,,,mula2024.txt
+7,2024,paper,Listen Then See: Video Alignment with Speaker Attention,Aviral Agrawal; Carlos Mateo Samudio Lezcano; Iqui Balam Heredia-Marin; Prabhdeep Singh Sethi,,,mula2024.txt
+7,2024,paper,InVERGe: Intelligent Visual Encoder for Bridging Modalities in Report Generation,Ankan Deria; Komal Kumar; Snehashis Chakraborty; Dwarikanath Mahapatra; Sudipta Roy,,,mula2024.txt
+7,2024,paper,LAformer: Trajectory Prediction for Autonomous Driving with Lane-Aware Scene Constraints,Mengmeng Liu; Hao Cheng; Lin Chen; Hellward Broszio; Jiangtao Li; Runjiang Zhao; Monika Sester; Michael Ying Yang,,,mula2024.txt
+7,2024,paper,ZInD-Tell: Towards Translating Indoor Panoramas into Descriptions,Tonmoay Deb; Lichen Wang; Zachary Bessinger; Naji Khosravan; Eric Penner; Sing Bing Kang,,,mula2024.txt
+7,2024,paper,VMCML: Video and Music Matching via Cross-Modality Lifting,Yi-Shan Lee; Wei-Cheng Tseng; Fu-En Wang; Min Sun,,,mula2024.txt
+7,2024,paper,AIGeN: An Adversarial Approach for Instruction Generation in VLN,Niyati Rawal; Roberto Bigazzi; Lorenzo Baraldi; Rita Cucchiara,,,mula2024.txt
+7,2024,paper,Multi-Modal Fusion of Event and RGB for Monocular Depth Estimation Using a Unified Transformer-based Architecture,Anusha Devulapally; Md Fahim Faysal Khan; Siddharth Advani; Vijaykrishnan Narayanan,,,mula2024.txt
+7,2024,paper,Exploring the Role of Audio in Video Captioning,Yuhan Shen; Linjie Yang; Longyin Wen; Haichao Yu; Ehsan Elhamifar; Heng Wang,,,mula2024.txt
+8,2025,paper,Exploring Missing Modality in Multimodal Egocentric Datasets,Merey Ramazanova; Alejandro Pardo; Humam Alwassel; Bernard Ghanem,,,mula2025.txt
+8,2025,paper,QID: Efficient Query-Informed ViTs in Data-Scarce Regimes for OCR-free Document Understanding,Binh M. Le; Shaoyuan Xu; Jinmiao Fu; Zhishen Huang; Moyan Li; Yanhui Guo; Hongdong Li; Sameera Ramasinghe; Bryan Wang,,,mula2025.txt
+8,2025,paper,Pose-Aware Weakly-Supervised Action Segmentation,Zhihao Zhao; Reza Ghoddoosian; Isht Dwivedi; Nakul Agarwal; Behzad Dariush,,,mula2025.txt
+8,2025,paper,Location-Free Scene Graph Generation,Ege Özsoy; Felix Holm; Chantal Pellegrini; Tobias Czempiel; Mahdi Saleh; Nassir Navab; Benjamin Busam,,,mula2025.txt
+8,2025,paper,SplatTouch: Explicit 3D Representation Binding Vision and Touch,Antonio Luigi Stefani; Niccolò Bisagno; Nicola Conci; Francesco G. B. De Natale,,,mula2025.txt
+8,2025,paper,Online Gaussian Test-Time Adaptation of Vision-Language Models,Clément Fuchs; Maxime Zanella; Christophe De Vleeschouwer,,,mula2025.txt
+8,2025,paper,"ICT-QA: Question Answering over Multi-modal Contexts including Image, Chart, and Text Modalities",Youngrok Jang; Hyesoo Kong; Gyeonghun Kim; Yejin Lee; Stanley Jungkyu Choi; Kyunghoon Bae,,,mula2025.txt
+8,2025,paper,Vocabulary-free few-shot learning for vision-language models,Maxime Zanella; Clément Fuchs; Ismail Ben Ayed; Christophe De Vleeschouwer,,,mula2025.txt
+8,2025,paper,TLAC: Two-stage LMM Augmented CLIP for Zero-Shot Classification,Ans Munir; Faisal Z. Qureshi; Muhammad Haris Khan; Mohsen Ali,,,mula2025.txt
+8,2025,paper,TRISHUL: Towards Region Identification and Screen Hierarchy Understanding for Large VLM based GUI Agents,Kunal Singh; Shreyas Singh; Mukund Khanna,,,mula2025.txt
+8,2025,paper,MVCM: Enhancing Multi-View and Cross-Modality Alignment for Medical Visual Question Answering and Medical Image-Text Retrieval,Yuanhao Zou; Zhaozheng Yin,,,mula2025.txt
+8,2025,paper,Multimodal Rationales for Explainable Visual Question Answering,Kun Li; George Vosselman; Michael Ying Yang,,,mula2025.txt
+8,2025,paper,Improving multimodal hateful meme detection exploiting LMM-generated knowledge,Maria Tzelepi; Vasileios Mezaris,,,mula2025.txt
+8,2025,paper,Transformer-Based Lung Infection Severity Prediction with Cross Attention and Conditional TransMix Augmentation,Bouthaina Slika; Fadi Dornaika; Fares Bougourzi; Karim Hammoudi,,,mula2025.txt
+8,2025,paper,Skin Lesion Classification Using Dermoscopic Images and Clinical Metadata: Insights from Multimodal Models,Sakib Ahammed; Xia Cui; Wenqi Lu; Moi Hoon Yap,,,mula2025.txt
+8,2025,paper,LVP-CLIP: Revisiting CLIP for Continual Learning with Label Vector Pool,Yue Ma; Huantao Ren; Boyu Wang; Jingang Jin; Senem Velipasalar; Qinru Qiu,,,mula2025.txt
+8,2025,paper,Compositional Image-Text Matching and Retrieval by Grounding Entities,Madhukar Reddy Vongala; Saurabh Srivastava; Jana Kosecka,,,mula2025.txt
+9,2026,paper,"Multi-Scale Encoding, Gated Fusion, and Temporal Context for Lightweight Wearable Stress Detection",Mukhtiar Ali; Chulwoo Pack,,,mula2026.txt
+9,2026,paper,Consistent Yet Wrong: Evidence Insensitivity in Spatial Vision-Language Models,S Divakar Bhat; Toshihiko Yamasaki,,,mula2026.txt
+9,2026,paper,Enhancing Vision Text Compression in Vision Language Models via Adaptive Rendering,Janet Jenq; Hongda Shen,,,mula2026.txt
+9,2026,paper,Responses Fall Short of Understanding: Revealing the Gap between Internal Representations and Responses in Visual Document Understanding,Haruka Kawasaki; Ryota Tanaka; Kyosuke Nishida,,,mula2026.txt
+9,2026,paper,Non-Contrastive Vision-Language Learning with Predictive Embedding Alignment,Lukas Kuhn; Giuseppe Serra; Florian Buettner,,,mula2026.txt
+9,2026,paper,ViFiCon: Vision and Wireless Association Via Self-Supervised Contrastive Learning,Nicholas Meegan; Hansi Liu; Bryan Bo Cao; Abrar Alali; Kristin Dana; Marco Gruteser; Shubham Jain; Ashwin Ashok,,,mula2026.txt
+9,2026,paper,PRISM: Physics-Informed Multimodal Learning for Battery State-of-Health Estimation from Thermal Imaging and Time-Series Signals,Hazem Adel Musallam; Enjie Ghorbel; Samet Hicsonmez; Lakhdar Mamouri; Tedjani Mesbahi; Djamila Aouada,,,mula2026.txt
+9,2026,paper,Segmenting Collision Sound Sources in Egocentric Video,Kranti Kumar Parida; Omar Emara; Hazel Doughty; Dima Damen,,,mula2026.txt
+9,2026,paper,DocRevive: A Unified Pipeline for Document Text Restoration,Kunal Purkayastha; Ayan Banerjee; Josep Llados; Umapada Pal,,,mula2026.txt
+9,2026,paper,Probabilistic Multimodal Learning with Bayesian Disagreements,Srikumar Sastry; Anustup Choudhury; Pavani Madala; Guan-Ming Su,,,mula2026.txt
+9,2026,paper,"What Makes Multimodal Meme Classification Reliable? A Large-Scale Controlled Study of Fusion, Encoders, and Modality Reliance",Akshit Sharma; Prashant W. Patil,,,mula2026.txt
+9,2026,paper,DGM4+: Benchmarking Global Foreground-Background Inconsistencies in Multi-modal Media,Gagandeep Singh; Samudi Amarasinghe; Priyanka Singh,,,mula2026.txt
+9,2026,paper,VidText: Towards Comprehensive Evaluation for Video Text Understanding,Zhoufaran Yang; Yan Shu; Jing Wang; Zhifei Yang; Yan Zhang; Huaying Yuan; Yu Li; Keyang Lu; Gangyan Zeng; Shaohui Liu; Yu Zhou; Nicu Sebe,,,mula2026.txt
+9,2026,paper,LUNA-Seg: Learning Language-Guided Low-Rank Adaptation for Night-time Semantic Segmentation,Zhihao Zheng; Zhen Yao; Mooi Choo Chuah,,,mula2026.txt
+9,2026,paper,Bridging the Granularity Gap: Object-Centric Masking for Contextual Visual Learning,Jike Zhong; Yuxiang Lai; Konstantinos Psounis,,,mula2026.txt

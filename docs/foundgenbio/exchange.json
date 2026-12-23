@@ -18,6 +18,15 @@
    "web": "https://openaccess.thecvf.com/CVPR2026_workshops/FoundGen-Bio",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3109",
+   "programme": true,
+   "host": "eccv"
   }
  ],
  "people": [
@@ -87,6 +96,18 @@
    "aliases": [],
    "dblp": [
     "120/4362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hatef-otroshi-shahreza-dblpcdixjfjf",
+   "name": "Hatef Otroshi Shahreza",
+   "aliases": [],
+   "dblp": [
+    "238/9595"
    ],
    "orcid": "",
    "affiliations": [],
@@ -191,18 +212,6 @@
    "aliases": [],
    "dblp": [
     "225/3263"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:hatef-otroshi-shahreza-dblpcdixjfjf",
-   "name": "Hatef Otroshi Shahreza",
-   "aliases": [],
-   "dblp": [
-    "238/9595"
    ],
    "orcid": "",
    "affiliations": [],
@@ -850,6 +859,30 @@
     {
      "id": "name:jiankang-deng-dblpbfgxhiai",
      "as_printed": "Jiankang Deng"
+    }
+   ]
+  },
+  {
+   "id": "foundgenbio2026b:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "foundgenbio2026b:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hatef-otroshi-shahreza-dblpcdixjfjf",
+     "as_printed": "Hatef Otroshi Shahreza",
+     "role": "organizer"
     }
    ]
   }

@@ -1,0 +1,23 @@
+# Settings of the xAI4Biometrics atlas. It has no repository of its own: it lives in
+# the folder xai4biom/ of the atlas of computer vision workshops, and its page is docs/xai4biom/
+# (build: ATLAS_SUB=xai4biom). Made by tools/import_workshops.py.
+id: xai4biom
+short: "xAI4Biometrics"
+name: "Workshop on Explainable and Interpretable Artificial Intelligence for Biometrics"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/xai4biom/
+intro: >-
+  Every circle is a person who took part in xAI4Biometrics, the Workshop on Explainable and Interpretable Artificial Intelligence for Biometrics.
+  It is about explaining how a computer recognizes a face or a fingerprint.
+  It was held together with ECCV, the European Conference on Computer Vision (2024), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV.
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

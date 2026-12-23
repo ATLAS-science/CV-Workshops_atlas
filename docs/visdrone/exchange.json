@@ -1,0 +1,3076 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "visdrone",
+  "short": "VisDrone",
+  "name": "Vision Meets Drones: A Challenge",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/visdrone/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11021-5",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:haibin-ling-dblpjdxdeii",
+   "name": "Haibin Ling",
+   "aliases": [],
+   "dblp": [
+    "93/3488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:longyin-wen-dblpbbjxbegi",
+   "name": "Longyin Wen",
+   "aliases": [],
+   "dblp": [
+    "119/1468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pengfei-zhu-dblpeaxgbhcyb",
+   "name": "Pengfei Zhu",
+   "aliases": [],
+   "dblp": [
+    "40/6172-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiao-bian-dblpbbgxfabi",
+   "name": "Xiao Bian",
+   "aliases": [],
+   "dblp": [
+    "116/5018"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chenfeng-liu-dblpbhexedce",
+   "name": "Chenfeng Liu",
+   "aliases": [],
+   "dblp": [
+    "174/4324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dawei-du-dblpfbxgjfi",
+   "name": "Dawei Du",
+   "aliases": [],
+   "dblp": [
+    "51/6958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanouil-michail-dblphcxhcbj",
+   "name": "Emmanouil Michail",
+   "aliases": [],
+   "dblp": [
+    "72/7219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-cheng-dblpajxfbfiyba",
+   "name": "Hao Cheng",
+   "aliases": [],
+   "dblp": [
+    "09/5158-10"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haotian-wu-dblpbefxfdcdyg",
+   "name": "Haotian Wu",
+   "aliases": [],
+   "dblp": [
+    "145/5323-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-kompatsiaris-dblpkxyianniskompatsiaris",
+   "name": "Ioannis Kompatsiaris",
+   "aliases": [],
+   "dblp": [
+    "k/YiannisKompatsiaris"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-avgerinakis-dblpbfxbabba",
+   "name": "Konstantinos Avgerinakis",
+   "aliases": [],
+   "dblp": [
+    "15/10110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lianjie-wang-dblpbixcgii",
+   "name": "Lianjie Wang",
+   "aliases": [],
+   "dblp": [
+    "18/2688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-giannakeris-dblpcbdxebdf",
+   "name": "Panagiotis Giannakeris",
+   "aliases": [],
+   "dblp": [
+    "213/4135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qinghua-hu-dblpdaxcdjf",
+   "name": "Qinghua Hu",
+   "aliases": [],
+   "dblp": [
+    "30/2395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qingming-huang-dblpgixedii",
+   "name": "Qingming Huang",
+   "aliases": [],
+   "dblp": [
+    "68/4388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qinqin-nie-dblpcdexbhdd",
+   "name": "Qinqin Nie",
+   "aliases": [],
+   "dblp": [
+    "234/1733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefanos-vrochidis-dblpeexgacj",
+   "name": "Stefanos Vrochidis",
+   "aliases": [],
+   "dblp": [
+    "44/6029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenya-ma-dblpbiaxhahh",
+   "name": "Wenya Ma",
+   "aliases": [],
+   "dblp": [
+    "180/7077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoyu-liu-dblphixgbjfyf",
+   "name": "Xiaoyu Liu",
+   "aliases": [],
+   "dblp": [
+    "78/6195-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arne-schumann-dblpbbjxiegb",
+   "name": "Arne Schumann",
+   "aliases": [],
+   "dblp": [
+    "119/8461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dongdong-li-dblpbexfefhye",
+   "name": "Dongdong Li",
+   "aliases": [],
+   "dblp": [
+    "14/5457-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-ni-dblpdfxhhgb",
+   "name": "Feng Ni",
+   "aliases": [],
+   "dblp": [
+    "35/7761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-liu-dblpajxdcbeybcf",
+   "name": "Hao Liu",
+   "aliases": [],
+   "dblp": [
+    "09/3214-125"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-cheng-dblpbexgbefyb",
+   "name": "Jian Cheng",
+   "aliases": [],
+   "dblp": [
+    "14/6145-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juanping-zhao-dblpbcaxfbhh",
+   "name": "Juanping Zhao",
+   "aliases": [],
+   "dblp": [
+    "120/5177"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaiwen-duan-dblpbjaxeihi",
+   "name": "Kaiwen Duan",
+   "aliases": [],
+   "dblp": [
+    "190/4878"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lars-wilko-sommer-dblpbiaxdgfj",
+   "name": "Lars Wilko Sommer",
+   "aliases": [],
+   "dblp": [
+    "180/3659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-ding-dblpbdfxacif",
+   "name": "Lu Ding",
+   "aliases": [],
+   "dblp": [
+    "135/0285"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-lauer-dblpihxcadb",
+   "name": "Martin Lauer",
+   "aliases": [],
+   "dblp": [
+    "87/2031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-acatay-dblpcdexbhbe",
+   "name": "Oliver Acatay",
+   "aliases": [],
+   "dblp": [
+    "234/1714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qijie-zhao-dblpcixghb",
+   "name": "Qijie Zhao",
+   "aliases": [],
+   "dblp": [
+    "28/671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-laganiere-dblpdcxbeei",
+   "name": "Robert Laganière",
+   "aliases": [],
+   "dblp": [
+    "32/1448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-tian-dblpfgxdigayb",
+   "name": "Wei Tian",
+   "aliases": [],
+   "dblp": [
+    "56/3860-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-zhang-dblpbaxeggbycb",
+   "name": "Wei Zhang",
+   "aliases": [],
+   "dblp": [
+    "10/4661-21"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenhua-zhang-dblpcixbihh",
+   "name": "Wenhua Zhang",
+   "aliases": [],
+   "dblp": [
+    "28/1877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinbin-luo-dblpcdexbhdg",
+   "name": "Xinbin Luo",
+   "aliases": [],
+   "dblp": [
+    "234/1736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yangliu-kuai-dblpcacxfgae",
+   "name": "Yangliu Kuai",
+   "aliases": [],
+   "dblp": [
+    "202/5604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanyun-zhao-dblpbcxhfeh",
+   "name": "Yanyun Zhao",
+   "aliases": [],
+   "dblp": [
+    "12/7547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yifan-zhang-dblpfhxehahyb",
+   "name": "Yifan Zhang",
+   "aliases": [],
+   "dblp": [
+    "57/4707-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yong-wang-dblpiexcgjeydc",
+   "name": "Yong Wang",
+   "aliases": [],
+   "dblp": [
+    "84/2694-32"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yongtao-wang-dblpeixehca",
+   "name": "Yongtao Wang",
+   "aliases": [],
+   "dblp": [
+    "48/4720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhipeng-deng-dblpdaxbahab",
+   "name": "Zhipeng Deng",
+   "aliases": [],
+   "dblp": [
+    "30/10701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asanka-g-perera-dblpcdbxjccj",
+   "name": "Asanka G. Perera",
+   "aliases": [],
+   "dblp": [
+    "231/9229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baochang-zhang-dblpiaxdiihyb",
+   "name": "Baochang Zhang",
+   "aliases": [],
+   "dblp": [
+    "80/3887-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-ke-dblpcbbxfiad",
+   "name": "Bo Ke",
+   "aliases": [],
+   "dblp": [
+    "211/5803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:byeongho-heo-dblpbecxchaf",
+   "name": "Byeongho Heo",
+   "aliases": [],
+   "dblp": [
+    "142/2705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chase-brown-dblpcdexbgji",
+   "name": "Chase Brown",
+   "aliases": [],
+   "dblp": [
+    "234/1698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengzheng-li-dblpcbixggjd",
+   "name": "Chengzheng Li",
+   "aliases": [],
+   "dblp": [
+    "218/6693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chunlei-liu-dblphgxfifdyb",
+   "name": "Chunlei Liu",
+   "aliases": [],
+   "dblp": [
+    "76/5853-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-wang-dblpcdxcagaybj",
+   "name": "Dan Wang",
+   "aliases": [],
+   "dblp": [
+    "23/2060-19"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diego-ortego-dblpbdgxachd",
+   "name": "Diego Ortego",
+   "aliases": [],
+   "dblp": [
+    "136/0273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elena-luna-dblpcddxgjfa",
+   "name": "Elena Luna",
+   "aliases": [],
+   "dblp": [
+    "233/6950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erik-bochinski-dblpbijxibdi",
+   "name": "Erik Bochinski",
+   "aliases": [],
+   "dblp": [
+    "189/8138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fan-zhang-dblpcbxdgcgyjd",
+   "name": "Fan Zhang",
+   "aliases": [],
+   "dblp": [
+    "21/3626-93"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-zhu-dblphbxchjbyf",
+   "name": "Feng Zhu",
+   "aliases": [],
+   "dblp": [
+    "71/2791-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filiz-bunyak-dblpagxdbhc",
+   "name": "Filiz Bunyak",
+   "aliases": [],
+   "dblp": [
+    "06/3172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gege-zhang-dblpbffxidjh",
+   "name": "Gege Zhang",
+   "aliases": [],
+   "dblp": [
+    "155/8397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guanghui-wang-dblpeexcdcdyb",
+   "name": "Guanghui Wang",
+   "aliases": [],
+   "dblp": [
+    "44/2323-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guna-seetharaman-dblpdixfajj",
+   "name": "Guna Seetharaman",
+   "aliases": [],
+   "dblp": [
+    "38/5099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guorong-li-dblpcixehic",
+   "name": "Guorong Li",
+   "aliases": [],
+   "dblp": [
+    "28/4782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haipeng-zhang-dblphexgded",
+   "name": "Haipeng Zhang",
+   "aliases": [],
+   "dblp": [
+    "74/6343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:han-deng-dblpbbixagec",
+   "name": "Han Deng",
+   "aliases": [],
+   "dblp": [
+    "118/0642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanlin-chen-dblpjhxbhdf",
+   "name": "Hanlin Chen",
+   "aliases": [],
+   "dblp": [
+    "97/1735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haojie-li-dblpgbxeaeb",
+   "name": "Haojie Li",
+   "aliases": [],
+   "dblp": [
+    "61/4041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haoran-wang-dblpcixdacbyi",
+   "name": "Haoran Wang",
+   "aliases": [],
+   "dblp": [
+    "28/3021-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heqian-qiu-dblpcdexbhbb",
+   "name": "Heqian Qiu",
+   "aliases": [],
+   "dblp": [
+    "234/1711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:honggang-qi-dblpeixecdh",
+   "name": "Honggang Qi",
+   "aliases": [],
+   "dblp": [
+    "48/4237"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:honghui-shi-dblpbhgxffbg",
+   "name": "Honghui Shi",
+   "aliases": [],
+   "dblp": [
+    "176/5516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongliang-li-dblpjbxbjafyb",
+   "name": "Hongliang Li",
+   "aliases": [],
+   "dblp": [
+    "91/1905-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongyang-yu-dblpiexgefiyb",
+   "name": "Hongyang Yu",
+   "aliases": [],
+   "dblp": [
+    "84/6458-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongyu-xu-dblpcexdaeg",
+   "name": "Hongyu Xu",
+   "aliases": [],
+   "dblp": [
+    "24/3046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hu-lin-dblphhxbfgg",
+   "name": "Hu Lin",
+   "aliases": [],
+   "dblp": [
+    "77/1566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianfei-zhao-dblpbeixbhja",
+   "name": "Jianfei Zhao",
+   "aliases": [],
+   "dblp": [
+    "148/1790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianqiang-wang-dblpcexefaf",
+   "name": "Jianqiang Wang",
+   "aliases": [],
+   "dblp": [
+    "24/4505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianxiu-yang-dblpccjxeadg",
+   "name": "Jianxiu Yang",
+   "aliases": [],
+   "dblp": [
+    "229/4036"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiaqing-fan-dblpcchxgfig",
+   "name": "Jiaqing Fan",
+   "aliases": [],
+   "dblp": [
+    "227/6586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-gao-dblpbibxchjeycb",
+   "name": "Jie Gao",
+   "aliases": [],
+   "dblp": [
+    "181/2794-21"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-zhang-dblpiexgiijyjb",
+   "name": "Jie Zhang",
+   "aliases": [],
+   "dblp": [
+    "84/6889-91"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jin-young-choi-dblpdaxbeciyc",
+   "name": "Jin Young Choi",
+   "aliases": [],
+   "dblp": [
+    "30/1428-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jing-li-dblplxjinglidg",
+   "name": "Jing Li",
+   "aliases": [],
+   "dblp": [
+    "l/JingLi36"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jingkai-zhou-dblpdgxei",
+   "name": "Jingkai Zhou",
+   "aliases": [],
+   "dblp": [
+    "36/48"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinyu-yang-dblpbdixgefg",
+   "name": "Jinyu Yang",
+   "aliases": [],
+   "dblp": [
+    "138/6456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jongwon-choi-dblpbcgxaghfyc",
+   "name": "Jongwon Choi",
+   "aliases": [],
+   "dblp": [
+    "126/0675-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-m-martinez-dblpehxdfad",
+   "name": "José M. Martínez",
+   "aliases": [],
+   "dblp": [
+    "47/3503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juan-c-sanmiguel-dblphcxibaj",
+   "name": "Juan C. SanMiguel",
+   "aliases": [],
+   "dblp": [
+    "72/8109"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jungong-han-dblpjixgbch",
+   "name": "Jungong Han",
+   "aliases": [],
+   "dblp": [
+    "98/6127"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-j-joseph-dblpcchxdbgf",
+   "name": "K. J. Joseph",
+   "aliases": [],
+   "dblp": [
+    "227/3165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaihua-zhang-dblpiexiabhyb",
+   "name": "Kaihua Zhang",
+   "aliases": [],
+   "dblp": [
+    "84/8017-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kannappan-palaniappan-dblpcbxhaa",
+   "name": "Kannappan Palaniappan",
+   "aliases": [],
+   "dblp": [
+    "21/700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karthik-suresh-dblpcdexbhcj",
+   "name": "Karthik Suresh",
+   "aliases": [],
+   "dblp": [
+    "234/1729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ke-song-dblpbjexdgiiyd",
+   "name": "Ke Song",
+   "aliases": [],
+   "dblp": [
+    "194/3688-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ke-wang-dblpbibxcgbdyci",
+   "name": "Ke Wang",
+   "aliases": [],
+   "dblp": [
+    "181/2613-28"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyuewang-lee-dblpbijxfhga",
+   "name": "Kyuewang Lee",
+   "aliases": [],
+   "dblp": [
+    "189/5760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-zhang-dblpgexfgggyg",
+   "name": "Lei Zhang",
+   "aliases": [],
+   "dblp": [
+    "64/5666-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-yang-dblpajxdjcf",
+   "name": "Li Yang",
+   "aliases": [],
+   "dblp": [
+    "09/3925"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lin-cheng-dblpdbxgcda",
+   "name": "Lin Cheng",
+   "aliases": [],
+   "dblp": [
+    "31/6230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lin-ma-dblphexdgaiyc",
+   "name": "Lin Ma",
+   "aliases": [],
+   "dblp": [
+    "74/3608-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liyu-lu-dblpcdexbhbj",
+   "name": "Liyu Lu",
+   "aliases": [],
+   "dblp": [
+    "234/1719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mengkun-liu-dblpcdexbgih",
+   "name": "Mengkun Liu",
+   "aliases": [],
+   "dblp": [
+    "234/1687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minyu-huang-dblpcdexbgid",
+   "name": "Minyu Huang",
+   "aliases": [],
+   "dblp": [
+    "234/1683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naveen-kumar-vedurupaka-dblpcdexbhag",
+   "name": "Naveen Kumar Vedurupaka",
+   "aliases": [],
+   "dblp": [
+    "234/1706"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nehal-mamgain-dblpcdexbhdb",
+   "name": "Nehal Mamgain",
+   "aliases": [],
+   "dblp": [
+    "234/1731"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nitin-bansal-dblpddxejca",
+   "name": "Nitin Bansal",
+   "aliases": [],
+   "dblp": [
+    "33/4920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noor-m-al-shakarji-dblpbiixhebj",
+   "name": "Noor M. Al-Shakarji",
+   "aliases": [],
+   "dblp": [
+    "188/7419"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peizhen-zhang-dblpbbfxjach",
+   "name": "Peizhen Zhang",
+   "aliases": [],
+   "dblp": [
+    "115/9027"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qian-chen-dblpbbxbdjeyd",
+   "name": "Qian Chen",
+   "aliases": [],
+   "dblp": [
+    "11/1394-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qian-wang-dblphfxfhcd",
+   "name": "Qian Wang",
+   "aliases": [],
+   "dblp": [
+    "75/5723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiang-wang-dblpgexfgdayfb",
+   "name": "Qiang Wang",
+   "aliases": [],
+   "dblp": [
+    "64/5630-51"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qianqian-xu-dblpahxhgchyb",
+   "name": "Qianqian Xu",
+   "aliases": [],
+   "dblp": [
+    "07/7627-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qinghua-ma-dblpgjxddab",
+   "name": "Qinghua Ma",
+   "aliases": [],
+   "dblp": [
+    "69/3301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qingshan-liu-dblpjfxbceh",
+   "name": "Qingshan Liu",
+   "aliases": [],
+   "dblp": [
+    "95/1247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiong-liu-dblpcaxhbiyb",
+   "name": "Qiong Liu",
+   "aliases": [],
+   "dblp": [
+    "20/718-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qishang-cheng-dblpcdexbhda",
+   "name": "Qishang Cheng",
+   "aliases": [],
+   "dblp": [
+    "234/1730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiuchen-sun-dblpcdexbhad",
+   "name": "Qiuchen Sun",
+   "aliases": [],
+   "dblp": [
+    "234/1703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruixin-zhang-dblpbdcxgcfa",
+   "name": "Ruixin Zhang",
+   "aliases": [],
+   "dblp": [
+    "132/6250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sangdoo-yun-dblpbcexdaaj",
+   "name": "Sangdoo Yun",
+   "aliases": [],
+   "dblp": [
+    "124/3009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sheng-jiang-dblpdfxgbgb",
+   "name": "Sheng Jiang",
+   "aliases": [],
+   "dblp": [
+    "35/6161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengjin-wang-dblpdixchgd",
+   "name": "Shengjin Wang",
+   "aliases": [],
+   "dblp": [
+    "38/2763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengyin-zhu-dblpcdexbhah",
+   "name": "Shengyin Zhu",
+   "aliases": [],
+   "dblp": [
+    "234/1707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shubo-wei-dblpcdexbgjf",
+   "name": "Shubo Wei",
+   "aliases": [],
+   "dblp": [
+    "234/1695"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sihang-wu-dblpcdexaaag",
+   "name": "Sihang Wu",
+   "aliases": [],
+   "dblp": [
+    "234/0006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siwei-wang-dblpfbxichjyb",
+   "name": "Siwei Wang",
+   "aliases": [],
+   "dblp": [
+    "51/8279-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sujuan-wang-dblpgexdfef",
+   "name": "Sujuan Wang",
+   "aliases": [],
+   "dblp": [
+    "64/3545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-sikora-dblpsxthomassikora",
+   "name": "Thomas Sikora",
+   "aliases": [],
+   "dblp": [
+    "s/ThomasSikora"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiaojio-lee-dblpcdexbhca",
+   "name": "Tiaojio Lee",
+   "aliases": [],
+   "dblp": [
+    "234/1720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-senst-dblphbxicbd",
+   "name": "Tobias Senst",
+   "aliases": [],
+   "dblp": [
+    "71/8213"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:usman-sajid-dblpcdexbhce",
+   "name": "Usman Sajid",
+   "aliases": [],
+   "dblp": [
+    "234/1724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vineeth-n-balasubramanian-dblpiixegjb",
+   "name": "Vineeth N. Balasubramanian",
+   "aliases": [],
+   "dblp": [
+    "88/4691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-li-dblpgexgacfybba",
+   "name": "Wei Li",
+   "aliases": [],
+   "dblp": [
+    "64/6025-110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-song-dblpgcxbfdj",
+   "name": "Wei Song",
+   "aliases": [],
+   "dblp": [
+    "62/1539"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weidong-chen-dblpbjgxfbecybd",
+   "name": "Weidong Chen",
+   "aliases": [],
+   "dblp": [
+    "196/5142-13"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weikun-wu-dblpcdexbgic",
+   "name": "Weikun Wu",
+   "aliases": [],
+   "dblp": [
+    "234/1682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weiming-hu-dblpebxgiceye",
+   "name": "Weiming Hu",
+   "aliases": [],
+   "dblp": [
+    "41/6824-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenchi-ma-dblpcchxcicb",
+   "name": "Wenchi Ma",
+   "aliases": [],
+   "dblp": [
+    "227/2821"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenhao-wang-dblpfhxjibdycd",
+   "name": "Wenhao Wang",
+   "aliases": [],
+   "dblp": [
+    "57/9813-23"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenrui-ding-dblpaixbabed",
+   "name": "Wenrui Ding",
+   "aliases": [],
+   "dblp": [
+    "08/10143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenrui-he-dblpbcjxjefh",
+   "name": "Wenrui He",
+   "aliases": [],
+   "dblp": [
+    "129/9457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenzhe-yang-dblpegxigaayd",
+   "name": "Wenzhe Yang",
+   "aliases": [],
+   "dblp": [
+    "46/8600-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaohao-he-dblpcbjxeeeg",
+   "name": "Xiaohao He",
+   "aliases": [],
+   "dblp": [
+    "219/4446"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaotong-li-dblpdfxejfd",
+   "name": "Xiaotong Li",
+   "aliases": [],
+   "dblp": [
+    "35/4953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoyu-chen-dblpdaxeejh",
+   "name": "Xiaoyu Chen",
+   "aliases": [],
+   "dblp": [
+    "30/4497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-sun-dblpcaxdfdfyd",
+   "name": "Xin Sun",
+   "aliases": [],
+   "dblp": [
+    "20/3535-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-zhang-dblphgxbfieybgh",
+   "name": "Xin Zhang",
+   "aliases": [],
+   "dblp": [
+    "76/1584-167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xintao-lian-dblpcdexbhdc",
+   "name": "Xintao Lian",
+   "aliases": [],
+   "dblp": [
+    "234/1732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiufang-li-dblpbegxbagb",
+   "name": "Xiufang Li",
+   "aliases": [],
+   "dblp": [
+    "146/1061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xixi-hu-dblpcdexbhbayd",
+   "name": "Xixi Hu",
+   "aliases": [],
+   "dblp": [
+    "234/1710-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yali-li-dblpafxbabdyb",
+   "name": "Yali Li",
+   "aliases": [],
+   "dblp": [
+    "05/1013-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-meng-dblpebxhdig",
+   "name": "Yang Meng",
+   "aliases": [],
+   "dblp": [
+    "41/7386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yaxuan-li-dblpjcxgjgh",
+   "name": "Yaxuan Li",
+   "aliases": [],
+   "dblp": [
+    "92/6967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-luo-dblpfgxeedh",
+   "name": "Yi Luo",
+   "aliases": [],
+   "dblp": [
+    "56/4437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yidong-bai-dblpcdexbhac",
+   "name": "Yidong Bai",
+   "aliases": [],
+   "dblp": [
+    "234/1702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yifan-yang-dblpidxijyba",
+   "name": "Yifan Yang",
+   "aliases": [],
+   "dblp": [
+    "83/89-10"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiling-liu-dblpbffxabej",
+   "name": "Yiling Liu",
+   "aliases": [],
+   "dblp": [
+    "155/0149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yinan-wu-dblpbfaxeiecyb",
+   "name": "Yinan Wu",
+   "aliases": [],
+   "dblp": [
+    "150/4842-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ying-li-dblpccxbiafybh",
+   "name": "Ying Li",
+   "aliases": [],
+   "dblp": [
+    "22/1805-17"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuankai-qi-dblpbdgxfejb",
+   "name": "Yuankai Qi",
+   "aliases": [],
+   "dblp": [
+    "136/5491"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuanwei-wu-dblpbjdxebbi",
+   "name": "Yuanwei Wu",
+   "aliases": [],
+   "dblp": [
+    "193/4118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-fan-dblpacxdeja",
+   "name": "Yue Fan",
+   "aliases": [],
+   "dblp": [
+    "02/3490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunchao-wei-dblpbbixfdje",
+   "name": "Yunchao Wei",
+   "aliases": [],
+   "dblp": [
+    "118/5394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuqin-zhang-dblphcxccci",
+   "name": "Yuqin Zhang",
+   "aliases": [],
+   "dblp": [
+    "72/2228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuxuan-li-dblpbhxhgceye",
+   "name": "Yuxuan Li",
+   "aliases": [],
+   "dblp": [
+    "17/7624-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zexin-wang-dblpcdaxiadayd",
+   "name": "Zexin Wang",
+   "aliases": [],
+   "dblp": [
+    "230/8030-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhangyang-wang-dblpbbjxeacg",
+   "name": "Zhangyang Wang",
+   "aliases": [],
+   "dblp": [
+    "119/4026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaoliang-pi-dblpcdexbgjh",
+   "name": "Zhaoliang Pi",
+   "aliases": [],
+   "dblp": [
+    "234/1697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaoyue-xia-dblpcbhxbabb",
+   "name": "Zhaoyue Xia",
+   "aliases": [],
+   "dblp": [
+    "217/1011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhen-cui-dblpfjxiejbyb",
+   "name": "Zhen Cui",
+   "aliases": [],
+   "dblp": [
+    "59/8491-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenwei-he-dblpbjdxjddj",
+   "name": "Zhenwei He",
+   "aliases": [],
+   "dblp": [
+    "193/9339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiming-ma-dblpejxfbbd",
+   "name": "Zhiming Ma",
+   "aliases": [],
+   "dblp": [
+    "49/5113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiqun-he-dblpcbdxebeb",
+   "name": "Zhiqun He",
+   "aliases": [],
+   "dblp": [
+    "213/4141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiyao-guo-dblpcdexbhdf",
+   "name": "Zhiyao Guo",
+   "aliases": [],
+   "dblp": [
+    "234/1735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zichen-song-dblpcdexbhcgyc",
+   "name": "Zichen Song",
+   "aliases": [],
+   "dblp": [
+    "234/1726-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "visdrone2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "VisDrone-DET2018: The Vision Meets Drone Object Detection in Image Challenge Results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pengfei-zhu-dblpeaxgbhcyb",
+     "as_printed": "Pengfei Zhu"
+    },
+    {
+     "id": "name:longyin-wen-dblpbbjxbegi",
+     "as_printed": "Longyin Wen"
+    },
+    {
+     "id": "name:dawei-du-dblpfbxgjfi",
+     "as_printed": "Dawei Du"
+    },
+    {
+     "id": "name:xiao-bian-dblpbbgxfabi",
+     "as_printed": "Xiao Bian"
+    },
+    {
+     "id": "name:haibin-ling-dblpjdxdeii",
+     "as_printed": "Haibin Ling"
+    },
+    {
+     "id": "name:qinghua-hu-dblpdaxcdjf",
+     "as_printed": "Qinghua Hu"
+    },
+    {
+     "id": "name:qinqin-nie-dblpcdexbhdd",
+     "as_printed": "Qinqin Nie"
+    },
+    {
+     "id": "name:hao-cheng-dblpajxfbfiyba",
+     "as_printed": "Hao Cheng"
+    },
+    {
+     "id": "name:chenfeng-liu-dblpbhexedce",
+     "as_printed": "Chenfeng Liu"
+    },
+    {
+     "id": "name:xiaoyu-liu-dblphixgbjfyf",
+     "as_printed": "Xiaoyu Liu"
+    },
+    {
+     "id": "name:wenya-ma-dblpbiaxhahh",
+     "as_printed": "Wenya Ma"
+    },
+    {
+     "id": "name:haotian-wu-dblpbefxfdcdyg",
+     "as_printed": "Haotian Wu"
+    },
+    {
+     "id": "name:lianjie-wang-dblpbixcgii",
+     "as_printed": "Lianjie Wang"
+    },
+    {
+     "id": "name:arne-schumann-dblpbbjxiegb",
+     "as_printed": "Arne Schumann"
+    },
+    {
+     "id": "name:chase-brown-dblpcdexbgji",
+     "as_printed": "Chase Brown"
+    },
+    {
+     "id": "name:qian-chen-dblpbbxbdjeyd",
+     "as_printed": "Qian Chen"
+    },
+    {
+     "id": "name:chengzheng-li-dblpcbixggjd",
+     "as_printed": "Chengzheng Li"
+    },
+    {
+     "id": "name:dongdong-li-dblpbexfefhye",
+     "as_printed": "Dongdong Li"
+    },
+    {
+     "id": "name:emmanouil-michail-dblphcxhcbj",
+     "as_printed": "Emmanouil Michail"
+    },
+    {
+     "id": "name:fan-zhang-dblpcbxdgcgyjd",
+     "as_printed": "Fan Zhang"
+    },
+    {
+     "id": "name:feng-ni-dblpdfxhhgb",
+     "as_printed": "Feng Ni"
+    },
+    {
+     "id": "name:feng-zhu-dblphbxchjbyf",
+     "as_printed": "Feng Zhu"
+    },
+    {
+     "id": "name:guanghui-wang-dblpeexcdcdyb",
+     "as_printed": "Guanghui Wang"
+    },
+    {
+     "id": "name:haipeng-zhang-dblphexgded",
+     "as_printed": "Haipeng Zhang"
+    },
+    {
+     "id": "name:han-deng-dblpbbixagec",
+     "as_printed": "Han Deng"
+    },
+    {
+     "id": "name:hao-liu-dblpajxdcbeybcf",
+     "as_printed": "Hao Liu"
+    },
+    {
+     "id": "name:haoran-wang-dblpcixdacbyi",
+     "as_printed": "Haoran Wang"
+    },
+    {
+     "id": "name:heqian-qiu-dblpcdexbhbb",
+     "as_printed": "Heqian Qiu"
+    },
+    {
+     "id": "name:honggang-qi-dblpeixecdh",
+     "as_printed": "Honggang Qi"
+    },
+    {
+     "id": "name:honghui-shi-dblpbhgxffbg",
+     "as_printed": "Honghui Shi"
+    },
+    {
+     "id": "name:hongliang-li-dblpjbxbjafyb",
+     "as_printed": "Hongliang Li"
+    },
+    {
+     "id": "name:hongyu-xu-dblpcexdaeg",
+     "as_printed": "Hongyu Xu"
+    },
+    {
+     "id": "name:hu-lin-dblphhxbfgg",
+     "as_printed": "Hu Lin"
+    },
+    {
+     "id": "name:ioannis-kompatsiaris-dblpkxyianniskompatsiaris",
+     "as_printed": "Ioannis Kompatsiaris"
+    },
+    {
+     "id": "name:jian-cheng-dblpbexgbefyb",
+     "as_printed": "Jian Cheng"
+    },
+    {
+     "id": "name:jianqiang-wang-dblpcexefaf",
+     "as_printed": "Jianqiang Wang"
+    },
+    {
+     "id": "name:jianxiu-yang-dblpccjxeadg",
+     "as_printed": "Jianxiu Yang"
+    },
+    {
+     "id": "name:jingkai-zhou-dblpdgxei",
+     "as_printed": "Jingkai Zhou"
+    },
+    {
+     "id": "name:juanping-zhao-dblpbcaxfbhh",
+     "as_printed": "Juanping Zhao"
+    },
+    {
+     "id": "name:k-j-joseph-dblpcchxdbgf",
+     "as_printed": "K. J. Joseph"
+    },
+    {
+     "id": "name:kaiwen-duan-dblpbjaxeihi",
+     "as_printed": "Kaiwen Duan"
+    },
+    {
+     "id": "name:karthik-suresh-dblpcdexbhcj",
+     "as_printed": "Karthik Suresh"
+    },
+    {
+     "id": "name:bo-ke-dblpcbbxfiad",
+     "as_printed": "Bo Ke"
+    },
+    {
+     "id": "name:ke-wang-dblpbibxcgbdyci",
+     "as_printed": "Ke Wang"
+    },
+    {
+     "id": "name:konstantinos-avgerinakis-dblpbfxbabba",
+     "as_printed": "Konstantinos Avgerinakis"
+    },
+    {
+     "id": "name:lars-wilko-sommer-dblpbiaxdgfj",
+     "as_printed": "Lars Wilko Sommer"
+    },
+    {
+     "id": "name:lei-zhang-dblpgexfgggyg",
+     "as_printed": "Lei Zhang"
+    },
+    {
+     "id": "name:li-yang-dblpajxdjcf",
+     "as_printed": "Li Yang"
+    },
+    {
+     "id": "name:lin-cheng-dblpdbxgcda",
+     "as_printed": "Lin Cheng"
+    },
+    {
+     "id": "name:lin-ma-dblphexdgaiyc",
+     "as_printed": "Lin Ma"
+    },
+    {
+     "id": "name:liyu-lu-dblpcdexbhbj",
+     "as_printed": "Liyu Lu"
+    },
+    {
+     "id": "name:lu-ding-dblpbdfxacif",
+     "as_printed": "Lu Ding"
+    },
+    {
+     "id": "name:minyu-huang-dblpcdexbgid",
+     "as_printed": "Minyu Huang"
+    },
+    {
+     "id": "name:naveen-kumar-vedurupaka-dblpcdexbhag",
+     "as_printed": "Naveen Kumar Vedurupaka"
+    },
+    {
+     "id": "name:nehal-mamgain-dblpcdexbhdb",
+     "as_printed": "Nehal Mamgain"
+    },
+    {
+     "id": "name:nitin-bansal-dblpddxejca",
+     "as_printed": "Nitin Bansal"
+    },
+    {
+     "id": "name:oliver-acatay-dblpcdexbhbe",
+     "as_printed": "Oliver Acatay"
+    },
+    {
+     "id": "name:panagiotis-giannakeris-dblpcbdxebdf",
+     "as_printed": "Panagiotis Giannakeris"
+    },
+    {
+     "id": "name:qian-wang-dblphfxfhcd",
+     "as_printed": "Qian Wang"
+    },
+    {
+     "id": "name:qijie-zhao-dblpcixghb",
+     "as_printed": "Qijie Zhao"
+    },
+    {
+     "id": "name:qingming-huang-dblpgixedii",
+     "as_printed": "Qingming Huang"
+    },
+    {
+     "id": "name:qiong-liu-dblpcaxhbiyb",
+     "as_printed": "Qiong Liu"
+    },
+    {
+     "id": "name:qishang-cheng-dblpcdexbhda",
+     "as_printed": "Qishang Cheng"
+    },
+    {
+     "id": "name:qiuchen-sun-dblpcdexbhad",
+     "as_printed": "Qiuchen Sun"
+    },
+    {
+     "id": "name:robert-laganiere-dblpdcxbeei",
+     "as_printed": "Robert Laganière"
+    },
+    {
+     "id": "name:sheng-jiang-dblpdfxgbgb",
+     "as_printed": "Sheng Jiang"
+    },
+    {
+     "id": "name:shengjin-wang-dblpdixchgd",
+     "as_printed": "Shengjin Wang"
+    },
+    {
+     "id": "name:shubo-wei-dblpcdexbgjf",
+     "as_printed": "Shubo Wei"
+    },
+    {
+     "id": "name:siwei-wang-dblpfbxichjyb",
+     "as_printed": "Siwei Wang"
+    },
+    {
+     "id": "name:stefanos-vrochidis-dblpeexgacj",
+     "as_printed": "Stefanos Vrochidis"
+    },
+    {
+     "id": "name:sujuan-wang-dblpgexdfef",
+     "as_printed": "Sujuan Wang"
+    },
+    {
+     "id": "name:tiaojio-lee-dblpcdexbhca",
+     "as_printed": "Tiaojio Lee"
+    },
+    {
+     "id": "name:usman-sajid-dblpcdexbhce",
+     "as_printed": "Usman Sajid"
+    },
+    {
+     "id": "name:vineeth-n-balasubramanian-dblpiixegjb",
+     "as_printed": "Vineeth N. Balasubramanian"
+    },
+    {
+     "id": "name:wei-li-dblpgexgacfybba",
+     "as_printed": "Wei Li"
+    },
+    {
+     "id": "name:wei-zhang-dblpbaxeggbycb",
+     "as_printed": "Wei Zhang"
+    },
+    {
+     "id": "name:weikun-wu-dblpcdexbgic",
+     "as_printed": "Weikun Wu"
+    },
+    {
+     "id": "name:wenchi-ma-dblpcchxcicb",
+     "as_printed": "Wenchi Ma"
+    },
+    {
+     "id": "name:wenrui-he-dblpbcjxjefh",
+     "as_printed": "Wenrui He"
+    },
+    {
+     "id": "name:wenzhe-yang-dblpegxigaayd",
+     "as_printed": "Wenzhe Yang"
+    },
+    {
+     "id": "name:xiaoyu-chen-dblpdaxeejh",
+     "as_printed": "Xiaoyu Chen"
+    },
+    {
+     "id": "name:xin-sun-dblpcaxdfdfyd",
+     "as_printed": "Xin Sun"
+    },
+    {
+     "id": "name:xinbin-luo-dblpcdexbhdg",
+     "as_printed": "Xinbin Luo"
+    },
+    {
+     "id": "name:xintao-lian-dblpcdexbhdc",
+     "as_printed": "Xintao Lian"
+    },
+    {
+     "id": "name:xiufang-li-dblpbegxbagb",
+     "as_printed": "Xiufang Li"
+    },
+    {
+     "id": "name:yangliu-kuai-dblpcacxfgae",
+     "as_printed": "Yangliu Kuai"
+    },
+    {
+     "id": "name:yali-li-dblpafxbabdyb",
+     "as_printed": "Yali Li"
+    },
+    {
+     "id": "name:yi-luo-dblpfgxeedh",
+     "as_printed": "Yi Luo"
+    },
+    {
+     "id": "name:yifan-zhang-dblpfhxehahyb",
+     "as_printed": "Yifan Zhang"
+    },
+    {
+     "id": "name:yiling-liu-dblpbffxabej",
+     "as_printed": "Yiling Liu"
+    },
+    {
+     "id": "name:ying-li-dblpccxbiafybh",
+     "as_printed": "Ying Li"
+    },
+    {
+     "id": "name:yong-wang-dblpiexcgjeydc",
+     "as_printed": "Yong Wang"
+    },
+    {
+     "id": "name:yongtao-wang-dblpeixehca",
+     "as_printed": "Yongtao Wang"
+    },
+    {
+     "id": "name:yuanwei-wu-dblpbjdxebbi",
+     "as_printed": "Yuanwei Wu"
+    },
+    {
+     "id": "name:yue-fan-dblpacxdeja",
+     "as_printed": "Yue Fan"
+    },
+    {
+     "id": "name:yunchao-wei-dblpbbixfdje",
+     "as_printed": "Yunchao Wei"
+    },
+    {
+     "id": "name:yuqin-zhang-dblphcxccci",
+     "as_printed": "Yuqin Zhang"
+    },
+    {
+     "id": "name:zexin-wang-dblpcdaxiadayd",
+     "as_printed": "Zexin Wang"
+    },
+    {
+     "id": "name:zhangyang-wang-dblpbbjxeacg",
+     "as_printed": "Zhangyang Wang"
+    },
+    {
+     "id": "name:zhaoyue-xia-dblpcbhxbabb",
+     "as_printed": "Zhaoyue Xia"
+    },
+    {
+     "id": "name:zhen-cui-dblpfjxiejbyb",
+     "as_printed": "Zhen Cui"
+    },
+    {
+     "id": "name:zhenwei-he-dblpbjdxjddj",
+     "as_printed": "Zhenwei He"
+    },
+    {
+     "id": "name:zhipeng-deng-dblpdaxbahab",
+     "as_printed": "Zhipeng Deng"
+    },
+    {
+     "id": "name:zhiyao-guo-dblpcdexbhdf",
+     "as_printed": "Zhiyao Guo"
+    },
+    {
+     "id": "name:zichen-song-dblpcdexbhcgyc",
+     "as_printed": "Zichen Song"
+    }
+   ]
+  },
+  {
+   "id": "visdrone2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "VisDrone-SOT2018: The Vision Meets Drone Single-Object Tracking Challenge Results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:longyin-wen-dblpbbjxbegi",
+     "as_printed": "Longyin Wen"
+    },
+    {
+     "id": "name:pengfei-zhu-dblpeaxgbhcyb",
+     "as_printed": "Pengfei Zhu"
+    },
+    {
+     "id": "name:dawei-du-dblpfbxgjfi",
+     "as_printed": "Dawei Du"
+    },
+    {
+     "id": "name:xiao-bian-dblpbbgxfabi",
+     "as_printed": "Xiao Bian"
+    },
+    {
+     "id": "name:haibin-ling-dblpjdxdeii",
+     "as_printed": "Haibin Ling"
+    },
+    {
+     "id": "name:qinghua-hu-dblpdaxcdjf",
+     "as_printed": "Qinghua Hu"
+    },
+    {
+     "id": "name:chenfeng-liu-dblpbhexedce",
+     "as_printed": "Chenfeng Liu"
+    },
+    {
+     "id": "name:hao-cheng-dblpajxfbfiyba",
+     "as_printed": "Hao Cheng"
+    },
+    {
+     "id": "name:xiaoyu-liu-dblphixgbjfyf",
+     "as_printed": "Xiaoyu Liu"
+    },
+    {
+     "id": "name:wenya-ma-dblpbiaxhahh",
+     "as_printed": "Wenya Ma"
+    },
+    {
+     "id": "name:qinqin-nie-dblpcdexbhdd",
+     "as_printed": "Qinqin Nie"
+    },
+    {
+     "id": "name:haotian-wu-dblpbefxfdcdyg",
+     "as_printed": "Haotian Wu"
+    },
+    {
+     "id": "name:lianjie-wang-dblpbixcgii",
+     "as_printed": "Lianjie Wang"
+    },
+    {
+     "id": "name:asanka-g-perera-dblpcdbxjccj",
+     "as_printed": "Asanka G. Perera"
+    },
+    {
+     "id": "name:baochang-zhang-dblpiaxdiihyb",
+     "as_printed": "Baochang Zhang"
+    },
+    {
+     "id": "name:byeongho-heo-dblpbecxchaf",
+     "as_printed": "Byeongho Heo"
+    },
+    {
+     "id": "name:chunlei-liu-dblphgxfifdyb",
+     "as_printed": "Chunlei Liu"
+    },
+    {
+     "id": "name:dongdong-li-dblpbexfefhye",
+     "as_printed": "Dongdong Li"
+    },
+    {
+     "id": "name:emmanouil-michail-dblphcxhcbj",
+     "as_printed": "Emmanouil Michail"
+    },
+    {
+     "id": "name:hanlin-chen-dblpjhxbhdf",
+     "as_printed": "Hanlin Chen"
+    },
+    {
+     "id": "name:hao-liu-dblpajxdcbeybcf",
+     "as_printed": "Hao Liu"
+    },
+    {
+     "id": "name:haojie-li-dblpgbxeaeb",
+     "as_printed": "Haojie Li"
+    },
+    {
+     "id": "name:ioannis-kompatsiaris-dblpkxyianniskompatsiaris",
+     "as_printed": "Ioannis Kompatsiaris"
+    },
+    {
+     "id": "name:jian-cheng-dblpbexgbefyb",
+     "as_printed": "Jian Cheng"
+    },
+    {
+     "id": "name:jiaqing-fan-dblpcchxgfig",
+     "as_printed": "Jiaqing Fan"
+    },
+    {
+     "id": "name:jie-zhang-dblpiexgiijyjb",
+     "as_printed": "Jie Zhang"
+    },
+    {
+     "id": "name:jin-young-choi-dblpdaxbeciyc",
+     "as_printed": "Jin Young Choi"
+    },
+    {
+     "id": "name:jing-li-dblplxjinglidg",
+     "as_printed": "Jing Li"
+    },
+    {
+     "id": "name:jinyu-yang-dblpbdixgefg",
+     "as_printed": "Jinyu Yang"
+    },
+    {
+     "id": "name:jongwon-choi-dblpbcgxaghfyc",
+     "as_printed": "Jongwon Choi"
+    },
+    {
+     "id": "name:juanping-zhao-dblpbcaxfbhh",
+     "as_printed": "Juanping Zhao"
+    },
+    {
+     "id": "name:jungong-han-dblpjixgbch",
+     "as_printed": "Jungong Han"
+    },
+    {
+     "id": "name:kaihua-zhang-dblpiexiabhyb",
+     "as_printed": "Kaihua Zhang"
+    },
+    {
+     "id": "name:kaiwen-duan-dblpbjaxeihi",
+     "as_printed": "Kaiwen Duan"
+    },
+    {
+     "id": "name:ke-song-dblpbjexdgiiyd",
+     "as_printed": "Ke Song"
+    },
+    {
+     "id": "name:konstantinos-avgerinakis-dblpbfxbabba",
+     "as_printed": "Konstantinos Avgerinakis"
+    },
+    {
+     "id": "name:kyuewang-lee-dblpbijxfhga",
+     "as_printed": "Kyuewang Lee"
+    },
+    {
+     "id": "name:lu-ding-dblpbdfxacif",
+     "as_printed": "Lu Ding"
+    },
+    {
+     "id": "name:martin-lauer-dblpihxcadb",
+     "as_printed": "Martin Lauer"
+    },
+    {
+     "id": "name:panagiotis-giannakeris-dblpcbdxebdf",
+     "as_printed": "Panagiotis Giannakeris"
+    },
+    {
+     "id": "name:peizhen-zhang-dblpbbfxjach",
+     "as_printed": "Peizhen Zhang"
+    },
+    {
+     "id": "name:qiang-wang-dblpgexfgdayfb",
+     "as_printed": "Qiang Wang"
+    },
+    {
+     "id": "name:qianqian-xu-dblpahxhgchyb",
+     "as_printed": "Qianqian Xu"
+    },
+    {
+     "id": "name:qingming-huang-dblpgixedii",
+     "as_printed": "Qingming Huang"
+    },
+    {
+     "id": "name:qingshan-liu-dblpjfxbceh",
+     "as_printed": "Qingshan Liu"
+    },
+    {
+     "id": "name:robert-laganiere-dblpdcxbeei",
+     "as_printed": "Robert Laganière"
+    },
+    {
+     "id": "name:ruixin-zhang-dblpbdcxgcfa",
+     "as_printed": "Ruixin Zhang"
+    },
+    {
+     "id": "name:sangdoo-yun-dblpbcexdaaj",
+     "as_printed": "Sangdoo Yun"
+    },
+    {
+     "id": "name:shengyin-zhu-dblpcdexbhah",
+     "as_printed": "Shengyin Zhu"
+    },
+    {
+     "id": "name:sihang-wu-dblpcdexaaag",
+     "as_printed": "Sihang Wu"
+    },
+    {
+     "id": "name:stefanos-vrochidis-dblpeexgacj",
+     "as_printed": "Stefanos Vrochidis"
+    },
+    {
+     "id": "name:wei-tian-dblpfgxdigayb",
+     "as_printed": "Wei Tian"
+    },
+    {
+     "id": "name:wei-zhang-dblpbaxeggbycb",
+     "as_printed": "Wei Zhang"
+    },
+    {
+     "id": "name:weidong-chen-dblpbjgxfbecybd",
+     "as_printed": "Weidong Chen"
+    },
+    {
+     "id": "name:weiming-hu-dblpebxgiceye",
+     "as_printed": "Weiming Hu"
+    },
+    {
+     "id": "name:wenhao-wang-dblpfhxjibdycd",
+     "as_printed": "Wenhao Wang"
+    },
+    {
+     "id": "name:wenhua-zhang-dblpcixbihh",
+     "as_printed": "Wenhua Zhang"
+    },
+    {
+     "id": "name:wenrui-ding-dblpaixbabed",
+     "as_printed": "Wenrui Ding"
+    },
+    {
+     "id": "name:xiaohao-he-dblpcbjxeeeg",
+     "as_printed": "Xiaohao He"
+    },
+    {
+     "id": "name:xiaotong-li-dblpdfxejfd",
+     "as_printed": "Xiaotong Li"
+    },
+    {
+     "id": "name:xin-zhang-dblphgxbfieybgh",
+     "as_printed": "Xin Zhang"
+    },
+    {
+     "id": "name:xinbin-luo-dblpcdexbhdg",
+     "as_printed": "Xinbin Luo"
+    },
+    {
+     "id": "name:xixi-hu-dblpcdexbhbayd",
+     "as_printed": "Xixi Hu"
+    },
+    {
+     "id": "name:yang-meng-dblpebxhdig",
+     "as_printed": "Yang Meng"
+    },
+    {
+     "id": "name:yangliu-kuai-dblpcacxfgae",
+     "as_printed": "Yangliu Kuai"
+    },
+    {
+     "id": "name:yanyun-zhao-dblpbcxhfeh",
+     "as_printed": "Yanyun Zhao"
+    },
+    {
+     "id": "name:yaxuan-li-dblpjcxgjgh",
+     "as_printed": "Yaxuan Li"
+    },
+    {
+     "id": "name:yifan-yang-dblpidxijyba",
+     "as_printed": "Yifan Yang"
+    },
+    {
+     "id": "name:yifan-zhang-dblpfhxehahyb",
+     "as_printed": "Yifan Zhang"
+    },
+    {
+     "id": "name:yong-wang-dblpiexcgjeydc",
+     "as_printed": "Yong Wang"
+    },
+    {
+     "id": "name:yuankai-qi-dblpbdgxfejb",
+     "as_printed": "Yuankai Qi"
+    },
+    {
+     "id": "name:zhipeng-deng-dblpdaxbahab",
+     "as_printed": "Zhipeng Deng"
+    },
+    {
+     "id": "name:zhiqun-he-dblpcbdxebeb",
+     "as_printed": "Zhiqun He"
+    }
+   ]
+  },
+  {
+   "id": "visdrone2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "VisDrone-VDT2018: The Vision Meets Drone Video Detection and Tracking Challenge Results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pengfei-zhu-dblpeaxgbhcyb",
+     "as_printed": "Pengfei Zhu"
+    },
+    {
+     "id": "name:longyin-wen-dblpbbjxbegi",
+     "as_printed": "Longyin Wen"
+    },
+    {
+     "id": "name:dawei-du-dblpfbxgjfi",
+     "as_printed": "Dawei Du"
+    },
+    {
+     "id": "name:xiao-bian-dblpbbgxfabi",
+     "as_printed": "Xiao Bian"
+    },
+    {
+     "id": "name:haibin-ling-dblpjdxdeii",
+     "as_printed": "Haibin Ling"
+    },
+    {
+     "id": "name:qinghua-hu-dblpdaxcdjf",
+     "as_printed": "Qinghua Hu"
+    },
+    {
+     "id": "name:haotian-wu-dblpbefxfdcdyg",
+     "as_printed": "Haotian Wu"
+    },
+    {
+     "id": "name:qinqin-nie-dblpcdexbhdd",
+     "as_printed": "Qinqin Nie"
+    },
+    {
+     "id": "name:hao-cheng-dblpajxfbfiyba",
+     "as_printed": "Hao Cheng"
+    },
+    {
+     "id": "name:chenfeng-liu-dblpbhexedce",
+     "as_printed": "Chenfeng Liu"
+    },
+    {
+     "id": "name:xiaoyu-liu-dblphixgbjfyf",
+     "as_printed": "Xiaoyu Liu"
+    },
+    {
+     "id": "name:wenya-ma-dblpbiaxhahh",
+     "as_printed": "Wenya Ma"
+    },
+    {
+     "id": "name:lianjie-wang-dblpbixcgii",
+     "as_printed": "Lianjie Wang"
+    },
+    {
+     "id": "name:arne-schumann-dblpbbjxiegb",
+     "as_printed": "Arne Schumann"
+    },
+    {
+     "id": "name:dan-wang-dblpcdxcagaybj",
+     "as_printed": "Dan Wang"
+    },
+    {
+     "id": "name:diego-ortego-dblpbdgxachd",
+     "as_printed": "Diego Ortego"
+    },
+    {
+     "id": "name:elena-luna-dblpcddxgjfa",
+     "as_printed": "Elena Luna"
+    },
+    {
+     "id": "name:emmanouil-michail-dblphcxhcbj",
+     "as_printed": "Emmanouil Michail"
+    },
+    {
+     "id": "name:erik-bochinski-dblpbijxibdi",
+     "as_printed": "Erik Bochinski"
+    },
+    {
+     "id": "name:feng-ni-dblpdfxhhgb",
+     "as_printed": "Feng Ni"
+    },
+    {
+     "id": "name:filiz-bunyak-dblpagxdbhc",
+     "as_printed": "Filiz Bunyak"
+    },
+    {
+     "id": "name:gege-zhang-dblpbffxidjh",
+     "as_printed": "Gege Zhang"
+    },
+    {
+     "id": "name:guna-seetharaman-dblpdixfajj",
+     "as_printed": "Guna Seetharaman"
+    },
+    {
+     "id": "name:guorong-li-dblpcixehic",
+     "as_printed": "Guorong Li"
+    },
+    {
+     "id": "name:hongyang-yu-dblpiexgefiyb",
+     "as_printed": "Hongyang Yu"
+    },
+    {
+     "id": "name:ioannis-kompatsiaris-dblpkxyianniskompatsiaris",
+     "as_printed": "Ioannis Kompatsiaris"
+    },
+    {
+     "id": "name:jianfei-zhao-dblpbeixbhja",
+     "as_printed": "Jianfei Zhao"
+    },
+    {
+     "id": "name:jie-gao-dblpbibxchjeycb",
+     "as_printed": "Jie Gao"
+    },
+    {
+     "id": "name:jose-m-martinez-dblpehxdfad",
+     "as_printed": "José M. Martínez"
+    },
+    {
+     "id": "name:juan-c-sanmiguel-dblphcxibaj",
+     "as_printed": "Juan C. SanMiguel"
+    },
+    {
+     "id": "name:kannappan-palaniappan-dblpcbxhaa",
+     "as_printed": "Kannappan Palaniappan"
+    },
+    {
+     "id": "name:konstantinos-avgerinakis-dblpbfxbabba",
+     "as_printed": "Konstantinos Avgerinakis"
+    },
+    {
+     "id": "name:lars-wilko-sommer-dblpbiaxdgfj",
+     "as_printed": "Lars Wilko Sommer"
+    },
+    {
+     "id": "name:martin-lauer-dblpihxcadb",
+     "as_printed": "Martin Lauer"
+    },
+    {
+     "id": "name:mengkun-liu-dblpcdexbgih",
+     "as_printed": "Mengkun Liu"
+    },
+    {
+     "id": "name:noor-m-al-shakarji-dblpbiixhebj",
+     "as_printed": "Noor M. Al-Shakarji"
+    },
+    {
+     "id": "name:oliver-acatay-dblpcdexbhbe",
+     "as_printed": "Oliver Acatay"
+    },
+    {
+     "id": "name:panagiotis-giannakeris-dblpcbdxebdf",
+     "as_printed": "Panagiotis Giannakeris"
+    },
+    {
+     "id": "name:qijie-zhao-dblpcixghb",
+     "as_printed": "Qijie Zhao"
+    },
+    {
+     "id": "name:qinghua-ma-dblpgjxddab",
+     "as_printed": "Qinghua Ma"
+    },
+    {
+     "id": "name:qingming-huang-dblpgixedii",
+     "as_printed": "Qingming Huang"
+    },
+    {
+     "id": "name:stefanos-vrochidis-dblpeexgacj",
+     "as_printed": "Stefanos Vrochidis"
+    },
+    {
+     "id": "name:thomas-sikora-dblpsxthomassikora",
+     "as_printed": "Thomas Sikora"
+    },
+    {
+     "id": "name:tobias-senst-dblphbxicbd",
+     "as_printed": "Tobias Senst"
+    },
+    {
+     "id": "name:wei-song-dblpgcxbfdj",
+     "as_printed": "Wei Song"
+    },
+    {
+     "id": "name:wei-tian-dblpfgxdigayb",
+     "as_printed": "Wei Tian"
+    },
+    {
+     "id": "name:wenhua-zhang-dblpcixbihh",
+     "as_printed": "Wenhua Zhang"
+    },
+    {
+     "id": "name:yanyun-zhao-dblpbcxhfeh",
+     "as_printed": "Yanyun Zhao"
+    },
+    {
+     "id": "name:yidong-bai-dblpcdexbhac",
+     "as_printed": "Yidong Bai"
+    },
+    {
+     "id": "name:yinan-wu-dblpbfaxeiecyb",
+     "as_printed": "Yinan Wu"
+    },
+    {
+     "id": "name:yongtao-wang-dblpeixehca",
+     "as_printed": "Yongtao Wang"
+    },
+    {
+     "id": "name:yuxuan-li-dblpbhxhgceye",
+     "as_printed": "Yuxuan Li"
+    },
+    {
+     "id": "name:zhaoliang-pi-dblpcdexbgjh",
+     "as_printed": "Zhaoliang Pi"
+    },
+    {
+     "id": "name:zhiming-ma-dblpejxfbbd",
+     "as_printed": "Zhiming Ma"
+    }
+   ]
+  },
+  {
+   "id": "visdrone2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "visdrone2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pengfei-zhu-dblpeaxgbhcyb",
+     "as_printed": "Pengfei Zhu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:longyin-wen-dblpbbjxbegi",
+     "as_printed": "Longyin Wen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiao-bian-dblpbbgxfabi",
+     "as_printed": "Xiao Bian",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haibin-ling-dblpjdxdeii",
+     "as_printed": "Haibin Ling",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

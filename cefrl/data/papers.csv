@@ -1,21 +1,42 @@
 edition,year,kind,title,people,session,track,programme
-1,2019,paper,Robust Visual Tracking via Collaborative and Reinforced Convolutional Feature Learning,Dongdong Li; Yangliu Kuai; Gongjian Wen; Li Liu,,,cefrl2019.txt
-1,2019,paper,Weakly Supervised Object Discovery by Generative Adversarial & Ranking Networks,Ali Diba; Vivek Sharma; Rainer Stiefelhagen; Luc Van Gool,,,cefrl2019.txt
-1,2019,paper,Video-Based Action Recognition Using Dimension Reduction of Deep Covariance Trajectories,Mengyu Dai; Anuj Srivastava,,,cefrl2019.txt
-1,2019,paper,Adaptive Labeling for Deep Learning to Hash,Huei-Fang Yang; Cheng-Hao Tu; Chu-Song Chen,,,cefrl2019.txt
-1,2019,paper,Deep Anchored Convolutional Neural Networks,Jiahui Huang; Kshitij Dwivedi; Gemma Roig,,,cefrl2019.txt
-1,2019,paper,"Knowledge Representing: Efficient, Sparse Representation of Prior Knowledge for Knowledge Distillation",Junjie Liu; Dongchao Wen; Hongxing Gao; Wei Tao; Tse-Wei Chen; Kinya Osa; Masami Kato,,,cefrl2019.txt
-1,2019,paper,Single Image Based Metric Learning via Overlapping Blocks Model for Person Re-Identification,Yipeng Chen; Cairong Zhao; Tianli Sun,,,cefrl2019.txt
-1,2019,paper,Class Consistency Driven Unsupervised Deep Adversarial Domain Adaptation,Sayan Rakshit; Ushasi Chaudhuri; Biplab Banerjee; Subhasis Chaudhuri,,,cefrl2019.txt
-1,2019,paper,Dynamic Representations Toward Efficient Inference on Deep Neural Networks by Decision Gates,Mohammad Saeed Shafiee; Mohammad Javad Shafiee; Alexander Wong,,,cefrl2019.txt
-1,2019,paper,Compact Scene Graphs for Layout Composition and Patch Retrieval,Subarna Tripathi; Sharath Nittur Sridhar; Sairam Sundaresan; Hanlin Tang,,,cefrl2019.txt
-1,2019,paper,AttoNets: Compact and Efficient Deep Neural Networks for the Edge via Human-Machine Collaborative Design,Alexander Wong; Zhong Qiu Lin; Brendan Chwyl,,,cefrl2019.txt
-1,2019,paper,Efficient Super Resolution Using Binarized Neural Network,Yinglan Ma; Hongyu Xiong; Zhe Hu; Lizhuang Ma,,,cefrl2019.txt
-1,2019,paper,Generative Model for Zero-Shot Sketch-Based Image Retrieval,Vinay Kumar Verma; Aakansha Mishra; Ashish Mishra; Piyush Rai,,,cefrl2019.txt
-1,2019,paper,Efficient Deep Palmprint Recognition via Distilled Hashing Coding,Huikai Shao; Dexing Zhong; Xuefeng Du,,,cefrl2019.txt
-1,2019,paper,Image Denoising Using Deep CGAN With Bi-Skip Connections,Peng Wang,,,cefrl2019.txt
-1,2019,paper,Pairwise Teacher-Student Network for Semi-Supervised Hashing,Shifeng Zhang; Jianmin Li; Bo Zhang,,,cefrl2019.txt
-1,2019,paper,A Site Model Based Change Detection Method for SAR Images,Wei Wang; Jianhua Shi; Lingjun Zhao; Xingwei Yan,,,cefrl2019.txt
-1,2019,paper,Salient Object Detection in Low Contrast Images via Global Convolution and Boundary Refinement,Nan Mu; Xin Xu; Xiaolong Zhang,,,cefrl2019.txt
-1,2019,paper,An Energy and GPU-Computation Efficient Backbone Network for Real-Time Object Detection,Youngwan Lee; Joong-Won Hwang; Sangrok Lee; Yuseok Bae; Jongyoul Park,,,cefrl2019.txt
-1,2019,paper,Scan-Flood Fill(SCAFF): An Efficient Automatic Precise Region Filling Algorithm for Complicated Regions,Yixuan He; Tianyi Hu; Delu Zeng,,,cefrl2019.txt
+1,2018,paper,Multi-style Generative Network for Real-Time Transfer,Hang Zhang; Kristin J. Dana,,,cefrl2018.txt
+1,2018,paper,Frustratingly Easy Trade-off Optimization Between Single-Stage and Two-Stage Deep Object Detectors,Petru Soviany; Radu Tudor Ionescu,,,cefrl2018.txt
+1,2018,paper,Targeted Kernel Networks: Faster Convolutions with Attentive Regularization,Kashyap Chitta,,,cefrl2018.txt
+1,2018,paper,Small Defect Detection Using Convolutional Neural Network Features and Random Forests,Xinghui Dong; Chris J. Taylor; Tim F. Cootes,,,cefrl2018.txt
+1,2018,paper,Compact Deep Aggregation for Set Retrieval,Yujie Zhong; Relja Arandjelovic; Andrew Zisserman,,,cefrl2018.txt
+1,2018,paper,Adversarial Network Compression,Vasileios Belagiannis; Azade Farshad; Fabio Galasso,,,cefrl2018.txt
+1,2018,paper,Target Aware Network Adaptation for Efficient Representation Learning,Yang Zhong; Vladimir Li; Ryuzo Okada; Atsuto Maki,,,cefrl2018.txt
+1,2018,paper,Learning CCA Representations for Misaligned Data,Hichem Sahbi,,,cefrl2018.txt
+1,2018,paper,Learning Relationship-Aware Visual Features,Nicola Messina; Giuseppe Amato; Fabio Carrara; Fabrizio Falchi; Claudio Gennaro,,,cefrl2018.txt
+1,2018,paper,DNN Feature Map Compression Using Learned Representation over GF(2),Denis A. Gudovskiy; Alec Hodgkinson; Luca Rigazio,,,cefrl2018.txt
+1,2018,paper,LBP-Motivated Colour Texture Classification,Raquel Bello-Cerezo; Paul W. Fieguth; Francesco Bianconi,,,cefrl2018.txt
+1,2018,paper,Discriminative Feature Selection by Optimal Manifold Search for Neoplastic Image Recognition,Hayato Itoh; Yuichi Mori; Masashi Misawa; Masahiro Oda; Shin-ei Kudo; Kensaku Mori,,,cefrl2018.txt
+1,2018,paper,"Fast, Visual and Interactive Semi-supervised Dimensionality Reduction",Dimitris Spathis; Nikolaos Passalis; Anastasios Tefas,,,cefrl2018.txt
+1,2018,paper,Efficient Texture Retrieval Using Multiscale Local Extrema Descriptors and Covariance Embedding,Minh-Tan Pham,,,cefrl2018.txt
+1,2018,paper,Extended Non-local Feature for Visual Saliency Detection in Low Contrast Images,Xin Xu; Jie Wang,,,cefrl2018.txt
+1,2018,paper,Incomplete Multi-view Clustering via Graph Regularized Matrix Factorization,Jie Wen; Zheng Zhang; Yong Xu; Zuofeng Zhong,,,cefrl2018.txt
+1,2018,paper,GA-Based Filter Selection for Representation in Convolutional Neural Networks,Junbong Kim; Minki Lee; Jongeun Choi; Kisung Seo,,,cefrl2018.txt
+1,2018,paper,Active Descriptor Learning for Feature Matching,Aziz Koçanaogullari; Esra Ataer Cansizoglu,,,cefrl2018.txt
+1,2018,paper,A Joint Generative Model for Zero-Shot Learning,Rui Gao; Xingsong Hou; Jie Qin; Li Liu; Fan Zhu; Zhao Zhang,,,cefrl2018.txt
+1,2018,session,Organizers,,,,cefrl2018.txt
+1,2018,talk,Organizing committee,Jie Qin (organizer); Li Liu (organizer); Fan Zhu (organizer); Matti Pietikäinen (organizer); Luc Van Gool (organizer),Organizers,,cefrl2018.txt
+2,2019,paper,Robust Visual Tracking via Collaborative and Reinforced Convolutional Feature Learning,Dongdong Li; Yangliu Kuai; Gongjian Wen; Li Liu,,,cefrl2019.txt
+2,2019,paper,Weakly Supervised Object Discovery by Generative Adversarial & Ranking Networks,Ali Diba; Vivek Sharma; Rainer Stiefelhagen; Luc Van Gool,,,cefrl2019.txt
+2,2019,paper,Video-Based Action Recognition Using Dimension Reduction of Deep Covariance Trajectories,Mengyu Dai; Anuj Srivastava,,,cefrl2019.txt
+2,2019,paper,Adaptive Labeling for Deep Learning to Hash,Huei-Fang Yang; Cheng-Hao Tu; Chu-Song Chen,,,cefrl2019.txt
+2,2019,paper,Deep Anchored Convolutional Neural Networks,Jiahui Huang; Kshitij Dwivedi; Gemma Roig,,,cefrl2019.txt
+2,2019,paper,"Knowledge Representing: Efficient, Sparse Representation of Prior Knowledge for Knowledge Distillation",Junjie Liu; Dongchao Wen; Hongxing Gao; Wei Tao; Tse-Wei Chen; Kinya Osa; Masami Kato,,,cefrl2019.txt
+2,2019,paper,Single Image Based Metric Learning via Overlapping Blocks Model for Person Re-Identification,Yipeng Chen; Cairong Zhao; Tianli Sun,,,cefrl2019.txt
+2,2019,paper,Class Consistency Driven Unsupervised Deep Adversarial Domain Adaptation,Sayan Rakshit; Ushasi Chaudhuri; Biplab Banerjee; Subhasis Chaudhuri,,,cefrl2019.txt
+2,2019,paper,Dynamic Representations Toward Efficient Inference on Deep Neural Networks by Decision Gates,Mohammad Saeed Shafiee; Mohammad Javad Shafiee; Alexander Wong,,,cefrl2019.txt
+2,2019,paper,Compact Scene Graphs for Layout Composition and Patch Retrieval,Subarna Tripathi; Sharath Nittur Sridhar; Sairam Sundaresan; Hanlin Tang,,,cefrl2019.txt
+2,2019,paper,AttoNets: Compact and Efficient Deep Neural Networks for the Edge via Human-Machine Collaborative Design,Alexander Wong; Zhong Qiu Lin; Brendan Chwyl,,,cefrl2019.txt
+2,2019,paper,Efficient Super Resolution Using Binarized Neural Network,Yinglan Ma; Hongyu Xiong; Zhe Hu; Lizhuang Ma,,,cefrl2019.txt
+2,2019,paper,Generative Model for Zero-Shot Sketch-Based Image Retrieval,Vinay Kumar Verma; Aakansha Mishra; Ashish Mishra; Piyush Rai,,,cefrl2019.txt
+2,2019,paper,Efficient Deep Palmprint Recognition via Distilled Hashing Coding,Huikai Shao; Dexing Zhong; Xuefeng Du,,,cefrl2019.txt
+2,2019,paper,Image Denoising Using Deep CGAN With Bi-Skip Connections,Peng Wang,,,cefrl2019.txt
+2,2019,paper,Pairwise Teacher-Student Network for Semi-Supervised Hashing,Shifeng Zhang; Jianmin Li; Bo Zhang,,,cefrl2019.txt
+2,2019,paper,A Site Model Based Change Detection Method for SAR Images,Wei Wang; Jianhua Shi; Lingjun Zhao; Xingwei Yan,,,cefrl2019.txt
+2,2019,paper,Salient Object Detection in Low Contrast Images via Global Convolution and Boundary Refinement,Nan Mu; Xin Xu; Xiaolong Zhang,,,cefrl2019.txt
+2,2019,paper,An Energy and GPU-Computation Efficient Backbone Network for Real-Time Object Detection,Youngwan Lee; Joong-Won Hwang; Sangrok Lee; Yuseok Bae; Jongyoul Park,,,cefrl2019.txt
+2,2019,paper,Scan-Flood Fill(SCAFF): An Efficient Automatic Precise Region Filling Algorithm for Complicated Regions,Yixuan He; Tianyi Hu; Delu Zeng,,,cefrl2019.txt

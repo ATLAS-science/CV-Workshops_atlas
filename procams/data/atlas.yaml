@@ -8,17 +8,16 @@ edition_word: workshop
 repo: https://github.com/ATLAS-science/CV-Workshops_atlas
 site: https://atlas-science.github.io/CV-Workshops_atlas/procams/
 intro: >-
-  Every circle is a person who gave a paper at PROCAMS, the IEEE International Workshop on Projector-Camera Systems.
+  Every circle is a person who took part in PROCAMS, the IEEE International Workshop on Projector-Camera Systems.
   It is about projectors and cameras working together.
   It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2005-2007, 2009-2012), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
-  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
-  Computer Vision Foundation.
+  The papers come from dblp, which gives every author an id of their own.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops, and the workshops held with other conferences than CVPR.
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than CVPR.
 talks_note: >-
-  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.
