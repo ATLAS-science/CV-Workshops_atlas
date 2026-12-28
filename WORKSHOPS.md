@@ -45,6 +45,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [CCD](https://atlas-science.github.io/CV-Workshops_atlas/ccd/) | IEEE International Workshop on Computational Cameras and Displays | 2012-2018 | 38 |
 | [CDC4CV](https://atlas-science.github.io/CV-Workshops_atlas/cdc4cv/) | Workshop on Consumer Depth Cameras for Computer Vision | 2011-2014 | 49 |
 | [CDEL](https://atlas-science.github.io/CV-Workshops_atlas/cdel/) | Workshop on Curated Data for Efficient Learning | 2025-2026 | 13 |
+| [CEA](https://atlas-science.github.io/CV-Workshops_atlas/cea/) | Workshop on Multimedia for Cooking and Eating Activities | 2017-2018 | 25 |
 | [CEFRL](https://atlas-science.github.io/CV-Workshops_atlas/cefrl/) | International Workshop on Compact and Efficient Feature Representation and Learning in Computer Vision | 2017-2019 | 95 |
 | [CEGIS](https://atlas-science.github.io/CV-Workshops_atlas/cegis/) | Workshop on Critical Evaluation of Generative Models and Their Impact on Society | 2024-2025 | 11 |
 | [ChaLearn LAP](https://atlas-science.github.io/CV-Workshops_atlas/lap/) | ChaLearn Looking at People Workshop and Challenge | 2014-2017, 2020-2021 | 132 |
@@ -151,6 +152,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [PROCAMS](https://atlas-science.github.io/CV-Workshops_atlas/procams/) | IEEE International Workshop on Projector-Camera Systems | 2005-2007, 2009-2012 | 93 |
 | [PVUW](https://atlas-science.github.io/CV-Workshops_atlas/pvuw/) | Pixel-level Video Understanding in the Wild Challenge Workshop | 2021, 2023-2026 | 26 |
 | [R6D](https://atlas-science.github.io/CV-Workshops_atlas/r6d/) | International Workshop on Recovering 6D Object Pose | 2016-2020, 2022-2026 | 66 |
+| [RePSS](https://atlas-science.github.io/CV-Workshops_atlas/repss/) | Vision-based Remote Physiological Signal Sensing Challenge and Workshop | 2021, 2024-2025 | 21 |
 | [Responsible CV](https://atlas-science.github.io/CV-Workshops_atlas/rcv/) | Workshop on Responsible Computer Vision | 2021 | 7 |
 | [RetailVision](https://atlas-science.github.io/CV-Workshops_atlas/retailvision/) | RetailVision Workshop: Revolutionizing the World of Retail | 2025-2026 | 7 |
 | [RLQ](https://atlas-science.github.io/CV-Workshops_atlas/rlq/) | International Workshop on Real-World Recognition from Low-Quality Images and Videos | 2019-2021 | 44 |
@@ -193,7 +195,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [VRML](https://atlas-science.github.io/CV-Workshops_atlas/vrml/) | Workshop on Virtual Representations and Modeling of Large-Scale Environments | 2007, 2010 | 20 |
 | [VSM](https://atlas-science.github.io/CV-Workshops_atlas/vsm/) | International Workshop on Web-Scale Vision and Social Media | 2012, 2014-2017 | 34 |
 | [WAD](https://atlas-science.github.io/CV-Workshops_atlas/wad/) | Workshop on Autonomous Driving | 2018-2026 | 155 |
-| [WAPCV](https://atlas-science.github.io/CV-Workshops_atlas/wapcv/) | International Workshop on Attention and Performance in Computer Vision | 2004-2005 | 28 |
+| [WAPCV](https://atlas-science.github.io/CV-Workshops_atlas/wapcv/) | International Workshop on Attention and Performance in Computer Vision | 2004-2005, 2007 | 59 |
 | [WBIR](https://atlas-science.github.io/CV-Workshops_atlas/wbir/) | International Workshop on Biomedical Image Registration | 2016 | 25 |
 | [WDFM](https://atlas-science.github.io/CV-Workshops_atlas/wdfm/) | Workshop on Distillation of Foundation Models for Autonomous Driving (Deployment of Foundation Models for Embodied AI 2026) | 2025-2026 | 29 |
 | [WDV](https://atlas-science.github.io/CV-Workshops_atlas/wdv/) | International Workshop on Dynamical Vision | 2005-2006, 2009 | 33 |

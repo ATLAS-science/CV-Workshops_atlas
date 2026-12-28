@@ -10,14 +10,14 @@ site: https://atlas-science.github.io/CV-Workshops_atlas/wapcv/
 intro: >-
   Every circle is a person who took part in WAPCV, the International Workshop on Attention and Performance in Computer Vision.
   It is about visual attention: where to look first.
-  It was held together with ECCV, the European Conference on Computer Vision (2004) and CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2005), and has its own organizers and programme committee.
+  It was held together with ECCV, the European Conference on Computer Vision (2004) and CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2005) and IJCAI, the International Joint Conference on Artificial Intelligence (2007), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   The papers come from dblp, which gives every author an id of their own.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV and CVPR.
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ECCV and CVPR and IJCAI.
 talks_note: >-
   Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

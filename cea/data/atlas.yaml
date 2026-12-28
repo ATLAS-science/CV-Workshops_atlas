@@ -1,0 +1,23 @@
+# Settings of the CEA atlas. It has no repository of its own: it lives in
+# the folder cea/ of the atlas of computer vision workshops, and its page is docs/cea/
+# (build: ATLAS_SUB=cea). Made by tools/import_workshops.py.
+id: cea
+short: "CEA"
+name: "Workshop on Multimedia for Cooking and Eating Activities"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/cea/
+intro: >-
+  Every circle is a person who took part in CEA, the Workshop on Multimedia for Cooking and Eating Activities.
+  It is about pictures and films of cooking, food and meals.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2017-2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than IJCAI.
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
