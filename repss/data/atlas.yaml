@@ -1,0 +1,24 @@
+# Settings of the RePSS atlas. It has no repository of its own: it lives in
+# the folder repss/ of the atlas of computer vision workshops, and its page is docs/repss/
+# (build: ATLAS_SUB=repss). Made by tools/import_workshops.py.
+id: repss
+short: "RePSS"
+name: "Vision-based Remote Physiological Signal Sensing Challenge and Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CV-Workshops_atlas
+site: https://atlas-science.github.io/CV-Workshops_atlas/repss/
+intro: >-
+  Every circle is a person who took part in RePSS, the Vision-based Remote Physiological Signal Sensing Challenge and Workshop.
+  It is about measuring the pulse of a person from a film of the face.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2021) and IJCAI, the International Joint Conference on Artificial Intelligence (2024-2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks), and the workshops held with other conferences than ICCV and IJCAI.
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

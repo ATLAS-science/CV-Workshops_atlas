@@ -37,7 +37,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 SRC = REPO / "data" / "sources"
 MARK = "# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)"
 CONTACT = "ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20="
-READ = {"CVPR": "2026-12-22", "NeurIPS": "2026-12-22"}      # when the sources were read; the other conferences: NEWER
+READ = {"CVPR": "2026-12-22", "NeurIPS": "2026-12-22", "IJCAI": "2026-12-28"}      # when the sources were read; the other conferences: NEWER
 NEWER = "2026-12-23"
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Wei Zhang 0015"
 FRONT = re.compile(r"^(foreword|preface|front ?matter|message from|editorial|organizing committee|program committee|"

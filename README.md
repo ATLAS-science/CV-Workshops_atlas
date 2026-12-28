@@ -2,7 +2,7 @@
 
 **Open the list: https://atlas-science.github.io/CV-Workshops_atlas/**
 
-Maps of the people of 197 workshops on computer vision that were held together with several conferences: CVPR, ICCV,
+Maps of the people of 199 workshops on computer vision that were held together with several conferences: CVPR, ICCV,
 ECCV and others. Each workshop has its own organizers and programme committee, so each has a map of its own.
 
 - Every circle is a person who wrote a paper at the workshop, gave a talk or organized it.
@@ -17,7 +17,7 @@ the atlas of that conference: [CVPR_atlas](https://github.com/ATLAS-science/CVPR
 The papers of the workshops held with CVPR from 2003 to 2026, with ICCV from 2001 to 2025, and with ECCV from 2004 to 2024.
 The organizers of the workshops held with ECCV, and of those held with ICCV in 2017, 2019 and 2025; the invited talks of
 ICCV 2017. HVU, MAR, AI+HADR and the Pre-registration Workshop were also held with NeurIPS (2019-2025): these editions are
-here with their papers, talks and organizers.
+here with their papers, talks and organizers. So are the editions held with IJCAI: WAPCV (2007), CEA (2017, 2018) and RePSS (2024, 2025).
 
 ## Where the data come from
 
